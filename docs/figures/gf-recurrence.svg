@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">Fibonacci：遞迴 → 代數方程式</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="7.0" font-weight="400" fill="#898781">aₙ = aₙ₋₁ + aₙ₋₂ （骨牌鋪法 2×n）</text>
+<rect x="18" y="52" width="246" height="28" rx="4" fill="#2a78d6" opacity="0.08" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="24.0" y="63.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#898781">遞迴式乘上 xⁿ 加總</text>
+<text x="24.0" y="75.0" text-anchor="start" font-size="7.2" font-weight="700" fill="#0b0b0b">A(x) − x = x·A(x) + x²·A(x)</text>
+<rect x="18" y="84" width="246" height="28" rx="4" fill="#2a78d6" opacity="0.08" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="24.0" y="95.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#898781">整理</text>
+<text x="24.0" y="107.0" text-anchor="start" font-size="7.2" font-weight="700" fill="#0b0b0b">(1 − x − x²)·A(x) = x</text>
+<rect x="18" y="116" width="246" height="28" rx="4" fill="#2a78d6" opacity="0.08" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="24.0" y="127.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#898781">解出</text>
+<text x="24.0" y="139.0" text-anchor="start" font-size="7.2" font-weight="700" fill="#0b0b0b">A(x) = x / (1 − x − x²)</text>
+<text x="141.0" y="156.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#1baf7a">已驗證：(1−x−x²)·A(x) 的係數是 0, 1, 0, 0, 0, 0</text>
+<text x="141.0" y="170.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#0b0b0b">A(x) 展開的係數 = 1, 1, 2, 3, 5, 8, 13, 21, 34, 55</text>
+<text x="141.0" y="183.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#0b0b0b">與骨牌鋪法 n=1…8 的 1, 2, 3, 5, 8, 13, 21, 34 對應 F₂…F₉</text>
+<rect x="18" y="192" width="246" height="92" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="141.0" y="206.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">Binet 公式 Fₙ = (φⁿ − ψⁿ)/√5，φ,ψ = (1±√5)/2</text>
+<text x="141.0" y="219.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#0b0b0b">n ≤ 20 全部吻合（已驗證）</text>
+<text x="141.0" y="233.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#0b0b0b">最近的奇點 x = 1/φ → 係數增長約 φⁿ（記憶）</text>
+<text x="141.0" y="246.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#0b0b0b">Fₙ₊₁/Fₙ 在 n=19 時 = 1.618034，φ = 1.618034</text>
+<text x="141.0" y="262.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">解遞迴 = 把它變成代數方程式再解</text>
+<text x="141.0" y="274.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">Catalan：C(x) = 1 + x·C(x)²</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="6.8" font-weight="400" fill="#898781">括號配對：第一個括號包住的部分 + 其餘（記憶）</text>
+<text x="290.0" y="58.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#0b0b0b">由 cₙ₊₁ = Σ cᵢ cₙ₋ᵢ 遞迴算出（已驗證）：</text>
+<text x="290.0" y="72.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#2a78d6">1, 1, 2, 5, 14, 42, 132, 429, 1430, 4862</text>
+<text x="290.0" y="85.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#898781">與封閉式 C(2n,n)/(n+1) 逐項相同；也與窮舉括號配對的 1, 2, 5, 14, 42, 132 一致</text>
+<line x1="322.0" y1="170.0" x2="528.0" y2="170.0" stroke="#898781" stroke-width="0.8"/>
+<line x1="322.0" y1="104.0" x2="322.0" y2="170.0" stroke="#898781" stroke-width="0.8"/>
+<polyline points="327.4,170.0 332.8,155.0 338.3,146.0 343.7,140.0 349.1,135.7 354.5,132.5 359.9,130.0 365.4,128.0 370.8,126.4 376.2,125.0 381.6,123.8 387.1,122.9 392.5,122.0 397.9,121.2 403.3,120.6 408.7,120.0 414.2,119.5 419.6,119.0 425.0,118.6 430.4,118.2 435.8,117.8 441.3,117.5 446.7,117.2 452.1,116.9 457.5,116.7 462.9,116.4 468.4,116.2 473.8,116.0 479.2,115.8 484.6,115.6 490.1,115.5 495.5,115.3 500.9,115.1 506.3,115.0 511.7,114.9 517.2,114.7 522.6,114.6 528.0,114.5" fill="none" stroke="#2a78d6" stroke-width="1.6"/>
+<line x1="322.0" y1="110.0" x2="528.0" y2="110.0" stroke="#d94040" stroke-width="0.9" stroke-dasharray="3,2"/>
+<text x="528.0" y="107.0" text-anchor="end" font-size="6.0" font-weight="700" fill="#d94040">→ 4</text>
+<text x="319.0" y="172.0" text-anchor="end" font-size="5.8" font-weight="400" fill="#898781">2</text>
+<text x="319.0" y="110.0" text-anchor="end" font-size="5.8" font-weight="400" fill="#898781">4.2</text>
+<text x="425.0" y="182.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">n（1 到 38）：cₙ₊₁/cₙ</text>
+<rect x="290" y="196" width="250" height="88" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="415.0" y="210.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#0b0b0b">解二次方程：C(x) = (1 − √(1−4x)) / (2x)（記憶）</text>
+<text x="415.0" y="223.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#0b0b0b">最近的奇點在 x = 1/4 → 係數約 4ⁿ（記憶）</text>
+<text x="415.0" y="237.0" text-anchor="middle" font-size="6.1" font-weight="400" fill="#0b0b0b">cₙ₊₁/cₙ = 2(2n+1)/(n+2)：n = 10、50、100 時 3.5、3.885、3.941</text>
+<text x="415.0" y="250.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#0b0b0b">逼近 4（已驗證：算術）</text>
+<text x="415.0" y="264.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">只驗證了數值，奇點分析的一般論證為記憶</text>
+<text x="415.0" y="277.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">指數生成函數：數有編號的結構</text>
+<text x="684.0" y="42.0" text-anchor="middle" font-size="6.9" font-weight="400" fill="#898781">錯排：Σ Dₙ xⁿ/n! = e⁻ˣ / (1 − x)（記憶）</text>
+<text x="566.0" y="58.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#0b0b0b">n!·[xⁿ] e⁻ˣ/(1−x)，n = 0 到 8（已驗證）：</text>
+<rect x="570" y="68" width="42" height="20" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="591.0" y="76.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">n = 0</text>
+<text x="591.0" y="85.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">1</text>
+<rect x="616" y="68" width="42" height="20" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="637.0" y="76.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">n = 1</text>
+<text x="637.0" y="85.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">0</text>
+<rect x="662" y="68" width="42" height="20" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="683.0" y="76.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">n = 2</text>
+<text x="683.0" y="85.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">1</text>
+<rect x="708" y="68" width="42" height="20" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="729.0" y="76.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">n = 3</text>
+<text x="729.0" y="85.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">2</text>
+<rect x="754" y="68" width="42" height="20" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="775.0" y="76.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">n = 4</text>
+<text x="775.0" y="85.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">9</text>
+<rect x="570" y="92" width="42" height="20" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="591.0" y="100.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">n = 5</text>
+<text x="591.0" y="109.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">44</text>
+<rect x="616" y="92" width="42" height="20" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="637.0" y="100.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">n = 6</text>
+<text x="637.0" y="109.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">265</text>
+<rect x="662" y="92" width="42" height="20" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="683.0" y="100.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">n = 7</text>
+<text x="683.0" y="109.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">1,854</text>
+<rect x="708" y="92" width="42" height="20" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="729.0" y="100.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">n = 8</text>
+<text x="729.0" y="109.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">14,833</text>
+<text x="566.0" y="124.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#1baf7a">與 Combinatorics.md 窮舉的錯排數相同</text>
+<text x="566.0" y="137.0" text-anchor="start" font-size="6.3" font-weight="400" fill="#0b0b0b">e⁻ˣ 的係數 (−1)ᵏ/k! = 容斥原理的交錯和</text>
+<rect x="566" y="148" width="236" height="136" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="684.0" y="162.0" text-anchor="middle" font-size="7.0" font-weight="700" fill="#0b0b0b">生成函數的奇點決定增長速度</text>
+<text x="572.0" y="179.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">x/(1−x−x²)</text>
+<text x="650.0" y="179.0" text-anchor="start" font-size="6.1" font-weight="700" fill="#eb6834">x = 1/φ</text>
+<text x="796.0" y="179.0" text-anchor="end" font-size="6.0" font-weight="400" fill="#898781">約 φⁿ</text>
+<text x="572.0" y="201.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">Catalan C(x)</text>
+<text x="650.0" y="201.0" text-anchor="start" font-size="6.1" font-weight="700" fill="#eb6834">x = 1/4</text>
+<text x="796.0" y="201.0" text-anchor="end" font-size="6.0" font-weight="400" fill="#898781">約 4ⁿ</text>
+<text x="572.0" y="223.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">1/(1−x)ⁿ 類</text>
+<text x="650.0" y="223.0" text-anchor="start" font-size="6.1" font-weight="700" fill="#eb6834">x = 1</text>
+<text x="796.0" y="223.0" text-anchor="end" font-size="6.0" font-weight="400" fill="#898781">多項式增長（記憶）</text>
+<text x="572.0" y="245.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">Π 1/(1−xᵏ)</text>
+<text x="650.0" y="245.0" text-anchor="start" font-size="6.1" font-weight="700" fill="#eb6834">單位圓（自然邊界）</text>
+<text x="796.0" y="245.0" text-anchor="end" font-size="6.0" font-weight="400" fill="#898781">約 e^(π√(2n/3))</text>
+<text x="684.0" y="262.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">與 Analytic-Continuation.md §6.4：收斂半徑 = 到最近奇點的距離</text>
+<text x="684.0" y="275.0" text-anchor="middle" font-size="6.1" font-weight="700" fill="#d94040">奇點與增長速度的對應為記憶</text>
+</svg>

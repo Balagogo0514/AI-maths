@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">找零錢：用 1、5、10、25、50 分</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="6.6" font-weight="400" fill="#898781">生成函數 1/((1−x)(1−x⁵)(1−x¹⁰)(1−x²⁵)(1−x⁵⁰))</text>
+<text x="18.0" y="58.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">每個因子 = 這種硬幣用幾枚</text>
+<line x1="38.0" y1="158.0" x2="254.0" y2="158.0" stroke="#898781" stroke-width="0.8"/>
+<line x1="38.0" y1="66.0" x2="38.0" y2="158.0" stroke="#898781" stroke-width="0.8"/>
+<polyline points="38.0,157.7 40.2,157.7 42.3,157.7 44.5,157.7 46.6,157.7 48.8,157.4 51.0,157.4 53.1,157.4 55.3,157.4 57.4,157.4 59.6,156.7 61.8,156.7 63.9,156.7 66.1,156.7 68.2,156.7 70.4,156.1 72.6,156.1 74.7,156.1 76.9,156.1 79.0,156.1 81.2,155.2 83.4,155.2 85.5,155.2 87.7,155.2 89.8,155.2 92.0,153.9 94.2,153.9 96.3,153.9 98.5,153.9 100.6,153.9 102.8,152.3 105.0,152.3 107.1,152.3 109.3,152.3 111.4,152.3 113.6,150.4 115.8,150.4 117.9,150.4 120.1,150.4 122.2,150.4 124.4,148.2 126.6,148.2 128.7,148.2 130.9,148.2 133.0,148.2 135.2,145.7 137.4,145.7 139.5,145.7 141.7,145.7 143.8,145.7 146.0,142.2 148.2,142.2 150.3,142.2 152.5,142.2 154.6,142.2 156.8,138.5 159.0,138.5 161.1,138.5 163.3,138.5 165.4,138.5 167.6,133.7 169.8,133.7 171.9,133.7 174.1,133.7 176.2,133.7 178.4,128.7 180.6,128.7 182.7,128.7 184.9,128.7 187.0,128.7 189.2,122.7 191.4,122.7 193.5,122.7 195.7,122.7 197.8,122.7 200.0,115.8 202.2,115.8 204.3,115.8 206.5,115.8 208.6,115.8 210.8,107.9 213.0,107.9 215.1,107.9 217.3,107.9 219.4,107.9 221.6,99.1 223.8,99.1 225.9,99.1 228.1,99.1 230.2,99.1 232.4,89.3 234.6,89.3 236.7,89.3 238.9,89.3 241.0,89.3 243.2,78.6 245.4,78.6 247.5,78.6 249.7,78.6 251.8,78.6 254.0,66.0" fill="none" stroke="#2a78d6" stroke-width="1.6"/>
+<text x="146.0" y="170.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">要湊出的金額（分）0 到 100</text>
+<text x="35.0" y="72.0" text-anchor="end" font-size="5.8" font-weight="400" fill="#898781">292</text>
+<text x="35.0" y="160.0" text-anchor="end" font-size="5.8" font-weight="400" fill="#898781">0</text>
+<circle cx="254.0" cy="66.0" r="2.8" fill="#d94040"/>
+<text x="250.0" y="62.0" text-anchor="end" font-size="6.2" font-weight="700" fill="#d94040">100 分：292 種</text>
+<rect x="18" y="182" width="246" height="102" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="141.0" y="196.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#0b0b0b">湊 100 分有 292 種方式（已驗證）</text>
+<text x="141.0" y="210.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#0b0b0b">我另外用 5 層迴圈窮舉所有硬幣組合，也是 292</text>
+<text x="141.0" y="224.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">（兩種方法完全獨立）</text>
+<text x="141.0" y="240.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#0b0b0b">曲線是用生成函數逐個硬幣累加得到的</text>
+<text x="141.0" y="254.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#0b0b0b">每加一個因子 = 多一種可用的硬幣</text>
+<text x="141.0" y="268.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#d94040">只驗證了這一組硬幣與 100 分</text>
+<text x="141.0" y="280.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">整數分拆 p(n)：Π 1/(1−xᵏ)</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="6.7" font-weight="400" fill="#898781">把 n 寫成正整數之和（不計順序）；乘積展開（已驗證）</text>
+<text x="298.0" y="58.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#898781">n</text>
+<text x="330.0" y="58.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#898781">p(n)</text>
+<text x="450.0" y="58.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#898781">p(n) ÷ 漸近近似</text>
+<rect x="290" y="64" width="250" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="298.0" y="75.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">10</text>
+<text x="330.0" y="75.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#2a78d6">42</text>
+<text x="450.0" y="75.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#eb6834">0.8731</text>
+<rect x="290" y="82" width="250" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="298.0" y="93.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">30</text>
+<text x="330.0" y="93.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#2a78d6">5,604</text>
+<text x="450.0" y="93.0" text-anchor="start" font-size="6.4" font-weight="400" fill="#898781">—</text>
+<rect x="290" y="100" width="250" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="298.0" y="111.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">50</text>
+<text x="330.0" y="111.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#2a78d6">204,226</text>
+<text x="450.0" y="111.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#eb6834">0.9386</text>
+<rect x="290" y="118" width="250" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="298.0" y="129.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">100</text>
+<text x="330.0" y="129.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#2a78d6">190,569,292</text>
+<text x="450.0" y="129.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#eb6834">0.9563</text>
+<text x="290.0" y="148.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#0b0b0b">p(1)…p(10) = 1, 2, 3, 5, 7, 11, 15, 22, 30, 42</text>
+<text x="290.0" y="161.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#1baf7a">n = 1 到 12 用獨立的遞迴窮舉：與生成函數相同</text>
+<rect x="290" y="172" width="250" height="112" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="415.0" y="186.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#0b0b0b">漸近近似 p(n) ~ e^(π√(2n/3)) / (4n√3)（記憶）</text>
+<text x="415.0" y="199.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#0b0b0b">比值 0.8731 → 0.9386 → 0.9563 往 1 緩慢靠近</text>
+<text x="415.0" y="213.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#d94040">只比較了 n = 10、50、100 三個點</text>
+<text x="415.0" y="228.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#0b0b0b">compositions（計順序的分拆）：Σ (x/(1−x))ᵏ</text>
+<text x="415.0" y="240.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#0b0b0b">x¹⁰ 的係數 = 512 = 2⁹（已驗證）</text>
+<text x="415.0" y="254.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#898781">Euler 的分拆乘積為記憶</text>
+<text x="415.0" y="268.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#898781">分拆數沒有簡單的封閉式（記憶）</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">p(n) 與漸近近似（對數刻度）</text>
+<line x1="590.0" y1="154.0" x2="790.0" y2="154.0" stroke="#898781" stroke-width="0.8"/>
+<line x1="590.0" y1="54.0" x2="590.0" y2="154.0" stroke="#898781" stroke-width="0.8"/>
+<polyline points="592.0,154.0 594.0,150.4 596.0,148.2 598.0,145.6 600.0,143.8 602.0,141.4 604.0,139.8 606.0,137.8 608.0,136.2 610.0,134.4 612.0,132.9 614.0,131.2 616.0,129.8 618.0,128.3 620.0,126.9 622.0,125.5 624.0,124.1 626.0,122.8 628.0,121.5 630.0,120.2 632.0,119.0 634.0,117.8 636.0,116.6 638.0,115.4 640.0,114.2 642.0,113.1 644.0,112.0 646.0,110.9 648.0,109.8 650.0,108.7 652.0,107.7 654.0,106.6 656.0,105.6 658.0,104.6 660.0,103.6 662.0,102.6 664.0,101.6 666.0,100.7 668.0,99.7 670.0,98.8 672.0,97.9 674.0,96.9 676.0,96.0 678.0,95.1 680.0,94.2 682.0,93.3 684.0,92.5 686.0,91.6 688.0,90.7 690.0,89.9 692.0,89.0 694.0,88.2 696.0,87.4 698.0,86.5 700.0,85.7 702.0,84.9 704.0,84.1 706.0,83.3 708.0,82.5 710.0,81.7 712.0,80.9 714.0,80.2 716.0,79.4 718.0,78.6 720.0,77.9 722.0,77.1 724.0,76.4 726.0,75.6 728.0,74.9 730.0,74.2 732.0,73.4 734.0,72.7 736.0,72.0 738.0,71.3 740.0,70.6 742.0,69.8 744.0,69.1 746.0,68.4 748.0,67.8 750.0,67.1 752.0,66.4 754.0,65.7 756.0,65.0 758.0,64.3 760.0,63.7 762.0,63.0 764.0,62.3 766.0,61.7 768.0,61.0 770.0,60.4 772.0,59.7 774.0,59.1 776.0,58.4 778.0,57.8 780.0,57.1 782.0,56.5 784.0,55.9 786.0,55.2 788.0,54.6 790.0,54.0" fill="none" stroke="#2a78d6" stroke-width="1.7"/>
+<polyline points="600.0,142.5 602.0,140.6 604.0,138.8 606.0,137.0 608.0,135.3 610.0,133.7 612.0,132.1 614.0,130.6 616.0,129.1 618.0,127.7 620.0,126.2 622.0,124.9 624.0,123.5 626.0,122.2 628.0,121.0 630.0,119.7 632.0,118.5 634.0,117.3 636.0,116.1 638.0,114.9 640.0,113.8 642.0,112.6 644.0,111.5 646.0,110.4 648.0,109.4 650.0,108.3 652.0,107.3 654.0,106.2 656.0,105.2 658.0,104.2 660.0,103.2 662.0,102.2 664.0,101.3 666.0,100.3 668.0,99.3 670.0,98.4 672.0,97.5 674.0,96.6 676.0,95.7 678.0,94.8 680.0,93.9 682.0,93.0 684.0,92.1 686.0,91.2 688.0,90.4 690.0,89.5 692.0,88.7 694.0,87.9 696.0,87.0 698.0,86.2 700.0,85.4 702.0,84.6 704.0,83.8 706.0,83.0 708.0,82.2 710.0,81.4 712.0,80.6 714.0,79.9 716.0,79.1 718.0,78.3 720.0,77.6 722.0,76.8 724.0,76.1 726.0,75.3 728.0,74.6 730.0,73.9 732.0,73.1 734.0,72.4 736.0,71.7 738.0,71.0 740.0,70.3 742.0,69.6 744.0,68.9 746.0,68.2 748.0,67.5 750.0,66.8 752.0,66.1 754.0,65.4 756.0,64.8 758.0,64.1 760.0,63.4 762.0,62.7 764.0,62.1 766.0,61.4 768.0,60.8 770.0,60.1 772.0,59.5 774.0,58.8 776.0,58.2 778.0,57.5 780.0,56.9 782.0,56.3 784.0,55.6 786.0,55.0 788.0,54.4 790.0,53.8" fill="none" stroke="#eb6834" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="596.0" y="64.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#2a78d6">■ p(n)（生成函數）</text>
+<text x="596.0" y="75.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#eb6834">■ 漸近近似</text>
+<text x="690.0" y="166.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">n 從 1 到 100</text>
+<text x="587.0" y="60.0" text-anchor="end" font-size="5.8" font-weight="400" fill="#898781">10⁸</text>
+<text x="587.0" y="156.0" text-anchor="end" font-size="5.8" font-weight="400" fill="#898781">1</text>
+<rect x="566" y="178" width="236" height="106" rx="4" fill="#d94040" opacity="0.06" stroke="#d94040" stroke-width="0.9"/>
+<text x="684.0" y="192.0" text-anchor="middle" font-size="6.9" font-weight="700" fill="#0b0b0b">兩條曲線在對數刻度上幾乎重合</text>
+<text x="684.0" y="206.0" text-anchor="middle" font-size="6.6" font-weight="400" fill="#0b0b0b">但近似略低（比值 0.87 到 0.96）</text>
+<text x="684.0" y="220.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">p(100) = 190,569,292（已驗證）</text>
+<text x="684.0" y="236.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#898781">漸近公式的修正項、誤差大小未驗證</text>
+<text x="684.0" y="250.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#898781">單位圓是 Π 1/(1−xᵏ) 的自然邊界（記憶）</text>
+<text x="684.0" y="264.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
+</svg>

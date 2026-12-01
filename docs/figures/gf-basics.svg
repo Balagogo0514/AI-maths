@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">核心想法：係數就是答案</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#0b0b0b">A(x) = Σ aₙ xⁿ；xⁿ 只是位置標記</text>
+<rect x="18" y="52" width="246" height="33" rx="4" fill="#2a78d6" opacity="0.08" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="24.0" y="65.0" text-anchor="start" font-size="6.9" font-weight="700" fill="#0b0b0b">兩個獨立的選擇，大小相加</text>
+<text x="24.0" y="78.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#2a78d6">→ 乘法  A(x)·B(x)（係數做卷積）</text>
+<rect x="18" y="90" width="246" height="33" rx="4" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="24.0" y="103.0" text-anchor="start" font-size="6.9" font-weight="700" fill="#0b0b0b">二選一（互斥的兩類）</text>
+<text x="24.0" y="116.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#1baf7a">→ 加法  A(x) + B(x)</text>
+<rect x="18" y="128" width="246" height="33" rx="4" fill="#eb6834" opacity="0.08" stroke="#eb6834" stroke-width="0.9"/>
+<text x="24.0" y="141.0" text-anchor="start" font-size="6.9" font-weight="700" fill="#0b0b0b">任意重複同一種元素</text>
+<text x="24.0" y="154.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#eb6834">→ 1/(1 − xᵏ)（幾何級數）</text>
+<rect x="18" y="166" width="246" height="33" rx="4" fill="#7c56c8" opacity="0.08" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="24.0" y="179.0" text-anchor="start" font-size="6.9" font-weight="700" fill="#0b0b0b">一個元素「取或不取」</text>
+<text x="24.0" y="192.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#7c56c8">→ 1 + x</text>
+<rect x="18" y="208" width="246" height="76" rx="4" fill="#d94040" opacity="0.06" stroke="#d94040" stroke-width="0.9"/>
+<text x="141.0" y="222.0" text-anchor="middle" font-size="6.9" font-weight="700" fill="#0b0b0b">把「數有多少種」變成「對級數做代數運算」</text>
+<text x="141.0" y="236.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#0b0b0b">x = 1 代入常得總數；對 x 微分常得加權和（記憶）</text>
+<text x="141.0" y="250.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">對應關係為記憶中的標準結果；</text>
+<text x="141.0" y="262.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">下面用窮舉驗證它給出的數值</text>
+<text x="141.0" y="276.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">(1+x)¹⁰ 的展開 = C(10,k)</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="7.0" font-weight="400" fill="#898781">每個元素取或不取，10 個元素的乘積（已驗證）</text>
+<line x1="304.0" y1="146.0" x2="530.0" y2="146.0" stroke="#898781" stroke-width="0.8"/>
+<rect x="306.0" y="145.64285714285714" width="16.5" height="0.3571428571428571" fill="#2a78d6" opacity="0.85"/>
+<text x="314.3" y="142.6" text-anchor="middle" font-size="6.0" font-weight="700" fill="#2a78d6">1</text>
+<text x="314.3" y="156.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">x⁰</text>
+<rect x="326.5" y="142.42857142857142" width="16.5" height="3.571428571428571" fill="#2a78d6" opacity="0.85"/>
+<text x="334.8" y="139.4" text-anchor="middle" font-size="6.0" font-weight="700" fill="#2a78d6">10</text>
+<text x="334.8" y="156.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">x¹</text>
+<rect x="347.1" y="129.92857142857142" width="16.5" height="16.071428571428573" fill="#2a78d6" opacity="0.85"/>
+<text x="355.4" y="126.9" text-anchor="middle" font-size="6.0" font-weight="700" fill="#2a78d6">45</text>
+<text x="355.4" y="156.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">x²</text>
+<rect x="367.6" y="103.14285714285714" width="16.5" height="42.857142857142854" fill="#2a78d6" opacity="0.85"/>
+<text x="375.9" y="100.1" text-anchor="middle" font-size="6.0" font-weight="700" fill="#2a78d6">120</text>
+<text x="375.9" y="156.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">x³</text>
+<rect x="388.2" y="71.0" width="16.5" height="75.0" fill="#2a78d6" opacity="0.85"/>
+<text x="396.5" y="68.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#2a78d6">210</text>
+<text x="396.5" y="156.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">x⁴</text>
+<rect x="408.7" y="56.0" width="16.5" height="90.0" fill="#2a78d6" opacity="0.85"/>
+<text x="417.0" y="53.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#2a78d6">252</text>
+<text x="417.0" y="156.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">x⁵</text>
+<rect x="429.3" y="71.0" width="16.5" height="75.0" fill="#2a78d6" opacity="0.85"/>
+<text x="437.5" y="68.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#2a78d6">210</text>
+<text x="437.5" y="156.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">x⁶</text>
+<rect x="449.8" y="103.14285714285714" width="16.5" height="42.857142857142854" fill="#2a78d6" opacity="0.85"/>
+<text x="458.1" y="100.1" text-anchor="middle" font-size="6.0" font-weight="700" fill="#2a78d6">120</text>
+<text x="458.1" y="156.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">x⁷</text>
+<rect x="470.4" y="129.92857142857142" width="16.5" height="16.071428571428573" fill="#2a78d6" opacity="0.85"/>
+<text x="478.6" y="126.9" text-anchor="middle" font-size="6.0" font-weight="700" fill="#2a78d6">45</text>
+<text x="478.6" y="156.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">x⁸</text>
+<rect x="490.9" y="142.42857142857142" width="16.5" height="3.571428571428571" fill="#2a78d6" opacity="0.85"/>
+<text x="499.2" y="139.4" text-anchor="middle" font-size="6.0" font-weight="700" fill="#2a78d6">10</text>
+<text x="499.2" y="156.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">x⁹</text>
+<rect x="511.5" y="145.64285714285714" width="16.5" height="0.3571428571428571" fill="#2a78d6" opacity="0.85"/>
+<text x="519.7" y="142.6" text-anchor="middle" font-size="6.0" font-weight="700" fill="#2a78d6">1</text>
+<text x="519.7" y="156.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">x¹⁰</text>
+<rect x="290" y="172" width="250" height="54" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="415.0" y="186.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">展開後的係數 1, 10, 45, 120, 210, 252, 210, …</text>
+<text x="415.0" y="199.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">與 C(10,k) 完全相同（已驗證）</text>
+<text x="415.0" y="213.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#898781">二項式定理的生成函數版本</text>
+<rect x="290" y="234" width="250" height="50" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="415.0" y="248.0" text-anchor="middle" font-size="6.6" font-weight="400" fill="#0b0b0b">(1+x)ⁿ 在 x = 1 是 2ⁿ：子集個數</text>
+<text x="415.0" y="261.0" text-anchor="middle" font-size="6.6" font-weight="400" fill="#0b0b0b">n = 10 時各係數之和 = 1024</text>
+<text x="415.0" y="274.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">骰子：生成函數的平方與立方</text>
+<text x="684.0" y="42.0" text-anchor="middle" font-size="6.7" font-weight="400" fill="#898781">一顆骰子 x + x² + … + x⁶；兩顆 = 平方（已驗證）</text>
+<rect x="585.0" y="112.33333333333333" width="15.2" height="11.666666666666666" fill="#eb6834" opacity="0.85"/>
+<text x="592.6" y="109.3" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">1</text>
+<text x="592.6" y="134.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">2</text>
+<rect x="603.2" y="100.66666666666667" width="15.2" height="23.333333333333332" fill="#eb6834" opacity="0.85"/>
+<text x="610.8" y="97.7" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">2</text>
+<text x="610.8" y="134.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">3</text>
+<rect x="621.4" y="89.0" width="15.2" height="35.0" fill="#eb6834" opacity="0.85"/>
+<text x="629.0" y="86.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">3</text>
+<text x="629.0" y="134.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">4</text>
+<rect x="639.5" y="77.33333333333334" width="15.2" height="46.666666666666664" fill="#eb6834" opacity="0.85"/>
+<text x="647.1" y="74.3" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">4</text>
+<text x="647.1" y="134.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">5</text>
+<rect x="657.7" y="65.66666666666666" width="15.2" height="58.333333333333336" fill="#eb6834" opacity="0.85"/>
+<text x="665.3" y="62.7" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">5</text>
+<text x="665.3" y="134.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">6</text>
+<rect x="675.9" y="54.0" width="15.2" height="70.0" fill="#eb6834" opacity="0.85"/>
+<text x="683.5" y="51.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">6</text>
+<text x="683.5" y="134.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">7</text>
+<rect x="694.1" y="65.66666666666666" width="15.2" height="58.333333333333336" fill="#eb6834" opacity="0.85"/>
+<text x="701.7" y="62.7" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">5</text>
+<text x="701.7" y="134.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">8</text>
+<rect x="712.3" y="77.33333333333334" width="15.2" height="46.666666666666664" fill="#eb6834" opacity="0.85"/>
+<text x="719.9" y="74.3" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">4</text>
+<text x="719.9" y="134.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">9</text>
+<rect x="730.5" y="89.0" width="15.2" height="35.0" fill="#eb6834" opacity="0.85"/>
+<text x="738.0" y="86.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">3</text>
+<text x="738.0" y="134.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">10</text>
+<rect x="748.6" y="100.66666666666667" width="15.2" height="23.333333333333332" fill="#eb6834" opacity="0.85"/>
+<text x="756.2" y="97.7" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">2</text>
+<text x="756.2" y="134.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">11</text>
+<rect x="766.8" y="112.33333333333333" width="15.2" height="11.666666666666666" fill="#eb6834" opacity="0.85"/>
+<text x="774.4" y="109.3" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">1</text>
+<text x="774.4" y="134.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">12</text>
+<text x="684.0" y="146.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">兩顆骰子的點數和（長條 = 方式數）</text>
+<rect x="566" y="156" width="236" height="128" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="684.0" y="170.0" text-anchor="middle" font-size="6.7" font-weight="700" fill="#0b0b0b">與窮舉所有 6×6 = 36 種擲法完全相同</text>
+<text x="684.0" y="184.0" text-anchor="middle" font-size="6.6" font-weight="400" fill="#0b0b0b">三顆骰子（立方）：窮舉 216 種，</text>
+<text x="684.0" y="196.0" text-anchor="middle" font-size="6.6" font-weight="400" fill="#0b0b0b">每個點數和都一致；點數和 10 有 27 種</text>
+<text x="684.0" y="212.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#0b0b0b">乘法 = 兩顆骰子彼此獨立、點數相加</text>
+<text x="684.0" y="228.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#898781">機率 = 係數 ÷ 36（兩顆）：例如和為 7 的機率 6/36</text>
+<text x="684.0" y="244.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#d94040">只驗證了 2 顆與 3 顆骰子</text>
+<text x="684.0" y="258.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#898781">對應規則本身為記憶</text>
+<text x="684.0" y="272.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
+</svg>
