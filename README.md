@@ -62,7 +62,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | 筆記 | 內容 |
 |---|---|
 | [質數理論](docs/Prime-Theory.md) | 唯一分解、質數定理、判定與分解、密碼學，含孿生質數與螺旋視覺化 |
-| [黎曼 zeta 函數](docs/Zeta-Function.md) | 定義與收斂、特殊值（ζ(2)=π²/6）、Euler 乘積（整數與質數的橋）、互質機率 6/π²、延拓與零點概觀、常見誤解（含示意圖）|
+| [黎曼 zeta 函數](docs/Zeta-Function.md) | 定義與收斂、特殊值（ζ(2)=π²/6）、Euler 乘積（整數與質數的橋）與質數定理的關係、互質機率 6/π²、延拓與零點概觀、常見誤解（含示意圖）|
 | [黎曼猜想](docs/Riemann-Hypothesis.md) | zeta 函數、零點與素數分布；§14 應用與條件結果（RH 的等價陳述、GRH 條件結果、與物理的類比） |
 | [NP 問題](docs/NP.md) | P/NP、NP-complete 與 AI 的關係，含逐步範例 |
 | [區塊鏈理論](docs/Blockchain.md) | SHA-256、ECDSA、Merkle Tree；PoW/PoS/BFT；zk-SNARK/STARK、AMM 恆積公式；量子威脅與 NIST 後量子標準 |
