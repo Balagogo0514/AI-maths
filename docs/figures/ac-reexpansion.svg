@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">冪級數逐步延拓（f = Σ zⁿ）</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="7.0" font-weight="400" fill="#898781">只用係數重新展開，不用封閉式 1/(1−z) 取值</text>
+<line x1="24.0" y1="150.0" x2="264.0" y2="150.0" stroke="#898781" stroke-width="0.6"/>
+<line x1="110.0" y1="62.0" x2="110.0" y2="236.0" stroke="#898781" stroke-width="0.6"/>
+<circle cx="110" cy="150" r="50" fill="#2a78d6" fill-opacity="0.08" stroke="#2a78d6" stroke-width="1.2"/>
+<text x="62.0" y="162.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#2a78d6">單位圓內</text>
+<circle cx="110.0" cy="125.0" r="55.9" fill="none" stroke="#1baf7a" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="110.0" cy="125.0" r="2.6" fill="#1baf7a"/>
+<text x="106.0" y="120.0" text-anchor="end" font-size="6.6" font-weight="700" fill="#1baf7a">c₁</text>
+<circle cx="130.0" cy="130.0" r="36.1" fill="none" stroke="#eb6834" stroke-width="1" stroke-dasharray="4,3"/>
+<circle cx="130.0" cy="130.0" r="2.6" fill="#eb6834"/>
+<text x="126.0" y="141.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#eb6834">c₂</text>
+<text x="157" y="161" font-size="9" fill="#d94040" font-weight="700">×</text>
+<text x="166.0" y="160.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#d94040">z=1 奇點</text>
+<circle cx="150.0" cy="110.0" r="3" fill="#0b0b0b"/>
+<text x="155.0" y="106.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">z=0.8+0.8i</text>
+<text x="141.0" y="252.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">z 在單位圓外（|z|=1.13），原級數發散；</text>
+<text x="141.0" y="264.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">但在 c₁、c₂ 的新圓盤內，新級數收斂</text>
+<text x="141.0" y="278.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#898781">半徑：c₁ 為 1.118，c₂ 為 0.721（到奇點的距離）</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">新級數的誤差（對數刻度）</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="7.0" font-weight="400" fill="#898781">每增加一項，誤差乘上約 |z−c|／半徑</text>
+<line x1="324.0" y1="182.0" x2="524.0" y2="182.0" stroke="#898781" stroke-width="0.8"/>
+<line x1="324.0" y1="62.0" x2="324.0" y2="182.0" stroke="#898781" stroke-width="0.8"/>
+<line x1="324.0" y1="182.0" x2="524.0" y2="182.0" stroke="#e0e0e0" stroke-width="0.6" stroke-dasharray="2,2"/>
+<text x="321.0" y="184.5" text-anchor="end" font-size="5.8" font-weight="400" fill="#898781">1e-12</text>
+<line x1="324.0" y1="145.1" x2="524.0" y2="145.1" stroke="#e0e0e0" stroke-width="0.6" stroke-dasharray="2,2"/>
+<text x="321.0" y="147.6" text-anchor="end" font-size="5.8" font-weight="400" fill="#898781">1e-8</text>
+<line x1="324.0" y1="108.2" x2="524.0" y2="108.2" stroke="#e0e0e0" stroke-width="0.6" stroke-dasharray="2,2"/>
+<text x="321.0" y="110.7" text-anchor="end" font-size="5.8" font-weight="400" fill="#898781">1e-4</text>
+<line x1="324.0" y1="71.2" x2="524.0" y2="71.2" stroke="#e0e0e0" stroke-width="0.6" stroke-dasharray="2,2"/>
+<text x="321.0" y="73.7" text-anchor="end" font-size="5.8" font-weight="400" fill="#898781">1e0</text>
+<polyline points="324.0,71.5 326.5,72.6 329.0,73.7 331.5,74.8 334.0,75.8 336.5,76.9 339.0,78.0 341.5,79.1 344.0,80.2 346.5,81.2 349.0,82.3 351.5,83.4 354.0,84.5 356.5,85.6 359.0,86.6 361.5,87.7 364.0,88.8 366.5,89.9 369.0,90.9 371.5,92.0 374.0,93.1 376.5,94.2 379.0,95.3 381.5,96.3 384.0,97.4 386.5,98.5 389.0,99.6 391.5,100.6 394.0,101.7 396.5,102.8 399.0,103.9 401.5,105.0 404.0,106.0 406.5,107.1 409.0,108.2 411.5,109.3 414.0,110.3 416.5,111.4 419.0,112.5 421.5,113.6 424.0,114.7 426.5,115.7 429.0,116.8 431.5,117.9 434.0,119.0 436.5,120.1 439.0,121.1 441.5,122.2 444.0,123.3 446.5,124.4 449.0,125.4 451.5,126.5 454.0,127.6 456.5,128.7 459.0,129.8 461.5,130.8 464.0,131.9 466.5,133.0 469.0,134.1 471.5,135.1 474.0,136.2 476.5,137.3 479.0,138.4 481.5,139.5 484.0,140.5 486.5,141.6 489.0,142.7 491.5,143.8 494.0,144.8 496.5,145.9 499.0,147.0 501.5,148.1 504.0,149.2 506.5,150.2 509.0,151.3 511.5,152.4 514.0,153.5 516.5,154.5 519.0,155.6 521.5,156.7 524.0,157.8" fill="none" stroke="#1baf7a" stroke-width="1.8"/>
+<polyline points="324.0,71.4 326.5,72.4 329.0,73.4 331.5,74.4 334.0,75.3 336.5,76.3 339.0,77.3 341.5,78.2 344.0,79.2 346.5,80.2 349.0,81.2 351.5,82.1 354.0,83.1 356.5,84.1 359.0,85.1 361.5,86.0 364.0,87.0 366.5,88.0 369.0,88.9 371.5,89.9 374.0,90.9 376.5,91.9 379.0,92.8 381.5,93.8 384.0,94.8 386.5,95.8 389.0,96.7 391.5,97.7 394.0,98.7 396.5,99.7 399.0,100.6 401.5,101.6 404.0,102.6 406.5,103.5 409.0,104.5 411.5,105.5 414.0,106.5 416.5,107.4 419.0,108.4 421.5,109.4 424.0,110.4 426.5,111.3 429.0,112.3 431.5,113.3 434.0,114.3 436.5,115.2 439.0,116.2 441.5,117.2 444.0,118.1 446.5,119.1 449.0,120.1 451.5,121.1 454.0,122.0 456.5,123.0 459.0,124.0 461.5,125.0 464.0,125.9 466.5,126.9 469.0,127.9 471.5,128.8 474.0,129.8 476.5,130.8 479.0,131.8 481.5,132.7 484.0,133.7 486.5,134.7 489.0,135.7 491.5,136.6 494.0,137.6 496.5,138.6 499.0,139.6 501.5,140.5 504.0,141.5 506.5,142.5 509.0,143.4 511.5,144.4 514.0,145.4 516.5,146.4 519.0,147.3 521.5,148.3 524.0,149.3" fill="none" stroke="#eb6834" stroke-width="1.8"/>
+<text x="424.0" y="194.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">新級數取的項數 k（0 到 80）</text>
+<text x="330.0" y="158.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#1baf7a">■ 以 c₁ 為中心（每項 ×0.76）</text>
+<text x="330.0" y="170.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#eb6834">■ 以 c₂ 為中心（每項 ×0.78）</text>
+<rect x="290" y="206" width="250" height="78" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="415.0" y="220.0" text-anchor="middle" font-size="6.9" font-weight="700" fill="#0b0b0b">80 項後：c₁ 誤差 4e-10、c₂ 誤差 4e-09</text>
+<text x="415.0" y="233.0" text-anchor="middle" font-size="6.9" font-weight="400" fill="#0b0b0b">走不同路徑（不同中心）得到同一個值：延拓是唯一的</text>
+<text x="415.0" y="246.0" text-anchor="middle" font-size="6.6" font-weight="400" fill="#898781">（區域內沒有奇點時；繞過奇點可能不同，見圖 3）</text>
+<text x="415.0" y="259.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#898781">以 80 位精度的精確算術計算，避免捨入誤差</text>
+<text x="415.0" y="272.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#898781">誤差由 80 項截斷造成，不是延拓本身的誤差</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">同一個點 z = 0.8 + 0.8i 的各種算法</text>
+<rect x="566" y="50" width="236" height="26" rx="4" fill="#d94040" opacity="0.08" stroke="#d94040" stroke-width="0.9"/>
+<text x="572.0" y="61.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">原級數 200 項部分和</text>
+<text x="572.0" y="71.0" text-anchor="start" font-size="7.0" font-weight="700" fill="#d94040">6.4e+10</text>
+<text x="796.0" y="71.0" text-anchor="end" font-size="6.6" font-weight="700" fill="#d94040">發散</text>
+<rect x="566" y="80" width="236" height="26" rx="4" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="572.0" y="91.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">經 c₁ 重新展開</text>
+<text x="572.0" y="101.0" text-anchor="start" font-size="7.0" font-weight="700" fill="#1baf7a">0.2941+1.1765i</text>
+<text x="796.0" y="101.0" text-anchor="end" font-size="6.6" font-weight="700" fill="#1baf7a">收斂</text>
+<rect x="566" y="110" width="236" height="26" rx="4" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="572.0" y="121.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">經 c₂ 重新展開</text>
+<text x="572.0" y="131.0" text-anchor="start" font-size="7.0" font-weight="700" fill="#1baf7a">0.2941+1.1765i</text>
+<text x="796.0" y="131.0" text-anchor="end" font-size="6.6" font-weight="700" fill="#1baf7a">收斂</text>
+<rect x="566" y="140" width="236" height="26" rx="4" fill="#0b0b0b" opacity="0.08" stroke="#0b0b0b" stroke-width="0.9"/>
+<text x="572.0" y="151.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">封閉式 1/(1−z)</text>
+<text x="572.0" y="161.0" text-anchor="start" font-size="7.0" font-weight="700" fill="#0b0b0b">0.2941+1.1765i</text>
+<text x="796.0" y="161.0" text-anchor="end" font-size="6.6" font-weight="700" fill="#0b0b0b">對照</text>
+<rect x="566" y="176" width="236" height="108" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="684.0" y="190.0" text-anchor="middle" font-size="7.4" font-weight="700" fill="#0b0b0b">解析延拓 = 一圈一圈重新展開</text>
+<text x="684.0" y="204.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#0b0b0b">每次的新中心都在舊收斂圓內，所以係數可由舊係數精確算出</text>
+<text x="684.0" y="217.0" text-anchor="middle" font-size="6.6" font-weight="400" fill="#0b0b0b">新圓盤伸到舊圓盤外，就把定義域推出去</text>
+<text x="684.0" y="231.0" text-anchor="middle" font-size="6.6" font-weight="400" fill="#898781">唯一性來自恆等定理（記憶，未在此證明）</text>
+<text x="684.0" y="246.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#d94040">這裡只驗證了一個點、兩條路徑</text>
+<text x="684.0" y="260.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#d94040">不能取代對所有路徑的證明</text>
+<text x="684.0" y="274.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
+</svg>
