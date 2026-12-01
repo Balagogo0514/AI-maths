@@ -488,7 +488,23 @@ SETH 則推出多項式時間問題的二次下界：
 
 - AI 能做的是**搜尋演算法與構造**，這類結果（找到更快的演算法）在方向上與 ETH 被推翻一致，因為它們屬於「提出新演算法」。
 - 相反地，**證明**下界（例如證明 ETH 為真）屬於證明複雜度下界，這正是 P vs NP 的難點所在，目前沒有 AI 的進展。
-- 2026 年有報導宣稱 AI 推翻 ETH，但據我查到的資料，**沒有可公開查證的證明**，且不同來源互相矛盾，應視為未驗證的宣稱，待演算法或形式化證明公開後再評估。
+- 2026 年 10 月起有報導宣稱 AI 推翻 ETH。**下表的內容全部來自搜尋結果的摘要與二手報導；我沒能讀到預印本全文（取得網頁的工具被網路限制擋下），所以整件事屬於「尚未獨立驗證」，且各來源的細節不一致。引用前請回到原始預印本確認。**
+
+| 項目 | 報導的內容 | 狀態 |
+|---|---|---|
+| 宣稱者 | OpenAI 與 Anthropic 各一篇預印本。報導中的標題：OpenAI 為 *The Exponential Time Hypothesis is False*；Anthropic 為 *A $2^{o(n)}$ Time Algorithm for 3-SAT*，署名為 Claude | 二手；日期與細節各來源不一（約 10 月中至下旬） |
+| 結果 | 3-SAT（ $n$ 個變數、 $O(n)$ 個子句）有次指數時間演算法；報導的界約為 $2^{O(n/\sqrt{\log n})}$，OpenAI 的確定性版本寫作 $2^{O(n\log\log n/\sqrt{\log n})}$ | 各來源寫法不一，我沒有核對 |
+| 形式化 | 報導稱兩者都附 Lean 形式化；有一則說 Anthropic 的形式化由 AI 撰寫、只經其他 AI 實例審查 | 二手。Lean 只檢查證明內部有效，不保證形式化的命題與原意一致 |
+| 獨立驗證 | 我找到的結果中沒有數學家或複雜度研究社群的確認。有一篇分析說「獨立審查進行中」，但同篇說它只是照單全收、並未評估正確性 | **尚未獨立驗證** |
+| 後續分析 | 已有預印本討論常數與交叉點（例如 *Limits and Constants of OpenAI's Claimed ETH Refutation*）；報導稱新界只在天文數字規模（約 $2^{6000}$ 個變數以上）才優於既有演算法 | 二手；我沒有核對數字 |
+| 對 P vs NP 的意義 | 報導稱 OpenAI 預印本自己說明結果並不意味一般 NP 問題有次指數演算法 | 依 §11.3 的邏輯，即使成立也不推出 P = NP |
+
+怎麼讀這件事：
+
+- **若之後被獨立驗證為正確**：ETH 為假，§11.4 中依賴 ETH 的條件式下界全部失效；但 P ≠ NP 仍可為真，3-SAT 仍沒有多項式時間演算法（§11.3）。
+- **若發現有誤**：ETH 仍是未被推翻的假設。
+- **實務影響**：依報導，新演算法在任何實際會出現的輸入規模上都比窮舉慢，所以一般 SAT solver 不受影響（二手，未核對）。
+- **與 AI 的關係**：這屬於「提出新演算法」的搜尋與構造，與證明下界不同；證明 ETH 或 P ≠ NP 為真仍沒有 AI 的進展（§10）。
 
 ### 11.7 逐步演練：用數字感受「次指數但超多項式」
 
@@ -572,4 +588,5 @@ SETH 則推出多項式時間問題的二次下界：
 - Aaronson, S. (2017). P ≟ NP.
 - Impagliazzo, R. & Paturi, R. (1999). The complexity of k-SAT.
 - Impagliazzo, R., Paturi, R. & Zane, F. (2001). Which problems have strongly exponential complexity?
+- 2026 年 10 月 ETH 相關報導（二手來源，未讀原始預印本）：<https://letsdatascience.com/blog/openai-anthropic-broke-1999-conjecture-both-found-it-oct-16>、<https://en.wikipedia.org/wiki/Exponential_time_hypothesis>
 - Williams, V. V. (2018). On some fine-grained questions in algorithms and complexity.
