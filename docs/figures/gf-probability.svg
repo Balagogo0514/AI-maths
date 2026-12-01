@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">機率生成函數 G(x) = E[xˣ]</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="6.9" font-weight="400" fill="#898781">G(x) = Σ P(X=k) xᵏ；獨立的和 = 生成函數相乘</text>
+<text x="18.0" y="58.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">兩顆骰子的和：係數 ÷ 36（已驗證）</text>
+<rect x="31.0" y="124.0" width="17.2" height="10.0" fill="#eb6834" opacity="0.85"/>
+<text x="39.6" y="121.0" text-anchor="middle" font-size="5.2" font-weight="700" fill="#eb6834">1/36</text>
+<text x="39.6" y="144.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">2</text>
+<rect x="51.2" y="114.0" width="17.2" height="20.0" fill="#eb6834" opacity="0.85"/>
+<text x="59.8" y="111.0" text-anchor="middle" font-size="5.2" font-weight="700" fill="#eb6834">2/36</text>
+<text x="59.8" y="144.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">3</text>
+<rect x="71.4" y="104.0" width="17.2" height="30.0" fill="#eb6834" opacity="0.85"/>
+<text x="80.0" y="101.0" text-anchor="middle" font-size="5.2" font-weight="700" fill="#eb6834">3/36</text>
+<text x="80.0" y="144.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">4</text>
+<rect x="91.5" y="94.0" width="17.2" height="40.0" fill="#eb6834" opacity="0.85"/>
+<text x="100.1" y="91.0" text-anchor="middle" font-size="5.2" font-weight="700" fill="#eb6834">4/36</text>
+<text x="100.1" y="144.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">5</text>
+<rect x="111.7" y="84.0" width="17.2" height="50.0" fill="#eb6834" opacity="0.85"/>
+<text x="120.3" y="81.0" text-anchor="middle" font-size="5.2" font-weight="700" fill="#eb6834">5/36</text>
+<text x="120.3" y="144.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">6</text>
+<rect x="131.9" y="74.0" width="17.2" height="60.0" fill="#eb6834" opacity="0.85"/>
+<text x="140.5" y="71.0" text-anchor="middle" font-size="5.2" font-weight="700" fill="#eb6834">6/36</text>
+<text x="140.5" y="144.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">7</text>
+<rect x="152.1" y="84.0" width="17.2" height="50.0" fill="#eb6834" opacity="0.85"/>
+<text x="160.7" y="81.0" text-anchor="middle" font-size="5.2" font-weight="700" fill="#eb6834">5/36</text>
+<text x="160.7" y="144.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">8</text>
+<rect x="172.3" y="94.0" width="17.2" height="40.0" fill="#eb6834" opacity="0.85"/>
+<text x="180.9" y="91.0" text-anchor="middle" font-size="5.2" font-weight="700" fill="#eb6834">4/36</text>
+<text x="180.9" y="144.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">9</text>
+<rect x="192.5" y="104.0" width="17.2" height="30.0" fill="#eb6834" opacity="0.85"/>
+<text x="201.0" y="101.0" text-anchor="middle" font-size="5.2" font-weight="700" fill="#eb6834">3/36</text>
+<text x="201.0" y="144.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">10</text>
+<rect x="212.6" y="114.0" width="17.2" height="20.0" fill="#eb6834" opacity="0.85"/>
+<text x="221.2" y="111.0" text-anchor="middle" font-size="5.2" font-weight="700" fill="#eb6834">2/36</text>
+<text x="221.2" y="144.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">11</text>
+<rect x="232.8" y="124.0" width="17.2" height="10.0" fill="#eb6834" opacity="0.85"/>
+<text x="241.4" y="121.0" text-anchor="middle" font-size="5.2" font-weight="700" fill="#eb6834">1/36</text>
+<text x="241.4" y="144.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">12</text>
+<rect x="18" y="156" width="246" height="56" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="141.0" y="170.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">用係數算：期望 = 7.0000、變異數 = 5.8333</text>
+<text x="141.0" y="183.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">窮舉 36 種：期望 = 7.0000、變異數 = 5.8333</text>
+<text x="141.0" y="197.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#898781">公式：期望 7，變異數 35/6 = 5.8333</text>
+<rect x="18" y="222" width="246" height="62" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="141.0" y="235.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#0b0b0b">期望 = G'(1)（記憶：標準結果；這裡驗證了數值）</text>
+<text x="141.0" y="248.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#0b0b0b">獨立的 X、Y：G_{X+Y} = G_X · G_Y</text>
+<text x="141.0" y="261.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#0b0b0b">這就是「兩顆骰子 = 一顆的平方」</text>
+<text x="141.0" y="274.0" text-anchor="middle" font-size="6.3" font-weight="700" fill="#d94040">只驗證了兩顆骰子</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">指數生成函數 → Poisson(1)</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="6.9" font-weight="400" fill="#898781">隨機排列的不動點個數（n=8，窮舉 40320 個）</text>
+<text x="324.0" y="62.0" text-anchor="end" font-size="6.4" font-weight="700" fill="#0b0b0b">k = 0</text>
+<rect x="330.0" y="52" width="139.0" height="7" fill="#2a78d6" opacity="0.85"/>
+<rect x="330.0" y="60" width="139.0" height="7" fill="#1baf7a" opacity="0.85"/>
+<text x="473.0" y="59.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#2a78d6">0.36788</text>
+<text x="473.0" y="67.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#1baf7a">0.36788</text>
+<text x="324.0" y="82.0" text-anchor="end" font-size="6.4" font-weight="700" fill="#0b0b0b">k = 1</text>
+<rect x="330.0" y="72" width="138.9" height="7" fill="#2a78d6" opacity="0.85"/>
+<rect x="330.0" y="80" width="139.0" height="7" fill="#1baf7a" opacity="0.85"/>
+<text x="472.9" y="79.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#2a78d6">0.36786</text>
+<text x="473.0" y="87.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#1baf7a">0.36788</text>
+<text x="324.0" y="102.0" text-anchor="end" font-size="6.4" font-weight="700" fill="#0b0b0b">k = 2</text>
+<rect x="330.0" y="92" width="70.0" height="7" fill="#2a78d6" opacity="0.85"/>
+<rect x="330.0" y="100" width="70.0" height="7" fill="#1baf7a" opacity="0.85"/>
+<text x="404.0" y="99.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#2a78d6">0.18403</text>
+<text x="404.0" y="107.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#1baf7a">0.18394</text>
+<text x="324.0" y="122.0" text-anchor="end" font-size="6.4" font-weight="700" fill="#0b0b0b">k = 3</text>
+<rect x="330.0" y="112" width="23.9" height="7" fill="#2a78d6" opacity="0.85"/>
+<rect x="330.0" y="120" width="24.0" height="7" fill="#1baf7a" opacity="0.85"/>
+<text x="357.9" y="119.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#2a78d6">0.06111</text>
+<text x="358.0" y="127.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#1baf7a">0.06131</text>
+<text x="324.0" y="142.0" text-anchor="end" font-size="6.4" font-weight="700" fill="#0b0b0b">k = 4</text>
+<rect x="330.0" y="132" width="6.9" height="7" fill="#2a78d6" opacity="0.85"/>
+<rect x="330.0" y="140" width="6.7" height="7" fill="#1baf7a" opacity="0.85"/>
+<text x="340.9" y="139.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#2a78d6">0.01562</text>
+<text x="340.7" y="147.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#1baf7a">0.01533</text>
+<text x="324.0" y="162.0" text-anchor="end" font-size="6.4" font-weight="700" fill="#0b0b0b">k = 5</text>
+<rect x="330.0" y="152" width="2.0" height="7" fill="#2a78d6" opacity="0.85"/>
+<rect x="330.0" y="160" width="2.1" height="7" fill="#1baf7a" opacity="0.85"/>
+<text x="336.0" y="159.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#2a78d6">0.00278</text>
+<text x="336.1" y="167.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#1baf7a">0.00307</text>
+<text x="300.0" y="176.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#2a78d6">■ 窮舉</text>
+<text x="350.0" y="176.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#1baf7a">■ Poisson(1)：e⁻¹/k!（記憶）</text>
+<rect x="290" y="184" width="250" height="100" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="415.0" y="198.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">期望的不動點數 = 1（窮舉 n=8 驗證），與 n 無關</text>
+<text x="415.0" y="211.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#0b0b0b">隨機漫步與 Catalan（已驗證）：走 2n 步、不低於 0 且回到原點</text>
+<text x="300.0" y="226.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#2a78d6">n=3：5 條，機率 0.07812</text>
+<text x="380.0" y="226.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#2a78d6">n=5：42 條，機率 0.04102</text>
+<text x="460.0" y="226.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#2a78d6">n=7：429 條，機率 0.02618</text>
+<text x="415.0" y="240.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#0b0b0b">= Cₙ / 4ⁿ（Cₙ = Catalan 數）</text>
+<text x="415.0" y="254.0" text-anchor="middle" font-size="6.1" font-weight="400" fill="#898781">對應生成函數 C(x) = 1 + x·C(x)²（見 §4.2）</text>
+<text x="415.0" y="268.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#d94040">Poisson 極限與期望的線性為記憶；只驗證了 n=8</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">zeta 分佈：Dirichlet 級數 = 機率</text>
+<text x="684.0" y="42.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#898781">P(N=n) = n⁻ˢ / ζ(s)，取 s = 2，n ≤ 10⁶（已驗證）</text>
+<rect x="566" y="52" width="236" height="18" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="572.0" y="64.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">P(N=1)</text>
+<text x="650.0" y="64.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#2a78d6">0.60793</text>
+<text x="796.0" y="64.0" text-anchor="end" font-size="6.0" font-weight="400" fill="#898781">理論 0.60793</text>
+<rect x="566" y="73" width="236" height="18" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="572.0" y="85.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">P(2∤N)</text>
+<text x="650.0" y="85.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#2a78d6">0.75000</text>
+<text x="796.0" y="85.0" text-anchor="end" font-size="6.0" font-weight="400" fill="#898781">理論 0.75000</text>
+<rect x="566" y="94" width="236" height="18" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="572.0" y="106.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">P(v₂=1)</text>
+<text x="650.0" y="106.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#2a78d6">0.18750</text>
+<text x="796.0" y="106.0" text-anchor="end" font-size="6.0" font-weight="400" fill="#898781">理論 0.18750</text>
+<rect x="566" y="115" width="236" height="18" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="572.0" y="127.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">P(2∤N, 3∤N)</text>
+<text x="650.0" y="127.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#2a78d6">0.66667</text>
+<text x="796.0" y="127.0" text-anchor="end" font-size="6.0" font-weight="400" fill="#898781">理論 0.66667</text>
+<rect x="566" y="136" width="236" height="18" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="572.0" y="148.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">P(2|N, 3|N)</text>
+<text x="650.0" y="148.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#2a78d6">0.02778</text>
+<text x="796.0" y="148.0" text-anchor="end" font-size="6.0" font-weight="400" fill="#898781">理論 0.02778</text>
+<text x="566.0" y="164.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#1baf7a">P(N 無平方因子) = 0.923938 = 1/ζ(4)（已驗證）</text>
+<rect x="566" y="172" width="236" height="112" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="684.0" y="186.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">不同質數的指數彼此獨立（只驗證質數 2、3）</text>
+<text x="684.0" y="199.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#0b0b0b">每個質數的指數是幾何分佈：P(v_p ≥ k) = p^(−ks)</text>
+<text x="684.0" y="212.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#0b0b0b">這就是 Euler 乘積的機率解讀（記憶）</text>
+<text x="684.0" y="226.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#0b0b0b">Erdős 機率方法（記憶）：期望壞結構數小於 1 → 存在</text>
+<text x="684.0" y="238.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#0b0b0b">R(4,4)：C(n,4)·2⁻⁵ 小於 1 的最大 n = 6 → R(4,4) 大於 6</text>
+<text x="684.0" y="250.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">（實際 R(4,4) = 18，記憶）</text>
+<text x="684.0" y="264.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#d94040">只驗證小範圍；獨立性的一般論證為記憶</text>
+<text x="684.0" y="276.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
+</svg>
