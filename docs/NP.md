@@ -19,12 +19,16 @@ NP 問題是計算複雜度理論的核心議題，也是 AI 領域反覆遇到�
 
 ### 1.2 P 與 NP
 
-$$
-\mathrm{P} = \{\text{能在多項式時間內被決定性演算法解出的問題}\}
-$$
+P 是能在多項式時間內被決定性演算法解出的決策問題所成的集合：
 
 $$
-\mathrm{NP} = \{\text{給定答案（證書），能在多項式時間內驗證的問題}\}
+\mathrm{P} = \{L : L \text{ is decidable by a deterministic polynomial-time algorithm}\}
+$$
+
+NP 是給定答案（證書）後，能在多項式時間內驗證的決策問題所成的集合：
+
+$$
+\mathrm{NP} = \{L : \text{membership in } L \text{ can be verified in polynomial time given a certificate}\}
 $$
 
 > NP 是 Nondeterministic Polynomial time 的縮寫，**不是**「Non-Polynomial」。
@@ -423,8 +427,10 @@ P ≠ NP 只說「NP-complete 問題沒有多項式時間演算法」，沒有�
 
 **指數時間假設（ETH, Impagliazzo–Paturi, 1999）**：3-SAT 沒有次指數時間演算法。
 
+也就是存在常數 $\delta > 0$，使 3-SAT 無法在 $O(2^{\delta n})$ 時間內求解：
+
 $$
-\text{ETH}:\quad \exists\, \delta > 0,\ \text{3-SAT 無法在 } O(2^{\delta n}) \text{ 時間內求解}
+\mathrm{ETH}:\quad \exists\, \delta > 0,\ \text{3-SAT cannot be solved in time } O(2^{\delta n})
 $$
 
 等價地說，3-SAT 不在 $2^{o(n)}$ 時間內可解。其中 $n$ 為變數個數。
