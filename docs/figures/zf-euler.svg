@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">Euler 乘積：整數 = 質數</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="7.0" font-weight="400" fill="#898781">ζ(s) = Π 1/(1 − p⁻ˢ)，Re s 大於 1（記憶）</text>
+<text x="18.0" y="58.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">左邊只用整數，右邊只用質數；來自算術基本定理</text>
+<rect x="18" y="64" width="246" height="54" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="141.0" y="76.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">1/(1−p⁻ˢ) = 1 + p⁻ˢ + p⁻²ˢ + …（幾何級數）</text>
+<text x="141.0" y="89.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#0b0b0b">把所有質數的這些級數乘開，每個整數 n 恰好出現一次</text>
+<text x="141.0" y="102.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#0b0b0b">（因為質因數分解唯一）→ 得到 Σ 1/nˢ</text>
+<text x="141.0" y="112.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
+<text x="141.0" y="134.0" text-anchor="middle" font-size="6.7" font-weight="700" fill="#0b0b0b">只乘前三個質數 2、3、5：恰好是 5-smooth 數的和</text>
+<text x="24.0" y="150.0" text-anchor="start" font-size="6.7" font-weight="700" fill="#0b0b0b">Π_{p≤5} 1/(1−p⁻²) = 4/3 · 9/8 · 25/24</text>
+<text x="258.0" y="150.0" text-anchor="end" font-size="6.9" font-weight="700" fill="#1baf7a">= 1.5625</text>
+<text x="24.0" y="166.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">所有 5-smooth 數 n ≤ 10⁶（共 507 個）的 Σ 1/n²</text>
+<text x="258.0" y="166.0" text-anchor="end" font-size="6.9" font-weight="700" fill="#1baf7a">= 1.562500</text>
+<text x="141.0" y="182.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">兩邊吻合（差約 5e-11）：這就是 Euler 乘積在小範圍的樣子</text>
+<rect x="18" y="196" width="246" height="88" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="141.0" y="210.0" text-anchor="middle" font-size="6.3" font-weight="700" fill="#0b0b0b">5-smooth：質因數只有 2、3、5 的整數（1、2、3、4、5、6、8…）</text>
+<text x="141.0" y="223.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#0b0b0b">加入更多質數，乘積就涵蓋更多整數，越來越接近 ζ(2)</text>
+<text x="141.0" y="236.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#0b0b0b">只乘有限個質數 → 只涵蓋有限類型的整數 → 數值略小於 ζ(2)</text>
+<text x="141.0" y="250.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#0b0b0b">（每個因子 ≥ 1，所以乘積隨質數增加單調上升，已驗證）</text>
+<text x="141.0" y="264.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#d94040">Euler 乘積只在 Re s 大於 1 收斂（記憶）</text>
+<text x="141.0" y="277.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">乘積逼近 ζ(2) 與 ζ(3)（已驗證）</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="7.0" font-weight="400" fill="#898781">Π_{p≤P} 1/(1−p⁻ˢ)，P 為質數上限</text>
+<text x="300.0" y="60.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#898781">P</text>
+<text x="370.0" y="60.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#2a78d6">s = 2（→ 1.64493407）</text>
+<text x="470.0" y="60.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#d94040">與 ζ(2) 的差</text>
+<rect x="290" y="66" width="250" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="300.0" y="77.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">10</text>
+<text x="370.0" y="77.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#2a78d6">1.59505208</text>
+<text x="534.0" y="77.0" text-anchor="end" font-size="6.5" font-weight="700" fill="#d94040">5.0e-02</text>
+<rect x="290" y="84" width="250" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="300.0" y="95.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">100</text>
+<text x="370.0" y="95.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#2a78d6">1.64194520</text>
+<text x="534.0" y="95.0" text-anchor="end" font-size="6.5" font-weight="700" fill="#d94040">3.0e-03</text>
+<rect x="290" y="102" width="250" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="300.0" y="113.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">1,000</text>
+<text x="370.0" y="113.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#2a78d6">1.64472519</text>
+<text x="534.0" y="113.0" text-anchor="end" font-size="6.5" font-weight="700" fill="#d94040">2.1e-04</text>
+<rect x="290" y="120" width="250" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="300.0" y="131.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">10,000</text>
+<text x="370.0" y="131.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#2a78d6">1.64491792</text>
+<text x="534.0" y="131.0" text-anchor="end" font-size="6.5" font-weight="700" fill="#d94040">1.6e-05</text>
+<rect x="290" y="138" width="250" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="300.0" y="149.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">1,000,000</text>
+<text x="370.0" y="149.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#2a78d6">1.64493396</text>
+<text x="534.0" y="149.0" text-anchor="end" font-size="6.5" font-weight="700" fill="#d94040">1.1e-07</text>
+<text x="290.0" y="168.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#1baf7a">s = 3，P = 10⁶（78498 個質數）：1.2020569032</text>
+<text x="290.0" y="180.0" text-anchor="start" font-size="6.5" font-weight="400" fill="#898781">對 n ≤ 10⁶ 求和：1.2020569032；ζ(3) = 1.2020569032</text>
+<rect x="290" y="192" width="250" height="92" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="415.0" y="206.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">差距大約隨 1/P 縮小：Π 少涵蓋的整數</text>
+<text x="415.0" y="219.0" text-anchor="middle" font-size="6.8" font-weight="400" fill="#0b0b0b">都含有大於 P 的質因數</text>
+<text x="415.0" y="233.0" text-anchor="middle" font-size="6.6" font-weight="400" fill="#0b0b0b">這個等式把「整數怎麼加」變成「質數怎麼乘」</text>
+<text x="415.0" y="246.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#898781">也是 ζ 的零點能談質數分布的原因（記憶）</text>
+<text x="415.0" y="259.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#d94040">只驗證了 s = 2、3 兩個點的數值逼近</text>
+<text x="415.0" y="272.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">應用：互質與無平方因子</text>
+<text x="684.0" y="42.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">兩個隨機整數互質的機率 = 1/ζ(2) = 6/π² = 0.6079（記憶）</text>
+<text x="566.0" y="58.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">隨機抽取 1 至 10⁶ 的整數對，互質的比例（已驗證）</text>
+<text x="634.0" y="76.0" text-anchor="end" font-size="6.2" font-weight="700" fill="#0b0b0b">100 對</text>
+<rect x="640.0" y="66" width="102.0" height="11" fill="#2a78d6" opacity="0.8"/>
+<text x="746.0" y="75.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#2a78d6">0.5100</text>
+<text x="634.0" y="93.0" text-anchor="end" font-size="6.2" font-weight="700" fill="#0b0b0b">1,000 對</text>
+<rect x="640.0" y="83" width="121.8" height="11" fill="#2a78d6" opacity="0.8"/>
+<text x="765.8" y="92.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#2a78d6">0.6090</text>
+<text x="634.0" y="110.0" text-anchor="end" font-size="6.2" font-weight="700" fill="#0b0b0b">10,000 對</text>
+<rect x="640.0" y="100" width="123.1" height="11" fill="#2a78d6" opacity="0.8"/>
+<text x="767.1" y="109.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#2a78d6">0.6157</text>
+<text x="634.0" y="127.0" text-anchor="end" font-size="6.2" font-weight="700" fill="#0b0b0b">100,000 對</text>
+<rect x="640.0" y="117" width="121.1" height="11" fill="#2a78d6" opacity="0.8"/>
+<text x="765.1" y="126.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#2a78d6">0.6056</text>
+<text x="634.0" y="144.0" text-anchor="end" font-size="6.2" font-weight="700" fill="#0b0b0b">1,000,000 對</text>
+<rect x="640.0" y="134" width="121.8" height="11" fill="#2a78d6" opacity="0.8"/>
+<text x="765.8" y="143.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#2a78d6">0.6088</text>
+<line x1="761.6" y1="62.0" x2="761.6" y2="152.0" stroke="#d94040" stroke-width="1" stroke-dasharray="3,2"/>
+<text x="761.6" y="162.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#d94040">6/π² = 0.6079</text>
+<rect x="566" y="172" width="236" height="112" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="684.0" y="186.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">無平方因子的整數（1 到 10⁶）：0.6079</text>
+<text x="684.0" y="199.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#0b0b0b">也趨近 6/π²（已驗證，篩法計數，與 1/ζ(2) 相同）</text>
+<text x="684.0" y="214.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#898781">原因（記憶）：Σ μ(n)² / nˢ = ζ(s)/ζ(2s)；</text>
+<text x="684.0" y="226.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#898781">互質則是 Σ μ(n)/nˢ = 1/ζ(s) 的結果</text>
+<text x="684.0" y="242.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#0b0b0b">抽樣的比例在各 K 都落在 4σ 內（已驗證）</text>
+<text x="684.0" y="256.0" text-anchor="middle" font-size="6.3" font-weight="700" fill="#d94040">這是機率統計的佐證，不是證明</text>
+<text x="684.0" y="270.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
+</svg>
