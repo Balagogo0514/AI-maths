@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">造法：面變頂點</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="6.6" font-weight="400" fill="#898781">藍色是原圖 K₄，紅色是它的對偶圖</text>
+<line x1="100.0" y1="72.0" x2="60.0" y2="140.0" stroke="#2a78d6" stroke-width="1.4"/>
+<line x1="60.0" y1="140.0" x2="140.0" y2="140.0" stroke="#2a78d6" stroke-width="1.4"/>
+<line x1="100.0" y1="72.0" x2="140.0" y2="140.0" stroke="#2a78d6" stroke-width="1.4"/>
+<line x1="100.0" y1="72.0" x2="100.0" y2="118.0" stroke="#2a78d6" stroke-width="1.4"/>
+<line x1="60.0" y1="140.0" x2="100.0" y2="118.0" stroke="#2a78d6" stroke-width="1.4"/>
+<line x1="140.0" y1="140.0" x2="100.0" y2="118.0" stroke="#2a78d6" stroke-width="1.4"/>
+<line x1="86.7" y1="110.0" x2="113.3" y2="110.0" stroke="#d94040" stroke-width="1.1"/>
+<line x1="86.7" y1="110.0" x2="100.0" y2="132.7" stroke="#d94040" stroke-width="1.1"/>
+<line x1="113.3" y1="110.0" x2="100.0" y2="132.7" stroke="#d94040" stroke-width="1.1"/>
+<line x1="86.7" y1="110.0" x2="80.0" y2="106.0" stroke="#d94040" stroke-width="1.1"/>
+<line x1="113.3" y1="110.0" x2="120.0" y2="106.0" stroke="#d94040" stroke-width="1.1"/>
+<line x1="100.0" y1="132.7" x2="100.0" y2="140.0" stroke="#d94040" stroke-width="1.1"/>
+<path d="M80.0,106.0 Q36.0,128.0 100.0,174.0" fill="none" stroke="#d94040" stroke-width="1.1"/>
+<path d="M120.0,106.0 Q164.0,128.0 100.0,174.0" fill="none" stroke="#d94040" stroke-width="1.1"/>
+<line x1="100.0" y1="140.0" x2="100.0" y2="174.0" stroke="#d94040" stroke-width="1.1"/>
+<circle cx="100" cy="72" r="3" fill="#2a78d6"/>
+<circle cx="60" cy="140" r="3" fill="#2a78d6"/>
+<circle cx="140" cy="140" r="3" fill="#2a78d6"/>
+<circle cx="100" cy="118" r="3" fill="#2a78d6"/>
+<circle cx="86.7" cy="110.0" r="3.2" fill="#d94040"/>
+<circle cx="113.3" cy="110.0" r="3.2" fill="#d94040"/>
+<circle cx="100.0" cy="132.7" r="3.2" fill="#d94040"/>
+<circle cx="100.0" cy="174.0" r="3.2" fill="#d94040"/>
+<text x="77.7" y="105.0" text-anchor="middle" font-size="6" font-weight="700" fill="#d94040">a</text>
+<text x="122.3" y="105.0" text-anchor="middle" font-size="6" font-weight="700" fill="#d94040">b</text>
+<text x="100.0" y="143.7" text-anchor="middle" font-size="6" font-weight="700" fill="#d94040">c</text>
+<text x="109.0" y="178.0" text-anchor="start" font-size="6" font-weight="700" fill="#d94040">d（外面）</text>
+<text x="200.0" y="92.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#2a78d6">原圖 K₄</text>
+<text x="200.0" y="103.0" text-anchor="start" font-size="6.2" font-weight="400" fill="#0b0b0b">V=4, E=6, F=4</text>
+<text x="200.0" y="120.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#d94040">對偶圖</text>
+<text x="200.0" y="131.0" text-anchor="start" font-size="6.2" font-weight="400" fill="#0b0b0b">V=4, E=6, F=4</text>
+<text x="200.0" y="142.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#1baf7a">也是 K₄（自對偶）</text>
+<rect x="18" y="180" width="246" height="104" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="141.0" y="194.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">對偶圖可以有重邊與自環</text>
+<text x="141.0" y="208.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#0b0b0b">三角形外接一條尾巴（橋）：面只有 2 個</text>
+<text x="141.0" y="221.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">對偶 = 3 條重邊 + 1 個自環（已驗證）</text>
+<text x="141.0" y="236.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#0b0b0b">橋的兩側是同一個面，所以橋變成自環</text>
+<text x="141.0" y="250.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#0b0b0b">V*=F、E*=E、對偶頂點的度數 = 該面的邊數</text>
+<text x="141.0" y="266.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#1baf7a">（774 個圖全部成立，已驗證）</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">對應表與已驗證的檢查</text>
+<text x="300.0" y="48.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#2a78d6">原圖 G</text>
+<text x="400.0" y="48.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#d94040">對偶圖 G*</text>
+<rect x="290" y="54" width="250" height="13" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="300.0" y="63.5" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">頂點</text>
+<text x="364.0" y="63.5" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">↔</text>
+<text x="400.0" y="63.5" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">面</text>
+<rect x="290" y="69" width="250" height="13" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="300.0" y="78.5" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">面</text>
+<text x="364.0" y="78.5" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">↔</text>
+<text x="400.0" y="78.5" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">頂點</text>
+<rect x="290" y="84" width="250" height="13" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="300.0" y="93.5" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">邊</text>
+<text x="364.0" y="93.5" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">↔</text>
+<text x="400.0" y="93.5" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">邊（同一條線）</text>
+<rect x="290" y="99" width="250" height="13" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="300.0" y="108.5" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">橋</text>
+<text x="364.0" y="108.5" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">↔</text>
+<text x="400.0" y="108.5" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">自環</text>
+<rect x="290" y="114" width="250" height="13" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="300.0" y="123.5" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">簡單圈</text>
+<text x="364.0" y="123.5" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">↔</text>
+<text x="400.0" y="123.5" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">把對偶圖切成兩塊的邊集</text>
+<rect x="290" y="129" width="250" height="13" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="300.0" y="138.5" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">生成樹 T</text>
+<text x="364.0" y="138.5" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">↔</text>
+<text x="400.0" y="138.5" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">其餘的邊 = 對偶生成樹</text>
+<rect x="290" y="150" width="250" height="134" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="415.0" y="164.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">已驗證（最多 7 個頂點的連通平面圖）</text>
+<text x="298.0" y="182.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">✓ 橋 ↔ 自環：774 個圖一致（其中 385 個含橋）</text>
+<text x="298.0" y="196.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">✓ 生成樹個數 τ(G)=τ(G*)：774 個圖全部相等</text>
+<text x="298.0" y="210.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">✓ 生成樹補集 = 對偶生成樹：125 個圖、列舉所有生成樹</text>
+<text x="298.0" y="224.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">✓ 簡單圈 → 對偶圖分成 2 塊：798 個圈全部成立</text>
+<text x="298.0" y="238.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">✓ 自對偶（V=F 且同構）：13 個（依 networkx 的嵌入）</text>
+<text x="415.0" y="260.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#d94040">圈對切割的反方向、一般性證明為記憶／未驗證</text>
+<text x="415.0" y="274.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">嵌入不同，對偶可能不同構（Whitney，記憶）</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">對偶配對、四色與歐拉圖</text>
+<text x="684.0" y="42.0" text-anchor="middle" font-size="6.6" font-weight="400" fill="#898781">V 與 F 對調，E 不變（已驗證）</text>
+<text x="572.0" y="56.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">原圖 (V,E,F)</text>
+<text x="690.0" y="56.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">對偶 (V,E,F)</text>
+<rect x="566" y="60" width="236" height="22" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="572.0" y="69.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">正四面體</text>
+<text x="572.0" y="78.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#898781">(4,6,4)</text>
+<text x="690.0" y="69.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#7c56c8">自對偶</text>
+<text x="690.0" y="78.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#898781">(4,6,4)</text>
+<rect x="566" y="84" width="236" height="22" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="572.0" y="93.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">立方體</text>
+<text x="572.0" y="102.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#898781">(8,12,6)</text>
+<text x="690.0" y="93.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#7c56c8">↔ 正八面體</text>
+<text x="690.0" y="102.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#898781">(6,12,8)</text>
+<rect x="566" y="108" width="236" height="22" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="572.0" y="117.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">正十二面體</text>
+<text x="572.0" y="126.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#898781">(20,30,12)</text>
+<text x="690.0" y="117.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#7c56c8">↔ 正二十面體</text>
+<text x="690.0" y="126.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#898781">(12,30,20)</text>
+<rect x="566" y="132" width="236" height="22" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="572.0" y="141.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">輪圖 W₅</text>
+<text x="572.0" y="150.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#898781">(6,10,6)</text>
+<text x="690.0" y="141.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#7c56c8">自對偶</text>
+<text x="690.0" y="150.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#898781">(6,10,6)</text>
+<rect x="566" y="160" width="236" height="60" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="684.0" y="174.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">面著色 = 對偶圖的頂點著色</text>
+<text x="684.0" y="188.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#0b0b0b">四色定理：面也最多 4 色（記憶：標準等價）</text>
+<text x="684.0" y="201.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#0b0b0b">無橋的連通平面圖需要的面色數最多 4（已驗證）</text>
+<text x="684.0" y="213.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#1baf7a">沒有任何一個需要 5 色</text>
+<rect x="566" y="226" width="236" height="58" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="684.0" y="240.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">面能 2 著色 ⇔ 每個頂點度數是偶數</text>
+<text x="684.0" y="254.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#0b0b0b">即原圖是歐拉圖（§3），也就是對偶圖是二分圖</text>
+<text x="684.0" y="267.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#1baf7a">無橋的連通平面圖全部一致（已驗證）</text>
+</svg>
