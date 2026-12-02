@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">平面圖：Euler 公式與邊數上界</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">V − E + F = 2；簡單平面圖 E ≤ 3V − 6（記憶：標準結果）</text>
+<line x1="74.0" y1="60.0" x2="47.4" y2="104.8" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="74.0" y1="60.0" x2="100.6" y2="104.8" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="74.0" y1="60.0" x2="74.0" y2="88.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="47.4" y1="104.8" x2="100.6" y2="104.8" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="47.4" y1="104.8" x2="74.0" y2="88.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="100.6" y1="104.8" x2="74.0" y2="88.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<circle cx="74.0" cy="60.0" r="3" fill="#2a78d6"/>
+<circle cx="47.4" cy="104.8" r="3" fill="#2a78d6"/>
+<circle cx="100.6" cy="104.8" r="3" fill="#2a78d6"/>
+<circle cx="74.0" cy="88.0" r="3" fill="#2a78d6"/>
+<text x="74.0" y="128.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#0b0b0b">K₄ 畫成沒有交叉：V=4, E=6, F=4</text>
+<text x="74.0" y="139.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#1baf7a">4 − 6 + 4 = 2</text>
+<text x="200.0" y="70.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">已驗證（最多 7 個頂點）</text>
+<text x="150.0" y="84.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#0b0b0b">773 個連通平面圖：</text>
+<text x="150.0" y="96.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#1baf7a">✓ V−E+F=2（用實際嵌入數面）</text>
+<text x="150.0" y="108.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#1baf7a">✓ E ≤ 3V−6</text>
+<text x="150.0" y="120.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#1baf7a">✓ 最小度數 ≤ 5</text>
+<text x="24.0" y="158.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#0b0b0b">連通平面圖個數（n = 1 到 7，已驗證）</text>
+<rect x="24" y="164" width="31" height="26" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="39.5" y="174.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">n=1</text>
+<text x="39.5" y="185.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">1</text>
+<rect x="58" y="164" width="31" height="26" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="73.5" y="174.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">n=2</text>
+<text x="73.5" y="185.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">1</text>
+<rect x="92" y="164" width="31" height="26" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="107.5" y="174.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">n=3</text>
+<text x="107.5" y="185.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">2</text>
+<rect x="126" y="164" width="31" height="26" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="141.5" y="174.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">n=4</text>
+<text x="141.5" y="185.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">6</text>
+<rect x="160" y="164" width="31" height="26" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="175.5" y="174.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">n=5</text>
+<text x="175.5" y="185.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">20</text>
+<rect x="194" y="164" width="31" height="26" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="209.5" y="174.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">n=6</text>
+<text x="209.5" y="185.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">99</text>
+<rect x="228" y="164" width="31" height="26" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="243.5" y="174.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">n=7</text>
+<text x="243.5" y="185.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">646</text>
+<rect x="18" y="200" width="246" height="84" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="141.0" y="214.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">由 E ≤ 3V−6 推得：平均度數小於 6 → 必有度數 ≤ 5 的頂點</text>
+<text x="141.0" y="228.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#0b0b0b">這是六色定理與五色定理證明的起點（記憶）</text>
+<text x="141.0" y="242.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">公式與推論為記憶；數值驗證只涵蓋 ≤ 7 個頂點的圖</text>
+<text x="141.0" y="256.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#0b0b0b">平面圖「能畫成」不交叉，不是「已經畫成」</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">不平面的最小圖：K₅ 與 K₃,₃</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#898781">Kuratowski：不含 K₅ 或 K₃,₃ 的細分 ⇔ 平面（記憶）</text>
+<line x1="346.0" y1="60.0" x2="376.4" y2="82.1" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="346.0" y1="60.0" x2="364.8" y2="117.9" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="346.0" y1="60.0" x2="327.2" y2="117.9" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="346.0" y1="60.0" x2="315.6" y2="82.1" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="376.4" y1="82.1" x2="364.8" y2="117.9" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="376.4" y1="82.1" x2="327.2" y2="117.9" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="376.4" y1="82.1" x2="315.6" y2="82.1" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="364.8" y1="117.9" x2="327.2" y2="117.9" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="364.8" y1="117.9" x2="315.6" y2="82.1" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="327.2" y1="117.9" x2="315.6" y2="82.1" stroke="#0b0b0b" stroke-width="1.3"/>
+<circle cx="346.0" cy="60.0" r="3" fill="#d94040"/>
+<circle cx="376.4" cy="82.1" r="3" fill="#d94040"/>
+<circle cx="364.8" cy="117.9" r="3" fill="#d94040"/>
+<circle cx="327.2" cy="117.9" r="3" fill="#d94040"/>
+<circle cx="315.6" cy="82.1" r="3" fill="#d94040"/>
+<text x="346.0" y="134.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#d94040">K₅：E = 10 > 3·5−6 = 9</text>
+<line x1="451.2" y1="69.6" x2="512.8" y2="69.6" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="451.2" y1="69.6" x2="512.8" y2="92.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="451.2" y1="69.6" x2="512.8" y2="114.4" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="451.2" y1="92.0" x2="512.8" y2="69.6" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="451.2" y1="92.0" x2="512.8" y2="92.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="451.2" y1="92.0" x2="512.8" y2="114.4" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="451.2" y1="114.4" x2="512.8" y2="69.6" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="451.2" y1="114.4" x2="512.8" y2="92.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="451.2" y1="114.4" x2="512.8" y2="114.4" stroke="#0b0b0b" stroke-width="1.3"/>
+<circle cx="451.2" cy="69.6" r="3" fill="#2a78d6"/>
+<circle cx="451.2" cy="92.0" r="3" fill="#2a78d6"/>
+<circle cx="451.2" cy="114.4" r="3" fill="#2a78d6"/>
+<circle cx="512.8" cy="69.6" r="3" fill="#eb6834"/>
+<circle cx="512.8" cy="92.0" r="3" fill="#eb6834"/>
+<circle cx="512.8" cy="114.4" r="3" fill="#eb6834"/>
+<text x="482.0" y="134.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#d94040">K₃,₃：E = 9 ≤ 12，卻不平面</text>
+<rect x="290" y="146" width="250" height="138" rx="4" fill="#d94040" opacity="0.06" stroke="#d94040" stroke-width="0.9"/>
+<text x="415.0" y="160.0" text-anchor="middle" font-size="7.0" font-weight="700" fill="#0b0b0b">已驗證（最多 7 個頂點）</text>
+<text x="300.0" y="176.0" text-anchor="start" font-size="6.2" font-weight="400" fill="#0b0b0b">• K₅ 去掉任何一條邊 → 都變成平面圖</text>
+<text x="300.0" y="190.0" text-anchor="start" font-size="6.2" font-weight="400" fill="#0b0b0b">• K₃,₃ 去掉任何一條邊 → 都變成平面圖</text>
+<text x="300.0" y="204.0" text-anchor="start" font-size="6.2" font-weight="400" fill="#0b0b0b">• 非平面圖中邊數最少的有 9 條（就是 K₃,₃）</text>
+<text x="300.0" y="218.0" text-anchor="start" font-size="6.2" font-weight="400" fill="#0b0b0b">• 另有 176 個非平面圖仍滿足 E ≤ 3V−6</text>
+<text x="300.0" y="232.0" text-anchor="start" font-size="6.2" font-weight="400" fill="#0b0b0b">• → 邊數上界是必要條件，不是充分條件</text>
+<text x="415.0" y="252.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#898781">Kuratowski 定理與 Wagner 的子式版本為記憶</text>
+<text x="415.0" y="268.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#d94040">只驗證了兩個最小圖的性質</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">四色：最多 4 種顏色就夠</text>
+<text x="684.0" y="42.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#898781">最多 7 個頂點的全部圖，精確回溯算 χ（已驗證）</text>
+<text x="584.0" y="58.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#0b0b0b">χ = 1</text>
+<rect x="590.0" y="50" width="2.1" height="5" fill="#2a78d6" opacity="0.85"/>
+<text x="596.1" y="55.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#2a78d6">7</text>
+<rect x="590.0" y="56" width="1.2" height="5" fill="#eb6834" opacity="0.85"/>
+<text x="595.0" y="61.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#eb6834">—</text>
+<text x="584.0" y="71.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#0b0b0b">χ = 2</text>
+<rect x="590.0" y="63" width="22.9" height="5" fill="#2a78d6" opacity="0.85"/>
+<text x="616.9" y="68.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#2a78d6">137</text>
+<rect x="590.0" y="69" width="1.8" height="5" fill="#eb6834" opacity="0.85"/>
+<text x="595.8" y="74.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#eb6834">5</text>
+<text x="584.0" y="84.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#0b0b0b">χ = 3</text>
+<rect x="590.0" y="76" width="101.0" height="5" fill="#2a78d6" opacity="0.85"/>
+<text x="695.0" y="81.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#2a78d6">626</text>
+<rect x="590.0" y="82" width="10.1" height="5" fill="#eb6834" opacity="0.85"/>
+<text x="604.1" y="87.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#eb6834">57</text>
+<text x="584.0" y="97.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#0b0b0b">χ = 4</text>
+<rect x="590.0" y="89" width="40.1" height="5" fill="#2a78d6" opacity="0.85"/>
+<text x="634.1" y="94.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#2a78d6">245</text>
+<rect x="590.0" y="95" width="18.4" height="5" fill="#eb6834" opacity="0.85"/>
+<text x="612.4" y="100.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#eb6834">109</text>
+<text x="584.0" y="110.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#0b0b0b">χ = 5</text>
+<rect x="590.0" y="102" width="1.2" height="5" fill="#2a78d6" opacity="0.85"/>
+<text x="595.0" y="107.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#2a78d6">—</text>
+<rect x="590.0" y="108" width="10.3" height="5" fill="#eb6834" opacity="0.85"/>
+<text x="604.3" y="113.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#eb6834">58</text>
+<text x="584.0" y="123.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#0b0b0b">χ = 6</text>
+<rect x="590.0" y="115" width="1.2" height="5" fill="#2a78d6" opacity="0.85"/>
+<text x="595.0" y="120.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#2a78d6">—</text>
+<rect x="590.0" y="121" width="2.1" height="5" fill="#eb6834" opacity="0.85"/>
+<text x="596.1" y="126.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#eb6834">7</text>
+<text x="584.0" y="136.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#0b0b0b">χ = 7</text>
+<rect x="590.0" y="128" width="1.2" height="5" fill="#2a78d6" opacity="0.85"/>
+<text x="595.0" y="133.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#2a78d6">—</text>
+<rect x="590.0" y="134" width="1.2" height="5" fill="#eb6834" opacity="0.85"/>
+<text x="595.2" y="139.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#eb6834">1</text>
+<text x="572.0" y="146.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#2a78d6">■ 平面圖（最多 χ = 4）</text>
+<text x="572.0" y="157.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#eb6834">■ 非平面圖（可到 5 以上，如 K₅）</text>
+<line x1="624.0" y1="196.0" x2="624.0" y2="172.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="624.0" y1="196.0" x2="646.8" y2="188.6" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="624.0" y1="196.0" x2="638.1" y2="215.4" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="624.0" y1="196.0" x2="609.9" y2="215.4" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="624.0" y1="196.0" x2="601.2" y2="188.6" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="624.0" y1="172.0" x2="646.8" y2="188.6" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="646.8" y1="188.6" x2="638.1" y2="215.4" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="638.1" y1="215.4" x2="609.9" y2="215.4" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="609.9" y1="215.4" x2="601.2" y2="188.6" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="601.2" y1="188.6" x2="624.0" y2="172.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<circle cx="624.0" cy="196.0" r="3.4" fill="#7c56c8"/>
+<circle cx="624.0" cy="172.0" r="3.4" fill="#2a78d6"/>
+<circle cx="646.8" cy="188.6" r="3.4" fill="#eb6834"/>
+<circle cx="638.1" cy="215.4" r="3.4" fill="#2a78d6"/>
+<circle cx="609.9" cy="215.4" r="3.4" fill="#eb6834"/>
+<circle cx="601.2" cy="188.6" r="3.4" fill="#1baf7a"/>
+<text x="624.0" y="232.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#0b0b0b">輪圖 W₅（5 根輻條）：χ = 4</text>
+<text x="738.0" y="168.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#0b0b0b">立方體的 6 個面</text>
+<text x="738.0" y="180.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#0b0b0b">對偶圖 = 八面體</text>
+<text x="738.0" y="192.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">6 點、12 邊、度數全 4</text>
+<text x="738.0" y="206.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#1baf7a">χ = 3（已驗證）</text>
+<text x="738.0" y="220.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#0b0b0b">→ 最少 3 色</text>
+<rect x="566" y="242" width="236" height="42" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="684.0" y="255.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">四色定理的證明（Appel–Haken 1976 等）為記憶</text>
+<text x="684.0" y="267.0" text-anchor="middle" font-size="6.1" font-weight="700" fill="#d94040">這裡沒有重現任何證明，只做小圖的數值佐證</text>
+</svg>

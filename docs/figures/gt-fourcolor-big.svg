@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">較大的平面圖：Delaunay 三角剖分</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="6.8" font-weight="400" fill="#898781">隨機點的 Delaunay 剖分是平面圖（已驗證）</text>
+<text x="26.0" y="58.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#898781">點數</text>
+<text x="56.0" y="58.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#898781">邊數</text>
+<text x="94.0" y="58.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#898781">3V−3−h</text>
+<text x="140.0" y="58.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#898781">退化數</text>
+<text x="178.0" y="58.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#898781">貪心色數</text>
+<text x="218.0" y="58.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#898781">4 著色</text>
+<text x="250.0" y="58.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#898781">3 著色</text>
+<rect x="18" y="64" width="246" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="26.0" y="75.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">20</text>
+<text x="56.0" y="75.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">46</text>
+<text x="94.0" y="75.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">46</text>
+<text x="140.0" y="75.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">3</text>
+<text x="178.0" y="75.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">4</text>
+<text x="218.0" y="75.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">能</text>
+<text x="250.0" y="75.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">不能</text>
+<rect x="18" y="82" width="246" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="26.0" y="93.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">50</text>
+<text x="56.0" y="93.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">135</text>
+<text x="94.0" y="93.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">135</text>
+<text x="140.0" y="93.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">4</text>
+<text x="178.0" y="93.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">5</text>
+<text x="218.0" y="93.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">能</text>
+<text x="250.0" y="93.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">不能</text>
+<rect x="18" y="100" width="246" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="26.0" y="111.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">100</text>
+<text x="56.0" y="111.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">287</text>
+<text x="94.0" y="111.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">287</text>
+<text x="140.0" y="111.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">4</text>
+<text x="178.0" y="111.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">5</text>
+<text x="218.0" y="111.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">能</text>
+<text x="250.0" y="111.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">—</text>
+<rect x="18" y="118" width="246" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="26.0" y="129.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">200</text>
+<text x="56.0" y="129.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">584</text>
+<text x="94.0" y="129.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">584</text>
+<text x="140.0" y="129.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">4</text>
+<text x="178.0" y="129.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">5</text>
+<text x="218.0" y="129.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">能</text>
+<text x="250.0" y="129.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">—</text>
+<text x="141.0" y="148.0" text-anchor="middle" font-size="5.6" font-weight="400" fill="#898781">h = 凸包上的點數；退化數 = 逐步移除最小度數頂點時的最大度數</text>
+<rect x="18" y="158" width="246" height="126" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="141.0" y="172.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">邊數與 3V−3−h 完全相符（記憶：三角剖分的邊數公式）</text>
+<text x="141.0" y="186.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#0b0b0b">全部能用回溯找到 4 著色；20 與 50 個點的 3 著色都不行</text>
+<text x="141.0" y="200.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">最小度數優先的貪心著色用了 4、5、5、5 色</text>
+<text x="141.0" y="214.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#0b0b0b">比 4 多：貪心不夠，4 著色要靠搜尋（已驗證）</text>
+<text x="141.0" y="232.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#898781">退化數 ≤ 4 → 貪心最多用 退化數+1 = 5 色（記憶：標準結論）</text>
+<text x="141.0" y="248.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">平面圖退化數至多 5（記憶）→ 六色定理的簡單證明</text>
+<text x="141.0" y="264.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#d94040">只測了 4 張 Delaunay 圖</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">極大平面圖：Apollonian 網路</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#898781">不斷把新頂點放進某個三角形面，E 恰為 3V−6（已驗證）</text>
+<text x="300.0" y="60.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#898781">V</text>
+<text x="340.0" y="60.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#898781">E</text>
+<text x="380.0" y="60.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#898781">3V − 6</text>
+<text x="430.0" y="60.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#898781">能 3 著色</text>
+<text x="490.0" y="60.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#898781">能 4 著色</text>
+<rect x="290" y="66" width="250" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="300.0" y="77.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">8</text>
+<text x="340.0" y="77.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#2a78d6">18</text>
+<text x="380.0" y="77.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#2a78d6">18</text>
+<text x="430.0" y="77.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#d94040">不能</text>
+<text x="490.0" y="77.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#1baf7a">能</text>
+<rect x="290" y="84" width="250" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="300.0" y="95.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">12</text>
+<text x="340.0" y="95.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#2a78d6">30</text>
+<text x="380.0" y="95.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#2a78d6">30</text>
+<text x="430.0" y="95.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#d94040">不能</text>
+<text x="490.0" y="95.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#1baf7a">能</text>
+<rect x="290" y="102" width="250" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="300.0" y="113.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">16</text>
+<text x="340.0" y="113.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#2a78d6">42</text>
+<text x="380.0" y="113.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#2a78d6">42</text>
+<text x="430.0" y="113.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#d94040">不能</text>
+<text x="490.0" y="113.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#1baf7a">能</text>
+<rect x="290" y="126" width="250" height="158" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="415.0" y="140.0" text-anchor="middle" font-size="6.3" font-weight="700" fill="#0b0b0b">極大平面圖（再加任何邊就不平面）全是三角剖分</text>
+<text x="415.0" y="154.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#0b0b0b">含 K₄ → 不能 3 著色，所以至少要 4 色（已驗證）</text>
+<text x="415.0" y="168.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#0b0b0b">又都能 4 著色：與四色定理一致</text>
+<text x="415.0" y="184.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#898781">生成方式：隨機選一個三角形面，放入新頂點並連到三角形三點</text>
+<text x="415.0" y="200.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#d94040">只測了 V = 8、12、16 各一張圖</text>
+<text x="415.0" y="216.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#0b0b0b">四色定理說所有平面圖都能 4 著色（記憶）</text>
+<text x="415.0" y="232.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">Kempe 1879 的「證明」有誤，Heawood 1890 指出（記憶）</text>
+<text x="415.0" y="246.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">Appel–Haken 1976、RSST 1997、Gonthier 2005（記憶）</text>
+<text x="415.0" y="262.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#d94040">年代與構形個數只憑印象，沒有查證</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">著色數的對比（記憶）</text>
+<rect x="566" y="42" width="236" height="36" rx="4" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="572.0" y="56.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">平面圖能不能 4 著色</text>
+<text x="572.0" y="70.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#1baf7a">一定可以（四色定理）</text>
+<rect x="566" y="82" width="236" height="36" rx="4" fill="#eb6834" opacity="0.08" stroke="#eb6834" stroke-width="0.9"/>
+<text x="572.0" y="96.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">但要找出一個 4 著色</text>
+<text x="572.0" y="110.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#eb6834">不像貪心那麼簡單（已驗證：貪心用了 5 色）</text>
+<rect x="566" y="122" width="236" height="36" rx="4" fill="#d94040" opacity="0.08" stroke="#d94040" stroke-width="0.9"/>
+<text x="572.0" y="136.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">平面圖能不能 3 著色</text>
+<text x="572.0" y="150.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#d94040">NP-complete</text>
+<rect x="566" y="162" width="236" height="36" rx="4" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="572.0" y="176.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">能不能 2 著色</text>
+<text x="572.0" y="190.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#1baf7a">等價於二分圖，容易判定</text>
+<rect x="566" y="208" width="236" height="76" rx="4" fill="#d94040" opacity="0.06" stroke="#d94040" stroke-width="0.9"/>
+<text x="684.0" y="222.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">常見誤解：任何圖都能 4 著色</text>
+<text x="684.0" y="236.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#0b0b0b">K₅ 需要 5 色（已驗證）；四色定理只對平面圖</text>
+<text x="684.0" y="252.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#0b0b0b">「E ≤ 3V−6 就保證平面」也是誤解：K₃,₃ 是反例</text>
+<text x="684.0" y="268.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#898781">表中複雜度分類為記憶</text>
+</svg>
