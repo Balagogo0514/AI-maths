@@ -2,7 +2,7 @@
 
 AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、微積分與分析、線性代數與幾何，以及數論與計算理論。全部以繁體中文撰寫，並含 LaTeX 公式（在 GitHub 上會自動渲染）。
 
-> 共 44 篇筆記。點標題即可開啟對應筆記。
+> 共 45 篇筆記。點標題即可開啟對應筆記。
 
 ## 深度學習核心
 
@@ -67,6 +67,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [NP 問題](docs/NP.md) | P/NP、NP-complete 與 AI 的關係，含逐步範例 |
 | [組合數學](docs/Combinatorics.md) | 排列組合與隔板法、Pascal 三角與二項式定理、Stirling 近似、容斥與錯排（→1/e）、Fibonacci 與 Catalan、鴿籠原理與 Ramsey 數 R(3,3)=6、組合爆炸；多為窮舉驗證（含示意圖）|
 | [生成函數](docs/Generating-Functions.md) | 把計數序列打包成冪級數：組合操作對應乘法／加法／1/(1−xᵏ)；二項式、骰子、找零錢（292 種）、整數分拆、Fibonacci、Catalan、錯排（指數型）；與機率論的關係（機率生成函數、Poisson、zeta 分佈）、奇點決定增長速度（含示意圖）|
+| [圖論](docs/Graph-Theory.md) | 圖與組合數學：圖的計數（同構類）、Cayley 公式與矩陣樹定理、握手引理與歐拉迴路、Hall 定理、著色、鄰接矩陣數步行、Turán／Ramsey、複雜度對比；多為窮舉驗證（含示意圖）|
 | [區塊鏈理論](docs/Blockchain.md) | SHA-256、ECDSA、Merkle Tree；PoW/PoS/BFT；zk-SNARK/STARK、AMM 恆積公式；量子威脅與 NIST 後量子標準 |
 | [冰雹猜想](docs/Collatz.md) | 3n+1 問題（考拉茲／角谷／敘拉古猜想）：定義與別名、軌道與紀錄保持者、反向樹、隨機漂移模型（步數≈10.43 ln n）、為什麼這麼難、已知結果（Conway 不可判定性、Tao 2019「幾乎所有軌道」、驗證至 2⁶⁸）、推廣與變形（qn+r 家族、F₂[x] 類比、複平面延拓、Juggler）、與本庫的連結；含軌道與停止時間散布、反向樹與進展時間線、變形對照、複平面碎形共四組圖示；第 3 章另列於下兩篇 |
 | [冰雹猜想（續）](docs/Collatz-Connections.md) | Collatz 第 3 章前半（§3.0–§3.12）：Syracuse 映射與等價陳述、2-進位／3-進位觀點、§3.0 特殊數列對照總表；與 Mersenne、Fibonacci、Lucas、Catalan、Bernoulli、Euler 數與 e、Stirling、Pell、Motzkin、Fermat 的關係（真實連結／類比／無關係，標明已驗證與記憶）；共十三組圖示 |

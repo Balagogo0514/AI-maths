@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">歐拉迴路：一筆畫走遍每條邊</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="6.6" font-weight="400" fill="#898781">存在 ⇔ 連通且每個頂點度數是偶數（記憶：Euler）</text>
+<line x1="74.0" y1="66.0" x2="106.3" y2="89.5" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="74.0" y1="66.0" x2="94.0" y2="127.5" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="74.0" y1="66.0" x2="54.0" y2="127.5" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="74.0" y1="66.0" x2="41.7" y2="89.5" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="106.3" y1="89.5" x2="94.0" y2="127.5" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="106.3" y1="89.5" x2="54.0" y2="127.5" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="106.3" y1="89.5" x2="41.7" y2="89.5" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="94.0" y1="127.5" x2="54.0" y2="127.5" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="94.0" y1="127.5" x2="41.7" y2="89.5" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="54.0" y1="127.5" x2="41.7" y2="89.5" stroke="#0b0b0b" stroke-width="1.4"/>
+<circle cx="74.0" cy="66.0" r="3" fill="#1baf7a"/>
+<circle cx="106.3" cy="89.5" r="3" fill="#1baf7a"/>
+<circle cx="94.0" cy="127.5" r="3" fill="#1baf7a"/>
+<circle cx="54.0" cy="127.5" r="3" fill="#1baf7a"/>
+<circle cx="41.7" cy="89.5" r="3" fill="#1baf7a"/>
+<text x="74.0" y="146.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#1baf7a">K₅：度數全是 4 → 有歐拉迴路</text>
+<line x1="206.0" y1="68.0" x2="238.0" y2="100.0" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="238.0" y1="100.0" x2="206.0" y2="132.0" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="206.0" y1="132.0" x2="174.0" y2="100.0" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="174.0" y1="100.0" x2="206.0" y2="68.0" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="206.0" y1="68.0" x2="206.0" y2="132.0" stroke="#0b0b0b" stroke-width="1.4"/>
+<circle cx="206.0" cy="68.0" r="3" fill="#d94040"/>
+<circle cx="238.0" cy="100.0" r="3" fill="#2a78d6"/>
+<circle cx="206.0" cy="132.0" r="3" fill="#d94040"/>
+<circle cx="174.0" cy="100.0" r="3" fill="#2a78d6"/>
+<text x="206.0" y="146.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#d94040">度數 3、2、3、2 → 沒有</text>
+<text x="141.0" y="164.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">對 5 個頂點的全部 1024 個圖，用回溯真的去找歐拉迴路</text>
+<rect x="18" y="172" width="246" height="112" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="141.0" y="186.0" text-anchor="middle" font-size="6.3" font-weight="700" fill="#0b0b0b">搜尋結果與「連通且度數全偶」在每個圖上都一致（已驗證）</text>
+<text x="141.0" y="200.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">1024 個圖中有 64 個符合</text>
+<text x="141.0" y="214.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#898781">= 2^((n−1)(n−2)/2) = 2⁶（偶度數圖的個數公式，記憶；只吻合 n=5）</text>
+<text x="141.0" y="230.0" text-anchor="middle" font-size="6.1" font-weight="400" fill="#0b0b0b">柯尼斯堡七橋問題（記憶）：四塊陸地的度數是 5、3、3、3，</text>
+<text x="141.0" y="242.0" text-anchor="middle" font-size="6.1" font-weight="400" fill="#0b0b0b">全是奇數 → 無法一筆走遍每座橋</text>
+<text x="141.0" y="258.0" text-anchor="middle" font-size="6.1" font-weight="700" fill="#eb6834">對比：哈密頓路徑（走遍每個頂點）是 NP-complete（記憶）</text>
+<text x="141.0" y="273.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">Hall 定理：二分圖的完美配對</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="6.6" font-weight="400" fill="#898781">左右各 3 個點：左邊每個點配到不同的右點（已驗證）</text>
+<line x1="318.0" y1="64.0" x2="402.0" y2="64.0" stroke="#1baf7a" stroke-width="1.3"/>
+<line x1="318.0" y1="64.0" x2="402.0" y2="90.0" stroke="#1baf7a" stroke-width="1.3"/>
+<line x1="318.0" y1="90.0" x2="402.0" y2="90.0" stroke="#1baf7a" stroke-width="1.3"/>
+<line x1="318.0" y1="116.0" x2="402.0" y2="116.0" stroke="#1baf7a" stroke-width="1.3"/>
+<line x1="318.0" y1="90.0" x2="402.0" y2="116.0" stroke="#1baf7a" stroke-width="1.3"/>
+<circle cx="318" cy="64" r="3" fill="#2a78d6"/>
+<circle cx="318" cy="90" r="3" fill="#2a78d6"/>
+<circle cx="318" cy="116" r="3" fill="#2a78d6"/>
+<circle cx="402" cy="64" r="3" fill="#2a78d6"/>
+<circle cx="402" cy="90" r="3" fill="#2a78d6"/>
+<circle cx="402" cy="116" r="3" fill="#2a78d6"/>
+<text x="360.0" y="134.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#1baf7a">滿足 Hall 條件 → 有完美配對</text>
+<line x1="458.0" y1="64.0" x2="530.0" y2="64.0" stroke="#d94040" stroke-width="1.3"/>
+<line x1="458.0" y1="90.0" x2="530.0" y2="64.0" stroke="#d94040" stroke-width="1.3"/>
+<line x1="458.0" y1="116.0" x2="530.0" y2="90.0" stroke="#d94040" stroke-width="1.3"/>
+<line x1="458.0" y1="116.0" x2="530.0" y2="116.0" stroke="#d94040" stroke-width="1.3"/>
+<circle cx="458" cy="64" r="3" fill="#eb6834"/>
+<circle cx="458" cy="90" r="3" fill="#eb6834"/>
+<circle cx="458" cy="116" r="3" fill="#eb6834"/>
+<circle cx="530" cy="64" r="3" fill="#eb6834"/>
+<circle cx="530" cy="90" r="3" fill="#eb6834"/>
+<circle cx="530" cy="116" r="3" fill="#eb6834"/>
+<text x="494.0" y="134.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#d94040">左 0、1 只連右 0 → 違反</text>
+<rect x="290" y="148" width="250" height="136" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="415.0" y="162.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#0b0b0b">Hall 條件：左邊任意一組點，鄰居數不少於這組點的個數</text>
+<text x="415.0" y="176.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#0b0b0b">窮舉全部 2⁹ = 512 個 3+3 的二分圖，真的去找完美配對：</text>
+<text x="415.0" y="190.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">與 Hall 條件在每個圖上都一致（已驗證），其中 247 個有完美配對</text>
+<text x="415.0" y="206.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">Hall 定理本身為記憶；只驗證了 3+3 的二分圖</text>
+<text x="415.0" y="222.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">完美配對的個數 = 鄰接矩陣的 permanent（記憶）</text>
+<text x="415.0" y="238.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#0b0b0b">二分圖的完美配對可在多項式時間找到（記憶）</text>
+<text x="415.0" y="254.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">容易 vs 困難（記憶）</text>
+<rect x="566" y="42" width="236" height="20" rx="4" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="572.0" y="55.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">歐拉迴路</text>
+<text x="796.0" y="55.0" text-anchor="end" font-size="6.6" font-weight="700" fill="#1baf7a">多項式時間可判定</text>
+<rect x="566" y="66" width="236" height="20" rx="4" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="572.0" y="79.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">二分圖的完美配對</text>
+<text x="796.0" y="79.0" text-anchor="end" font-size="6.6" font-weight="700" fill="#1baf7a">多項式時間可解</text>
+<rect x="566" y="90" width="236" height="20" rx="4" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="572.0" y="103.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">最小生成樹</text>
+<text x="796.0" y="103.0" text-anchor="end" font-size="6.6" font-weight="700" fill="#1baf7a">多項式時間可解</text>
+<rect x="566" y="114" width="236" height="20" rx="4" fill="#eb6834" opacity="0.08" stroke="#eb6834" stroke-width="0.9"/>
+<text x="572.0" y="127.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">圖著色（k ≥ 3）</text>
+<text x="796.0" y="127.0" text-anchor="end" font-size="6.6" font-weight="700" fill="#eb6834">NP-complete</text>
+<rect x="566" y="138" width="236" height="20" rx="4" fill="#eb6834" opacity="0.08" stroke="#eb6834" stroke-width="0.9"/>
+<text x="572.0" y="151.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">哈密頓路徑</text>
+<text x="796.0" y="151.0" text-anchor="end" font-size="6.6" font-weight="700" fill="#eb6834">NP-complete</text>
+<rect x="566" y="162" width="236" height="20" rx="4" fill="#d94040" opacity="0.08" stroke="#d94040" stroke-width="0.9"/>
+<text x="572.0" y="175.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">旅行推銷員</text>
+<text x="796.0" y="175.0" text-anchor="end" font-size="6.6" font-weight="700" fill="#d94040">NP-hard</text>
+<rect x="566" y="190" width="236" height="94" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="684.0" y="204.0" text-anchor="middle" font-size="6.1" font-weight="700" fill="#0b0b0b">走遍每條邊（歐拉）容易，走遍每個頂點（哈密頓）困難</text>
+<text x="684.0" y="218.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#0b0b0b">看起來很像的問題，複雜度卻差很多</text>
+<text x="684.0" y="234.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#0b0b0b">見 NP.md</text>
+<text x="684.0" y="250.0" text-anchor="middle" font-size="6.3" font-weight="700" fill="#d94040">表中的複雜度分類全為記憶，這裡沒有核對</text>
+<text x="684.0" y="264.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#898781">上兩欄的窮舉只到很小的規模</text>
+</svg>

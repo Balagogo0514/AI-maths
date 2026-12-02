@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">著色：合法的塗法有幾種</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="6.8" font-weight="400" fill="#898781">相鄰的頂點不同色；窮舉所有塗法（已驗證）</text>
+<line x1="74.0" y1="68.0" x2="102.5" y2="88.7" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="102.5" y1="88.7" x2="91.6" y2="122.3" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="91.6" y1="122.3" x2="56.4" y2="122.3" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="56.4" y1="122.3" x2="45.5" y2="88.7" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="45.5" y1="88.7" x2="74.0" y2="68.0" stroke="#0b0b0b" stroke-width="1.4"/>
+<circle cx="74.0" cy="68.0" r="4" fill="#2a78d6"/>
+<circle cx="102.5" cy="88.7" r="4" fill="#eb6834"/>
+<circle cx="91.6" cy="122.3" r="4" fill="#2a78d6"/>
+<circle cx="56.4" cy="122.3" r="4" fill="#eb6834"/>
+<circle cx="45.5" cy="88.7" r="4" fill="#1baf7a"/>
+<text x="74.0" y="140.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">C₅ 的一種 3-著色</text>
+<line x1="206.0" y1="70.0" x2="234.0" y2="98.0" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="206.0" y1="70.0" x2="206.0" y2="126.0" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="206.0" y1="70.0" x2="178.0" y2="98.0" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="234.0" y1="98.0" x2="206.0" y2="126.0" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="234.0" y1="98.0" x2="178.0" y2="98.0" stroke="#0b0b0b" stroke-width="1.4"/>
+<line x1="206.0" y1="126.0" x2="178.0" y2="98.0" stroke="#0b0b0b" stroke-width="1.4"/>
+<circle cx="206.0" cy="70.0" r="4" fill="#2a78d6"/>
+<circle cx="234.0" cy="98.0" r="4" fill="#eb6834"/>
+<circle cx="206.0" cy="126.0" r="4" fill="#1baf7a"/>
+<circle cx="178.0" cy="98.0" r="4" fill="#7c56c8"/>
+<text x="206.0" y="140.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">K₄ 的一種 4-著色</text>
+<text x="141.0" y="158.0" text-anchor="middle" font-size="7.0" font-weight="700" fill="#0b0b0b">窮舉結果</text>
+<rect x="18" y="164" width="246" height="20" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="24.0" y="173.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">C₅，k = 3：窮舉 30 種</text>
+<text x="24.0" y="181.0" text-anchor="start" font-size="5.9" font-weight="400" fill="#898781">(k−1)ⁿ + (−1)ⁿ(k−1) = 30（記憶）</text>
+<rect x="18" y="188" width="246" height="20" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="24.0" y="197.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">K₄，k = 4：窮舉 24 種</text>
+<text x="24.0" y="205.0" text-anchor="start" font-size="5.9" font-weight="400" fill="#898781">k(k−1)(k−2)(k−3) = 24</text>
+<rect x="18" y="216" width="246" height="68" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="141.0" y="229.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">著色多項式 P(G, k)：合法塗法數隨 k 的變化（記憶）</text>
+<text x="141.0" y="242.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#0b0b0b">圖著色（k ≥ 3）是 NP-complete（記憶，見 NP.md）</text>
+<text x="141.0" y="255.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#0b0b0b">四色定理：平面圖只需 4 色（記憶，未驗證）</text>
+<text x="141.0" y="269.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#d94040">只驗證了 C₅ 與 K₄</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">圖 × 線性代數：數步行</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">鄰接矩陣 A：(Aᵏ)ᵢⱼ = 從 i 到 j 長度 k 的步行數（記憶）</text>
+<text x="298.0" y="58.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">K₄ 的鄰接矩陣</text>
+<rect x="300" y="64" width="20" height="16" rx="4" fill="#898781" opacity="0.05" stroke="#898781" stroke-width="0.9"/>
+<text x="310.0" y="76.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">0</text>
+<rect x="322" y="64" width="20" height="16" rx="4" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="332.0" y="76.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="344" y="64" width="20" height="16" rx="4" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="354.0" y="76.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="366" y="64" width="20" height="16" rx="4" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="376.0" y="76.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="300" y="82" width="20" height="16" rx="4" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="310.0" y="94.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="322" y="82" width="20" height="16" rx="4" fill="#898781" opacity="0.05" stroke="#898781" stroke-width="0.9"/>
+<text x="332.0" y="94.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">0</text>
+<rect x="344" y="82" width="20" height="16" rx="4" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="354.0" y="94.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="366" y="82" width="20" height="16" rx="4" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="376.0" y="94.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="300" y="100" width="20" height="16" rx="4" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="310.0" y="112.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="322" y="100" width="20" height="16" rx="4" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="332.0" y="112.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="344" y="100" width="20" height="16" rx="4" fill="#898781" opacity="0.05" stroke="#898781" stroke-width="0.9"/>
+<text x="354.0" y="112.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">0</text>
+<rect x="366" y="100" width="20" height="16" rx="4" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="376.0" y="112.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="300" y="118" width="20" height="16" rx="4" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="310.0" y="130.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="322" y="118" width="20" height="16" rx="4" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="332.0" y="130.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="344" y="118" width="20" height="16" rx="4" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="354.0" y="130.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="366" y="118" width="20" height="16" rx="4" fill="#898781" opacity="0.05" stroke="#898781" stroke-width="0.9"/>
+<text x="376.0" y="130.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">0</text>
+<text x="430.0" y="58.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">A³</text>
+<rect x="432" y="64" width="24" height="16" rx="4" fill="#eb6834" opacity="0.2" stroke="#eb6834" stroke-width="0.9"/>
+<text x="444.0" y="76.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">6</text>
+<rect x="458" y="64" width="24" height="16" rx="4" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="0.9"/>
+<text x="470.0" y="76.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">7</text>
+<rect x="484" y="64" width="24" height="16" rx="4" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="0.9"/>
+<text x="496.0" y="76.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">7</text>
+<rect x="510" y="64" width="24" height="16" rx="4" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="0.9"/>
+<text x="522.0" y="76.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">7</text>
+<rect x="432" y="82" width="24" height="16" rx="4" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="0.9"/>
+<text x="444.0" y="94.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">7</text>
+<rect x="458" y="82" width="24" height="16" rx="4" fill="#eb6834" opacity="0.2" stroke="#eb6834" stroke-width="0.9"/>
+<text x="470.0" y="94.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">6</text>
+<rect x="484" y="82" width="24" height="16" rx="4" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="0.9"/>
+<text x="496.0" y="94.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">7</text>
+<rect x="510" y="82" width="24" height="16" rx="4" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="0.9"/>
+<text x="522.0" y="94.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">7</text>
+<rect x="432" y="100" width="24" height="16" rx="4" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="0.9"/>
+<text x="444.0" y="112.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">7</text>
+<rect x="458" y="100" width="24" height="16" rx="4" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="0.9"/>
+<text x="470.0" y="112.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">7</text>
+<rect x="484" y="100" width="24" height="16" rx="4" fill="#eb6834" opacity="0.2" stroke="#eb6834" stroke-width="0.9"/>
+<text x="496.0" y="112.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">6</text>
+<rect x="510" y="100" width="24" height="16" rx="4" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="0.9"/>
+<text x="522.0" y="112.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">7</text>
+<rect x="432" y="118" width="24" height="16" rx="4" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="0.9"/>
+<text x="444.0" y="130.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">7</text>
+<rect x="458" y="118" width="24" height="16" rx="4" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="0.9"/>
+<text x="470.0" y="130.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">7</text>
+<rect x="484" y="118" width="24" height="16" rx="4" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="0.9"/>
+<text x="496.0" y="130.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">7</text>
+<rect x="510" y="118" width="24" height="16" rx="4" fill="#eb6834" opacity="0.2" stroke="#eb6834" stroke-width="0.9"/>
+<text x="522.0" y="130.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">6</text>
+<text x="415.0" y="150.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#1baf7a">K₄ 從 0 到 1 長度 3 的步行：窮舉 7 條 = (A³)₀₁ = 7（已驗證）</text>
+<text x="415.0" y="164.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#1baf7a">K₅ 的三角形：窮舉 C(5,3) = 10，tr(A³)/6 = 10（已驗證）</text>
+<rect x="290" y="176" width="250" height="108" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="415.0" y="190.0" text-anchor="middle" font-size="7.0" font-weight="700" fill="#0b0b0b">矩陣冪把「數步行」變成代數運算</text>
+<text x="415.0" y="204.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#0b0b0b">tr(A³) 每個三角形被數 6 次（3 個起點 × 2 個方向）</text>
+<text x="415.0" y="218.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#0b0b0b">與生成函數的精神相通（見 Generating-Functions.md）</text>
+<text x="415.0" y="232.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#0b0b0b">更一般：特徵值決定步行數的增長（記憶）</text>
+<text x="415.0" y="248.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#d94040">只驗證了 K₄ 與 K₅ 的兩個數</text>
+<text x="415.0" y="262.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">極值與 Ramsey：邊多了必然出現結構</text>
+<text x="684.0" y="42.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">沒有三角形的圖最多幾條邊？n = 6，窮舉 2¹⁵ = 32768 個（已驗證）</text>
+<line x1="611.4" y1="79.8" x2="668.6" y2="79.8" stroke="#0b0b0b" stroke-width="1.2"/>
+<line x1="611.4" y1="79.8" x2="668.6" y2="98.0" stroke="#0b0b0b" stroke-width="1.2"/>
+<line x1="611.4" y1="79.8" x2="668.6" y2="116.2" stroke="#0b0b0b" stroke-width="1.2"/>
+<line x1="611.4" y1="98.0" x2="668.6" y2="79.8" stroke="#0b0b0b" stroke-width="1.2"/>
+<line x1="611.4" y1="98.0" x2="668.6" y2="98.0" stroke="#0b0b0b" stroke-width="1.2"/>
+<line x1="611.4" y1="98.0" x2="668.6" y2="116.2" stroke="#0b0b0b" stroke-width="1.2"/>
+<line x1="611.4" y1="116.2" x2="668.6" y2="79.8" stroke="#0b0b0b" stroke-width="1.2"/>
+<line x1="611.4" y1="116.2" x2="668.6" y2="98.0" stroke="#0b0b0b" stroke-width="1.2"/>
+<line x1="611.4" y1="116.2" x2="668.6" y2="116.2" stroke="#0b0b0b" stroke-width="1.2"/>
+<circle cx="611.4" cy="79.8" r="3.2" fill="#2a78d6"/>
+<circle cx="611.4" cy="98.0" r="3.2" fill="#2a78d6"/>
+<circle cx="611.4" cy="116.2" r="3.2" fill="#2a78d6"/>
+<circle cx="668.6" cy="79.8" r="3.2" fill="#eb6834"/>
+<circle cx="668.6" cy="98.0" r="3.2" fill="#eb6834"/>
+<circle cx="668.6" cy="116.2" r="3.2" fill="#eb6834"/>
+<text x="740.0" y="80.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#1baf7a">最多 9 條邊</text>
+<text x="740.0" y="94.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">= ⌊n²/4⌋ = 9</text>
+<text x="740.0" y="108.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#0b0b0b">這樣的圖共 10 個</text>
+<text x="740.0" y="120.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">（都是 K₃,₃ 的重新標號）</text>
+<text x="684.0" y="146.0" text-anchor="middle" font-size="6.3" font-weight="700" fill="#0b0b0b">Mantel 定理（記憶）；K₃,₃ 是二分圖，沒有三角形</text>
+<rect x="566" y="156" width="236" height="128" rx="4" fill="#d94040" opacity="0.06" stroke="#d94040" stroke-width="0.9"/>
+<text x="684.0" y="170.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#0b0b0b">Ramsey R(3,3) = 6（Combinatorics.md 已窮舉）</text>
+<text x="684.0" y="184.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#0b0b0b">K₅：1024 種兩色染法中 12 種沒有單色三角形</text>
+<text x="684.0" y="197.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#0b0b0b">K₆：32768 種全部都有單色三角形</text>
+<text x="684.0" y="213.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#0b0b0b">圖論說法：邊多到一定程度，必然出現某種結構</text>
+<text x="684.0" y="229.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">更大的 Ramsey 數很難算（記憶）</text>
+<text x="684.0" y="245.0" text-anchor="middle" font-size="6.1" font-weight="400" fill="#898781">Erdős 的機率方法見 Generating-Functions.md §6.5</text>
+<text x="684.0" y="262.0" text-anchor="middle" font-size="6.3" font-weight="700" fill="#d94040">只驗證了 n = 6 的 Mantel 與 R(3,3)</text>
+</svg>
