@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">Euler 公式：V − E + F</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="6.6" font-weight="400" fill="#898781">F 要把外面無限大的那一面也算進去</text>
+<line x1="70.0" y1="66.0" x2="36.0" y2="124.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="36.0" y1="124.0" x2="104.0" y2="124.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="70.0" y1="66.0" x2="104.0" y2="124.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="70.0" y1="66.0" x2="70.0" y2="104.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="36.0" y1="124.0" x2="70.0" y2="104.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="104.0" y1="124.0" x2="70.0" y2="104.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<circle cx="70" cy="66" r="3" fill="#2a78d6"/>
+<circle cx="36" cy="124" r="3" fill="#2a78d6"/>
+<circle cx="104" cy="124" r="3" fill="#2a78d6"/>
+<circle cx="70" cy="104" r="3" fill="#2a78d6"/>
+<text x="58.0" y="99.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#1baf7a">1</text>
+<text x="82.0" y="99.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#1baf7a">2</text>
+<text x="70.0" y="119.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#1baf7a">3</text>
+<text x="114.0" y="72.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#eb6834">4（外面）</text>
+<text x="70.0" y="146.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">連通：V=4, E=6, F=4</text>
+<text x="70.0" y="158.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#1baf7a">4 − 6 + 4 = 2</text>
+<line x1="174.0" y1="86.0" x2="160.0" y2="114.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="160.0" y1="114.0" x2="188.0" y2="114.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="174.0" y1="86.0" x2="188.0" y2="114.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<circle cx="174" cy="86" r="3" fill="#2a78d6"/>
+<circle cx="160" cy="114" r="3" fill="#2a78d6"/>
+<circle cx="188" cy="114" r="3" fill="#2a78d6"/>
+<line x1="226.0" y1="86.0" x2="212.0" y2="114.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="212.0" y1="114.0" x2="240.0" y2="114.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="226.0" y1="86.0" x2="240.0" y2="114.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<circle cx="226" cy="86" r="3" fill="#2a78d6"/>
+<circle cx="212" cy="114" r="3" fill="#2a78d6"/>
+<circle cx="240" cy="114" r="3" fill="#2a78d6"/>
+<text x="200.0" y="146.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">兩個分量：V=6, E=6, F=3</text>
+<text x="200.0" y="158.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#1baf7a">6 − 6 + 3 = 3 = 1 + C</text>
+<rect x="18" y="170" width="246" height="114" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="141.0" y="184.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">已驗證（最多 7 個頂點，用實際嵌入數面）</text>
+<text x="28.0" y="200.0" text-anchor="start" font-size="6.2" font-weight="400" fill="#0b0b0b">✓ 連通平面圖 773 個（V≥3）：V−E+F = 2</text>
+<text x="28.0" y="215.0" text-anchor="start" font-size="6.2" font-weight="400" fill="#0b0b0b">✓ 含不連通者 1008 個（至少 1 條邊）：= 1 + C</text>
+<text x="28.0" y="230.0" text-anchor="start" font-size="6.2" font-weight="400" fill="#0b0b0b">✓ 各面邊數總和 = 2E：773 個全部成立</text>
+<text x="28.0" y="245.0" text-anchor="start" font-size="6.2" font-weight="400" fill="#898781">• 不平面的圖：公式不適用（記憶：環面上為 0）</text>
+<text x="141.0" y="266.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#d94040">公式的證明為記憶；「不同嵌入面數相同」未檢查</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">推論：邊數上界</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="6.8" font-weight="400" fill="#898781">每條邊貼兩個面；每個面至少 k 條邊</text>
+<rect x="290" y="50" width="250" height="58" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="300.0" y="64.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">一般圖：每面 ≥ 3 條邊</text>
+<text x="300.0" y="77.0" text-anchor="start" font-size="6.2" font-weight="400" fill="#0b0b0b">3F ≤ 2E，代入 V−E+F=2</text>
+<text x="300.0" y="92.0" text-anchor="start" font-size="7.4" font-weight="700" fill="#eb6834">E ≤ 3V − 6</text>
+<text x="400.0" y="92.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">等號 ⇔ 全是三角形面</text>
+<rect x="290" y="114" width="250" height="58" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="300.0" y="128.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">二分圖：每面 ≥ 4 條邊</text>
+<text x="300.0" y="141.0" text-anchor="start" font-size="6.2" font-weight="400" fill="#0b0b0b">4F ≤ 2E，代入 V−E+F=2</text>
+<text x="300.0" y="156.0" text-anchor="start" font-size="7.4" font-weight="700" fill="#7c56c8">E ≤ 2V − 4</text>
+<text x="400.0" y="156.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">K₃,₃：9 大於 2·6−4 = 8</text>
+<rect x="290" y="178" width="250" height="106" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="415.0" y="192.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">已驗證</text>
+<text x="298.0" y="208.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">✓ E = 3V−6 ⇔ 全是三角形面：10 個圖一致（V≤7）</text>
+<text x="298.0" y="222.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">✓ 連通平面二分圖 66 個：全部 E ≤ 2V−4</text>
+<text x="298.0" y="236.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">✓ 200 點 Apollonian：E=594=3V−6，F=396=2V−4</text>
+<text x="298.0" y="250.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">✓ K₅：10 大於 3·5−6 = 9；K₃,₃：9 大於 8</text>
+<text x="415.0" y="270.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#d94040">小範圍窮舉，不是一般性證明</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">凸多面體與五種正多面體</text>
+<text x="684.0" y="42.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">每面 p 邊形、每頂點 q 條邊：1/p + 1/q 大於 1/2</text>
+<text x="578.0" y="65.0" text-anchor="end" font-size="6" font-weight="700" fill="#898781">q</text>
+<text x="592.5" y="54.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#898781">p=3</text>
+<text x="609.5" y="54.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#898781">4</text>
+<text x="626.5" y="54.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#898781">5</text>
+<text x="643.5" y="54.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#898781">6</text>
+<text x="660.5" y="54.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#898781">7</text>
+<text x="677.5" y="54.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#898781">8</text>
+<text x="586.0" y="73.0" text-anchor="end" font-size="5.6" font-weight="700" fill="#898781">3</text>
+<rect x="590" y="60" width="15" height="15" rx="4" fill="#1baf7a" opacity="0.35" stroke="#1baf7a" stroke-width="0.6"/>
+<text x="597.5" y="72.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">✓</text>
+<rect x="607" y="60" width="15" height="15" rx="4" fill="#1baf7a" opacity="0.35" stroke="#1baf7a" stroke-width="0.6"/>
+<text x="614.5" y="72.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">✓</text>
+<rect x="624" y="60" width="15" height="15" rx="4" fill="#1baf7a" opacity="0.35" stroke="#1baf7a" stroke-width="0.6"/>
+<text x="631.5" y="72.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">✓</text>
+<rect x="641" y="60" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="658" y="60" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="675" y="60" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<text x="586.0" y="90.0" text-anchor="end" font-size="5.6" font-weight="700" fill="#898781">4</text>
+<rect x="590" y="77" width="15" height="15" rx="4" fill="#1baf7a" opacity="0.35" stroke="#1baf7a" stroke-width="0.6"/>
+<text x="597.5" y="89.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">✓</text>
+<rect x="607" y="77" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="624" y="77" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="641" y="77" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="658" y="77" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="675" y="77" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<text x="586.0" y="107.0" text-anchor="end" font-size="5.6" font-weight="700" fill="#898781">5</text>
+<rect x="590" y="94" width="15" height="15" rx="4" fill="#1baf7a" opacity="0.35" stroke="#1baf7a" stroke-width="0.6"/>
+<text x="597.5" y="106.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">✓</text>
+<rect x="607" y="94" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="624" y="94" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="641" y="94" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="658" y="94" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="675" y="94" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<text x="586.0" y="124.0" text-anchor="end" font-size="5.6" font-weight="700" fill="#898781">6</text>
+<rect x="590" y="111" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="607" y="111" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="624" y="111" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="641" y="111" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="658" y="111" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="675" y="111" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<text x="586.0" y="141.0" text-anchor="end" font-size="5.6" font-weight="700" fill="#898781">7</text>
+<rect x="590" y="128" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="607" y="128" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="624" y="128" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="641" y="128" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="658" y="128" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="675" y="128" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<text x="586.0" y="158.0" text-anchor="end" font-size="5.6" font-weight="700" fill="#898781">8</text>
+<rect x="590" y="145" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="607" y="145" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="624" y="145" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="641" y="145" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="658" y="145" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<rect x="675" y="145" width="15" height="15" rx="4" fill="#898781" opacity="0.07" stroke="#898781" stroke-width="0.6"/>
+<text x="590.0" y="170.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#898781">p、q 取 3 到 399，解只有這 5 組（已驗證）</text>
+<text x="572.0" y="188.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#898781">名稱</text>
+<text x="650.0" y="188.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">V</text>
+<text x="690.0" y="188.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">E</text>
+<text x="730.0" y="188.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">F</text>
+<text x="776.0" y="188.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">V−E+F</text>
+<rect x="566" y="191" width="236" height="11" rx="4" fill="#898781" opacity="0.05" stroke="#898781" stroke-width="0.9"/>
+<text x="572.0" y="199.5" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">正四面體（3,3）</text>
+<text x="650.0" y="199.5" text-anchor="middle" font-size="6" font-weight="700" fill="#0b0b0b">4</text>
+<text x="690.0" y="199.5" text-anchor="middle" font-size="6" font-weight="700" fill="#0b0b0b">6</text>
+<text x="730.0" y="199.5" text-anchor="middle" font-size="6" font-weight="700" fill="#0b0b0b">4</text>
+<text x="776.0" y="199.5" text-anchor="middle" font-size="6" font-weight="700" fill="#2a78d6">2</text>
+<rect x="566" y="203" width="236" height="11" rx="4" fill="#898781" opacity="0.05" stroke="#898781" stroke-width="0.9"/>
+<text x="572.0" y="211.5" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">正八面體（3,4）</text>
+<text x="650.0" y="211.5" text-anchor="middle" font-size="6" font-weight="700" fill="#0b0b0b">6</text>
+<text x="690.0" y="211.5" text-anchor="middle" font-size="6" font-weight="700" fill="#0b0b0b">12</text>
+<text x="730.0" y="211.5" text-anchor="middle" font-size="6" font-weight="700" fill="#0b0b0b">8</text>
+<text x="776.0" y="211.5" text-anchor="middle" font-size="6" font-weight="700" fill="#2a78d6">2</text>
+<rect x="566" y="215" width="236" height="11" rx="4" fill="#898781" opacity="0.05" stroke="#898781" stroke-width="0.9"/>
+<text x="572.0" y="223.5" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">正二十面體（3,5）</text>
+<text x="650.0" y="223.5" text-anchor="middle" font-size="6" font-weight="700" fill="#0b0b0b">12</text>
+<text x="690.0" y="223.5" text-anchor="middle" font-size="6" font-weight="700" fill="#0b0b0b">30</text>
+<text x="730.0" y="223.5" text-anchor="middle" font-size="6" font-weight="700" fill="#0b0b0b">20</text>
+<text x="776.0" y="223.5" text-anchor="middle" font-size="6" font-weight="700" fill="#2a78d6">2</text>
+<rect x="566" y="227" width="236" height="11" rx="4" fill="#898781" opacity="0.05" stroke="#898781" stroke-width="0.9"/>
+<text x="572.0" y="235.5" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">立方體（4,3）</text>
+<text x="650.0" y="235.5" text-anchor="middle" font-size="6" font-weight="700" fill="#0b0b0b">8</text>
+<text x="690.0" y="235.5" text-anchor="middle" font-size="6" font-weight="700" fill="#0b0b0b">12</text>
+<text x="730.0" y="235.5" text-anchor="middle" font-size="6" font-weight="700" fill="#0b0b0b">6</text>
+<text x="776.0" y="235.5" text-anchor="middle" font-size="6" font-weight="700" fill="#2a78d6">2</text>
+<rect x="566" y="239" width="236" height="11" rx="4" fill="#898781" opacity="0.05" stroke="#898781" stroke-width="0.9"/>
+<text x="572.0" y="247.5" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">正十二面體（5,3）</text>
+<text x="650.0" y="247.5" text-anchor="middle" font-size="6" font-weight="700" fill="#0b0b0b">20</text>
+<text x="690.0" y="247.5" text-anchor="middle" font-size="6" font-weight="700" fill="#0b0b0b">30</text>
+<text x="730.0" y="247.5" text-anchor="middle" font-size="6" font-weight="700" fill="#0b0b0b">12</text>
+<text x="776.0" y="247.5" text-anchor="middle" font-size="6" font-weight="700" fill="#2a78d6">2</text>
+<text x="684.0" y="266.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">各頂點數、面數由實際圖數出（已驗證）；</text>
+<text x="684.0" y="277.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#d94040">每種是否真的存在，這裡沒有證明（記憶）</text>
+</svg>
