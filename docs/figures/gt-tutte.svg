@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">Tutte 多項式與特殊值</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">T(G;x,y) = Σ (x−1)^(r(E)−r(A)) (y−1)^(|A|−r(A))</text>
+<text x="141.0" y="55.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">普通邊：T(G) = T(G−e) + T(G/e)；橋乘 x，自環乘 y</text>
+<line x1="62.0" y1="76.0" x2="36.0" y2="120.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="36.0" y1="120.0" x2="88.0" y2="120.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="62.0" y1="76.0" x2="88.0" y2="120.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="62.0" y1="76.0" x2="62.0" y2="104.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="36.0" y1="120.0" x2="62.0" y2="104.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<line x1="88.0" y1="120.0" x2="62.0" y2="104.0" stroke="#0b0b0b" stroke-width="1.3"/>
+<circle cx="62" cy="76" r="3" fill="#2a78d6"/>
+<circle cx="36" cy="120" r="3" fill="#2a78d6"/>
+<circle cx="88" cy="120" r="3" fill="#2a78d6"/>
+<circle cx="62" cy="104" r="3" fill="#2a78d6"/>
+<text x="110.0" y="86.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">K₄：</text>
+<text x="110.0" y="98.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#2a78d6">T = x³ + 3x² + 2x + 4xy</text>
+<text x="110.0" y="110.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#2a78d6">  + 2y + 3y² + y³</text>
+<text x="110.0" y="124.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">T(1,1) = 16 棵生成樹</text>
+<rect x="18" y="138" width="246" height="146" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="141.0" y="152.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">已驗證（326 個連通平面圖，E≤9，與暴力計數）</text>
+<text x="26.0" y="167.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#2a78d6">T(1,1)</text>
+<text x="142.0" y="167.0" text-anchor="start" font-size="5.9" font-weight="400" fill="#0b0b0b">生成樹個數</text>
+<text x="26.0" y="180.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#2a78d6">T(2,1)</text>
+<text x="142.0" y="180.0" text-anchor="start" font-size="5.9" font-weight="400" fill="#0b0b0b">森林個數</text>
+<text x="26.0" y="193.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#2a78d6">T(1,2)</text>
+<text x="142.0" y="193.0" text-anchor="start" font-size="5.9" font-weight="400" fill="#0b0b0b">連通生成子圖個數</text>
+<text x="26.0" y="206.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#2a78d6">T(2,2)</text>
+<text x="142.0" y="206.0" text-anchor="start" font-size="5.9" font-weight="400" fill="#0b0b0b">2^E</text>
+<text x="26.0" y="219.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#2a78d6">T(2,0)</text>
+<text x="142.0" y="219.0" text-anchor="start" font-size="5.9" font-weight="400" fill="#0b0b0b">無圈定向個數</text>
+<text x="26.0" y="232.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#2a78d6">T(0,2)</text>
+<text x="142.0" y="232.0" text-anchor="start" font-size="5.9" font-weight="400" fill="#0b0b0b">強連通定向個數</text>
+<text x="26.0" y="245.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#2a78d6">(−1)^(V−1)·k·T(1−k,0)</text>
+<text x="142.0" y="245.0" text-anchor="start" font-size="5.9" font-weight="400" fill="#0b0b0b">色多項式 P(G,k)</text>
+<text x="141.0" y="262.0" text-anchor="middle" font-size="5.7" font-weight="400" fill="#898781">與 networkx 的 tutte_polynomial 一致：326 個圖，0 個不符</text>
+<text x="141.0" y="275.0" text-anchor="middle" font-size="5.7" font-weight="400" fill="#898781">Potts 配分函數的對應：88 個圖，0 個不符</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">平面圖：對偶使 x 與 y 對調</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">T(G;x,y) = T(G*;y,x)（連通平面圖，已驗證）</text>
+<line x1="319.0" y1="74.0" x2="371.0" y2="74.0" stroke="#2a78d6" stroke-width="1.1"/>
+<line x1="371.0" y1="74.0" x2="371.0" y2="126.0" stroke="#2a78d6" stroke-width="1.1"/>
+<line x1="371.0" y1="126.0" x2="319.0" y2="126.0" stroke="#2a78d6" stroke-width="1.1"/>
+<line x1="319.0" y1="126.0" x2="319.0" y2="74.0" stroke="#2a78d6" stroke-width="1.1"/>
+<line x1="332.0" y1="87.0" x2="358.0" y2="87.0" stroke="#2a78d6" stroke-width="1.1"/>
+<line x1="358.0" y1="87.0" x2="358.0" y2="113.0" stroke="#2a78d6" stroke-width="1.1"/>
+<line x1="358.0" y1="113.0" x2="332.0" y2="113.0" stroke="#2a78d6" stroke-width="1.1"/>
+<line x1="332.0" y1="113.0" x2="332.0" y2="87.0" stroke="#2a78d6" stroke-width="1.1"/>
+<line x1="319.0" y1="74.0" x2="332.0" y2="87.0" stroke="#2a78d6" stroke-width="1.1"/>
+<line x1="371.0" y1="74.0" x2="358.0" y2="87.0" stroke="#2a78d6" stroke-width="1.1"/>
+<line x1="371.0" y1="126.0" x2="358.0" y2="113.0" stroke="#2a78d6" stroke-width="1.1"/>
+<line x1="319.0" y1="126.0" x2="332.0" y2="113.0" stroke="#2a78d6" stroke-width="1.1"/>
+<circle cx="319" cy="74" r="2.6" fill="#2a78d6"/>
+<circle cx="371" cy="74" r="2.6" fill="#2a78d6"/>
+<circle cx="371" cy="126" r="2.6" fill="#2a78d6"/>
+<circle cx="319" cy="126" r="2.6" fill="#2a78d6"/>
+<circle cx="332.0" cy="87.0" r="2.6" fill="#2a78d6"/>
+<circle cx="358.0" cy="87.0" r="2.6" fill="#2a78d6"/>
+<circle cx="358.0" cy="113.0" r="2.6" fill="#2a78d6"/>
+<circle cx="332.0" cy="113.0" r="2.6" fill="#2a78d6"/>
+<text x="345.0" y="144.0" text-anchor="middle" font-size="5.9" font-weight="700" fill="#0b0b0b">立方體：8 點 12 邊 6 面</text>
+<text x="345.0" y="156.0" text-anchor="middle" font-size="5.9" font-weight="700" fill="#2a78d6">x 次數 7，y 次數 5</text>
+<line x1="485.0" y1="66.0" x2="455.4" y2="117.0" stroke="#eb6834" stroke-width="1.1"/>
+<line x1="455.4" y1="117.0" x2="514.6" y2="117.0" stroke="#eb6834" stroke-width="1.1"/>
+<line x1="514.6" y1="117.0" x2="485.0" y2="66.0" stroke="#eb6834" stroke-width="1.1"/>
+<line x1="485.0" y1="108.5" x2="492.3" y2="95.8" stroke="#eb6834" stroke-width="1.1"/>
+<line x1="492.3" y1="95.8" x2="477.7" y2="95.8" stroke="#eb6834" stroke-width="1.1"/>
+<line x1="477.7" y1="95.8" x2="485.0" y2="108.5" stroke="#eb6834" stroke-width="1.1"/>
+<line x1="485.0" y1="108.5" x2="455.4" y2="117.0" stroke="#eb6834" stroke-width="1.1"/>
+<line x1="485.0" y1="108.5" x2="514.6" y2="117.0" stroke="#eb6834" stroke-width="1.1"/>
+<line x1="492.3" y1="95.8" x2="485.0" y2="66.0" stroke="#eb6834" stroke-width="1.1"/>
+<line x1="492.3" y1="95.8" x2="514.6" y2="117.0" stroke="#eb6834" stroke-width="1.1"/>
+<line x1="477.7" y1="95.8" x2="485.0" y2="66.0" stroke="#eb6834" stroke-width="1.1"/>
+<line x1="477.7" y1="95.8" x2="455.4" y2="117.0" stroke="#eb6834" stroke-width="1.1"/>
+<circle cx="485.0" cy="66.0" r="2.6" fill="#eb6834"/>
+<circle cx="455.4" cy="117.0" r="2.6" fill="#eb6834"/>
+<circle cx="514.6" cy="117.0" r="2.6" fill="#eb6834"/>
+<circle cx="485.0" cy="108.5" r="2.6" fill="#eb6834"/>
+<circle cx="492.3" cy="95.8" r="2.6" fill="#eb6834"/>
+<circle cx="477.7" cy="95.8" r="2.6" fill="#eb6834"/>
+<text x="485.0" y="144.0" text-anchor="middle" font-size="5.9" font-weight="700" fill="#0b0b0b">八面體（立方體的對偶）</text>
+<text x="485.0" y="156.0" text-anchor="middle" font-size="5.9" font-weight="700" fill="#eb6834">x 次數 5，y 次數 7</text>
+<text x="415.0" y="106.0" text-anchor="middle" font-size="12" font-weight="700" fill="#7c56c8">⇄</text>
+<text x="415.0" y="120.0" text-anchor="middle" font-size="6" font-weight="700" fill="#7c56c8">x↔y</text>
+<rect x="290" y="166" width="250" height="118" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="415.0" y="180.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">已驗證</text>
+<text x="298.0" y="196.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">✓ 702 個連通平面圖（E≤12）：係數逐項比對，0 個不符</text>
+<text x="298.0" y="210.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">✓ 對偶有 381 個含自環、645 個含平行邊 → 必須用多重圖</text>
+<text x="298.0" y="224.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">✓ x 次數 = V−1，y 次數 = E−V+1 = F−1（Euler 公式）</text>
+<text x="298.0" y="238.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">✓ 自對偶（W₃..W₇、K₄）：T(x,y)=T(y,x)；立方體、C₅、K₂,₃ 不對稱</text>
+<text x="415.0" y="262.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#898781">對偶對稱的證明（擬陣對偶）為記憶</text>
+<text x="415.0" y="275.0" text-anchor="middle" font-size="5.9" font-weight="700" fill="#d94040">72 個 E=13..15 的圖沒有驗證</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">對偶的後果與複雜度</text>
+<rect x="566" y="38" width="236" height="92" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="684.0" y="52.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">已驗證（326 個圖，E≤9）</text>
+<text x="574.0" y="68.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#0b0b0b">G 的強連通定向數 = G* 的無圈定向數</text>
+<text x="574.0" y="81.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">（T(G;0,2) = T(G*;2,0)，0 個不符）</text>
+<text x="574.0" y="98.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#0b0b0b">色多項式 ↔ 流多項式：T(1−k,0) 對 T(0,1−k)</text>
+<text x="574.0" y="111.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">對偶把兩者對調；P(G,k)=k·F(G*,k) 見前節</text>
+<rect x="566" y="138" width="236" height="86" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="684.0" y="152.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">記憶（沒有核對）</text>
+<text x="574.0" y="168.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">• 一般圖：T 幾乎處處 #P-hard，僅雙曲線</text>
+<text x="574.0" y="180.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">• (x−1)(y−1)=1 與少數點容易（JVW）</text>
+<text x="574.0" y="192.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">• 平面圖：(x−1)(y−1)=2 也容易（Ising、FKT）</text>
+<text x="574.0" y="204.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">• 交錯紐結的 Jones 多項式 = Tait 圖的 T 在曲線上</text>
+<rect x="566" y="232" width="236" height="52" rx="4" fill="#d94040" opacity="0.06" stroke="#d94040" stroke-width="0.9"/>
+<text x="684.0" y="246.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#0b0b0b">只驗證 V≤7 的連通平面圖</text>
+<text x="684.0" y="258.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#0b0b0b">沒有驗證複雜度、紐結、Martin 多項式</text>
+<text x="684.0" y="271.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#0b0b0b">也沒有證明對偶對稱</text>
+</svg>
