@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">計算圖與局部導數</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">一條路徑上的局部導數相乘 = 梯度的一項</text>
+<line x1="36.0" y1="92.0" x2="130.0" y2="70.0" stroke="#898781" stroke-width="0.7"/>
+<line x1="36.0" y1="146.0" x2="130.0" y2="70.0" stroke="#898781" stroke-width="0.7"/>
+<line x1="130.0" y1="70.0" x2="222.0" y2="118.0" stroke="#898781" stroke-width="0.7"/>
+<line x1="36.0" y1="92.0" x2="130.0" y2="118.0" stroke="#898781" stroke-width="0.7"/>
+<line x1="36.0" y1="146.0" x2="130.0" y2="118.0" stroke="#898781" stroke-width="0.7"/>
+<line x1="130.0" y1="118.0" x2="222.0" y2="118.0" stroke="#898781" stroke-width="0.7"/>
+<line x1="36.0" y1="92.0" x2="130.0" y2="166.0" stroke="#898781" stroke-width="0.7"/>
+<line x1="36.0" y1="146.0" x2="130.0" y2="166.0" stroke="#898781" stroke-width="0.7"/>
+<line x1="130.0" y1="166.0" x2="222.0" y2="118.0" stroke="#898781" stroke-width="0.7"/>
+<line x1="36.0" y1="146.0" x2="130.0" y2="118.0" stroke="#eb6834" stroke-width="2.2"/>
+<line x1="130.0" y1="118.0" x2="222.0" y2="118.0" stroke="#eb6834" stroke-width="2.2"/>
+<circle cx="36" cy="92" r="9" fill="white" stroke="#2a78d6" stroke-width="1.6"/>
+<text x="36.0" y="94.5" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">x₁</text>
+<circle cx="36" cy="146" r="9" fill="white" stroke="#eb6834" stroke-width="1.6"/>
+<text x="36.0" y="148.5" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">x₂</text>
+<circle cx="130" cy="70" r="9" fill="white" stroke="#2a78d6" stroke-width="1.6"/>
+<text x="130.0" y="72.5" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">h₁</text>
+<circle cx="130" cy="118" r="9" fill="white" stroke="#eb6834" stroke-width="1.6"/>
+<text x="130.0" y="120.5" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">h₂</text>
+<circle cx="130" cy="166" r="9" fill="white" stroke="#2a78d6" stroke-width="1.6"/>
+<text x="130.0" y="168.5" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">h₃</text>
+<circle cx="222" cy="118" r="9" fill="white" stroke="#eb6834" stroke-width="1.6"/>
+<text x="222.0" y="120.5" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">a²</text>
+<text x="78.0" y="148.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">x₂ = 2</text>
+<text x="78.0" y="160.0" text-anchor="middle" font-size="5.4" font-weight="400" fill="#898781">∂z¹₂/∂W¹ = x₂</text>
+<text x="178.0" y="100.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">W²₂ = −1</text>
+<text x="130.0" y="100.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#eb6834">ReLU' = 1</text>
+<text x="222.0" y="94.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">a²−y = −2.9</text>
+<rect x="18" y="190" width="246" height="94" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="141.0" y="205.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">∂𝓛/∂W¹₂,₂ = (a²−y)·W²₂·ReLU'(z¹₂)·x₂</text>
+<text x="141.0" y="220.0" text-anchor="middle" font-size="7" font-weight="700" fill="#eb6834">= (−2.9)(−1)(1)(2) = 5.8</text>
+<text x="141.0" y="236.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#0b0b0b">與反向傳播 δ¹ xᵀ 的 [1,1] 項相同（已驗證）</text>
+<text x="141.0" y="250.0" text-anchor="middle" font-size="5.6" font-weight="400" fill="#898781">網路：2 → 3（ReLU）→ 1；x=[1,2]，y=1，損失 ½(a−y)²</text>
+<text x="141.0" y="264.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#d94040">例子的數字是我挑的，不是真實資料</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">遞迴：把 δ 往回傳（文件 §3）</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">δˡ = ((Wˡ⁺¹)ᵀ δˡ⁺¹) ⊙ φ'(zˡ)</text>
+<rect x="290" y="52" width="250" height="18" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="296.0" y="64.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#898781">前向</text>
+<text x="342.0" y="64.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#0b0b0b">z¹ = [−1.5, 2.5, 1]</text>
+<rect x="290" y="73" width="250" height="18" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="296.0" y="85.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#898781"></text>
+<text x="342.0" y="85.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#0b0b0b">a¹ = [0, 2.5, 1]　z² = a² = −1.9</text>
+<rect x="290" y="94" width="250" height="18" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="296.0" y="106.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#898781">損失</text>
+<text x="342.0" y="106.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#0b0b0b">𝓛 = ½(−1.9−1)² = 4.205</text>
+<rect x="290" y="115" width="250" height="18" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="296.0" y="127.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#898781">輸出層</text>
+<text x="342.0" y="127.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#0b0b0b">δ² = a² − y = −2.9</text>
+<rect x="290" y="136" width="250" height="18" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="296.0" y="148.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#898781">隱藏層</text>
+<text x="342.0" y="148.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#0b0b0b">δ¹ = (W²ᵀδ²) ⊙ [0,1,1] = [0, 2.9, −1.45]</text>
+<rect x="290" y="157" width="250" height="18" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="296.0" y="169.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#898781">∂𝓛/∂W²</text>
+<text x="342.0" y="169.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#0b0b0b">δ² a¹ᵀ = [0, −7.25, −2.9]</text>
+<rect x="290" y="178" width="250" height="18" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="296.0" y="190.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#898781">∂𝓛/∂W¹</text>
+<text x="342.0" y="190.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#0b0b0b">δ¹ xᵀ = [[0,0],[2.9,5.8],[−1.45,−2.9]]</text>
+<text x="415.0" y="212.0" text-anchor="middle" font-size="6.1" font-weight="700" fill="#0b0b0b">每一步 = 局部導數的轉置 × 已算好的下游梯度</text>
+<text x="415.0" y="226.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#0b0b0b">ReLU' 把 z¹₁=−1.5 的那個神經元擋掉（δ¹₁ = 0）</text>
+<rect x="290" y="238" width="250" height="46" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="415.0" y="252.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">已驗證：所有 δ 與梯度和手算一致</text>
+<text x="415.0" y="266.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#898781">例子只有全連接層加 ReLU</text>
+<text x="415.0" y="278.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#898781">沒有批次、卷積、注意力</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">與數值微分對照</text>
+<text x="684.0" y="42.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">中心差分 (𝓛(w+ε) − 𝓛(w−ε)) / 2ε，ε = 10⁻⁶</text>
+<text x="572.0" y="62.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">最大 |解析 − 數值|</text>
+<text x="572.0" y="82.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">W¹</text>
+<rect x="594" y="72" width="129.3734998542579" height="12" rx="4" fill="#1baf7a" opacity="0.25" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="729.4" y="82.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#1baf7a">5.8e-10</text>
+<text x="572.0" y="108.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">b¹</text>
+<rect x="594" y="98" width="129.3734998542579" height="12" rx="4" fill="#1baf7a" opacity="0.25" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="729.4" y="108.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#1baf7a">5.8e-10</text>
+<text x="572.0" y="134.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">W²</text>
+<rect x="594" y="124" width="129.3734998542579" height="12" rx="4" fill="#1baf7a" opacity="0.25" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="729.4" y="134.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#1baf7a">5.8e-10</text>
+<text x="572.0" y="160.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">b²</text>
+<rect x="594" y="150" width="140.61738482583826" height="12" rx="4" fill="#1baf7a" opacity="0.25" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="740.6" y="160.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#1baf7a">3.1e-10</text>
+<text x="684.0" y="184.0" text-anchor="middle" font-size="5.6" font-weight="400" fill="#898781">（條越長，誤差越小）</text>
+<rect x="566" y="194" width="236" height="90" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="684.0" y="208.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">已驗證</text>
+<text x="574.0" y="222.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ W¹、b¹、W²、b² 全部 13 個參數都吻合</text>
+<text x="574.0" y="235.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 逐項展開的四因子乘積 = 5.8 = 反向傳播</text>
+<text x="574.0" y="248.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 誤差約 10⁻¹⁰，來自差分的截斷與浮點</text>
+<text x="684.0" y="268.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#d94040">只驗證這一個網路、一組權重</text>
+</svg>

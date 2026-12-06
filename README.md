@@ -2,7 +2,7 @@
 
 AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、微積分與分析、線性代數與幾何，以及數論與計算理論。全部以繁體中文撰寫，並含 LaTeX 公式（在 GitHub 上會自動渲染）。
 
-> 共 45 篇筆記。點標題即可開啟對應筆記。
+> 共 46 篇筆記。點標題即可開啟對應筆記。
 
 ## 深度學習核心
 
@@ -10,6 +10,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 |---|---|
 | [激活函數](docs/Activation-Function.md) | Sigmoid、ReLU、GELU 等：非線性如何讓網路學到複雜函數 |
 | [反向傳播](docs/Backpropagation.md) | 以鏈式法則沿計算圖回傳梯度的機制 |
+| [反向傳播與鏈式法則](docs/Backpropagation-Chain-Rule.md) | δ 的遞迴就是雅可比轉置乘下游梯度；2→3→1 網路 13 個參數與數值微分吻合（已驗證）、逐項路徑乘積、多路徑相加、反向 vs 前向乘法順序（2,010 對 80,400 次乘加）、sigmoid 20 層梯度衰減約 10⁻¹²；含兩組圖示 |
 | [梯度下降](docs/Gradient-Descent.md) | LLM 的優化核心，與反向傳播、殘差連接的交互作用 |
 | [損失函數](docs/Loss-Function.md) | MSE、交叉熵等：衡量預測與目標的差距並提供梯度 |
 | [KV Cache 與 Attention 機制](docs/KV-Cache.md) | Scaled Dot-Product Attention（Q/K/V、√dₖ 縮放）、Multi-Head、三種 Attention 形式、位置編碼（Sinusoidal/RoPE/ALiBi）、Flash Attention（Tiling + Online Softmax）；KV Cache 原理（Prefill/Decode）、MHA/MQA/GQA、Paged Attention、量化 KV Cache、跨請求的 prefix caching、多請求同時服務時的 cache 管理、KV cache 的記憶體帳、Paged Attention、超長上下文與多 GPU 協同、KV Cache 與 Flash Attention 的分工（含示意圖）|
