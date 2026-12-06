@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">每個運算一條規則（VJP）</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">δ = 輸出端傳回來的梯度；規則算各輸入的梯度</text>
+<rect x="23" y="75" width="34" height="22" rx="5" fill="white" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="40.0" y="89.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">W</text>
+<rect x="23" y="113" width="34" height="22" rx="5" fill="white" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="40.0" y="127.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">a</text>
+<rect x="126" y="94" width="48" height="22" rx="5" fill="white" stroke="#eb6834" stroke-width="1.5"/>
+<text x="150.0" y="108.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">z=Wa</text>
+<line x1="57.0" y1="86.0" x2="126.0" y2="100.0" stroke="#898781" stroke-width="1.1"/>
+<line x1="57.0" y1="124.0" x2="126.0" y2="110.0" stroke="#898781" stroke-width="1.1"/>
+<line x1="174.0" y1="105.0" x2="222.0" y2="105.0" stroke="#898781" stroke-width="1.1"/>
+<text x="235.0" y="108.0" text-anchor="middle" font-size="8" font-weight="700" fill="#d94040">δ</text>
+<text x="90.0" y="78.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">dW = δ aᵀ</text>
+<text x="90.0" y="140.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">da = Wᵀ δ</text>
+<rect x="18" y="152" width="246" height="38" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="141.0" y="166.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">逐元素激活 a=φ(z)：δ ⊙ φ'(z)</text>
+<text x="141.0" y="180.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#0b0b0b">減、平方、加總：各自的局部導數</text>
+<rect x="18" y="196" width="246" height="88" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="141.0" y="210.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">已驗證</text>
+<text x="26.0" y="224.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ matmul 規則 = 明確雅可比的轉置乘法</text>
+<text x="26.0" y="237.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 通用反向模式自動微分套到 2→3→1 網路：</text>
+<text x="34.0" y="249.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">4 組梯度與手寫反向傳播差異 0.0（13 個節點）</text>
+<text x="141.0" y="270.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">規則只定義這幾個運算，不知道什麼是神經網路</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">不限於神經網路</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">f = sin(x₀)·x₁ + exp(x₀x₁)，在 (0.7, −1.3)</text>
+<rect x="290" y="50" width="250" height="60" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="298.0" y="65.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">自動微分：  (−1.517576, 0.925985)</text>
+<text x="298.0" y="79.0" text-anchor="start" font-size="6.2" font-weight="400" fill="#0b0b0b">閉式解：    (−1.517576, 0.925985)</text>
+<text x="298.0" y="93.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#1baf7a">與數值微分差約 7×10⁻¹¹</text>
+<text x="415.0" y="128.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">向量函數 g: ℝ³ → ℝ²：雅可比矩陣 2×3</text>
+<rect x="290" y="136" width="250" height="62" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="298.0" y="151.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">反向模式：每個輸出掃 1 次 → 2 次</text>
+<text x="298.0" y="165.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">數值微分：每個輸入差分 1 次 → 3 次</text>
+<text x="298.0" y="179.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#1baf7a">與數值微分的雅可比最大差異約 2×10⁻¹⁰</text>
+<text x="298.0" y="191.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#898781">（前向模式 AD 為每個輸入 1 次，上一節驗證過）</text>
+<rect x="290" y="206" width="250" height="78" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="415.0" y="220.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">一句話</text>
+<text x="415.0" y="234.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#0b0b0b">反向傳播：針對神經網路手推 δ 的遞迴</text>
+<text x="415.0" y="247.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#0b0b0b">自動微分：把「運算規則 + 圖」交給程式，</text>
+<text x="415.0" y="259.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#0b0b0b">反向模式在輸出是純量時就是反向傳播</text>
+<text x="415.0" y="274.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#d94040">框架細節與歷史年代：記憶，沒有核對</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">RNN：共用權重，梯度各步累加</text>
+<text x="684.0" y="42.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">T=5 步展開，h_t = tanh(W h_(t−1) + x_t)</text>
+<circle cx="580" cy="96" r="12" fill="white" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="580.0" y="99.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#0b0b0b">h0</text>
+<line x1="592.0" y1="96.0" x2="612.0" y2="96.0" stroke="#eb6834" stroke-width="1.5"/>
+<text x="602.0" y="88.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#eb6834">W</text>
+<circle cx="624" cy="96" r="12" fill="white" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="624.0" y="99.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#0b0b0b">h1</text>
+<line x1="636.0" y1="96.0" x2="656.0" y2="96.0" stroke="#eb6834" stroke-width="1.5"/>
+<text x="646.0" y="88.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#eb6834">W</text>
+<circle cx="668" cy="96" r="12" fill="white" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="668.0" y="99.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#0b0b0b">h2</text>
+<line x1="680.0" y1="96.0" x2="700.0" y2="96.0" stroke="#eb6834" stroke-width="1.5"/>
+<text x="690.0" y="88.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#eb6834">W</text>
+<circle cx="712" cy="96" r="12" fill="white" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="712.0" y="99.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#0b0b0b">h3</text>
+<line x1="724.0" y1="96.0" x2="744.0" y2="96.0" stroke="#eb6834" stroke-width="1.5"/>
+<text x="734.0" y="88.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#eb6834">W</text>
+<circle cx="756" cy="96" r="12" fill="white" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="756.0" y="99.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#0b0b0b">h4</text>
+<line x1="768.0" y1="96.0" x2="788.0" y2="96.0" stroke="#eb6834" stroke-width="1.5"/>
+<text x="778.0" y="88.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#eb6834">W</text>
+<circle cx="800" cy="96" r="12" fill="white" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="800.0" y="99.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#0b0b0b">h5</text>
+<text x="684.0" y="128.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#0b0b0b">同一個 W 出現在 5 條邊上</text>
+<text x="684.0" y="142.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#0b0b0b">∂𝓛/∂W = 5 步的貢獻相加</text>
+<rect x="566" y="156" width="236" height="128" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="684.0" y="170.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">已驗證（W 為 3×3，9 個數字）</text>
+<text x="574.0" y="186.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 展開後的圖上做反向模式 AD</text>
+<text x="582.0" y="198.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">= 手寫 BPTT：最大差異 0.0</text>
+<text x="574.0" y="214.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 與數值微分：最大差異約 1×10⁻¹⁰</text>
+<text x="574.0" y="230.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#0b0b0b">BPTT = 對展開後的圖做反向傳播</text>
+<text x="684.0" y="250.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#d94040">只有一組隨機權重與一個 T</text>
+<text x="684.0" y="263.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">沒有測試長序列的梯度行為</text>
+</svg>
