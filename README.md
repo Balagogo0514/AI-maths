@@ -9,7 +9,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | 筆記 | 內容 |
 |---|---|
 | [激活函數](docs/Activation-Function.md) | Sigmoid、ReLU、GELU 等：非線性如何讓網路學到複雜函數 |
-| [反向傳播](docs/Backpropagation.md) | 以鏈式法則沿計算圖回傳梯度的機制 |
+| [反向傳播](docs/Backpropagation.md) | 以鏈式法則沿計算圖回傳梯度的機制；含前向傳播＝計算圖的拓撲順序求值（5,544 種有效順序結果相同、共用節點只算一次、前向要保存的中間值） |
 | [反向傳播與鏈式法則](docs/Backpropagation-Chain-Rule.md) | δ 的遞迴就是雅可比轉置乘下游梯度；2→3→1 網路 13 個參數與數值微分吻合（已驗證）、逐項路徑乘積、多路徑相加、反向 vs 前向乘法順序（2,010 對 80,400 次乘加）、sigmoid 20 層梯度衰減約 10⁻¹²；含兩組圖示 |
 | [梯度下降](docs/Gradient-Descent.md) | LLM 的優化核心，與反向傳播、殘差連接的交互作用 |
 | [損失函數](docs/Loss-Function.md) | MSE、交叉熵等：衡量預測與目標的差距並提供梯度 |
