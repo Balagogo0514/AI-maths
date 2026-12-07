@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">區塊裡的非線性在哪裡</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">可加性差 f(X₁+X₂)−f(X₁)−f(X₂)：0 代表線性</text>
+<rect x="18" y="52" width="246" height="24" rx="4" fill="#eb6834" opacity="0.09" stroke="#eb6834" stroke-width="0.9"/>
+<text x="24.0" y="62.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">softmax 注意力（對輸入 X）</text>
+<text x="24.0" y="72.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#eb6834">差距 2.11　→　非線性</text>
+<rect x="18" y="80" width="246" height="24" rx="4" fill="#1baf7a" opacity="0.09" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="24.0" y="90.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">注意力，權重固定（對 V）</text>
+<text x="24.0" y="100.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#1baf7a">差距 5×10⁻¹⁶　→　線性</text>
+<rect x="18" y="108" width="246" height="24" rx="4" fill="#1baf7a" opacity="0.09" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="24.0" y="118.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">FFN 沒有激活函數</text>
+<text x="24.0" y="128.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#1baf7a">差距 2×10⁻¹⁵　→　線性</text>
+<rect x="18" y="136" width="246" height="24" rx="4" fill="#eb6834" opacity="0.09" stroke="#eb6834" stroke-width="0.9"/>
+<text x="24.0" y="146.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">FFN 加 GELU</text>
+<text x="24.0" y="156.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#eb6834">差距 0.99　→　非線性</text>
+<rect x="18" y="164" width="246" height="24" rx="4" fill="#7c56c8" opacity="0.09" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="24.0" y="174.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">RMSNorm</text>
+<text x="24.0" y="184.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#7c56c8">差距 1.6　→　非線性（且 f(2X)=f(X)）</text>
+<rect x="18" y="196" width="246" height="88" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="141.0" y="210.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">已驗證（隨機權重）</text>
+<text x="26.0" y="224.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 注意力的非線性來自「權重由輸入決定」</text>
+<text x="26.0" y="237.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ FFN 沒有激活函數就退化成一個線性層</text>
+<text x="26.0" y="250.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 正規化層也是非線性（常被忽略）</text>
+<text x="141.0" y="272.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#898781">殘差相加與各投影矩陣都是線性的</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">純注意力的崩塌（玩具）</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">12 層、16 個 token；縱軸：token 離平均值的相對距離</text>
+<rect x="304" y="54" width="226" height="104" fill="none" stroke="#898781" stroke-width="0.7"/>
+<line x1="304.0" y1="158.0" x2="530.0" y2="158.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<text x="301.0" y="160.0" text-anchor="end" font-size="5.2" font-weight="400" fill="#898781">0</text>
+<line x1="304.0" y1="106.0" x2="530.0" y2="106.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<text x="301.0" y="108.0" text-anchor="end" font-size="5.2" font-weight="400" fill="#898781">0.5</text>
+<line x1="304.0" y1="54.0" x2="530.0" y2="54.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<text x="301.0" y="56.0" text-anchor="end" font-size="5.2" font-weight="400" fill="#898781">1</text>
+<polyline fill="none" stroke="#d94040" stroke-width="1.6" points="304.0,57.1 322.8,82.0 341.7,121.8 360.5,148.7 379.3,157.6 398.2,158.0 417.0,158.0 435.8,158.0 454.7,158.0 473.5,158.0 492.3,158.0 511.2,158.0 530.0,158.0"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="1.3" points="304.0,57.1 322.8,80.0 341.7,119.5 360.5,144.9 379.3,152.7 398.2,157.5 417.0,158.0 435.8,158.0 454.7,158.0 473.5,158.0 492.3,158.0 511.2,158.0 530.0,158.0"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="1.6" points="304.0,57.1 322.8,59.5 341.7,62.4 360.5,67.6 379.3,76.4 398.2,91.2 417.0,104.0 435.8,114.8 454.7,124.8 473.5,133.3 492.3,139.0 511.2,145.0 530.0,148.3"/>
+<polyline fill="none" stroke="#1baf7a" stroke-width="1.0" points="304.0,57.1 322.8,61.5 341.7,67.1 360.5,78.2 379.3,86.2 398.2,94.1 417.0,104.2 435.8,119.3 454.7,129.5 473.5,136.5 492.3,140.4 511.2,145.7 530.0,148.3"/>
+<text x="417.0" y="168.0" text-anchor="middle" font-size="5.0" font-weight="400" fill="#898781">層數 0…12　紅：純注意力　橘：+FFN　藍：+殘差　綠：+殘差+FFN</text>
+<text x="364.0" y="147.7" text-anchor="start" font-size="5.6" font-weight="700" fill="#d94040">只有注意力（約 6 層歸零）</text>
+<text x="526.0" y="74.8" text-anchor="end" font-size="5.6" font-weight="700" fill="#2a78d6">注意力 + 殘差</text>
+<rect x="290" y="176" width="250" height="108" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="415.0" y="190.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">怎麼讀</text>
+<text x="298.0" y="205.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">• 純注意力：約 6 層內所有 token 變得一樣（已驗證）</text>
+<text x="298.0" y="218.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">• 殘差大幅減慢崩塌（已驗證）</text>
+<text x="298.0" y="231.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">• 加上 GELU FFN：此玩具裡看不出額外好處</text>
+<text x="298.0" y="244.0" text-anchor="start" font-size="5.7" font-weight="700" fill="#d94040">• → 不能據此說 FFN 沒用；訓練後的模型不同</text>
+<text x="298.0" y="257.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">• 文獻說 FFN 與殘差能緩解崩塌（記憶，Dong 2021）</text>
+<text x="415.0" y="278.0" text-anchor="middle" font-size="5.7" font-weight="400" fill="#898781">隨機權重、固定尺度；5 個種子平均</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">激活的選擇、替換 softmax</text>
+<rect x="566" y="38" width="236" height="92" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="684.0" y="52.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">預激活為高斯時（2×10⁶ 樣本）</text>
+<text x="574.0" y="66.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">ReLU：50.0% 輸出恰好為 0；GELU 沒有恰好為 0</text>
+<text x="574.0" y="79.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">峰度（高斯=3）：GELU 6.1，SwiGLU 21.9</text>
+<text x="574.0" y="92.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">最大值：GELU 5.0，SwiGLU 13.8</text>
+<text x="574.0" y="105.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#898781">閘控的乘積讓分佈更重尾 → 量化更難（記憶）</text>
+<text x="574.0" y="119.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#898781">論文題目：GLU 類 LLM 的激活尖峰（只看到題目）</text>
+<rect x="566" y="136" width="236" height="70" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="684.0" y="150.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">線性注意力（φ = elu+1）</text>
+<text x="574.0" y="164.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">結合律換順序：差異約 2×10⁻¹⁶（已驗證）</text>
+<text x="574.0" y="177.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">n=64、d=16：乘加 65,536 → 16,384</text>
+<text x="574.0" y="190.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#898781">品質與表示能力的取捨：記憶，沒有驗證</text>
+<rect x="566" y="212" width="236" height="72" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="684.0" y="226.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">FFN 的參數占比（d=4096，MHA）</text>
+<text x="574.0" y="240.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">注意力 4d²=67.1M；標準 FFN 8d²=134.2M（66.7%）</text>
+<text x="574.0" y="253.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">11,008 維 SwiGLU FFN 約 66.8%（已驗證算術）</text>
+<text x="684.0" y="270.0" text-anchor="middle" font-size="5.7" font-weight="700" fill="#d94040">不含 GQA、嵌入層</text>
+</svg>
