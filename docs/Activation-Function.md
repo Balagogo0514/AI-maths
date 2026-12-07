@@ -345,6 +345,8 @@ $$
 - 想降低 Dead ReLU 風險時可用 `Leaky ReLU`
 - Transformer、語言模型常見 `GELU`
 
+補充：近年的大型語言模型，前饋網路（FFN）多改用**門控**版本（如 SwiGLU），詳見本節最後的「現代 LLM 各位置的激活函數」。
+
 ### 輸出層
 
 輸出層的選擇通常取決於任務類型：
@@ -352,6 +354,40 @@ $$
 - 二元分類：`Sigmoid`
 - 多元分類：`Softmax`
 - 回歸問題：有時不使用激活函數，直接輸出連續值
+
+### 現代 LLM 各位置的激活函數
+
+激活函數屬於**架構**的一部分：預訓練、監督微調（SFT）、RLHF 這些訓練階段用的是同一組，改變的是資料與目標。解碼時會變的只有 softmax 之後的取樣設定（溫度、top-p 等）。所以「各階段」較合理的讀法，是模型裡的各個位置。
+
+![LLM 各位置的激活函數、GELU 與 SiLU 的曲線、閘控與 softmax 的驗證](figures/act-llm.svg)
+
+| 位置 | 激活函數 | 代表模型 | 依據 |
+|---|---|---|---|
+| 詞嵌入、Q/K/V 與輸出投影 | 無（純線性） | 通用 | 記憶 |
+| 注意力權重 | softmax | 幾乎所有 Transformer | 記憶；性質已驗證 |
+| 前饋網路（FFN） | ReLU | 原始 Transformer、早期 T5、OPT | 記憶 |
+| | GELU | BERT、GPT-2/3 | 記憶 |
+| | SwiGLU（以 SiLU 當閘控） | Llama 3（8B、70B）、Mistral 7B、Qwen3；PaLM | 前三者為網路搜尋；PaLM 為記憶 |
+| | GeGLU（以 GELU 當閘控） | Gemma 7B（Gemma 3 為 tanh 近似的 GELU）；T5 v1.1 | Gemma 為網路搜尋；T5 v1.1 為記憶 |
+| 輸出層 | softmax（詞表上的機率） | 幾乎所有語言模型 | 記憶 |
+| MoE 路由 | DeepSeek-V3：sigmoid 算專家親和度，再對選中的專家歸一化；其他模型多用 softmax 加 top-k | DeepSeek-V3 | V3 為網路搜尋；其他為記憶 |
+| 狀態空間層 | SiLU | Mamba 系列 | 記憶（見 `Transformer.md`） |
+
+層正規化（LayerNorm、RMSNorm）不是激活函數。「網路搜尋」指我用搜尋找到的論文摘要與二手資料核對，不是各模型的原始 `config.json`；DeepSeek-V3 專家內部的激活與 Gemma 2 沒有查到。
+
+**為什麼這樣選**
+
+- **非線性是必要的**：沒有它，多層線性變換等於一層（見 §1）。
+- **ReLU → GELU 與 SiLU（平滑化，已驗證）**：ReLU 在負半軸的梯度恆為 0；GELU 與 SiLU 在 $x=-2$ 的導數仍是 $-0.085$ 與 $-0.091$，最小值分別是 $-0.170$（ $x\approx-0.75$）與 $-0.279$（ $x\approx-1.28$），不會「死神經元」。實務上略好是記憶，我沒有重做比較。
+- **GELU 與 SiLU 不是同一個函數（已驗證）**：精確的 $\mathrm{GELU}(x)=x\Phi(x)$ 與 $x\,\sigma(1.702x)$ 最大差 $0.020$，與 tanh 近似只差 $0.0005$，但與 $\mathrm{SiLU}(x)=x\,\sigma(x)$ 最大差 $0.19$（在 $x\approx1.97$）。所以「用 SiLU」與「用 GELU」是不同的選擇。
+- **閘控（GLU）**：兩個線性分支逐元素相乘，讓模型直接做乘性交互。Shazeer 2020 的實驗中，GeGLU 與 SwiGLU 的 C4 驗證 log 困惑度約 $1.942$ 與 $1.944$，優於普通 GLU 的 $1.982$（網路搜尋）；該論文自己說沒有理論解釋「為什麼有效」（網路搜尋），所以這主要是經驗結論。玩具實驗（已驗證，但只是玩具）：用 3000 步 Adam 擬合 $x_1x_2$，SwiGLU 隱藏 2 個神經元（10 個參數）的均方誤差約 $7\times10^{-5}$，隱藏 4 個（20 個參數）接近 0；ReLU 隱藏 4 個（16 個參數）約 $0.028$，隱藏 8 個（32 個參數）約 $3\times10^{-4}$。這只說明乘性閘控容易表示乘積，不代表語言模型的品質。
+- **參數量對齊（已驗證算術）**：標準 FFN（ $d_{ff}=4d$）有 2 個矩陣，3 個矩陣的 SwiGLU 若隱藏維度取 $8d/3$，參數量相同。 $d=4096$ 時，兩者是 $134{,}217{,}728$ 與 $134{,}221{,}824$；取到 256 的倍數是 $11{,}008$（我記得是 LLaMA-1 7B 的設定，記憶），參數是標準的 $1.0078$ 倍。我記得 Llama 3 8B 的隱藏維度是 $14{,}336$（比值 $3.5$，記憶），已不再遵守 $8/3$，這部分的理由我不確定。
+- **softmax 用在注意力與輸出（已驗證）**：對 logits 平移不變（加 $1000$ 結果不變），可用溫度調整（溫度 $0.1$ 時最大機率從 $0.467$ 升到 $1.000$）。注意力要除以 $\sqrt{d_k}$： $d_k=64$、128 個鍵時，未縮放的分數變異數約 $63.5$，注意力過度集中（平均最大權重 $0.756$，熵 $0.69$ nats）；縮放後變異數約 $0.99$，平均最大權重 $0.068$，熵 $4.37$ nats（均勻分佈是 $4.85$）。
+- **成本（記憶）**：ReLU 最便宜，GELU 與 SiLU 需要 `erf`、`tanh` 或 `exp`，但在 GPU 上通常融合在同一個計算核心裡，額外成本小；我沒有量測。
+
+**資料來源（網路搜尋）**：[Mitigating Quantization Errors Due to Activation Spikes in GLU-Based LLMs](https://arxiv.org/pdf/2405.14428)（模型架構表）、[Shazeer 2020, GLU Variants Improve Transformer](https://arxiv.org/abs/2002.05202)、[DeepSeek-V3 Technical Report](https://arxiv.org/pdf/2412.19437)，以及兩篇描述 Gemma 3 的論文（[arXiv 2608.06631](https://arxiv.org/pdf/2608.06631)、[arXiv 2505.24293](https://arxiv.org/pdf/2505.24293)）與一篇描述 Qwen3 的論文（[arXiv 2602.05298](https://arxiv.org/pdf/2602.05298)）。
+
+**沒有涵蓋**：沒有讀任何模型的原始 `config.json`，搜尋摘要之間（如 Gemma 的版本）也有出入；最新架構沒有逐一查證；玩具實驗是小網路、單一任務。
 
 ## 6. Sigmoid 與 Softmax 的差異與使用時機
 
@@ -526,6 +562,7 @@ Leaky ReLU、ELU 可以部分緩解這個問題。
 - 如果是一般隱藏層，先從 `ReLU` 開始
 - 如果 ReLU 出現大量神經元失活，可改用 `Leaky ReLU`
 - 如果是 Transformer 或大型語言模型，通常考慮 `GELU`
+  （較新的模型 FFN 常用 SwiGLU 這類門控版本，見 §5 最後一節）
 - 如果輸出需要機率：
   - 二元分類用 `Sigmoid`
   - 多分類用 `Softmax`

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">LLM 各位置用什麼</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">激活函數屬於架構；預訓練、SFT、RLHF 不換</text>
+<rect x="18" y="50" width="246" height="25" rx="4" fill="#898781" opacity="0.09" stroke="#898781" stroke-width="0.9"/>
+<text x="24.0" y="61.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">詞嵌入、Q/K/V、輸出投影</text>
+<text x="24.0" y="71.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#898781">無（純線性）</text>
+<rect x="18" y="80" width="246" height="25" rx="4" fill="#eb6834" opacity="0.09" stroke="#eb6834" stroke-width="0.9"/>
+<text x="24.0" y="91.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">注意力權重</text>
+<text x="24.0" y="101.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#eb6834">softmax</text>
+<rect x="18" y="110" width="246" height="25" rx="4" fill="#2a78d6" opacity="0.09" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="24.0" y="121.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">前饋網路 FFN</text>
+<text x="24.0" y="131.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#2a78d6">ReLU → GELU → SwiGLU / GeGLU</text>
+<rect x="18" y="140" width="246" height="25" rx="4" fill="#eb6834" opacity="0.09" stroke="#eb6834" stroke-width="0.9"/>
+<text x="24.0" y="151.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">輸出層（詞表機率）</text>
+<text x="24.0" y="161.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#eb6834">softmax</text>
+<rect x="18" y="170" width="246" height="25" rx="4" fill="#7c56c8" opacity="0.09" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="24.0" y="181.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">MoE 路由</text>
+<text x="24.0" y="191.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#7c56c8">softmax + top-k；DeepSeek-V3 用 sigmoid</text>
+<rect x="18" y="200" width="246" height="25" rx="4" fill="#1baf7a" opacity="0.09" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="24.0" y="211.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">狀態空間層（Mamba）</text>
+<text x="24.0" y="221.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#1baf7a">SiLU</text>
+<text x="141.0" y="238.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#0b0b0b">代表模型（依據標在文中）：</text>
+<text x="141.0" y="250.0" text-anchor="middle" font-size="5.7" font-weight="400" fill="#0b0b0b">SwiGLU：Llama 3、Mistral 7B、Qwen3；PaLM（記憶）</text>
+<text x="141.0" y="262.0" text-anchor="middle" font-size="5.7" font-weight="400" fill="#0b0b0b">GeGLU：Gemma（Gemma 3 為 tanh 近似 GELU）</text>
+<text x="141.0" y="275.0" text-anchor="middle" font-size="5.7" font-weight="400" fill="#898781">GELU：BERT、GPT-2/3（記憶）　ReLU：原始 Transformer</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">曲線：ReLU、GELU、SiLU</text>
+<rect x="300" y="52" width="230" height="112" fill="none" stroke="#898781" stroke-width="0.7"/>
+<line x1="300.0" y1="149.4" x2="530.0" y2="149.4" stroke="#cccccc" stroke-width="0.7"/>
+<line x1="415.0" y1="52.0" x2="415.0" y2="164.0" stroke="#cccccc" stroke-width="0.7"/>
+<polyline fill="none" stroke="#898781" stroke-width="1.2" points="300.0,149.4 301.4,149.4 302.9,149.4 304.3,149.4 305.8,149.4 307.2,149.4 308.6,149.4 310.1,149.4 311.5,149.4 312.9,149.4 314.4,149.4 315.8,149.4 317.2,149.4 318.7,149.4 320.1,149.4 321.6,149.4 323.0,149.4 324.4,149.4 325.9,149.4 327.3,149.4 328.8,149.4 330.2,149.4 331.6,149.4 333.1,149.4 334.5,149.4 335.9,149.4 337.4,149.4 338.8,149.4 340.2,149.4 341.7,149.4 343.1,149.4 344.6,149.4 346.0,149.4 347.4,149.4 348.9,149.4 350.3,149.4 351.8,149.4 353.2,149.4 354.6,149.4 356.1,149.4 357.5,149.4 358.9,149.4 360.4,149.4 361.8,149.4 363.2,149.4 364.7,149.4 366.1,149.4 367.6,149.4 369.0,149.4 370.4,149.4 371.9,149.4 373.3,149.4 374.8,149.4 376.2,149.4 377.6,149.4 379.1,149.4 380.5,149.4 381.9,149.4 383.4,149.4 384.8,149.4 386.2,149.4 387.7,149.4 389.1,149.4 390.6,149.4 392.0,149.4 393.4,149.4 394.9,149.4 396.3,149.4 397.8,149.4 399.2,149.4 400.6,149.4 402.1,149.4 403.5,149.4 404.9,149.4 406.4,149.4 407.8,149.4 409.2,149.4 410.7,149.4 412.1,149.4 413.6,149.4 415.0,149.4 416.4,148.2 417.9,147.0 419.3,145.7 420.8,144.5 422.2,143.3 423.6,142.1 425.1,140.9 426.5,139.7 427.9,138.4 429.4,137.2 430.8,136.0 432.2,134.8 433.7,133.6 435.1,132.3 436.6,131.1 438.0,129.9 439.4,128.7 440.9,127.5 442.3,126.3 443.8,125.0 445.2,123.8 446.6,122.6 448.1,121.4 449.5,120.2 450.9,119.0 452.4,117.7 453.8,116.5 455.2,115.3 456.7,114.1 458.1,112.9 459.6,111.7 461.0,110.4 462.4,109.2 463.9,108.0 465.3,106.8 466.8,105.6 468.2,104.3 469.6,103.1 471.1,101.9 472.5,100.7 473.9,99.5 475.4,98.3 476.8,97.0 478.2,95.8 479.7,94.6 481.1,93.4 482.6,92.2 484.0,91.0 485.4,89.7 486.9,88.5 488.3,87.3 489.8,86.1 491.2,84.9 492.6,83.7 494.1,82.4 495.5,81.2 496.9,80.0 498.4,78.8 499.8,77.6 501.2,76.3 502.7,75.1 504.1,73.9 505.6,72.7 507.0,71.5 508.4,70.3 509.9,69.0 511.3,67.8 512.8,66.6 514.2,65.4 515.6,64.2 517.1,63.0 518.5,61.7 519.9,60.5 521.4,59.3 522.8,58.1 524.2,56.9 525.7,55.7 527.1,54.4 528.6,53.2 530.0,52.0"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="1.4" points="300.0,149.4 301.4,149.4 302.9,149.4 304.3,149.4 305.8,149.4 307.2,149.4 308.6,149.4 310.1,149.4 311.5,149.4 312.9,149.4 314.4,149.4 315.8,149.4 317.2,149.4 318.7,149.4 320.1,149.4 321.6,149.4 323.0,149.4 324.4,149.5 325.9,149.5 327.3,149.5 328.8,149.5 330.2,149.5 331.6,149.5 333.1,149.5 334.5,149.6 335.9,149.6 337.4,149.6 338.8,149.7 340.2,149.7 341.7,149.7 343.1,149.8 344.6,149.8 346.0,149.9 347.4,149.9 348.9,150.0 350.3,150.1 351.8,150.1 353.2,150.2 354.6,150.3 356.1,150.4 357.5,150.5 358.9,150.6 360.4,150.7 361.8,150.8 363.2,151.0 364.7,151.1 366.1,151.2 367.6,151.4 369.0,151.5 370.4,151.7 371.9,151.8 373.3,152.0 374.8,152.1 376.2,152.3 377.6,152.5 379.1,152.6 380.5,152.8 381.9,152.9 383.4,153.0 384.8,153.1 386.2,153.3 387.7,153.3 389.1,153.4 390.6,153.5 392.0,153.5 393.4,153.5 394.9,153.5 396.3,153.5 397.8,153.4 399.2,153.3 400.6,153.1 402.1,153.0 403.5,152.7 404.9,152.5 406.4,152.2 407.8,151.8 409.2,151.4 410.7,151.0 412.1,150.5 413.6,150.0 415.0,149.4 416.4,148.8 417.9,148.1 419.3,147.3 420.8,146.6 422.2,145.7 423.6,144.9 425.1,144.0 426.5,143.0 427.9,142.0 429.4,141.0 430.8,139.9 432.2,138.8 433.7,137.6 435.1,136.5 436.6,135.3 438.0,134.0 439.4,132.8 440.9,131.5 442.3,130.2 443.8,128.9 445.2,127.6 446.6,126.2 448.1,124.9 449.5,123.5 450.9,122.2 452.4,120.8 453.8,119.4 455.2,118.1 456.7,116.7 458.1,115.3 459.6,113.9 461.0,112.6 462.4,111.2 463.9,109.8 465.3,108.5 466.8,107.1 468.2,105.8 469.6,104.5 471.1,103.1 472.5,101.8 473.9,100.5 475.4,99.2 476.8,97.9 478.2,96.6 479.7,95.3 481.1,94.0 482.6,92.7 484.0,91.4 485.4,90.2 486.9,88.9 488.3,87.6 489.8,86.4 491.2,85.1 492.6,83.9 494.1,82.6 495.5,81.4 496.9,80.2 498.4,78.9 499.8,77.7 501.2,76.4 502.7,75.2 504.1,74.0 505.6,72.8 507.0,71.5 508.4,70.3 509.9,69.1 511.3,67.9 512.8,66.6 514.2,65.4 515.6,64.2 517.1,63.0 518.5,61.8 519.9,60.5 521.4,59.3 522.8,58.1 524.2,56.9 525.7,55.7 527.1,54.4 528.6,53.2 530.0,52.0"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="1.4" points="300.0,151.1 301.4,151.2 302.9,151.3 304.3,151.3 305.8,151.4 307.2,151.5 308.6,151.6 310.1,151.6 311.5,151.7 312.9,151.8 314.4,151.9 315.8,152.0 317.2,152.1 318.7,152.2 320.1,152.2 321.6,152.3 323.0,152.4 324.4,152.5 325.9,152.6 327.3,152.7 328.8,152.9 330.2,153.0 331.6,153.1 333.1,153.2 334.5,153.3 335.9,153.4 337.4,153.5 338.8,153.6 340.2,153.8 341.7,153.9 343.1,154.0 344.6,154.1 346.0,154.3 347.4,154.4 348.9,154.5 350.3,154.6 351.8,154.7 353.2,154.9 354.6,155.0 356.1,155.1 357.5,155.2 358.9,155.3 360.4,155.4 361.8,155.5 363.2,155.6 364.7,155.7 366.1,155.8 367.6,155.9 369.0,155.9 370.4,156.0 371.9,156.1 373.3,156.1 374.8,156.1 376.2,156.2 377.6,156.2 379.1,156.2 380.5,156.2 381.9,156.1 383.4,156.1 384.8,156.0 386.2,155.9 387.7,155.8 389.1,155.7 390.6,155.6 392.0,155.4 393.4,155.2 394.9,155.0 396.3,154.8 397.8,154.6 399.2,154.3 400.6,154.0 402.1,153.7 403.5,153.3 404.9,152.9 406.4,152.5 407.8,152.1 409.2,151.6 410.7,151.1 412.1,150.5 413.6,150.0 415.0,149.4 416.4,148.8 417.9,148.1 419.3,147.4 420.8,146.7 422.2,146.0 423.6,145.2 425.1,144.4 426.5,143.6 427.9,142.7 429.4,141.8 430.8,140.9 432.2,140.0 433.7,139.0 435.1,138.0 436.6,137.0 438.0,136.0 439.4,134.9 440.9,133.8 442.3,132.7 443.8,131.6 445.2,130.5 446.6,129.3 448.1,128.1 449.5,126.9 450.9,125.7 452.4,124.5 453.8,123.3 455.2,122.0 456.7,120.8 458.1,119.5 459.6,118.3 461.0,117.0 462.4,115.7 463.9,114.4 465.3,113.1 466.8,111.8 468.2,110.5 469.6,109.1 471.1,107.8 472.5,106.5 473.9,105.2 475.4,103.8 476.8,102.5 478.2,101.2 479.7,99.8 481.1,98.5 482.6,97.2 484.0,95.8 485.4,94.5 486.9,93.1 488.3,91.8 489.8,90.5 491.2,89.1 492.6,87.8 494.1,86.5 495.5,85.1 496.9,83.8 498.4,82.5 499.8,81.1 501.2,79.8 502.7,78.5 504.1,77.2 505.6,75.8 507.0,74.5 508.4,73.2 509.9,71.9 511.3,70.6 512.8,69.3 514.2,68.0 515.6,66.7 517.1,65.4 518.5,64.1 519.9,62.8 521.4,61.5 522.8,60.2 524.2,58.9 525.7,57.6 527.1,56.3 528.6,55.0 530.0,53.8"/>
+<text x="507.0" y="57.3" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">ReLU</text>
+<text x="475.4" y="78.8" text-anchor="middle" font-size="5.8" font-weight="700" fill="#2a78d6">GELU</text>
+<text x="449.5" y="102.7" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">SiLU</text>
+<circle cx="393.4" cy="153.5" r="2.4" fill="#2a78d6"/>
+<circle cx="378.3" cy="156.2" r="2.4" fill="#eb6834"/>
+<text x="317.2" y="160.3" text-anchor="start" font-size="5.4" font-weight="700" fill="#eb6834">最小值 −0.279 (SiLU)</text>
+<text x="317.2" y="150.0" text-anchor="start" font-size="5.4" font-weight="700" fill="#2a78d6">−0.170 (GELU)</text>
+<text x="415.0" y="180.0" text-anchor="middle" font-size="5.4" font-weight="400" fill="#898781">x 從 −4 到 4</text>
+<rect x="290" y="188" width="250" height="96" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="415.0" y="201.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">已驗證</text>
+<text x="298.0" y="215.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">✓ 導數在 x=−2：ReLU 0，GELU -0.085，SiLU -0.091</text>
+<text x="298.0" y="228.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">✓ GELU 與 tanh 近似最大差 4.7e-04；與 x·σ(1.702x) 差 0.020</text>
+<text x="298.0" y="241.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">✓ GELU 與 SiLU 最大差 0.19（x≈1.97）：不是同一個函數</text>
+<text x="298.0" y="254.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">✓ d=4096：標準 FFN 1.342×10⁸ 參數；SwiGLU（8d/3）幾乎相同</text>
+<text x="415.0" y="274.0" text-anchor="middle" font-size="5.9" font-weight="700" fill="#0b0b0b">ReLU 在負半軸梯度為 0；後兩者仍有梯度</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">閘控與 softmax 的驗證</text>
+<text x="684.0" y="42.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">擬合 x₁·x₂（玩具，3 個種子取最好）</text>
+<text x="574.0" y="58.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#898781">模型（參數量）</text>
+<text x="776.0" y="58.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#898781">MSE</text>
+<rect x="566" y="62" width="236" height="14" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="572.0" y="72.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#0b0b0b">ReLU 隱藏 4（16）</text>
+<text x="796.0" y="72.0" text-anchor="end" font-size="5.9" font-weight="700" fill="#2a78d6">2.8e-02</text>
+<rect x="566" y="79" width="236" height="14" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="572.0" y="89.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#0b0b0b">ReLU 隱藏 8（32）</text>
+<text x="796.0" y="89.0" text-anchor="end" font-size="5.9" font-weight="700" fill="#2a78d6">3.0e-04</text>
+<rect x="566" y="96" width="236" height="14" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="572.0" y="106.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#0b0b0b">SwiGLU 隱藏 2（10）</text>
+<text x="796.0" y="106.0" text-anchor="end" font-size="5.9" font-weight="700" fill="#eb6834">6.6e-05</text>
+<rect x="566" y="113" width="236" height="14" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="572.0" y="123.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#0b0b0b">SwiGLU 隱藏 4（20）</text>
+<text x="796.0" y="123.0" text-anchor="end" font-size="5.9" font-weight="700" fill="#eb6834">接近 0</text>
+<text x="684.0" y="142.0" text-anchor="middle" font-size="5.7" font-weight="700" fill="#d94040">只說明乘性閘控容易表示乘積，不代表 LLM 品質</text>
+<rect x="566" y="150" width="236" height="134" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="684.0" y="164.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">softmax（已驗證）</text>
+<text x="574.0" y="178.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">✓ 對 logits 平移不變；溫度 0.1 把最大機率 0.467 → 1.000</text>
+<text x="574.0" y="192.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">✓ d_k=64、128 個鍵：未縮放分數變異數 63.5，平均最大權重 0.756</text>
+<text x="582.0" y="204.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">  除以 √d_k 後：變異數 0.99，平均最大權重 0.068</text>
+<text x="574.0" y="220.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">Shazeer 2020：GeGLU、SwiGLU 的 C4 驗證 log 困惑度</text>
+<text x="582.0" y="232.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">約 1.942、1.944，優於普通 GLU 的 1.982（搜尋）</text>
+<text x="574.0" y="246.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#0b0b0b">論文自己說沒有理論解釋「為什麼有效」（搜尋）</text>
+<text x="684.0" y="268.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#d94040">沒有讀各模型的原始 config.json</text>
+<text x="684.0" y="279.0" text-anchor="middle" font-size="5.6" font-weight="400" fill="#898781">最新架構未逐一查證</text>
+</svg>
