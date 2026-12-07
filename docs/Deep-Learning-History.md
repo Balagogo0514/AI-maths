@@ -573,8 +573,8 @@ $$\text{FFN}(x) = W_2 \cdot \text{ReLU}(W_1 x + b_1) + b_2$$
 |------|------|------|
 | ReLU | $\max(0,x)$ | 原版 Transformer |
 | GELU | $x \cdot \Phi(x)$（ $\Phi$ 為正態 CDF） | BERT、GPT-2 |
-| SwiGLU | $\text{Swish}(W_1 x) \odot (W_3 x)$ | LLaMA、Qwen、Gemma |
-| GeGLU | $\text{GELU}(W_1 x) \odot (W_2 x)$ | PaLM |
+| SwiGLU | $\text{Swish}(W_1 x) \odot (W_3 x)$ | LLaMA、Qwen、PaLM |
+| GeGLU | $\text{GELU}(W_1 x) \odot (W_2 x)$ | T5 v1.1、Gemma |
 
 **GELU** 近似：
 
