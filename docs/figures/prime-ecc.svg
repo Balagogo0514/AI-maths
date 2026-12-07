@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">RSA 與橢圓曲線：同一套路</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">都是在某個群裡做「指數 / 純量乘」</text>
+<text x="24.0" y="58.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#2a78d6">RSA</text>
+<text x="150.0" y="58.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#eb6834">橢圓曲線</text>
+<rect x="18" y="62" width="246" height="26" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="24.0" y="72.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#898781">群</text>
+<text x="24.0" y="83.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#2a78d6">(ℤ/nℤ)ˣ</text>
+<text x="150.0" y="83.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#eb6834">曲線 y²=x³+ax+b 的點群</text>
+<rect x="18" y="92" width="246" height="26" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="24.0" y="102.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#898781">核心運算</text>
+<text x="24.0" y="113.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#2a78d6">mᵉ mod n</text>
+<text x="150.0" y="113.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#eb6834">k·P</text>
+<rect x="18" y="122" width="246" height="26" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="24.0" y="132.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#898781">加速手法</text>
+<text x="24.0" y="143.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#2a78d6">平方再乘</text>
+<text x="150.0" y="143.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#eb6834">倍點再加點</text>
+<rect x="18" y="152" width="246" height="26" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="24.0" y="162.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#898781">難題</text>
+<text x="24.0" y="173.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#2a78d6">整數分解</text>
+<text x="150.0" y="173.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#eb6834">橢圓曲線離散對數</text>
+<rect x="18" y="182" width="246" height="26" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="24.0" y="192.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#898781">簽章／交換</text>
+<text x="24.0" y="203.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#2a78d6">RSA-PSS、OAEP</text>
+<text x="150.0" y="203.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#eb6834">ECDSA、EdDSA、ECDH</text>
+<rect x="18" y="216" width="246" height="68" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="141.0" y="229.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">已驗證（隨機指數）</text>
+<text x="26.0" y="243.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">RSA-2048 私鑰指數：2047 次平方 + 1044 次乘法</text>
+<text x="26.0" y="256.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">256 位元曲線純量：255 次倍點 + 116 次加點</text>
+<text x="141.0" y="275.0" text-anchor="middle" font-size="5.7" font-weight="700" fill="#d94040">每次運算的成本不同，不能直接比總成本</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">實測：簽章時間與大小</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">OpenSSL，這台機器，少次平均（單位 ms）</text>
+<text x="300.0" y="56.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">簽章時間</text>
+<text x="530.0" y="56.0" text-anchor="end" font-size="6.0" font-weight="700" fill="#898781">簽章大小</text>
+<text x="298.0" y="71.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">RSA-2048</text>
+<rect x="384.0" y="62" width="15.1" height="11" fill="#2a78d6" opacity="0.85"/>
+<text x="402.1" y="71.0" text-anchor="start" font-size="5.7" font-weight="700" fill="#2a78d6">0.28</text>
+<text x="530.0" y="71.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#0b0b0b">256 B</text>
+<text x="298.0" y="91.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">RSA-3072</text>
+<rect x="384.0" y="82" width="47.5" height="11" fill="#2a78d6" opacity="0.85"/>
+<text x="434.5" y="91.0" text-anchor="start" font-size="5.7" font-weight="700" fill="#2a78d6">0.88</text>
+<text x="530.0" y="91.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#0b0b0b">384 B</text>
+<text x="298.0" y="111.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">RSA-4096</text>
+<rect x="384.0" y="102" width="92.0" height="11" fill="#2a78d6" opacity="0.85"/>
+<text x="479.0" y="111.0" text-anchor="start" font-size="5.7" font-weight="700" fill="#2a78d6">1.71</text>
+<text x="530.0" y="111.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#0b0b0b">512 B</text>
+<text x="298.0" y="131.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">ECDSA P-256</text>
+<rect x="384.0" y="122" width="1.5" height="11" fill="#eb6834" opacity="0.85"/>
+<text x="388.5" y="131.0" text-anchor="start" font-size="5.7" font-weight="700" fill="#eb6834">0.02</text>
+<text x="530.0" y="131.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#0b0b0b">72 B</text>
+<text x="298.0" y="151.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">ECDSA secp256k1</text>
+<rect x="384.0" y="142" width="14.4" height="11" fill="#eb6834" opacity="0.85"/>
+<text x="401.4" y="151.0" text-anchor="start" font-size="5.7" font-weight="700" fill="#eb6834">0.27</text>
+<text x="530.0" y="151.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#0b0b0b">71 B</text>
+<text x="298.0" y="171.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">ECDSA P-384</text>
+<rect x="384.0" y="162" width="7.5" height="11" fill="#eb6834" opacity="0.85"/>
+<text x="394.5" y="171.0" text-anchor="start" font-size="5.7" font-weight="700" fill="#eb6834">0.14</text>
+<text x="530.0" y="171.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#0b0b0b">104 B</text>
+<text x="298.0" y="191.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">Ed25519</text>
+<rect x="384.0" y="182" width="1.5" height="11" fill="#1baf7a" opacity="0.85"/>
+<text x="388.5" y="191.0" text-anchor="start" font-size="5.7" font-weight="700" fill="#1baf7a">0.03</text>
+<text x="530.0" y="191.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#0b0b0b">64 B</text>
+<rect x="290" y="208" width="250" height="76" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="298.0" y="222.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">✓ RSA 簽章時間 2048→4096 約增加 6.1 倍；大小線性增加</text>
+<text x="298.0" y="235.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">✓ RSA 驗證最快（0.021 ms）；ECC 簽章快、驗證慢</text>
+<text x="298.0" y="248.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#898781">• P-256 比 secp256k1 快一個數量級：推測是函式庫有專門優化</text>
+<text x="298.0" y="261.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#898781">  （推測，沒查證），不要當成曲線本身的差異</text>
+<text x="415.0" y="277.0" text-anchor="middle" font-size="5.6" font-weight="400" fill="#898781">DER 簽章長度略有浮動；耗時因機器而異</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">數學性質與攻擊成本</text>
+<rect x="566" y="38" width="236" height="56" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="684.0" y="52.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">Hasse 界（已驗證）</text>
+<text x="574.0" y="66.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">|#E − (p+1)| ≤ 2√p：300 條小曲線，0 個例外</text>
+<text x="574.0" y="80.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">→ 點群階數約等於 p，256 位元的體 ≈ 256 位元的群</text>
+<rect x="566" y="100" width="236" height="76" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="684.0" y="114.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">大步小步法找離散對數（已驗證）</text>
+<text x="574.0" y="128.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">p 為 16、20、…、36 位元的小曲線，全部還原成功</text>
+<text x="574.0" y="141.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">步數 ÷ √p 介於 1.05 到 1.78</text>
+<text x="574.0" y="154.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">→ 成本約 √階數（Pollard rho 同量級，記憶）</text>
+<text x="574.0" y="168.0" text-anchor="start" font-size="5.7" font-weight="700" fill="#1baf7a">ECDH：自寫實作與函式庫共享金鑰一致</text>
+<rect x="566" y="182" width="236" height="102" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="684.0" y="196.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">粗估的攻擊成本（位元）</text>
+<text x="574.0" y="210.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">RSA 數域篩公式主項：1024→2^87，2048→2^117，3072→2^139</text>
+<text x="574.0" y="223.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">曲線 rho：224 位元→2^112，256→2^128，384→2^192</text>
+<text x="574.0" y="237.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#898781">標準表（記憶）：RSA-2048≈112、RSA-3072≈128；</text>
+<text x="574.0" y="249.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#898781">主項公式偏高，以標準表為準，未核對</text>
+<text x="684.0" y="272.0" text-anchor="middle" font-size="5.9" font-weight="700" fill="#d94040">兩者都被秀爾演算法破解（記憶）</text>
+</svg>
