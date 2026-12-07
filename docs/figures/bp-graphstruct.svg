@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">圖可以再微分：二階導數</text>
+<text x="141.0" y="42.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">把反向掃描的「數字」換成對偶數（值＋方向導數）</text>
+<text x="141.0" y="58.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">f = sin(x₀)·x₁ + exp(x₀x₁)，在 (0.7, −1.3)</text>
+<rect x="18" y="66" width="246" height="70" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="26.0" y="80.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#0b0b0b">Hessian（符號法，供對照）：</text>
+<text x="60.0" y="95.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#2a78d6">[ 1.5177   0.8011 ]</text>
+<text x="60.0" y="110.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#2a78d6">[ 0.8011   0.1972 ]</text>
+<text x="26.0" y="126.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#898781">方向 v：(1,0)、(0,1)、(0.6,−0.8)</text>
+<rect x="18" y="144" width="246" height="140" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="141.0" y="158.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">已驗證</text>
+<text x="26.0" y="176.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 梯度與閉式解相同（差異 0.0）</text>
+<text x="26.0" y="190.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ Hessian 乘向量與 H·v 相同（差異不超過 6×10⁻¹⁷）</text>
+<text x="26.0" y="204.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 同一套反向掃描，只換數字的型別</text>
+<text x="26.0" y="218.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">• → 圖加規則可以組合，梯度本身可再微分</text>
+<text x="141.0" y="248.0" text-anchor="middle" font-size="5.9" font-weight="700" fill="#d94040">只驗證一個兩變數函數，三個方向</text>
+<text x="141.0" y="262.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">沒有驗證大圖、真實框架的二階做法</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">共用節點：圖只掃一次，樹會爆炸</text>
+<text x="415.0" y="42.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">每個值被用兩次的鏈（2c + 3c，c 用兩次）</text>
+<circle cx="304" cy="80" r="9" fill="white" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="304.0" y="83.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#0b0b0b">c0</text>
+<circle cx="352" cy="80" r="9" fill="white" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="352.0" y="83.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#0b0b0b">c1</text>
+<circle cx="400" cy="80" r="9" fill="white" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="400.0" y="83.0" text-anchor="middle" font-size="5.6" font-weight="700" fill="#0b0b0b">c2</text>
+<line x1="313.0" y1="76.0" x2="343.0" y2="76.0" stroke="#eb6834" stroke-width="1.2"/>
+<line x1="313.0" y1="84.0" x2="343.0" y2="84.0" stroke="#7c56c8" stroke-width="1.2"/>
+<line x1="361.0" y1="76.0" x2="391.0" y2="76.0" stroke="#eb6834" stroke-width="1.2"/>
+<line x1="361.0" y1="84.0" x2="391.0" y2="84.0" stroke="#7c56c8" stroke-width="1.2"/>
+<text x="328.0" y="68.0" text-anchor="middle" font-size="5.4" font-weight="700" fill="#eb6834">×2</text>
+<text x="328.0" y="96.0" text-anchor="middle" font-size="5.4" font-weight="700" fill="#7c56c8">×3</text>
+<text x="376.0" y="68.0" text-anchor="middle" font-size="5.4" font-weight="700" fill="#eb6834">×2</text>
+<text x="376.0" y="96.0" text-anchor="middle" font-size="5.4" font-weight="700" fill="#7c56c8">×3</text>
+<text x="470.0" y="76.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">… 共 k 層</text>
+<text x="298.0" y="120.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">深度 k</text>
+<text x="364.0" y="120.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">圖：邊次數</text>
+<text x="440.0" y="120.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">展開成樹：邊次數</text>
+<text x="528.0" y="120.0" text-anchor="end" font-size="6.0" font-weight="700" fill="#898781">梯度</text>
+<rect x="290" y="126" width="250" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="298.0" y="137.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">5</text>
+<text x="364.0" y="137.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#1baf7a">10</text>
+<text x="440.0" y="137.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#d94040">62</text>
+<text x="534.0" y="137.0" text-anchor="end" font-size="5.6" font-weight="700" fill="#0b0b0b">5⁵=3,125</text>
+<rect x="290" y="144" width="250" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="298.0" y="155.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">10</text>
+<text x="364.0" y="155.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#1baf7a">20</text>
+<text x="440.0" y="155.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#d94040">2,046</text>
+<text x="534.0" y="155.0" text-anchor="end" font-size="5.6" font-weight="700" fill="#0b0b0b">5¹⁰</text>
+<rect x="290" y="162" width="250" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
+<text x="298.0" y="173.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">20</text>
+<text x="364.0" y="173.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#1baf7a">40</text>
+<text x="440.0" y="173.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#d94040">2,097,150</text>
+<text x="534.0" y="173.0" text-anchor="end" font-size="5.6" font-weight="700" fill="#0b0b0b">5²⁰</text>
+<rect x="290" y="186" width="250" height="98" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="415.0" y="200.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">已驗證</text>
+<text x="298.0" y="214.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 圖與樹給出相同的梯度（5ᵏ）</text>
+<text x="298.0" y="227.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 樹的邊次數實際建樹掃描：k=5、10、14 為</text>
+<text x="306.0" y="239.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">62、2,046、32,766，與 2^(k+1)−2 相符</text>
+<text x="298.0" y="253.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#898781">• k=20 的樹邊次數由公式算出，沒有真的建</text>
+<text x="415.0" y="274.0" text-anchor="middle" font-size="5.9" font-weight="700" fill="#0b0b0b">與前向傳播「共用的值只算一次」同一件事</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">節點粒度：融合與數值穩定</text>
+<text x="684.0" y="42.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">softmax＋交叉熵：拆開 vs 融合（p − onehot）</text>
+<rect x="566" y="52" width="236" height="62" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="574.0" y="66.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#0b0b0b">一般大小的 logits（5 個）</text>
+<text x="574.0" y="80.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">拆成 exp、加總、除、log 逐步反向，</text>
+<text x="574.0" y="92.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#1baf7a">與融合公式相同，差異約 2×10⁻¹⁶</text>
+<text x="574.0" y="106.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">→ 粒度不改變數學上的梯度</text>
+<rect x="566" y="122" width="236" height="86" rx="4" fill="#d94040" opacity="0.06" stroke="#d94040" stroke-width="0.9"/>
+<text x="574.0" y="136.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#0b0b0b">logits 含 1000 時</text>
+<text x="574.0" y="150.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">拆開的版本：exp(1000) 溢位</text>
+<text x="582.0" y="162.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#d94040">損失與梯度都是 nan</text>
+<text x="574.0" y="177.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">融合並減去最大值的版本：</text>
+<text x="582.0" y="190.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#1baf7a">損失 0、梯度趨近 0，沒有問題</text>
+<text x="574.0" y="203.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">→ 粒度影響數值穩定</text>
+<rect x="566" y="216" width="236" height="68" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="684.0" y="230.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">記憶（沒有核對）</text>
+<text x="574.0" y="244.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">融合還能少存中間值、少讀寫記憶體</text>
+<text x="574.0" y="257.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">框架會對圖做最佳化，做法各不相同</text>
+<text x="684.0" y="276.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#d94040">我沒有量測真實的時間與記憶體</text>
+</svg>
