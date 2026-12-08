@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">同一類簽章，不同做法</text>
+<text x="88.0" y="46.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#eb6834">ECDSA</text>
+<text x="172.0" y="46.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#2a78d6">Ed25519</text>
+<line x1="16.0" y1="54.0" x2="266.0" y2="54.0" stroke="#e8e8e8" stroke-width="0.6"/>
+<text x="18.0" y="66.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">血統</text>
+<text x="88.0" y="66.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">DSA / ElGamal</text>
+<text x="172.0" y="66.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">Schnorr</text>
+<line x1="16.0" y1="80.0" x2="266.0" y2="80.0" stroke="#e8e8e8" stroke-width="0.6"/>
+<text x="18.0" y="92.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">簽章式</text>
+<text x="88.0" y="92.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">s = k^-1 (z + r·sk)</text>
+<text x="172.0" y="92.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">s = r + H(R,A,M)·a</text>
+<line x1="16.0" y1="106.0" x2="266.0" y2="106.0" stroke="#e8e8e8" stroke-width="0.6"/>
+<text x="18.0" y="118.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">逆元</text>
+<text x="88.0" y="118.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">需要 nonce 逆元</text>
+<text x="172.0" y="118.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">不需要</text>
+<line x1="16.0" y1="132.0" x2="266.0" y2="132.0" stroke="#e8e8e8" stroke-width="0.6"/>
+<text x="18.0" y="144.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">nonce</text>
+<text x="88.0" y="144.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">由實作決定</text>
+<text x="172.0" y="144.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">H(prefix, M) 內建</text>
+<line x1="16.0" y1="158.0" x2="266.0" y2="158.0" stroke="#e8e8e8" stroke-width="0.6"/>
+<text x="18.0" y="170.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">挑戰值</text>
+<text x="88.0" y="170.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">不綁公鑰</text>
+<text x="172.0" y="170.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">綁 R、A、M</text>
+<line x1="16.0" y1="184.0" x2="266.0" y2="184.0" stroke="#e8e8e8" stroke-width="0.6"/>
+<text x="18.0" y="196.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">簽章</text>
+<text x="88.0" y="196.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">64（DER 約 72）</text>
+<text x="172.0" y="196.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">64</text>
+<line x1="16.0" y1="210.0" x2="266.0" y2="210.0" stroke="#e8e8e8" stroke-width="0.6"/>
+<text x="18.0" y="222.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">公鑰</text>
+<text x="88.0" y="222.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">33（壓縮）</text>
+<text x="172.0" y="222.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">32</text>
+<line x1="16.0" y1="236.0" x2="266.0" y2="236.0" stroke="#e8e8e8" stroke-width="0.6"/>
+<text x="18.0" y="248.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">余因子</text>
+<text x="88.0" y="248.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">1</text>
+<text x="172.0" y="248.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">8</text>
+<text x="141.0" y="278.0" text-anchor="middle" font-size="5.4" font-weight="400" fill="#898781">（欄位內容含記憶：血統與設計細節；大小為量測）</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">實測到的行為（已驗證）</text>
+<rect x="290" y="38" width="250" height="57" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="298.0" y="51.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">① 可塑性</text>
+<text x="298.0" y="66.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">ECDSA：(r,s) 與 (r,N−s) 都能通過驗證</text>
+<text x="298.0" y="79.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">Ed25519：s+L 被嚴格檢查（要求 s 小於 L）拒絕，OpenSSL 也拒絕</text>
+<rect x="290" y="101" width="250" height="57" rx="4" fill="#d94040" opacity="0.07" stroke="#d94040" stroke-width="0.9"/>
+<text x="298.0" y="114.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">② nonce 重複 → 私鑰外洩</text>
+<text x="298.0" y="129.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">兩者同一 r 簽兩個訊息，都能解出私鑰（已還原）</text>
+<text x="298.0" y="142.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">差別：Ed25519 規格讓 r 由訊息決定，ECDSA 靠實作者</text>
+<rect x="290" y="164" width="250" height="57" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="298.0" y="177.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">③ 余因子 8</text>
+<text x="298.0" y="192.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">Ed25519 有 8 階小階點：小階公鑰＋偽造簽章 (R=單位元, s=0)</text>
+<text x="298.0" y="205.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">在乘 8 的驗證式下被接受；secp256k1 群階為質數，無此情形</text>
+<rect x="290" y="227" width="250" height="57" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="298.0" y="240.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">④ 與 Curve25519 同一條曲線</text>
+<text x="298.0" y="255.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">Ed25519 基點映射 u=(1+y)/(1−y)，得 u=9，</text>
+<text x="298.0" y="268.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">落在 Montgomery 曲線上：X25519（ECDH）與 Ed25519（簽章）是兩種座標</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">速度（OpenSSL，100 位元組訊息）</text>
+<text x="574.0" y="46.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">簽章（毫秒）</text>
+<text x="574.0" y="63.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">Ed25519</text>
+<rect x="660.0" y="54" width="11.8" height="11" fill="#2a78d6" opacity="0.85"/>
+<text x="675.8" y="63.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#2a78d6">0.029</text>
+<text x="574.0" y="85.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">ECDSA secp256k1</text>
+<rect x="660.0" y="76" width="110.0" height="11" fill="#eb6834" opacity="0.85"/>
+<text x="774.0" y="85.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#eb6834">0.266</text>
+<text x="574.0" y="112.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">驗證（毫秒）</text>
+<text x="574.0" y="129.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">Ed25519</text>
+<rect x="660.0" y="120" width="36.1" height="11" fill="#2a78d6" opacity="0.85"/>
+<text x="700.1" y="129.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#2a78d6">0.087</text>
+<text x="574.0" y="151.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">ECDSA secp256k1</text>
+<rect x="660.0" y="142" width="104.3" height="11" fill="#eb6834" opacity="0.85"/>
+<text x="768.3" y="151.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#eb6834">0.252</text>
+<rect x="566" y="170" width="236" height="52" rx="4" fill="#eda100" opacity="0.08" stroke="#eda100" stroke-width="0.9"/>
+<text x="574.0" y="184.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">這不是公平比較</text>
+<text x="574.0" y="197.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">Ed25519 在 OpenSSL 有專用優化，</text>
+<text x="574.0" y="209.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">secp256k1 走通用路徑；libsecp256k1 更快（記憶）</text>
+<rect x="566" y="228" width="236" height="56" rx="4" fill="#d94040" opacity="0.06" stroke="#d94040" stroke-width="0.9"/>
+<text x="574.0" y="242.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">沒有驗證的事</text>
+<text x="574.0" y="255.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">安全性證明比較、批次驗證實測、</text>
+<text x="574.0" y="267.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">各函式庫對邊角簽章的實際差異；</text>
+<text x="574.0" y="279.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">兩者皆被 Shor 破解屬推論</text>
+</svg>
