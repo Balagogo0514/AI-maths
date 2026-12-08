@@ -1,0 +1,414 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">Shor 解 ECDLP 的流程</text>
+<rect x="18" y="36" width="246" height="31" rx="4" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="26.0" y="49.0" text-anchor="start" font-size="5.5" font-weight="700" fill="#0b0b0b">1. 疊加所有 (a, b)，a、b 取 0…n−1</text>
+<text x="26.0" y="61.0" text-anchor="start" font-size="5.1" font-weight="700" fill="#12805a">量子</text>
+<rect x="18" y="72" width="246" height="31" rx="4" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="26.0" y="85.0" text-anchor="start" font-size="5.5" font-weight="700" fill="#0b0b0b">2. 算 f(a,b) = aG + bQ（可逆點加法）</text>
+<text x="26.0" y="97.0" text-anchor="start" font-size="5.1" font-weight="700" fill="#12805a">量子，最貴</text>
+<rect x="18" y="108" width="246" height="31" rx="4" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="26.0" y="121.0" text-anchor="start" font-size="5.5" font-weight="700" fill="#0b0b0b">3. 量測 f，剩下一個格點的平移</text>
+<text x="26.0" y="133.0" text-anchor="start" font-size="5.1" font-weight="700" fill="#12805a">量子</text>
+<rect x="18" y="144" width="246" height="31" rx="4" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="26.0" y="157.0" text-anchor="start" font-size="5.5" font-weight="700" fill="#0b0b0b">4. 對兩個暫存器各做 QFT</text>
+<text x="26.0" y="169.0" text-anchor="start" font-size="5.1" font-weight="700" fill="#12805a">量子</text>
+<rect x="18" y="180" width="246" height="31" rx="4" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="26.0" y="193.0" text-anchor="start" font-size="5.5" font-weight="700" fill="#0b0b0b">5. 量測得到 (u, v)，滿足 v = k·u (mod n)</text>
+<text x="26.0" y="205.0" text-anchor="start" font-size="5.1" font-weight="700" fill="#12805a">量子</text>
+<rect x="18" y="216" width="246" height="31" rx="4" fill="#2a78d6" opacity="0.08" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="26.0" y="229.0" text-anchor="start" font-size="5.5" font-weight="700" fill="#0b0b0b">6. k = v · u^-1 mod n（u ≠ 0）</text>
+<text x="26.0" y="241.0" text-anchor="start" font-size="5.1" font-weight="700" fill="#2a78d6">古典，只是模逆元</text>
+<text x="141.0" y="262.0" text-anchor="middle" font-size="5.4" font-weight="400" fill="#898781">已知 Q = kG，目標是 k；n 是 G 的階</text>
+<text x="141.0" y="274.0" text-anchor="middle" font-size="5.3" font-weight="400" fill="#898781">流程是標準做法，記憶；這裡驗證的是理想電路的結果</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">狀態向量模擬：n = 19，k = 7（已驗證）</text>
+<rect x="324.0" y="216.8" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="324.0" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="324.0" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="149.6" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="333.6" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="333.6" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="82.4" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="343.2" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="343.2" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="197.6" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="352.8" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="352.8" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="130.4" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="362.4" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="362.4" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="63.2" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="372.0" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="372.0" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="178.4" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="381.6" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="381.6" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="111.2" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="391.2" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="391.2" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="400.8" y="44.0" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="410.4" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="159.2" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="410.4" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="410.4" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="92.0" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="420.0" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="420.0" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="207.2" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="429.6" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="429.6" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="140.0" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="439.2" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="439.2" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="72.8" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="448.8" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="448.8" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="188.0" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="458.4" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="458.4" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="120.8" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="468.0" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="468.0" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="477.6" y="53.6" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="477.6" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="168.8" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="487.2" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="101.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="487.2" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="216.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="207.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="197.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="188.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="178.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="168.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="159.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="149.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="140.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="130.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="120.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="111.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="101.6" width="8.6" height="8.6" fill="#1baf7a" opacity="0.95"/>
+<rect x="496.8" y="92.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="82.4" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="72.8" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="63.2" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="53.6" width="8.6" height="8.6" fill="#eeeeee"/>
+<rect x="496.8" y="44.0" width="8.6" height="8.6" fill="#eeeeee"/>
+<text x="415.2" y="236.4" text-anchor="middle" font-size="5.3" font-weight="400" fill="#898781">u（第一個暫存器的量測值）</text>
+<text x="314.0" y="135.2" text-anchor="middle" font-size="5.6" font-weight="400" fill="#898781">v</text>
+<text x="415.0" y="250.4" text-anchor="middle" font-size="5.4" font-weight="700" fill="#0b0b0b">361 個格子中，綠色的 19 個是 v = 7u mod 19</text>
+<text x="415.0" y="262.4" text-anchor="middle" font-size="5.4" font-weight="400" fill="#0b0b0b">各約 1/19 = 0.0526，其餘 342 格機率為 0</text>
+<text x="415.0" y="274.4" text-anchor="middle" font-size="5.4" font-weight="700" fill="#1baf7a">全部機率都落在這些格子上：1.000000</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">RSA 與 ECDLP 的量子成本</text>
+<rect x="566" y="38" width="236" height="58" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="574.0" y="52.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">RSA：求階，一維</text>
+<text x="574.0" y="65.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">在 Z_N* 裡找元素的階 r</text>
+<text x="574.0" y="77.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">邏輯量子位元約 2n+3：n = 2048 時 4099</text>
+<text x="574.0" y="89.0" text-anchor="start" font-size="5.1" font-weight="400" fill="#898781">（公式是記憶，未核對）</text>
+<rect x="566" y="102" width="236" height="70" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="574.0" y="116.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">ECC：離散對數，二維</text>
+<text x="574.0" y="129.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">兩個暫存器，疊加 aG + bQ</text>
+<text x="574.0" y="141.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">邏輯量子位元約 9n+2log2(n)+10：n = 256 時 2330</text>
+<text x="574.0" y="153.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">受控點加法約 2n = 512 次（推理）</text>
+<text x="574.0" y="165.0" text-anchor="start" font-size="5.1" font-weight="400" fill="#898781">（公式是記憶，未核對）</text>
+<rect x="566" y="178" width="236" height="42" rx="4" fill="#eda100" opacity="0.08" stroke="#eda100" stroke-width="0.9"/>
+<text x="574.0" y="192.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#0b0b0b">邏輯位元不是真實機器</text>
+<text x="574.0" y="205.0" text-anchor="start" font-size="5.3" font-weight="400" fill="#0b0b0b">糾錯後需要的物理位元多得多（記憶）</text>
+<rect x="566" y="226" width="236" height="58" rx="4" fill="#d94040" opacity="0.06" stroke="#d94040" stroke-width="0.9"/>
+<text x="574.0" y="240.0" text-anchor="start" font-size="6.1" font-weight="700" fill="#0b0b0b">沒有驗證的事</text>
+<text x="574.0" y="252.0" text-anchor="start" font-size="5.3" font-weight="400" fill="#0b0b0b">可逆橢圓曲線算術電路、量測雜訊、</text>
+<text x="574.0" y="263.0" text-anchor="start" font-size="5.3" font-weight="400" fill="#0b0b0b">真實機器的資源估計；只模擬了理想的</text>
+<text x="574.0" y="274.0" text-anchor="start" font-size="5.3" font-weight="400" fill="#0b0b0b">n = 19 電路，後處理在 256 位元規模也驗過</text>
+</svg>
