@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
+<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">複雜度地圖（概念整理）</text>
+<rect x="18" y="36" width="246" height="240" rx="4" fill="#898781" opacity="0.04" stroke="#898781" stroke-width="0.9"/>
+<text x="26.0" y="50.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">NP：答案給了就能快速驗證</text>
+<rect x="30" y="58" width="150" height="78" rx="4" fill="#2a78d6" opacity="0.08" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="38.0" y="72.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">P：能快速求解</text>
+<text x="38.0" y="86.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">判定質數（AKS，2004）</text>
+<text x="38.0" y="98.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">排序、最大公因數</text>
+<text x="38.0" y="110.0" text-anchor="start" font-size="5.2" font-weight="400" fill="#898781">（質數判定屬 P：記憶）</text>
+<rect x="30" y="142" width="226" height="56" rx="4" fill="#eb6834" opacity="0.08" stroke="#eb6834" stroke-width="0.9"/>
+<text x="38.0" y="156.0" text-anchor="start" font-size="5.7" font-weight="700" fill="#0b0b0b">NP ∩ coNP，沒有已知多項式演算法</text>
+<text x="38.0" y="170.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">分解的判定版（有沒有不超過 k 的因數）</text>
+<text x="38.0" y="182.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">離散對數的判定版</text>
+<text x="38.0" y="193.0" text-anchor="start" font-size="5.2" font-weight="400" fill="#898781">都在 NP ∩ coNP（記憶）</text>
+<rect x="30" y="204" width="226" height="64" rx="4" fill="#d94040" opacity="0.06" stroke="#d94040" stroke-width="0.9"/>
+<text x="38.0" y="218.0" text-anchor="start" font-size="5.7" font-weight="700" fill="#0b0b0b">NP 完全：SAT、旅行推銷員等</text>
+<text x="38.0" y="232.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">若能快速解其中一個，NP 內全部都能</text>
+<text x="38.0" y="244.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">分解與離散對數「大概不在這一格」</text>
+<text x="38.0" y="257.0" text-anchor="start" font-size="5.2" font-weight="400" fill="#898781">（沒有證明；理由見右圖）</text>
+<rect x="190" y="58" width="66" height="78" rx="4" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="0.9"/>
+<text x="223.0" y="72.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#0b0b0b">BQP</text>
+<text x="223.0" y="86.0" text-anchor="middle" font-size="5.2" font-weight="400" fill="#0b0b0b">量子電腦</text>
+<text x="223.0" y="97.0" text-anchor="middle" font-size="5.2" font-weight="400" fill="#0b0b0b">能快速解</text>
+<text x="223.0" y="108.0" text-anchor="middle" font-size="5.2" font-weight="400" fill="#0b0b0b">分解與</text>
+<text x="223.0" y="119.0" text-anchor="middle" font-size="5.2" font-weight="400" fill="#0b0b0b">離散對數</text>
+<text x="223.0" y="131.0" text-anchor="middle" font-size="4.9" font-weight="700" fill="#d94040">與 NP 關係未知</text>
+<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">易驗證、難尋找（已驗證，小規模）</text>
+<text x="298.0" y="46.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">驗證 = 把兩個因數相乘比對</text>
+<text x="298.0" y="60.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#2a78d6">1024 位元 × 1024 位元：約 0.9 微秒</text>
+<text x="298.0" y="76.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#1baf7a">判定 1024 位元數是質數：約 7.9 ms</text>
+<text x="298.0" y="98.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">尋找因數（Pollard rho 中位數，毫秒）</text>
+<text x="298.0" y="117.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">n 為 24 位元</text>
+<rect x="366.0" y="108" width="2.0" height="11" fill="#eb6834" opacity="0.85"/>
+<text x="372.0" y="117.0" text-anchor="start" font-size="5.5" font-weight="700" fill="#eb6834">0.011</text>
+<text x="298.0" y="137.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">n 為 32 位元</text>
+<rect x="366.0" y="128" width="8.2" height="11" fill="#eb6834" opacity="0.85"/>
+<text x="378.2" y="137.0" text-anchor="start" font-size="5.5" font-weight="700" fill="#eb6834">0.060</text>
+<text x="298.0" y="157.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">n 為 40 位元</text>
+<rect x="366.0" y="148" width="38.7" height="11" fill="#eb6834" opacity="0.85"/>
+<text x="408.7" y="157.0" text-anchor="start" font-size="5.5" font-weight="700" fill="#eb6834">0.283</text>
+<text x="298.0" y="177.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">n 為 48 位元</text>
+<rect x="366.0" y="168" width="150.0" height="11" fill="#eb6834" opacity="0.85"/>
+<text x="520.0" y="177.0" text-anchor="start" font-size="5.5" font-weight="700" fill="#eb6834">1.098</text>
+<text x="298.0" y="194.0" text-anchor="start" font-size="5.3" font-weight="400" fill="#898781">每加 8 位元，成本約乘 4 到 5 倍，約與 n 的 1/4 次方成正比</text>
+<rect x="290" y="202" width="250" height="76" rx="4" fill="#eda100" opacity="0.08" stroke="#eda100" stroke-width="0.9"/>
+<text x="298.0" y="216.0" text-anchor="start" font-size="6.1" font-weight="700" fill="#0b0b0b">這只是小數目</text>
+<text x="298.0" y="229.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">Pollard rho 不是分解 2048 位元數的方法</text>
+<text x="298.0" y="241.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">實務用數域篩，次指數時間（記憶）</text>
+<text x="298.0" y="253.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">小規模量測只能說明「驗證與尋找差很多」</text>
+<text x="298.0" y="265.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">不能外推到真實大小</text>
+<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">為什麼大概不是 NP 完全</text>
+<rect x="566" y="36" width="236" height="70" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
+<text x="574.0" y="49.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">判定版有兩種證據</text>
+<text x="574.0" y="61.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">「有」：給出因數就能驗證（NP）</text>
+<text x="574.0" y="73.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">「沒有」：給出完整質因數分解與質數證明</text>
+<text x="574.0" y="85.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">（NP ∩ coNP，記憶）</text>
+<rect x="566" y="112" width="236" height="60" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
+<text x="574.0" y="125.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">已知的定理（記憶）</text>
+<text x="574.0" y="137.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">若 NP ∩ coNP 內有 NP 完全問題</text>
+<text x="574.0" y="149.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">則 NP = coNP，多數人認為不成立</text>
+<rect x="566" y="178" width="236" height="50" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
+<text x="574.0" y="191.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">所以它們大概在中間地帶</text>
+<text x="574.0" y="203.0" text-anchor="start" font-size="5.3" font-weight="400" fill="#0b0b0b">不是 P，也不是 NP 完全；P = NP 才會全垮</text>
+<rect x="566" y="234" width="236" height="48" rx="4" fill="#d94040" opacity="0.06" stroke="#d94040" stroke-width="0.9"/>
+<text x="574.0" y="248.0" text-anchor="start" font-size="6.1" font-weight="700" fill="#0b0b0b">沒有證明的事</text>
+<text x="574.0" y="261.0" text-anchor="start" font-size="5.3" font-weight="400" fill="#0b0b0b">分解不在 P、不是 NP 完全，兩者都未證明</text>
+<text x="574.0" y="273.0" text-anchor="start" font-size="5.3" font-weight="400" fill="#0b0b0b">BQP 與 NP 的關係也是未解（記憶）</text>
+</svg>
