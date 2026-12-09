@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1010" width="820" height="1010" font-family="system-ui,sans-serif">
+<rect width="820" height="1010" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="226" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 目標與手段：Eclipse 是目標，BGP 劫持是其中一種手段</text>
+<text x="26" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="150" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#2a78d6">Eclipse 攻擊</text>
+<text x="470" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#eb6834">BGP 劫持</text>
+<line x1="18" y1="66" x2="802" y2="66" stroke="#eeeeee"/>
+<text x="26" y="84" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">層次</text>
+<text x="150" y="84" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">點對點（P2P）層：節點選誰當對等端</text>
+<text x="470" y="84" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">路由層：網際網路的路徑公告</text>
+<line x1="18" y1="99" x2="802" y2="99" stroke="#eeeeee"/>
+<text x="26" y="117" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">做什麼</text>
+<text x="150" y="117" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">讓受害者所有連線都落在攻擊者手上</text>
+<text x="470" y="117" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">宣告別人的 IP 前綴，讓流量繞到攻擊者</text>
+<line x1="18" y1="132" x2="802" y2="132" stroke="#eeeeee"/>
+<text x="26" y="150" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">後果</text>
+<text x="150" y="150" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">餵假區塊與交易；雙花、攔截挖礦</text>
+<text x="470" y="150" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">流量被攔截、延遲或丟棄；分割網路</text>
+<line x1="18" y1="165" x2="802" y2="165" stroke="#eeeeee"/>
+<text x="26" y="183" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">關係</text>
+<text x="150" y="183" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">可以只靠大量假節點</text>
+<text x="470" y="183" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">可作為實現 eclipse 或分割的手段</text>
+<text x="410" y="222" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">兩者互相獨立：eclipse 不一定用 BGP，BGP 劫持也不只用來 eclipse。</text>
+<rect x="10" y="246" width="800" height="538" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="270" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 已驗證的結果（玩具模型，小規模）</text>
+<rect x="18" y="282" width="384" height="236" rx="5" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="304" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">Eclipse：8 個出站連線全被控制的機率</text>
+<text x="30" y="322" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">攻擊者占位址表的比例</text>
+<text x="30" y="349" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">50%</text>
+<rect x="80" y="336" width="2.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="88.87344511692538" y="349" text-anchor="start" font-size="12" font-weight="700" fill="#2a78d6">0.004</text>
+<text x="30" y="379" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">80%</text>
+<rect x="80" y="366" width="38.3" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="126.31690844897219" y="379" text-anchor="start" font-size="12" font-weight="700" fill="#2a78d6">0.167</text>
+<text x="30" y="409" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">90%</text>
+<rect x="80" y="396" width="98.7" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="186.69828348291284" y="409" text-anchor="start" font-size="12" font-weight="700" fill="#2a78d6">0.429</text>
+<text x="30" y="439" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">95%</text>
+<rect x="80" y="426" width="152.4" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="240.36084132419552" y="439" text-anchor="start" font-size="12" font-weight="700" fill="#2a78d6">0.662</text>
+<text x="30" y="469" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">99%</text>
+<rect x="80" y="456" width="212.2" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="300.17095993480126" y="469" text-anchor="start" font-size="12" font-weight="700" fill="#2a78d6">0.922</text>
+<text x="30" y="498" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">超幾何分布；與蒙地卡羅模擬相差不到 0.002。</text>
+<rect x="418" y="282" width="384" height="236" rx="5" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="1"/>
+<text x="430" y="304" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">最長前綴匹配：更具體的前綴贏</text>
+<text x="430" y="324" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">受害者宣告 203.0.0.0/16</text>
+<text x="430" y="348" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">同樣長度的 /16：</text>
+<text x="430" y="366" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">→ 由路徑長度等規則決定，不一定歸攻擊者</text>
+<text x="430" y="396" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">攻擊者改宣告兩個 /17：</text>
+<text x="430" y="418" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">203.0.0.0/17 與 203.0.128.0/17</text>
+<text x="430" y="444" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">目標 203.0.5.9 的流量 → 攻擊者 AS</text>
+<text x="430" y="474" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">更具體的前綴總是優先，所以最有效。</text>
+<rect x="18" y="528" width="384" height="246" rx="5" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="1"/>
+<text x="30" y="550" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">同長度劫持：多少 AS 選攻擊者</text>
+<text x="30" y="570" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">800 個 AS 的隨機圖，最短路徑規則，10 張圖平均</text>
+<text x="30" y="602" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">攻擊者是邊緣小 AS</text>
+<rect x="30" y="610" width="98.6" height="16" fill="#7c56c8" opacity="0.88"/>
+<text x="136.64661654135338" y="623" text-anchor="start" font-size="12" font-weight="700" fill="#7c56c8">32.9%</text>
+<text x="30" y="654" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">攻擊者是樞紐 AS</text>
+<rect x="30" y="662" width="253.8" height="16" fill="#d94040" opacity="0.88"/>
+<text x="291.83458646616543" y="675" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">84.6%</text>
+<text x="30" y="712" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">位置決定一切：同樣的劫持，效果差 2.6 倍。</text>
+<text x="30" y="732" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">這是示意，真實 BGP 有客戶／供應商策略。</text>
+<rect x="418" y="528" width="384" height="246" rx="5" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="1"/>
+<text x="430" y="550" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">節點集中在少數 AS 時：完全 eclipse 的比例</text>
+<text x="430" y="568" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">劫持前 k 個 AS</text>
+<text x="560" y="568" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">含節點</text>
+<text x="640" y="568" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">隨機選</text>
+<text x="715" y="568" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">8 個不同 AS</text>
+<text x="430" y="592" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">k = 1</text>
+<text x="560" y="592" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">16%</text>
+<text x="640" y="592" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.00%</text>
+<text x="730" y="592" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">0.00%</text>
+<text x="430" y="614" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">k = 3</text>
+<text x="560" y="614" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">31%</text>
+<text x="640" y="614" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.02%</text>
+<text x="730" y="614" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">0.00%</text>
+<text x="430" y="636" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">k = 5</text>
+<text x="560" y="636" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">38%</text>
+<text x="640" y="636" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.04%</text>
+<text x="730" y="636" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">0.00%</text>
+<text x="430" y="658" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">k = 10</text>
+<text x="560" y="658" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">50%</text>
+<text x="640" y="658" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.39%</text>
+<text x="730" y="658" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">0.00%</text>
+<text x="430" y="680" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">k = 20</text>
+<text x="560" y="680" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">61%</text>
+<text x="640" y="680" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1.84%</text>
+<text x="730" y="680" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">0.40%</text>
+<text x="430" y="702" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">k = 50</text>
+<text x="560" y="702" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">77%</text>
+<text x="640" y="702" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">11.94%</text>
+<text x="730" y="702" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">6.54%</text>
+<text x="430" y="732" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">前 10 個 AS 含近一半節點，卻只 eclipse 0.39%（約 0.496^8）。</text>
+<text x="430" y="750" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">分散對等端能再降低；Zipf 分布是我假設的。</text>
+<rect x="10" y="794" width="800" height="206" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="818" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 記憶與沒有涵蓋</text>
+<rect x="18" y="828" width="384" height="162" rx="5" fill="#1baf7a" opacity="0.06" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="850" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">記憶（沒核對）</text>
+<text x="30" y="874" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Heilman 2015：比特幣 eclipse 攻擊；</text>
+<text x="30" y="896" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Apostolaki 2017：用 BGP 劫持分割比特幣網路。</text>
+<text x="30" y="918" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">對策：RPKI、依 AS 分散對等端（asmap）、</text>
+<text x="30" y="940" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">增加出站連線、錨點連線、Tor、BIP324。</text>
+<rect x="418" y="828" width="384" height="162" rx="5" fill="#d94040" opacity="0.05" stroke="#d94040" stroke-width="1"/>
+<text x="430" y="850" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="430" y="874" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">真實比特幣的位址管理（桶、新舊表）</text>
+<text x="430" y="896" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">真實 AS 分布與 BGP 策略、路由過濾</text>
+<text x="430" y="918" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">RPKI 的涵蓋率與防禦的量化比較</text>
+<text x="430" y="940" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">圖模型把路由簡化成最短路徑</text>
+</svg>
