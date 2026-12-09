@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1090" width="820" height="1090" font-family="system-ui,sans-serif">
+<rect width="820" height="1090" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="260" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 推進器與方向盤：DDoS 是推進器，Sybil／BGP 才是方向盤</text>
+<text x="26" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="150" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#2a78d6">DDoS 攻擊</text>
+<text x="470" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#eb6834">Eclipse 攻擊</text>
+<line x1="18" y1="66" x2="802" y2="66" stroke="#eeeeee"/>
+<text x="26" y="84" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">傷害什麼</text>
+<text x="150" y="84" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">可用性：讓服務或節點癱瘓</text>
+<text x="470" y="84" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">控制權與資訊：決定受害者看到什麼</text>
+<line x1="18" y1="99" x2="802" y2="99" stroke="#eeeeee"/>
+<text x="26" y="117" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">做什麼</text>
+<text x="150" y="117" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">用大量流量或連線耗盡資源</text>
+<text x="470" y="117" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">讓受害者所有連線都落在攻擊者手上</text>
+<line x1="18" y1="132" x2="802" y2="132" stroke="#eeeeee"/>
+<text x="26" y="150" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">單獨能做到</text>
+<text x="150" y="150" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">讓目標連不上、延遲</text>
+<text x="470" y="150" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">可以餵假區塊與交易</text>
+<line x1="18" y1="165" x2="802" y2="165" stroke="#eeeeee"/>
+<text x="26" y="183" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">關係</text>
+<text x="150" y="183" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">打掉誠實對等端、占滿連線名額、削弱誠實算力</text>
+<text x="470" y="183" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">需要攻擊者自己的位址或路徑來當替代對象</text>
+<text x="410" y="236" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b0b0b">沒有假位址，DDoS 再猛也不能 eclipse，因為替代對象永遠是誠實的。</text>
+<text x="410" y="256" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">DDoS 的作用是強迫受害者「重新抽籤」，Sybil 負責讓抽籤偏向攻擊者。</text>
+<rect x="10" y="280" width="800" height="596" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="304" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 已驗證的結果（玩具模型，小規模）</text>
+<rect x="18" y="316" width="384" height="296" rx="5" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="338" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">60 輪內被完全 eclipse 的機率</text>
+<text x="30" y="358" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">f</text>
+<text x="80" y="358" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">自然斷線</text>
+<text x="170" y="358" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">DDoS</text>
+<text x="250" y="358" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">DDoS＋一半離線</text>
+<text x="30" y="384" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">0</text>
+<text x="60" y="384" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.000</text>
+<text x="150" y="384" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.000</text>
+<text x="240" y="384" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.000</text>
+<text x="30" y="414" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">0.1</text>
+<text x="60" y="414" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.000</text>
+<text x="150" y="414" text-anchor="start" font-size="12" font-weight="700" fill="#eb6834">0.717</text>
+<text x="240" y="414" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.978</text>
+<text x="30" y="444" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">0.3</text>
+<text x="60" y="444" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.005</text>
+<text x="150" y="444" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.000</text>
+<text x="240" y="444" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.000</text>
+<text x="30" y="474" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">0.5</text>
+<text x="60" y="474" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.076</text>
+<text x="150" y="474" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.000</text>
+<text x="240" y="474" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.000</text>
+<text x="30" y="520" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">f：攻擊者掌握位址表的比例；8 個出站對等端；</text>
+<text x="30" y="538" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">每輪每個誠實對等端被打掉的機率 ρ：自然 0.02、DDoS 0.5。</text>
+<text x="30" y="562" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">f = 0 時，DDoS 再猛也是 0。</text>
+<text x="30" y="584" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">模型假設：替代對象從位址表均勻抽取，</text>
+<text x="30" y="600" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">攻擊者的對等端不會斷，位址表不更新。</text>
+<rect x="418" y="316" width="384" height="296" rx="5" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="1"/>
+<text x="430" y="338" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">需要打掉多少個誠實對等端（f = 0.3）</text>
+<text x="430" y="362" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">DDoS</text>
+<text x="430" y="384" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">平均輪數 14.9</text>
+<rect x="620" y="370" width="82.2" height="14" fill="#7c56c8" opacity="0.88"/>
+<text x="710.2230196039208" y="382" text-anchor="start" font-size="11.5" font-weight="700" fill="#7c56c8">14.9 輪</text>
+<text x="430" y="406" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">平均被打掉 18.7 個對等端</text>
+<rect x="620" y="394" width="102.6" height="14" fill="#eb6834" opacity="0.88"/>
+<text x="730.635952190438" y="406" text-anchor="start" font-size="11.5" font-weight="700" fill="#eb6834">18.7 個</text>
+<text x="430" y="448" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">DDoS＋一半離線</text>
+<text x="430" y="470" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">平均輪數 9.5</text>
+<rect x="620" y="456" width="52.2" height="14" fill="#7c56c8" opacity="0.88"/>
+<text x="680.234875" y="468" text-anchor="start" font-size="11.5" font-weight="700" fill="#7c56c8">9.5 輪</text>
+<text x="430" y="492" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">平均被打掉 12.1 個對等端</text>
+<rect x="620" y="480" width="66.7" height="14" fill="#eb6834" opacity="0.88"/>
+<text x="694.705375" y="492" text-anchor="start" font-size="11.5" font-weight="700" fill="#eb6834">12.1 個</text>
+<text x="430" y="540" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">受害者同一時間只有 8 個對等端，所以是針對性攻擊，</text>
+<text x="430" y="558" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">不必癱瘓整個網路；條件：已被成功 eclipse 的樣本。</text>
+<rect x="18" y="624" width="384" height="240" rx="5" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="646" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">占滿入站名額（100 個，沒有驅逐機制）</text>
+<text x="30" y="664" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">攻擊者開的連線數是誠實的 r 倍：</text>
+<text x="30" y="695" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">r = 1</text>
+<rect x="100" y="682" width="112.4" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="220.3959998344237" y="695" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">0.489</text>
+<text x="30" y="727" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">r = 10</text>
+<rect x="100" y="714" width="206.2" height="16" fill="#d94040" opacity="0.88"/>
+<text x="314.24044832776707" y="727" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.897</text>
+<text x="30" y="759" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">r = 100</text>
+<rect x="100" y="746" width="227.3" height="16" fill="#d94040" opacity="0.88"/>
+<text x="335.3316926108878" y="759" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.988</text>
+<text x="30" y="790" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">最終占比約 r / (1 + r)。</text>
+<text x="30" y="810" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">出站連線是受害者自己挑的，占滿入站名額本身不等於 eclipse。</text>
+<rect x="418" y="624" width="384" height="240" rx="5" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="1"/>
+<text x="430" y="646" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">削弱誠實算力（§15.7）</text>
+<text x="430" y="664" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">DDoS 礦池與隔離誠實算力效果同形：</text>
+<text x="430" y="694" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">攻擊者 30% 算力，誠實算力被壓掉 60%：</text>
+<text x="430" y="718" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">有效占比 0.517（過半）</text>
+<text x="430" y="742" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">6 個確認追平機率 1.000</text>
+<text x="430" y="780" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">數字引用 §15.7 的模擬，這裡沒有重新模擬。</text>
+<rect x="10" y="886" width="800" height="194" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="910" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 記憶與沒有涵蓋</text>
+<rect x="18" y="920" width="384" height="150" rx="5" fill="#1baf7a" opacity="0.06" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="942" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">記憶（沒核對）</text>
+<text x="30" y="966" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">比特幣的連線管理（出站 8 個、新舊位址表、</text>
+<text x="30" y="988" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">錨點連線、封鎖分數）會影響這個結果。</text>
+<text x="30" y="1010" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">對策：錨點連線、依 AS 與 IP 群分散對等端、</text>
+<text x="30" y="1032" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">速率限制與驅逐、DDoS 防護。</text>
+<rect x="418" y="920" width="384" height="150" rx="5" fill="#d94040" opacity="0.05" stroke="#d94040" stroke-width="1"/>
+<text x="430" y="942" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="430" y="966" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">真實客戶端的位址管理、驅逐與封鎖規則</text>
+<text x="430" y="988" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">DDoS 的實際成本與各種技術（放大、SYN 洪水）</text>
+<text x="430" y="1010" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">模型的簡化：均勻抽取、位址表不更新</text>
+<text x="430" y="1032" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">模型都是玩具，只示意方向</text>
+</svg>
