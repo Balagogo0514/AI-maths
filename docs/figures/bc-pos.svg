@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1000" width="820" height="1000" font-family="system-ui,sans-serif">
+<rect width="820" height="1000" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="230" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 同一個根源：PoS 的簽章不耗資源</text>
+<text x="26" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="150" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#2a78d6">無利害關係</text>
+<text x="470" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#eb6834">長程攻擊</text>
+<line x1="18" y1="66" x2="802" y2="66" stroke="#eeeeee"/>
+<text x="26" y="84" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">位置</text>
+<text x="150" y="84" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">鏈尾附近的分叉</text>
+<text x="470" y="84" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">很久以前的區塊，從那裡重寫</text>
+<line x1="18" y1="99" x2="802" y2="99" stroke="#eeeeee"/>
+<text x="26" y="117" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">做什麼</text>
+<text x="150" y="117" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">驗證者在每個分叉都簽，多簽沒成本</text>
+<text x="470" y="117" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">用已提領質押的舊金鑰偽造另一段歷史</text>
+<line x1="18" y1="132" x2="802" y2="132" stroke="#eeeeee"/>
+<text x="26" y="150" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">後果</text>
+<text x="150" y="150" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">分叉難收斂，雙花更容易</text>
+<text x="470" y="150" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">新節點可能被騙去接受假歷史</text>
+<line x1="18" y1="165" x2="802" y2="165" stroke="#eeeeee"/>
+<text x="26" y="183" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">PoW 為何沒有</text>
+<text x="150" y="183" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">每個區塊都要花算力</text>
+<text x="470" y="183" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">改寫要重做全部算力，成本隨工作量增加</text>
+<text x="410" y="226" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">對策（記憶）：斬擊、最終性、弱主觀性檢查點、前向安全簽章。</text>
+<rect x="10" y="250" width="800" height="520" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="274" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 已驗證的結果（玩具模型，小規模）</text>
+<rect x="18" y="286" width="384" height="224" rx="5" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="308" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">收益：投一個分叉 vs 同時投兩個</text>
+<text x="30" y="326" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">罰金 S</text>
+<text x="100" y="326" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">被抓機率 d</text>
+<text x="190" y="326" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">只投一個</text>
+<text x="270" y="326" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">兩個都投</text>
+<text x="30" y="348" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0</text>
+<text x="100" y="348" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0</text>
+<text x="190" y="348" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.50</text>
+<text x="270" y="348" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.00</text>
+<text x="330" y="348" text-anchor="start" font-size="11" font-weight="400" fill="#d94040">兩個都投</text>
+<text x="30" y="372" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.5</text>
+<text x="100" y="372" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1</text>
+<text x="190" y="372" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.50</text>
+<text x="270" y="372" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">0.50</text>
+<text x="330" y="372" text-anchor="start" font-size="11" font-weight="400" fill="#12805a">打平</text>
+<text x="30" y="396" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1</text>
+<text x="100" y="396" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1</text>
+<text x="190" y="396" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.50</text>
+<text x="270" y="396" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">0.00</text>
+<text x="330" y="396" text-anchor="start" font-size="11" font-weight="400" fill="#12805a">只投一個</text>
+<text x="30" y="420" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2</text>
+<text x="100" y="420" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1</text>
+<text x="190" y="420" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.50</text>
+<text x="270" y="420" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">-1.00</text>
+<text x="330" y="420" text-anchor="start" font-size="11" font-weight="400" fill="#12805a">只投一個</text>
+<text x="30" y="444" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2</text>
+<text x="100" y="444" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.3</text>
+<text x="190" y="444" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.50</text>
+<text x="270" y="444" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">0.40</text>
+<text x="330" y="444" text-anchor="start" font-size="11" font-weight="400" fill="#12805a">只投一個</text>
+<text x="30" y="480" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">分叉 A 獲勝機率 0.5、獎勵 1；兩邊都投時期望收益 = 1 − d·S。</text>
+<text x="30" y="496" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">d·S 大於 0.5 時兩邊都投就不划算。</text>
+<rect x="418" y="286" width="384" height="224" rx="5" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="1"/>
+<text x="430" y="308" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">無利害關係讓雙花更容易（z = 6）</text>
+<text x="430" y="326" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">攻擊者質押</text>
+<text x="520" y="326" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">q = 0</text>
+<text x="586" y="326" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">q = 0.1</text>
+<text x="652" y="326" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">q = 0.2</text>
+<text x="718" y="326" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">q = 0.3</text>
+<text x="430" y="350" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">20%</text>
+<text x="520" y="350" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.023</text>
+<text x="586" y="350" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.069</text>
+<text x="652" y="350" text-anchor="start" font-size="12" font-weight="400" fill="#eb6834">0.143</text>
+<text x="718" y="350" text-anchor="start" font-size="12" font-weight="400" fill="#eb6834">0.272</text>
+<text x="430" y="376" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">30%</text>
+<text x="520" y="376" text-anchor="start" font-size="12" font-weight="400" fill="#eb6834">0.151</text>
+<text x="586" y="376" text-anchor="start" font-size="12" font-weight="400" fill="#eb6834">0.295</text>
+<text x="652" y="376" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.488</text>
+<text x="718" y="376" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.721</text>
+<text x="430" y="412" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">q 是在所有看得見的分叉上都出區塊的驗證者比例；</text>
+<text x="430" y="428" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">他們的區塊同時在公開鏈與攻擊者分叉上，</text>
+<text x="430" y="444" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">所以公開鏈的確認被灌水。</text>
+<text x="430" y="466" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">假設：攻擊者的分叉對這些驗證者可見。</text>
+<rect x="18" y="520" width="384" height="240" rx="5" fill="#d94040" opacity="0.07" stroke="#d94040" stroke-width="1"/>
+<text x="30" y="542" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">長程攻擊（真實 Ed25519 簽章，10 個驗證者）</text>
+<text x="30" y="562" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">✓ 誠實鏈（200 個區塊）驗證有效</text>
+<text x="30" y="584" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">✓ 攻擊者用 7 把舊金鑰偽造的 240 個區塊也有效</text>
+<text x="30" y="610" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">新節點用「最長有效鏈」規則：選了 攻擊者 的鏈</text>
+<text x="30" y="634" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">同一個節點加上高度 150 的檢查點：選了誠實鏈</text>
+<text x="30" y="666" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">偽造 240 個區塊 = 1680 個簽章，約 0.046 秒</text>
+<text x="30" y="694" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">（7 把舊金鑰占當時 70%，超過 2/3 的法定人數）</text>
+<text x="30" y="712" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">（金鑰已提領質押，罰不到）</text>
+<rect x="418" y="520" width="384" height="240" rx="5" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="1"/>
+<text x="430" y="542" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">偽造成本：PoS 簽章 vs PoW（240 個區塊）</text>
+<text x="430" y="566" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">PoS 簽章</text>
+<rect x="510" y="554" width="2.0" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="520" y="567" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">0.046 秒</text>
+<text x="430" y="598" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">PoW 估計</text>
+<rect x="510" y="586" width="180.0" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="698" y="599" text-anchor="start" font-size="12" font-weight="700" fill="#eb6834">7 秒</text>
+<text x="430" y="634" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">PoW 玩具：16 位元難度，量 20 個區塊再外推。</text>
+<text x="430" y="652" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">倍數取決於我選的難度，沒有普遍意義；</text>
+<text x="430" y="670" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">重點是 PoW 成本隨工作量增加，</text>
+<text x="430" y="688" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">PoS 偽造只需要簽章。</text>
+<rect x="10" y="780" width="800" height="212" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="804" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 記憶與沒有涵蓋</text>
+<rect x="18" y="814" width="384" height="168" rx="5" fill="#1baf7a" opacity="0.06" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="836" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">記憶（沒核對）</text>
+<text x="30" y="860" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Casper FFG、Tendermint 對雙重簽署罰沒質押。</text>
+<text x="30" y="882" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">弱主觀性：新節點需要可信的近期檢查點；</text>
+<text x="30" y="904" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">過了解鎖期的舊金鑰罰不到，是長程攻擊的核心。</text>
+<text x="30" y="926" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">前向安全簽章（如 Algorand）：簽完銷毀舊金鑰。</text>
+<rect x="418" y="814" width="384" height="168" rx="5" fill="#d94040" opacity="0.05" stroke="#d94040" stroke-width="1"/>
+<text x="430" y="836" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="430" y="860" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">真實 PoS 的分叉選擇規則（GHOST、LMD、Gasper）</text>
+<text x="430" y="882" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">解鎖期的長短與取捨、檢查點的信任問題</text>
+<text x="430" y="904" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">長程攻擊的幾種變體與真實案例</text>
+<text x="430" y="926" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">模型沒有網路延遲與多輪投票</text>
+</svg>
