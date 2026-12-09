@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1060" width="820" height="1060" font-family="system-ui,sans-serif">
+<rect width="820" height="1060" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="260" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 能力與目標：Sybil 是能力，Eclipse 是目標</text>
+<text x="26" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="150" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#2a78d6">Sybil 攻擊</text>
+<text x="470" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#eb6834">Eclipse 攻擊</text>
+<line x1="18" y1="66" x2="802" y2="66" stroke="#eeeeee"/>
+<text x="26" y="84" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">性質</text>
+<text x="150" y="84" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">能力：偽造大量身分</text>
+<text x="470" y="84" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">目標：隔離單一受害者</text>
+<line x1="18" y1="99" x2="802" y2="99" stroke="#eeeeee"/>
+<text x="26" y="117" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">做什麼</text>
+<text x="150" y="117" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">讓假節點或帳號的數量壓過真實的</text>
+<text x="470" y="117" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">讓受害者所有對等連線都是攻擊者的</text>
+<line x1="18" y1="132" x2="802" y2="132" stroke="#eeeeee"/>
+<text x="26" y="150" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">沒有 Sybil</text>
+<text x="150" y="150" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">本身就是 Sybil</text>
+<text x="470" y="150" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">可以：劫持路由（BGP）或在路徑上攔截</text>
+<line x1="18" y1="165" x2="802" y2="165" stroke="#eeeeee"/>
+<text x="26" y="183" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">沒有 Eclipse</text>
+<text x="150" y="183" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">可以：操縱投票、聲譽、垃圾訊息</text>
+<text x="470" y="183" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">本身就是 Eclipse</text>
+<line x1="18" y1="198" x2="802" y2="198" stroke="#eeeeee"/>
+<text x="26" y="216" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">關係</text>
+<text x="150" y="216" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">用假節點灌滿位址表＝以 Sybil 實現 eclipse</text>
+<text x="470" y="216" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">同左</text>
+<text x="410" y="256" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">Sybil 也是 eclipse 的主要手段之一，另一個是 BGP 劫持（§15.5）。</text>
+<rect x="10" y="280" width="800" height="556" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="304" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 已驗證的結果（玩具模型，小規模）</text>
+<rect x="18" y="316" width="384" height="240" rx="5" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="338" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">要灌多少假位址（真實 1000 個）</text>
+<text x="30" y="358" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">占比 f</text>
+<text x="100" y="358" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">需假位址</text>
+<text x="190" y="358" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">全被控制</text>
+<text x="290" y="358" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">重啟 10 次</text>
+<text x="30" y="382" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">50%</text>
+<text x="100" y="382" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1000</text>
+<text x="190" y="382" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.004</text>
+<text x="290" y="382" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.038</text>
+<text x="30" y="408" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">80%</text>
+<text x="100" y="408" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">4000</text>
+<text x="190" y="408" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.168</text>
+<text x="290" y="408" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.841</text>
+<text x="30" y="434" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">90%</text>
+<text x="100" y="434" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">9000</text>
+<text x="190" y="434" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.430</text>
+<text x="290" y="434" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.996</text>
+<text x="30" y="460" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">95%</text>
+<text x="100" y="460" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">19000</text>
+<text x="190" y="460" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.663</text>
+<text x="290" y="460" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.000</text>
+<text x="30" y="486" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">99%</text>
+<text x="100" y="486" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">99000</text>
+<text x="190" y="486" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.923</text>
+<text x="290" y="486" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.000</text>
+<text x="30" y="522" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">全被控制 ≈ f^8（8 個出站連線）；重啟＝每次重新抽籤。</text>
+<text x="30" y="540" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">需假位址 ≈ 1000 × f / (1 − f)。</text>
+<rect x="418" y="316" width="384" height="240" rx="5" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="1"/>
+<text x="430" y="338" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">瓶頸是「不同的 IP 群」，不是位址數量</text>
+<text x="430" y="356" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">攻擊者灌 20,000 個位址，占位址表的比例：</text>
+<text x="430" y="380" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">1 群</text>
+<rect x="480" y="368" width="35.8" height="13" fill="#7c56c8" opacity="0.88"/>
+<text x="523.7734075720501" y="380" text-anchor="start" font-size="11.5" font-weight="700" fill="#7c56c8">0.16</text>
+<text x="430" y="400" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">2 群</text>
+<rect x="480" y="388" width="68.2" height="13" fill="#7c56c8" opacity="0.88"/>
+<text x="556.20040172899" y="400" text-anchor="start" font-size="11.5" font-weight="700" fill="#7c56c8">0.31</text>
+<text x="430" y="420" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">4 群</text>
+<rect x="480" y="408" width="107.8" height="13" fill="#7c56c8" opacity="0.88"/>
+<text x="595.8033021551129" y="420" text-anchor="start" font-size="11.5" font-weight="700" fill="#7c56c8">0.49</text>
+<text x="430" y="440" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">8 群</text>
+<rect x="480" y="428" width="162.0" height="13" fill="#7c56c8" opacity="0.88"/>
+<text x="650.0477949424627" y="440" text-anchor="start" font-size="11.5" font-weight="700" fill="#7c56c8">0.74</text>
+<text x="430" y="460" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">16 群</text>
+<rect x="480" y="448" width="200.9" height="13" fill="#d94040" opacity="0.88"/>
+<text x="688.9031279216864" y="460" text-anchor="start" font-size="11.5" font-weight="700" fill="#d94040">0.91</text>
+<text x="430" y="480" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">32 群</text>
+<rect x="480" y="468" width="220.0" height="13" fill="#d94040" opacity="0.88"/>
+<text x="708.0" y="480" text-anchor="start" font-size="11.5" font-weight="700" fill="#d94040">1.00</text>
+<text x="430" y="500" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">64 群</text>
+<rect x="480" y="488" width="220.0" height="13" fill="#d94040" opacity="0.88"/>
+<text x="708.0" y="500" text-anchor="start" font-size="11.5" font-weight="700" fill="#d94040">1.00</text>
+<text x="430" y="520" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">256 群</text>
+<rect x="480" y="508" width="220.0" height="13" fill="#d94040" opacity="0.88"/>
+<text x="708.0" y="520" text-anchor="start" font-size="11.5" font-weight="700" fill="#d94040">1.00</text>
+<text x="430" y="540" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">每個 IP 群只能碰到 8 個桶（簡化的分桶設計）。</text>
+<rect x="18" y="566" width="384" height="262" rx="5" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="588" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">PoW：拆成多個身分，不改變出塊比例</text>
+<text x="30" y="606" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">攻擊者有 10% 算力，拆成 k 個身分：</text>
+<text x="30" y="637" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">k = 1</text>
+<rect x="100" y="624" width="109.3" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="217.34" y="637" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">0.099</text>
+<text x="30" y="667" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">k = 10</text>
+<rect x="100" y="654" width="111.6" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="219.57666666666665" y="667" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">0.101</text>
+<text x="30" y="697" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">k = 100</text>
+<rect x="100" y="684" width="108.5" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="216.49666666666667" y="697" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">0.099</text>
+<text x="30" y="730" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">出塊權重取決於算力，與身分數量無關。</text>
+<text x="30" y="750" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">（PoS 的權重是質押量，同理，這點我沒有另外模擬）</text>
+<rect x="418" y="566" width="384" height="262" rx="5" fill="#d94040" opacity="0.07" stroke="#d94040" stroke-width="1"/>
+<text x="430" y="588" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">一人一票：Sybil 直接打穿</text>
+<text x="430" y="606" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">1000 個誠實投票者，攻擊者有 k 個假身分：</text>
+<text x="430" y="637" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">k = 10</text>
+<rect x="500" y="624" width="2.2" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="510.1782178217822" y="637" text-anchor="start" font-size="12" font-weight="700" fill="#eb6834">0.010</text>
+<text x="430" y="667" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">k = 100</text>
+<rect x="500" y="654" width="20.0" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="528.0" y="667" text-anchor="start" font-size="12" font-weight="700" fill="#eb6834">0.091</text>
+<text x="430" y="697" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">k = 1000</text>
+<rect x="500" y="684" width="110.0" height="16" fill="#d94040" opacity="0.88"/>
+<text x="618.0" y="697" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.500</text>
+<text x="430" y="727" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">k = 1001</text>
+<rect x="500" y="714" width="110.1" height="16" fill="#d94040" opacity="0.88"/>
+<text x="618.0549725137431" y="727" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.500</text>
+<text x="430" y="757" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">k = 5000</text>
+<rect x="500" y="744" width="183.3" height="16" fill="#d94040" opacity="0.88"/>
+<text x="691.3333333333334" y="757" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.833</text>
+<text x="430" y="790" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">1001 個假身分就過半；身分便宜時，投票就沒意義。</text>
+<rect x="10" y="846" width="800" height="206" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="870" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 記憶與沒有涵蓋</text>
+<rect x="18" y="880" width="384" height="162" rx="5" fill="#1baf7a" opacity="0.06" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="902" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">記憶（沒核對）</text>
+<text x="30" y="926" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Douceur 2002：提出 Sybil 攻擊的名稱，</text>
+<text x="30" y="948" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">沒有可信的中央機構就無法完全阻止。</text>
+<text x="30" y="970" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">比特幣位址管理（新舊表、依 IP 群分桶）。</text>
+<text x="30" y="992" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">對策：讓身分有成本（PoW、PoS）、分散對等端。</text>
+<rect x="418" y="880" width="384" height="162" rx="5" fill="#d94040" opacity="0.05" stroke="#d94040" stroke-width="1"/>
+<text x="430" y="902" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="430" y="926" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">真實比特幣位址管理的參數與替換規則</text>
+<text x="430" y="948" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">入站連線被占滿的情況</text>
+<text x="430" y="970" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">信任圖式防禦（SybilGuard、SybilLimit）</text>
+<text x="430" y="992" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">這些模型都是玩具，只示意方向</text>
+</svg>
