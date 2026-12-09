@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
-<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
-<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">同一個骨架：還原 nonce 點 R</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 552 1692" width="552" height="1692" font-family="system-ui,sans-serif">
+<rect width="552" height="1692" fill="#fcfcfb" rx="10"/>
+<g transform="translate(-10.00,-10.00) scale(2.0)">
+<rect x="10.0" y="10" width="266.0" height="266.0" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="143.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">同一個骨架：還原 nonce 點 R</text>
 <rect x="18" y="38" width="246" height="62" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
 <text x="26.0" y="52.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#2a78d6">Schnorr</text>
 <text x="26.0" y="65.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">e = H(R, P, m)    s = k + e·x</text>
@@ -18,7 +19,9 @@
 <text x="26.0" y="213.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">Schnorr R = sG − eP；ECDSA R = (z/s)G + (r/s)P</text>
 <text x="26.0" y="226.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">ECDSA 只留 x(R)，驗證得 R 與 −R 兩個候選</text>
 <text x="141.0" y="262.0" text-anchor="middle" font-size="5.5" font-weight="400" fill="#898781">血統與專利歷史是記憶，沒有核對</text>
-<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+</g>
+<g transform="translate(-554.00,532.00) scale(2.0)">
+<rect x="282.0" y="10" width="266.0" height="280.0" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
 <text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">線性帶來的差別（已驗證）</text>
 <rect x="290" y="38" width="250" height="57" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
 <text x="298.0" y="51.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">① 簽章聚合</text>
@@ -36,8 +39,10 @@
 <text x="298.0" y="240.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">④ 可塑性與 nonce</text>
 <text x="298.0" y="255.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">BIP340 的 (R, N−s) 不通過；ECDSA 的 (r, N−s) 通過</text>
 <text x="298.0" y="268.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">兩者同一 nonce 簽兩個訊息，都洩漏私鑰（已還原）</text>
-<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">BIP340 實作核對</text>
+</g>
+<g transform="translate(-1106.00,1102.00) scale(2.0)">
+<rect x="558.0" y="10" width="266.0" height="280.0" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="691.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">BIP340 實作核對</text>
 <rect x="566" y="38" width="236" height="76" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
 <text x="574.0" y="52.0" text-anchor="start" font-size="6.1" font-weight="700" fill="#0b0b0b">我寫的 BIP340（私鑰 = 3，訊息全 0）</text>
 <text x="574.0" y="66.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">公鑰 x 座標：與記憶中的官方向量相同</text>
@@ -56,4 +61,5 @@
 <text x="574.0" y="241.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">Taproot 的實際體積節省、專利歷史</text>
 <text x="574.0" y="253.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">兩者皆被 Shor 破解屬推論，無實驗</text>
 <text x="574.0" y="270.0" text-anchor="start" font-size="5.5" font-weight="700" fill="#d94040">以上皆為小規模實驗，非安全性證明</text>
+</g>
 </svg>

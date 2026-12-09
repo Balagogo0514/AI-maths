@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
-<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
-<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">AI 相關威脅與對策</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 552 1710" width="552" height="1710" font-family="system-ui,sans-serif">
+<rect width="552" height="1710" fill="#fcfcfb" rx="10"/>
+<g transform="translate(-10.00,-10.00) scale(2.0)">
+<rect x="10.0" y="10" width="266.0" height="280.0" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="143.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">AI 相關威脅與對策</text>
 <text x="141.0" y="42.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">沒有公開證據顯示 AI 破解主流密碼的數學</text>
 <rect x="18" y="50" width="246" height="31" rx="4" fill="#eb6834" opacity="0.09" stroke="#eb6834" stroke-width="0.9"/>
 <text x="24.0" y="63.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#0b0b0b">弱隨機數</text>
@@ -23,7 +24,9 @@
 <text x="24.0" y="250.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#7c56c8">MFA、通行金鑰、帶外確認（記憶）</text>
 <text x="141.0" y="266.0" text-anchor="middle" font-size="6.3" font-weight="700" fill="#d94040">長期的數學威脅是量子電腦，不是 AI</text>
 <text x="141.0" y="278.0" text-anchor="middle" font-size="5.7" font-weight="400" fill="#898781">（只是搜尋找到的狀況，不是證明）</text>
-<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+</g>
+<g transform="translate(-554.00,560.00) scale(2.0)">
+<rect x="282.0" y="10" width="266.0" height="280.0" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
 <text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">已驗證的防禦原理</text>
 <rect x="290" y="36" width="250" height="38" rx="4" fill="#d94040" opacity="0.06" stroke="#d94040" stroke-width="0.9"/>
 <text x="298.0" y="50.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">✓ 弱亂數必須淘汰：MT19937 只需 624 個輸出</text>
@@ -64,8 +67,10 @@
 <text x="530.0" y="248.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#1baf7a">0.060 秒</text>
 <text x="298.0" y="264.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#898781">→ 猜測速率差約 27 萬倍；avalanche 只是必要條件，不是安全證明</text>
 <text x="298.0" y="277.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#0b0b0b">隨機 6 個 diceware 單字 ≈ 77.5 位元</text>
-<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">區塊鏈的具體清單</text>
+</g>
+<g transform="translate(-1106.00,1130.00) scale(2.0)">
+<rect x="558.0" y="10" width="266.0" height="275.0" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="691.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">區塊鏈的具體清單</text>
 <rect x="566" y="38" width="236" height="47" rx="4" fill="#2a78d6" opacity="0.08" stroke="#2a78d6" stroke-width="0.9"/>
 <text x="572.0" y="50.0" text-anchor="start" font-size="6.5" font-weight="700" fill="#0b0b0b">簽章隨機數</text>
 <text x="572.0" y="64.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">不重複使用；重用會洩漏私鑰（已驗證）</text>
@@ -84,4 +89,5 @@
 <text x="572.0" y="231.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">FN-DSA（FALCON）仍為 FIPS 206 草案（搜尋）</text>
 <text x="684.0" y="258.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#0b0b0b">後量子簽章通常比 ECDSA 大得多（記憶）</text>
 <text x="684.0" y="271.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#d94040">沒有針對具體系統做威脅分析</text>
+</g>
 </svg>

@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
-<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
-<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">同一類簽章，不同做法</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 552 1720" width="552" height="1720" font-family="system-ui,sans-serif">
+<rect width="552" height="1720" fill="#fcfcfb" rx="10"/>
+<g transform="translate(-10.00,-10.00) scale(2.0)">
+<rect x="10.0" y="10" width="266.0" height="280.0" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="143.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">同一類簽章，不同做法</text>
 <text x="88.0" y="46.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#eb6834">ECDSA</text>
 <text x="172.0" y="46.0" text-anchor="start" font-size="6.6" font-weight="700" fill="#2a78d6">Ed25519</text>
 <line x1="16.0" y1="54.0" x2="266.0" y2="54.0" stroke="#e8e8e8" stroke-width="0.6"/>
@@ -37,7 +38,9 @@
 <text x="88.0" y="248.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">1</text>
 <text x="172.0" y="248.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">8</text>
 <text x="141.0" y="278.0" text-anchor="middle" font-size="5.4" font-weight="400" fill="#898781">（欄位內容含記憶：血統與設計細節；大小為量測）</text>
-<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+</g>
+<g transform="translate(-554.00,560.00) scale(2.0)">
+<rect x="282.0" y="10" width="266.0" height="280.0" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
 <text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">實測到的行為（已驗證）</text>
 <rect x="290" y="38" width="250" height="57" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
 <text x="298.0" y="51.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">① 可塑性</text>
@@ -55,8 +58,10 @@
 <text x="298.0" y="240.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">④ 與 Curve25519 同一條曲線</text>
 <text x="298.0" y="255.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">Ed25519 基點映射 u=(1+y)/(1−y)，得 u=9，</text>
 <text x="298.0" y="268.0" text-anchor="start" font-size="5.4" font-weight="400" fill="#0b0b0b">落在 Montgomery 曲線上：X25519（ECDH）與 Ed25519（簽章）是兩種座標</text>
-<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">速度（OpenSSL，100 位元組訊息）</text>
+</g>
+<g transform="translate(-1106.00,1130.00) scale(2.0)">
+<rect x="558.0" y="10" width="266.0" height="280.0" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
+<text x="691.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">速度（OpenSSL，100 位元組訊息）</text>
 <text x="574.0" y="46.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#898781">簽章（毫秒）</text>
 <text x="574.0" y="63.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">Ed25519</text>
 <rect x="660.0" y="54" width="11.8" height="11" fill="#2a78d6" opacity="0.85"/>
@@ -80,4 +85,5 @@
 <text x="574.0" y="255.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">安全性證明比較、批次驗證實測、</text>
 <text x="574.0" y="267.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">各函式庫對邊角簽章的實際差異；</text>
 <text x="574.0" y="279.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#0b0b0b">兩者皆被 Shor 破解屬推論</text>
+</g>
 </svg>
