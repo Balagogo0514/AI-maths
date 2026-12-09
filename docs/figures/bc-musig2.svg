@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 900" width="820" height="900" font-family="system-ui,sans-serif">
+<rect width="820" height="900" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="318" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 流程：兩輪，輸出一個普通 Schnorr 簽章</text>
+<rect x="18" y="44" width="784" height="48" rx="5" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="64" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">金鑰聚合</text>
+<text x="250" y="64" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">a_i = H(L, P_i)；Q = Σ a_i · P_i</text>
+<text x="250" y="83" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">L 是所有公鑰的雜湊</text>
+<rect x="18" y="98" width="784" height="48" rx="5" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="1"/>
+<text x="30" y="118" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">第 1 輪：公開兩個 nonce</text>
+<text x="250" y="118" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">每人送出 R_i1 = r_i1·G 與 R_i2 = r_i2·G</text>
+<text x="250" y="137" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">R_1 = Σ R_i1，R_2 = Σ R_i2</text>
+<rect x="18" y="152" width="784" height="48" rx="5" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="1"/>
+<text x="30" y="172" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">合併 nonce</text>
+<text x="250" y="172" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">b = H(Q, R_1, R_2, m)；R = R_1 + b · R_2</text>
+<text x="250" y="191" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">e = H(R, Q, m)</text>
+<rect x="18" y="206" width="784" height="48" rx="5" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="1"/>
+<text x="30" y="226" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">第 2 輪：部分簽章</text>
+<text x="250" y="226" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">s_i = r_i1 + b · r_i2 + e · a_i · x_i</text>
+<text x="250" y="245" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">每個 s_i 都能單獨檢查</text>
+<rect x="18" y="260" width="784" height="48" rx="5" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="280" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">加總與驗證</text>
+<text x="250" y="280" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">s = Σ s_i，輸出 (R, s)</text>
+<text x="250" y="299" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">驗證式 sG = R + eQ，與單人簽章相同</text>
+<text x="410" y="322" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">流程是簡化版；雜湊標籤是我自訂的，與 BIP327 標準不是逐位元相容。</text>
+<rect x="10" y="338" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="362" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 已驗證的結果</text>
+<rect x="18" y="374" width="384" height="132" rx="5" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="396" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">聚合簽章就是 BIP340 簽章</text>
+<text x="30" y="420" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2、3、5 個簽署者：聚合後都通過</text>
+<text x="30" y="439" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">BIP340 驗證式，簽章 64、公鑰 32 位元組，</text>
+<text x="30" y="458" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">與人數無關；換訊息驗證則失敗。</text>
+<rect x="418" y="374" width="384" height="132" rx="5" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="1"/>
+<text x="430" y="396" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">部分簽章可逐一檢查</text>
+<text x="430" y="420" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">s_i·G = (R_i1 + b·R_i2) + e·a_i·P_i</text>
+<text x="430" y="439" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">改壞第 2 人的部分簽章：逐一檢查抓得出，</text>
+<text x="430" y="458" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">聚合後的簽章也失敗。</text>
+<rect x="18" y="516" width="384" height="132" rx="5" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="1"/>
+<text x="30" y="538" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">金鑰係數擋下流氓公鑰</text>
+<text x="30" y="562" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">天真相加：攻擊者公布 qG − P1，</text>
+<text x="30" y="581" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">聚合公鑰 = qG（已驗證）。</text>
+<text x="30" y="600" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">加係數後不等於 qG；再試 200 次也沒成功。</text>
+<rect x="418" y="516" width="384" height="132" rx="5" fill="#d94040" opacity="0.07" stroke="#d94040" stroke-width="1"/>
+<text x="430" y="538" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">nonce 不能重複使用</text>
+<text x="430" y="562" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">同一人在 3 個訊息重用同一對 nonce，</text>
+<text x="430" y="581" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">只靠公開資料與自己的部分簽章，</text>
+<text x="430" y="600" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">就解出三個未知數，還原私鑰。</text>
+<text x="410" y="660" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">這些攻擊只是我試過的幾種，沒成功不等於安全性證明。</text>
+<rect x="10" y="678" width="800" height="212" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="702" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 記憶與沒有涵蓋</text>
+<rect x="18" y="712" width="384" height="166" rx="5" fill="#1baf7a" opacity="0.06" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="734" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">記憶（沒核對）</text>
+<text x="30" y="758" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">只用一個 nonce 時，多個流程同時進行會被</text>
+<text x="30" y="779" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">ROS 類攻擊偽造；兩個 nonce 加 b 是為了擋它。</text>
+<text x="30" y="800" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">MuSig1 要三輪；MuSig2 只要兩輪。</text>
+<text x="30" y="821" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">BIP327 是 BIP340 上的標準版本。</text>
+<rect x="418" y="712" width="384" height="166" rx="5" fill="#d94040" opacity="0.05" stroke="#d94040" stroke-width="1"/>
+<text x="430" y="734" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="430" y="758" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">與 BIP327 的逐位元一致、ROS 攻擊實作</text>
+<text x="430" y="779" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">安全性證明、門檻簽章（FROST）、適配器簽章</text>
+<text x="430" y="800" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">沒有模擬網路與惡意簽署者的完整對抗</text>
+<text x="430" y="821" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">兩者被 Shor 演算法破解屬推論，沒有實驗</text>
+<text x="430" y="842" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">所有驗證都是小規模，不是安全性證明</text>
+</svg>
