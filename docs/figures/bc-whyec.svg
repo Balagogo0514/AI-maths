@@ -1,60 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
-<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
-<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">體積：每筆交易都要帶</text>
-<text x="141.0" y="42.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">簽章 + 公鑰（位元組）</text>
-<text x="18.0" y="62.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">RSA-2048</text>
-<rect x="18.0" y="66" width="105.2" height="14" fill="#2a78d6" opacity="0.85"/>
-<rect x="123.2" y="66" width="120.8" height="14" fill="#7c56c8" opacity="0.85"/>
-<text x="18.0" y="98.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">簽章 256 + 公鑰 294 = 550</text>
-<text x="18.0" y="116.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">ECDSA secp256k1</text>
-<rect x="18.0" y="120" width="26.3" height="14" fill="#eb6834" opacity="0.85"/>
-<rect x="44.3" y="120" width="13.6" height="14" fill="#1baf7a" opacity="0.85"/>
-<text x="18.0" y="152.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">簽章 64（原始）+ 公鑰 33 = 97（DER 簽章約 72 → 約 105）</text>
-<rect x="18" y="164" width="246" height="120" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
-<text x="141.0" y="178.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">算術（假設的典型 P2PKH 交易，記憶）</text>
-<text x="26.0" y="193.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">1 輸入 2 輸出約 226 位元組，其中簽章加公鑰約 105</text>
-<text x="26.0" y="206.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#0b0b0b">換成 RSA-2048：226 → 671 位元組</text>
-<text x="26.0" y="219.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#eb6834">同樣的區塊空間，少裝約 2.97 倍的交易</text>
-<text x="26.0" y="236.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#898781">簽章與公鑰大小是量到的（已驗證）</text>
-<text x="26.0" y="248.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#d94040">226 位元組與 105 位元組是我記得的數字，</text>
-<text x="26.0" y="260.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#d94040">沒有核對；結論只是估算</text>
-<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">代數結構：三件 RSA 做不到的事（已驗證）</text>
-<rect x="290" y="38" width="250" height="70" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
-<text x="298.0" y="52.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">① 公開衍生子公鑰</text>
-<text x="298.0" y="65.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">子 sk = 父 sk + t；子 pk = 父 pk + t·G</text>
-<text x="298.0" y="78.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">只憑父公鑰就能算出子公鑰（5 個子金鑰全部相符）</text>
-<text x="298.0" y="91.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#1baf7a">→ 商家可替每筆訂單產生新地址，不需私鑰</text>
-<rect x="290" y="114" width="250" height="60" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
-<text x="298.0" y="128.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">② 由簽章恢復公鑰</text>
-<text x="298.0" y="141.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">給 (訊息雜湊, r, s) 與 1 位元恢復碼，算回公鑰：相符</text>
-<text x="298.0" y="154.0" text-anchor="start" font-size="5.6" font-weight="700" fill="#1baf7a">→ 交易可省下 33 位元組公鑰（以太坊的 v）</text>
-<rect x="290" y="180" width="250" height="66" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
-<text x="298.0" y="194.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">③ Schnorr 簽章聚合（天真版）</text>
-<text x="298.0" y="207.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">部分簽章相加 = 一個在「公鑰相加」下的普通簽章</text>
-<text x="298.0" y="220.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">s·G = R + e·Q 成立 → 64 位元組換掉兩個簽章與兩把公鑰</text>
-<text x="298.0" y="233.0" text-anchor="start" font-size="5.5" font-weight="700" fill="#d94040">單獨使用有流氓公鑰風險，需用 MuSig 等（記憶）</text>
-<text x="415.0" y="262.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#d94040">RSA 沒有對應的結構：推論，沒有嚴格證明</text>
-<text x="415.0" y="276.0" text-anchor="middle" font-size="5.6" font-weight="400" fill="#898781">簽章聚合只做了兩人的簡化版</text>
-<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">速度不是理由</text>
-<text x="684.0" y="42.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">驗證一個簽章（毫秒，OpenSSL）</text>
-<text x="574.0" y="63.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#0b0b0b">RSA-2048</text>
-<rect x="574.0" y="68" width="11.1" height="11" fill="#2a78d6" opacity="0.85"/>
-<text x="589.1" y="77.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#2a78d6">0.019</text>
-<text x="574.0" y="97.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#0b0b0b">ECDSA secp256k1</text>
-<rect x="574.0" y="102" width="150.0" height="11" fill="#eb6834" opacity="0.85"/>
-<text x="728.0" y="111.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#eb6834">0.251</text>
-<text x="684.0" y="132.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#0b0b0b">RSA 驗證約快 14 倍：RSA 在「每個節點都驗證」占優勢</text>
-<text x="684.0" y="148.0" text-anchor="middle" font-size="5.6" font-weight="400" fill="#898781">（專用函式庫會快得多，記憶，沒有量測）</text>
-<rect x="566" y="158" width="236" height="58" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
-<text x="684.0" y="172.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">金鑰產生（已驗證，少次）</text>
-<text x="574.0" y="186.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">RSA-2048 約 47 ms；secp256k1 約 0.26 ms（約 181 倍）</text>
-<text x="574.0" y="199.0" text-anchor="start" font-size="5.5" font-weight="400" fill="#898781">找 1024 位元質數：平均試 478 個候選（理論約 355；樣本小）</text>
-<rect x="566" y="222" width="236" height="62" rx="4" fill="#d94040" opacity="0.06" stroke="#d94040" stroke-width="0.9"/>
-<text x="684.0" y="236.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">沒有驗證的事</text>
-<text x="574.0" y="250.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">設計者當初為何選 secp256k1：未查證</text>
-<text x="574.0" y="263.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">以上是橢圓曲線的好處，不是設計者的理由</text>
-<text x="574.0" y="276.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">所有驗證都是小規模，不是安全性證明</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 830" width="820" height="830" font-family="system-ui,sans-serif">
+<rect width="820" height="830" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="250" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 體積：每筆交易都要帶簽章與公鑰</text>
+<text x="150" y="56" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">位元組（簽章 + 公鑰）</text>
+<text x="26" y="84" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">RSA-2048</text>
+<rect x="150" y="68" width="256.0" height="24" fill="#2a78d6" opacity="0.88"/>
+<rect x="406" y="68" width="294.0" height="24" fill="#7c56c8" opacity="0.88"/>
+<text x="278" y="85" text-anchor="middle" font-size="11.5" font-weight="700" fill="white">簽章 256</text>
+<text x="553" y="85" text-anchor="middle" font-size="11.5" font-weight="700" fill="white">公鑰 294（DER）</text>
+<text x="710" y="85" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">= 550</text>
+<text x="26" y="124" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">ECDSA</text>
+<text x="26" y="138" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">secp256k1</text>
+<rect x="150" y="108" width="64.0" height="24" fill="#eb6834" opacity="0.88"/>
+<rect x="214" y="108" width="33.0" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="258" y="125" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">簽章 64（原始）+ 公鑰 33（壓縮）= 97；DER 簽章約 72 → 約 105</text>
+<rect x="18" y="150" width="784" height="100" rx="5" fill="#1baf7a" opacity="0.06" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="170" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">算術（假設一筆 1 輸入 2 輸出的典型 P2PKH 交易約 226 位元組，這個前提是記憶，未核對）</text>
+<text x="30" y="190" text-anchor="start" font-size="12" font-weight="700" fill="#eb6834">換成 RSA-2048：226 → 671 位元組，同樣的區塊空間少裝約 2.97 倍的交易。</text>
+<text x="30" y="210" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">簽章與公鑰大小是量到的（已驗證）。</text>
+<text x="30" y="230" text-anchor="start" font-size="11.5" font-weight="700" fill="#d94040">226 與 105 位元組是我記得的數字，沒有核對；結論只是估算。</text>
+<rect x="10" y="270" width="800" height="262" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="294" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 代數結構：三件 RSA 做不到的事（皆已驗證）</text>
+<rect x="18" y="296" width="254" height="190" rx="5" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="320" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">① 公開衍生子公鑰</text>
+<text x="30" y="346" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">子私鑰 = 父私鑰 + t</text>
+<text x="30" y="366" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">子公鑰 = 父公鑰 + t·G</text>
+<text x="30" y="386" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">只憑父公鑰就算得出子公鑰</text>
+<text x="30" y="406" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">（5 個子金鑰全部相符）</text>
+<text x="30" y="426" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">→ 商家可替每筆訂單產生</text>
+<text x="30" y="446" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">新地址，不需要私鑰</text>
+<rect x="283" y="296" width="254" height="190" rx="5" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="1"/>
+<text x="295" y="320" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">② 由簽章恢復公鑰</text>
+<text x="295" y="346" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">給 (訊息雜湊, r, s)</text>
+<text x="295" y="366" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">與 1 位元恢復碼，</text>
+<text x="295" y="386" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">算回公鑰：相符</text>
+<text x="295" y="406" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b"></text>
+<text x="295" y="426" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">→ 交易可省下 33 位元組</text>
+<text x="295" y="446" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">公鑰（以太坊的 v，來自搜尋）</text>
+<rect x="548" y="296" width="254" height="190" rx="5" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="1"/>
+<text x="560" y="320" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">③ Schnorr 簽章聚合（天真版）</text>
+<text x="560" y="346" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">部分簽章相加，等於一個</text>
+<text x="560" y="366" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">在「公鑰相加」下的普通簽章</text>
+<text x="560" y="386" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">s·G = R + e·Q 成立</text>
+<text x="560" y="406" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">（只驗證了兩人）</text>
+<text x="560" y="426" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">單獨使用有流氓公鑰風險，</text>
+<text x="560" y="446" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">需用 MuSig 等（記憶）</text>
+<text x="410" y="510" text-anchor="middle" font-size="11.5" font-weight="700" fill="#d94040">RSA 沒有對應的結構：這是我的推論，沒有嚴格證明；簽章聚合只做了兩人的簡化版。</text>
+<rect x="10" y="542" width="800" height="278" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="566" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 速度不是理由</text>
+<text x="26" y="578" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">驗證一個簽章（毫秒，OpenSSL）</text>
+<text x="26" y="606" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">RSA-2048</text>
+<rect x="150" y="590" width="14.0" height="22" fill="#2a78d6" opacity="0.88"/>
+<text x="172.0104059539937" y="606" text-anchor="start" font-size="12" font-weight="700" fill="#2a78d6">0.019</text>
+<text x="26" y="638" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">ECDSA secp256k1</text>
+<rect x="150" y="622" width="190.0" height="22" fill="#eb6834" opacity="0.88"/>
+<text x="348.0" y="638" text-anchor="start" font-size="12" font-weight="700" fill="#eb6834">0.251</text>
+<text x="26" y="670" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">RSA 驗證約快 14 倍：每個節點都要驗證時，RSA 占優勢。</text>
+<text x="26" y="688" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">（專用的 libsecp256k1 會快得多：記憶，未量測。）</text>
+<rect x="18" y="704" width="392" height="106" rx="5" fill="#1baf7a" opacity="0.06" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="724" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">金鑰產生（已驗證，次數少）</text>
+<text x="30" y="744" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">RSA-2048 約 47 ms；secp256k1 約 0.26 ms（約 181 倍）</text>
+<text x="30" y="764" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">找 1024 位元質數：平均試 478 個候選</text>
+<text x="30" y="782" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">（理論約 355；只有 20 個樣本）</text>
+<rect x="424" y="578" width="378" height="232" rx="5" fill="#d94040" opacity="0.05" stroke="#d94040" stroke-width="1"/>
+<text x="436" y="602" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">沒有驗證的事</text>
+<text x="436" y="628" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">設計者當初為何選 secp256k1，</text>
+<text x="436" y="649" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">我沒有查證。</text>
+<text x="436" y="670" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b"></text>
+<text x="436" y="691" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">以上是橢圓曲線的好處，</text>
+<text x="436" y="712" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不是設計者的理由。</text>
+<text x="436" y="733" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b"></text>
+<text x="436" y="754" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">所有驗證都是小規模、單一機器，</text>
+<text x="436" y="775" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不是安全性證明。</text>
 </svg>
