@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1010" width="820" height="1010" font-family="system-ui,sans-serif">
+<rect width="820" height="1010" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="250" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 同樣是「私下挖、之後公開」，目的與門檻不同</text>
+<text x="26" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="150" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#2a78d6">51% 攻擊</text>
+<text x="470" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#eb6834">自私挖礦</text>
+<line x1="18" y1="66" x2="802" y2="66" stroke="#eeeeee"/>
+<text x="26" y="84" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">做法</text>
+<text x="150" y="84" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">私下挖一條更長的鏈，公開後蓋掉主鏈</text>
+<text x="470" y="84" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">私下挖，適時公開，讓誠實區塊變孤塊</text>
+<line x1="18" y1="99" x2="802" y2="99" stroke="#eeeeee"/>
+<text x="26" y="117" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">目的</text>
+<text x="150" y="117" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">改寫歷史：雙花、審查交易</text>
+<text x="470" y="117" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">多拿獎勵：提高自己占主鏈的比例</text>
+<line x1="18" y1="132" x2="802" y2="132" stroke="#eeeeee"/>
+<text x="26" y="150" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">算力門檻</text>
+<text x="150" y="150" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">超過 50% 保證成功；低於仍有機率</text>
+<text x="470" y="150" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">約 1/3（γ=0）、約 1/4（γ=0.5）</text>
+<line x1="18" y1="165" x2="802" y2="165" stroke="#eeeeee"/>
+<text x="26" y="183" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">已確認交易</text>
+<text x="150" y="183" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">可以倒回任意深度</text>
+<text x="470" y="183" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">此策略每次只蓋掉最新 1 個誠實區塊</text>
+<line x1="18" y1="198" x2="802" y2="198" stroke="#eeeeee"/>
+<text x="26" y="216" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">見效時間</text>
+<text x="150" y="216" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">立刻（雙花可馬上拿到錢）</text>
+<text x="470" y="216" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">難度調整之後才有利</text>
+<text x="410" y="246" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">「只蓋掉 1 個區塊」是由策略結構推論，我沒有另外量測深度；公式與歷史背景為記憶。</text>
+<rect x="10" y="270" width="800" height="486" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="294" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 已驗證的結果（玩具模擬，300,000 個挖礦步驟）</text>
+<rect x="18" y="306" width="384" height="206" rx="5" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="1"/>
+<text x="30" y="328" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">超過一半時合流：私有領先量的漂移</text>
+<text x="30" y="358" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">α = 0.45</text>
+<rect x="110" y="346" width="10.7" height="16" fill="#7c56c8" opacity="0.88"/>
+<text x="128.72387453728288" y="359" text-anchor="start" font-size="12" font-weight="700" fill="#7c56c8">最終領先 1</text>
+<text x="30" y="396" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">α = 0.50</text>
+<rect x="110" y="384" width="99.5" height="16" fill="#d94040" opacity="0.88"/>
+<text x="217.47599431438852" y="397" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">最終領先 619</text>
+<text x="30" y="434" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">α = 0.55</text>
+<rect x="110" y="422" width="159.8" height="16" fill="#d94040" opacity="0.88"/>
+<text x="277.8293775957526" y="435" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">最終領先 30659</text>
+<text x="30" y="462" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">預測漂移 (2α−1)×300000：α=0.55 為 30,000；</text>
+<text x="30" y="478" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">α≥0.51 時自私挖礦者的主鏈占比是 100%。</text>
+<text x="30" y="498" text-anchor="start" font-size="10.5" font-weight="400" fill="#6f6d68">（長條為對數尺度）</text>
+<rect x="418" y="306" width="384" height="206" rx="5" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="1"/>
+<text x="430" y="328" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">低於一半也能倒回歷史：追平機率</text>
+<text x="430" y="350" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">算力</text>
+<text x="500" y="350" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">z = 1</text>
+<text x="572" y="350" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">z = 3</text>
+<text x="644" y="350" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">z = 6</text>
+<text x="716" y="350" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">z = 12</text>
+<text x="430" y="372" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">30%</text>
+<text x="500" y="372" text-anchor="start" font-size="12" font-weight="400" fill="#eb6834">0.601</text>
+<text x="572" y="372" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.325</text>
+<text x="644" y="372" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.158</text>
+<text x="716" y="372" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.043</text>
+<text x="430" y="394" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">40%</text>
+<text x="500" y="394" text-anchor="start" font-size="12" font-weight="400" fill="#eb6834">0.802</text>
+<text x="572" y="394" text-anchor="start" font-size="12" font-weight="400" fill="#eb6834">0.639</text>
+<text x="644" y="394" text-anchor="start" font-size="12" font-weight="400" fill="#eb6834">0.488</text>
+<text x="716" y="394" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.327</text>
+<text x="430" y="416" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">45%</text>
+<text x="500" y="416" text-anchor="start" font-size="12" font-weight="400" fill="#eb6834">0.900</text>
+<text x="572" y="416" text-anchor="start" font-size="12" font-weight="400" fill="#eb6834">0.813</text>
+<text x="644" y="416" text-anchor="start" font-size="12" font-weight="400" fill="#eb6834">0.733</text>
+<text x="716" y="416" text-anchor="start" font-size="12" font-weight="400" fill="#eb6834">0.620</text>
+<text x="430" y="438" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">51%</text>
+<text x="500" y="438" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.000</text>
+<text x="572" y="438" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.000</text>
+<text x="644" y="438" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.000</text>
+<text x="716" y="438" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.999</text>
+<text x="430" y="460" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">55%</text>
+<text x="500" y="460" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.000</text>
+<text x="572" y="460" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.000</text>
+<text x="644" y="460" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.000</text>
+<text x="716" y="460" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.000</text>
+<text x="430" y="494" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">z 是誠實鏈已有的確認數；51% 以上幾乎必成功。</text>
+<rect x="18" y="522" width="384" height="206" rx="5" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="544" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">難度調整前後（γ = 0）</text>
+<text x="30" y="566" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">算力</text>
+<text x="90" y="566" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">調整前</text>
+<text x="160" y="566" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">誠實基準</text>
+<text x="245" y="566" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">調整後</text>
+<text x="320" y="566" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">有利？</text>
+<text x="30" y="588" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">30%</text>
+<text x="90" y="588" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.216</text>
+<text x="160" y="588" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.300</text>
+<text x="245" y="588" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.274</text>
+<text x="320" y="588" text-anchor="start" font-size="11.5" font-weight="700" fill="#d94040">不利</text>
+<text x="30" y="610" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">35%</text>
+<text x="90" y="610" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.277</text>
+<text x="160" y="610" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.350</text>
+<text x="245" y="610" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.369</text>
+<text x="320" y="610" text-anchor="start" font-size="11.5" font-weight="700" fill="#12805a">調整後有利</text>
+<text x="30" y="632" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">40%</text>
+<text x="90" y="632" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.342</text>
+<text x="160" y="632" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.400</text>
+<text x="245" y="632" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.486</text>
+<text x="320" y="632" text-anchor="start" font-size="11.5" font-weight="700" fill="#12805a">調整後有利</text>
+<text x="30" y="654" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">45%</text>
+<text x="90" y="654" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.414</text>
+<text x="160" y="654" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.450</text>
+<text x="245" y="654" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.656</text>
+<text x="320" y="654" text-anchor="start" font-size="11.5" font-weight="700" fill="#12805a">調整後有利</text>
+<text x="30" y="690" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">「調整前」＝每個挖礦步驟進入主鏈的區塊數；</text>
+<text x="30" y="706" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">「調整後」＝主鏈占比，出塊速度恢復固定之後。</text>
+<rect x="418" y="522" width="384" height="206" rx="5" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="1"/>
+<text x="430" y="544" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">自私挖礦留下的痕跡（γ = 0）</text>
+<text x="430" y="566" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">算力</text>
+<text x="482" y="566" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">誠實區塊被蓋掉</text>
+<text x="590" y="566" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">領先 ≥ 6 的時間</text>
+<text x="692" y="566" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">最大領先</text>
+<text x="430" y="590" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">30%</text>
+<text x="482" y="590" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">18.3%</text>
+<text x="590" y="590" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.4%</text>
+<text x="692" y="590" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">12</text>
+<text x="430" y="614" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">40%</text>
+<text x="482" y="614" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">39.5%</text>
+<text x="590" y="614" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">6.2%</text>
+<text x="692" y="614" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">20</text>
+<text x="430" y="638" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">45%</text>
+<text x="482" y="638" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">60.5%</text>
+<text x="590" y="638" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">24.6%</text>
+<text x="692" y="638" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">42</text>
+<text x="430" y="676" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">領先 ≥ 6 時，手上的私有鏈已夠做深度改寫，</text>
+<text x="430" y="692" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">這是自私挖礦與 51% 攻擊的銜接處。</text>
+<rect x="10" y="766" width="800" height="234" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="790" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 記憶與沒有涵蓋</text>
+<rect x="18" y="800" width="384" height="190" rx="5" fill="#1baf7a" opacity="0.06" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="822" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">記憶（沒核對）</text>
+<text x="30" y="848" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">自私挖礦出自 Eyal 與 Sirer（2014），</text>
+<text x="30" y="870" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">門檻公式 (1−γ)/(3−2γ) 來自該文。</text>
+<text x="30" y="892" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">比特幣約每 2016 個區塊調整一次難度。</text>
+<text x="30" y="914" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">51% 攻擊曾發生在一些小型 PoW 鏈，</text>
+<text x="30" y="936" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">細節未核對；「51%」是通俗說法。</text>
+<rect x="418" y="800" width="384" height="190" rx="5" fill="#d94040" opacity="0.05" stroke="#d94040" stroke-width="1"/>
+<text x="430" y="822" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="430" y="848" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">網路延遲、幣價與獎勵變動、多個攻擊者</text>
+<text x="430" y="870" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">礦池行為、其他策略（如 stubborn mining）</text>
+<text x="430" y="892" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">PoS 鏈上的對應攻擊</text>
+<text x="430" y="914" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">偵測方法與各鏈的確認數建議</text>
+<text x="430" y="936" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">模擬是玩具模型，不是真實鏈的行為</text>
+</svg>
