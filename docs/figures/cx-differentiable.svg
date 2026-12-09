@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 860" width="820" height="860" font-family="system-ui,sans-serif">
+<rect width="820" height="860" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="360" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 複可微：差商與 h 從哪個方向趨近無關</text>
+<text x="26" y="52" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">在 z0 = 0.7 + 0.4i，h 取 16 個方向、長度 10⁻⁶，把差商 (f(z0+h) − f(z0))/h 畫在複平面上。</text>
+<rect x="50" y="92" width="300" height="240" fill="white" stroke="#d0d0d0"/>
+<line x1="50.0" y1="92.0" x2="50.0" y2="332.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="50.0" y="345" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="175.0" y1="92.0" x2="175.0" y2="332.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="175.0" y="345" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1</text>
+<line x1="300.0" y1="92.0" x2="300.0" y2="332.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="300.0" y="345" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">2</text>
+<line x1="50.0" y1="332.0" x2="350.0" y2="332.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="45" y="335.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="50.0" y1="182.0" x2="350.0" y2="182.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="45" y="185.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">1</text>
+<text x="200" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#12805a">全純 z²：16 個點重疊在 1.4+0.8i</text>
+<circle cx="225.0" cy="212.0" r="4" fill="#12805a" stroke="#12805a" stroke-width="1" opacity="0.7"/>
+<circle cx="225.0" cy="212.0" r="4" fill="#12805a" stroke="#12805a" stroke-width="1" opacity="0.7"/>
+<circle cx="225.0" cy="212.0" r="4" fill="#12805a" stroke="#12805a" stroke-width="1" opacity="0.7"/>
+<circle cx="225.0" cy="212.0" r="4" fill="#12805a" stroke="#12805a" stroke-width="1" opacity="0.7"/>
+<circle cx="225.0" cy="212.0" r="4" fill="#12805a" stroke="#12805a" stroke-width="1" opacity="0.7"/>
+<circle cx="225.0" cy="212.0" r="4" fill="#12805a" stroke="#12805a" stroke-width="1" opacity="0.7"/>
+<circle cx="225.0" cy="212.0" r="4" fill="#12805a" stroke="#12805a" stroke-width="1" opacity="0.7"/>
+<circle cx="225.0" cy="212.0" r="4" fill="#12805a" stroke="#12805a" stroke-width="1" opacity="0.7"/>
+<circle cx="225.0" cy="212.0" r="4" fill="#12805a" stroke="#12805a" stroke-width="1" opacity="0.7"/>
+<circle cx="225.0" cy="212.0" r="4" fill="#12805a" stroke="#12805a" stroke-width="1" opacity="0.7"/>
+<circle cx="225.0" cy="212.0" r="4" fill="#12805a" stroke="#12805a" stroke-width="1" opacity="0.7"/>
+<circle cx="225.0" cy="212.0" r="4" fill="#12805a" stroke="#12805a" stroke-width="1" opacity="0.7"/>
+<circle cx="225.0" cy="212.0" r="4" fill="#12805a" stroke="#12805a" stroke-width="1" opacity="0.7"/>
+<circle cx="225.0" cy="212.0" r="4" fill="#12805a" stroke="#12805a" stroke-width="1" opacity="0.7"/>
+<circle cx="225.0" cy="212.0" r="4" fill="#12805a" stroke="#12805a" stroke-width="1" opacity="0.7"/>
+<circle cx="225.0" cy="212.0" r="4" fill="#12805a" stroke="#12805a" stroke-width="1" opacity="0.7"/>
+<text x="200" y="358" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">實部（橫軸）、虛部（縱軸）</text>
+<rect x="450" y="92" width="300" height="240" fill="white" stroke="#d0d0d0"/>
+<line x1="450.0" y1="92.0" x2="450.0" y2="332.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="450.0" y="345" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">-2</text>
+<line x1="525.0" y1="92.0" x2="525.0" y2="332.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="525.0" y="345" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">-1</text>
+<line x1="600.0" y1="92.0" x2="600.0" y2="332.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="600.0" y="345" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="675.0" y1="92.0" x2="675.0" y2="332.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="675.0" y="345" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1</text>
+<line x1="750.0" y1="92.0" x2="750.0" y2="332.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="750.0" y="345" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">2</text>
+<line x1="450.0" y1="332.0" x2="750.0" y2="332.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="445" y="335.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">-2</text>
+<line x1="450.0" y1="272.0" x2="750.0" y2="272.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="445" y="275.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">-1</text>
+<line x1="450.0" y1="212.0" x2="750.0" y2="212.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="445" y="215.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="450.0" y1="152.0" x2="750.0" y2="152.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="445" y="155.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">1</text>
+<line x1="450.0" y1="92.0" x2="750.0" y2="92.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="445" y="95.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">2</text>
+<line x1="600.0" y1="92.0" x2="600.0" y2="332.0" stroke="#999" stroke-width="1"/>
+<line x1="450.0" y1="212.0" x2="750.0" y2="212.0" stroke="#999" stroke-width="1"/>
+<text x="600" y="82" text-anchor="middle" font-size="12" font-weight="700" fill="#d94040">非全純 conj(z)：16 個點落在單位圓上（8 個不同位置）</text>
+<circle cx="675.0" cy="212.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.7"/>
+<circle cx="653.0" cy="254.4" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.7"/>
+<circle cx="600.0" cy="272.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.7"/>
+<circle cx="547.0" cy="254.4" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.7"/>
+<circle cx="525.0" cy="212.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.7"/>
+<circle cx="547.0" cy="169.6" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.7"/>
+<circle cx="600.0" cy="152.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.7"/>
+<circle cx="653.0" cy="169.6" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.7"/>
+<circle cx="675.0" cy="212.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.7"/>
+<circle cx="653.0" cy="254.4" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.7"/>
+<circle cx="600.0" cy="272.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.7"/>
+<circle cx="547.0" cy="254.4" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.7"/>
+<circle cx="525.0" cy="212.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.7"/>
+<circle cx="547.0" cy="169.6" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.7"/>
+<circle cx="600.0" cy="152.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.7"/>
+<circle cx="653.0" cy="169.6" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.7"/>
+<text x="600" y="358" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">實部（橫軸）、虛部（縱軸）</text>
+<rect x="10" y="380" width="800" height="470" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="404" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 判定結果（數值，浮點近似）</text>
+<text x="26" y="424" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">函數</text>
+<text x="150" y="424" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">16 個差商的最大差距</text>
+<text x="390" y="424" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">u_x − v_y</text>
+<text x="500" y="424" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">u_y + v_x</text>
+<text x="620" y="424" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">結論</text>
+<line x1="18" y1="434" x2="802" y2="434" stroke="#eeeeee"/>
+<text x="26" y="452" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">z²</text>
+<text x="150" y="452" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2.0e-06</text>
+<text x="390" y="452" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">5.6e-11</text>
+<text x="500" y="452" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">5.6e-11</text>
+<text x="620" y="452" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">全純</text>
+<line x1="18" y1="466" x2="802" y2="466" stroke="#eeeeee"/>
+<text x="26" y="484" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">e^z</text>
+<text x="150" y="484" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2.0e-06</text>
+<text x="390" y="484" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">5.6e-11</text>
+<text x="500" y="484" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">0.0e+00</text>
+<text x="620" y="484" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">全純</text>
+<line x1="18" y1="498" x2="802" y2="498" stroke="#eeeeee"/>
+<text x="26" y="516" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">sin z</text>
+<text x="150" y="516" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">（未算差商）</text>
+<text x="390" y="516" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">0.0e+00</text>
+<text x="500" y="516" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">2.8e-11</text>
+<text x="620" y="516" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">全純</text>
+<line x1="18" y1="530" x2="802" y2="530" stroke="#eeeeee"/>
+<text x="26" y="548" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">conj(z)</text>
+<text x="150" y="548" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2.0e+00</text>
+<text x="390" y="548" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">2.0e+00</text>
+<text x="500" y="548" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">0.0e+00</text>
+<text x="620" y="548" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">不是複可微</text>
+<line x1="18" y1="562" x2="802" y2="562" stroke="#eeeeee"/>
+<text x="26" y="580" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">|z|²</text>
+<text x="150" y="580" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1.6e+00</text>
+<text x="390" y="580" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.4e+00</text>
+<text x="500" y="580" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">8.0e-01</text>
+<text x="620" y="580" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">不是複可微</text>
+<rect x="18" y="632" width="784" height="200" rx="5" fill="#1baf7a" opacity="0.06" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="656" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">怎麼讀</text>
+<text x="30" y="682" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">複可微要求差商「與方向無關」：z² 與 e^z 的 16 個方向得到同一個值，sin z 的 Cauchy–Riemann 殘差也約為 0。</text>
+<text x="30" y="712" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">conj(z) 的差商是 e^(−2iθ)，隨方向轉圈，所以不是複可微；|z|² 也不是（只在 0 點可微）。</text>
+<text x="30" y="742" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">Cauchy–Riemann：寫 f = u + iv，複可微要求 u_x = v_y 且 u_y = −v_x。殘差約 10⁻¹¹ 就是通過。</text>
+<text x="30" y="772" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">沒有涵蓋：這是對幾個具體函數的數值檢查，不是證明；數值導數有 10⁻⁶ 到 10⁻¹¹ 的誤差。</text>
+</svg>
