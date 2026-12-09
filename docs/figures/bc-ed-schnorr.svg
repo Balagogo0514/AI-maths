@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 860" width="820" height="860" font-family="system-ui,sans-serif">
+<rect width="820" height="860" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="290" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① Schnorr 是模板，Ed25519 把每個選項定死</text>
+<text x="26" y="58" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">選項</text>
+<text x="120" y="58" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">Schnorr 模板</text>
+<text x="310" y="58" text-anchor="start" font-size="12" font-weight="700" fill="#2a78d6">Ed25519（已驗證）</text>
+<text x="580" y="58" text-anchor="start" font-size="12" font-weight="700" fill="#eb6834">BIP340（見上一節）</text>
+<line x1="18" y1="66" x2="802" y2="66" stroke="#e8e8e8"/>
+<text x="26" y="84" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">群</text>
+<text x="120" y="84" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">任一個質數階群</text>
+<text x="310" y="84" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">扭曲 Edwards 曲線，余因子 8</text>
+<text x="580" y="84" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">secp256k1，余因子 1</text>
+<line x1="18" y1="100" x2="802" y2="100" stroke="#e8e8e8"/>
+<text x="26" y="118" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">雜湊</text>
+<text x="120" y="118" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">任一個雜湊</text>
+<text x="310" y="118" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">SHA-512</text>
+<text x="580" y="118" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">SHA-256 標籤雜湊</text>
+<line x1="18" y1="134" x2="802" y2="134" stroke="#e8e8e8"/>
+<text x="26" y="152" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">挑戰值</text>
+<text x="120" y="152" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">H(R, A, M)</text>
+<text x="310" y="152" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">H(R ‖ A ‖ M)</text>
+<text x="580" y="152" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">H(R 的 x ‖ 公鑰 x ‖ m)</text>
+<line x1="18" y1="168" x2="802" y2="168" stroke="#e8e8e8"/>
+<text x="26" y="186" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">nonce</text>
+<text x="120" y="186" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">隨機或決定性</text>
+<text x="310" y="186" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">H(prefix ‖ M)，決定性</text>
+<text x="580" y="186" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">另加輔助亂數（記憶）</text>
+<line x1="18" y1="202" x2="802" y2="202" stroke="#e8e8e8"/>
+<text x="26" y="220" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">私鑰</text>
+<text x="120" y="220" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">任一個純量</text>
+<text x="310" y="220" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">種子雜湊後箝位</text>
+<text x="580" y="220" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">原始純量</text>
+<line x1="18" y1="236" x2="802" y2="236" stroke="#e8e8e8"/>
+<text x="26" y="254" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">點編碼</text>
+<text x="120" y="254" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不限</text>
+<text x="310" y="254" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">y 座標加 x 的正負號位元</text>
+<text x="580" y="254" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">只存 x，隱含 y 為偶數</text>
+<text x="410" y="292" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">BIP340 欄只有「官方測試向量 0 吻合」是已驗證，其餘細節為記憶。</text>
+<rect x="10" y="310" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="334" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 已驗證的結果</text>
+<rect x="18" y="346" width="384" height="112" rx="5" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="368" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">同一份程式，換參數就是 Ed25519</text>
+<text x="30" y="390" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">泛型 Schnorr 程式代入 Ed25519 的選擇，</text>
+<text x="30" y="409" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">對 RFC 8032 測試向量 1 的簽章，</text>
+<text x="30" y="428" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">逐位元相同。</text>
+<rect x="418" y="346" width="384" height="112" rx="5" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="1"/>
+<text x="430" y="368" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">驗證式同形</text>
+<text x="430" y="390" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Ed25519：sB = R + kA（不乘 8）通過，</text>
+<text x="430" y="409" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">8sB = 8R + 8kA（乘 8）也通過，</text>
+<text x="430" y="428" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">與 Schnorr 的 sG = R + eP 形狀相同。</text>
+<rect x="18" y="468" width="384" height="112" rx="5" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="1"/>
+<text x="30" y="490" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">線性帶來的性質也成立</text>
+<text x="30" y="512" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">兩人部分簽章相加，在 A1 + A2 下通過驗證。</text>
+<text x="30" y="531" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">流氓公鑰：攻擊者公布 qB − A1，聚合公鑰變</text>
+<text x="30" y="550" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">成 qB，他一人就能偽造；需要 MuSig 之類協定。</text>
+<rect x="418" y="468" width="384" height="112" rx="5" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="1"/>
+<text x="430" y="490" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">余因子 8 的影響</text>
+<text x="430" y="510" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">帶 8 階小階成分的公鑰 A + T，簽章 40 次：</text>
+<text x="430" y="534" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">乘 8 驗證</text>
+<rect x="520" y="522" width="200.0" height="14" fill="#1baf7a" opacity="0.88"/>
+<text x="728" y="534" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">40 / 40</text>
+<text x="430" y="556" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">不乘 8 驗證</text>
+<rect x="520" y="544" width="25.0" height="14" fill="#eb6834" opacity="0.88"/>
+<text x="553.0" y="556" text-anchor="start" font-size="12" font-weight="700" fill="#eb6834">5 / 40（理論約 1/8）</text>
+<rect x="10" y="620" width="800" height="226" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="644" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 與其他簽章的關係</text>
+<rect x="18" y="656" width="384" height="176" rx="5" fill="#1baf7a" opacity="0.06" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="678" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">與 BIP340 是兄弟，不是同一個</text>
+<text x="30" y="702" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">曲線、雜湊、編碼都不同，所以簽章不能</text>
+<text x="30" y="722" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">互相驗證（由參數不同推論）。</text>
+<text x="30" y="742" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b"></text>
+<text x="30" y="762" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">兩者都是 64 位元組簽章、32 位元組公鑰。</text>
+<text x="30" y="782" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">兩者都符合 Schnorr 模板。</text>
+<rect x="418" y="656" width="384" height="176" rx="5" fill="#d94040" opacity="0.05" stroke="#d94040" stroke-width="1"/>
+<text x="430" y="678" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">沒有驗證的事</text>
+<text x="430" y="702" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">BIP340 的標籤雜湊與輔助亂數細節（記憶）</text>
+<text x="430" y="722" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">安全性證明差異、MuSig2／FROST 細節</text>
+<text x="430" y="742" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">各函式庫對邊角簽章的實際行為</text>
+<text x="430" y="762" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">兩者被 Shor 演算法破解屬推論，沒有實驗</text>
+<text x="430" y="782" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">所有驗證都是小規模，不是安全性證明</text>
+</svg>
