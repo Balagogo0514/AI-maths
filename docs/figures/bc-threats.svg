@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1120" width="820" height="1120" font-family="system-ui,sans-serif">
+<rect width="820" height="1120" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="452" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 威脅地圖：損失最大的在營運與使用者，不在密碼學</text>
+<text x="26" y="56" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">層次</text>
+<text x="150" y="56" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">攻擊</text>
+<text x="330" y="56" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">目前狀況</text>
+<text x="748" y="56" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">依據</text>
+<line x1="18" y1="64" x2="802" y2="64" stroke="#eeeeee"/>
+<text x="26" y="82" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">營運與使用者</text>
+<text x="150" y="82" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">私鑰、簽署流程被入侵</text>
+<text x="330" y="82" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">Bybit 2025 約 14 到 15 億美元，是營運入侵，非密碼學被破</text>
+<rect x="740" y="69" width="52" height="19" rx="9" fill="#2a78d6"/>
+<text x="766" y="83" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">搜尋</text>
+<line x1="18" y1="92" x2="802" y2="92" stroke="#eeeeee"/>
+<text x="26" y="110" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">營運與使用者</text>
+<text x="150" y="110" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">個人錢包被盜、釣魚</text>
+<text x="330" y="110" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">2025 年 158,000 件；AI 深偽讓釣魚更逼真</text>
+<rect x="740" y="97" width="52" height="19" rx="9" fill="#2a78d6"/>
+<text x="766" y="111" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">搜尋</text>
+<line x1="18" y1="120" x2="802" y2="120" stroke="#eeeeee"/>
+<text x="26" y="138" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">營運與使用者</text>
+<text x="150" y="138" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">地址污染</text>
+<text x="330" y="138" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">假地址混進歷史紀錄，誘導轉錯地址</text>
+<rect x="740" y="125" width="52" height="19" rx="9" fill="#eb6834"/>
+<text x="766" y="139" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">記憶</text>
+<line x1="18" y1="148" x2="802" y2="148" stroke="#eeeeee"/>
+<text x="26" y="166" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">智能合約</text>
+<text x="150" y="166" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">存取控制漏洞</text>
+<text x="330" y="166" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">OWASP 第一；2024 年 14.2 億中約 9.53 億</text>
+<rect x="740" y="153" width="52" height="19" rx="9" fill="#2a78d6"/>
+<text x="766" y="167" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">搜尋</text>
+<line x1="18" y1="176" x2="802" y2="176" stroke="#eeeeee"/>
+<text x="26" y="194" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">智能合約</text>
+<text x="150" y="194" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">重入（reentrancy）</text>
+<text x="330" y="194" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">先轉帳後扣餘額，會被遞迴提領</text>
+<rect x="740" y="181" width="52" height="19" rx="9" fill="#1baf7a"/>
+<text x="766" y="195" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">已驗證</text>
+<line x1="18" y1="204" x2="802" y2="204" stroke="#eeeeee"/>
+<text x="26" y="222" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">智能合約／DeFi</text>
+<text x="150" y="222" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">預言機操縱、閃電貸</text>
+<text x="330" y="222" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">暫時拉偏價格，讓合約讀到錯價</text>
+<rect x="740" y="209" width="52" height="19" rx="9" fill="#2a78d6"/>
+<text x="766" y="223" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">搜尋</text>
+<line x1="18" y1="232" x2="802" y2="232" stroke="#eeeeee"/>
+<text x="26" y="250" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">交易排序（MEV）</text>
+<text x="150" y="250" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">三明治、搶先交易</text>
+<text x="330" y="250" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">滑價容忍度越高，攻擊者獲利越大</text>
+<rect x="740" y="237" width="52" height="19" rx="9" fill="#1baf7a"/>
+<text x="766" y="251" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">已驗證</text>
+<line x1="18" y1="260" x2="802" y2="260" stroke="#eeeeee"/>
+<text x="26" y="278" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">跨鏈橋</text>
+<text x="150" y="278" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">橋合約或驗證者被入侵</text>
+<text x="330" y="278" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">歷史上多次大額事件（細節未核對）</text>
+<rect x="740" y="265" width="52" height="19" rx="9" fill="#eb6834"/>
+<text x="766" y="279" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">記憶</text>
+<line x1="18" y1="288" x2="802" y2="288" stroke="#eeeeee"/>
+<text x="26" y="306" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">共識（PoW）</text>
+<text x="150" y="306" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">51% 攻擊、雙花</text>
+<text x="330" y="306" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">主要威脅小型 PoW 鏈</text>
+<rect x="740" y="293" width="52" height="19" rx="9" fill="#2a78d6"/>
+<text x="766" y="307" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">搜尋</text>
+<line x1="18" y1="316" x2="802" y2="316" stroke="#eeeeee"/>
+<text x="26" y="334" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">共識（PoW）</text>
+<text x="150" y="334" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">自私挖礦</text>
+<text x="330" y="334" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">算力門檻約 1/3（γ=0），γ=0.5 約 1/4</text>
+<rect x="740" y="321" width="52" height="19" rx="9" fill="#1baf7a"/>
+<text x="766" y="335" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">已驗證</text>
+<line x1="18" y1="344" x2="802" y2="344" stroke="#eeeeee"/>
+<text x="26" y="362" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">共識（PoS）</text>
+<text x="150" y="362" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">長程攻擊、無利害關係</text>
+<text x="330" y="362" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">靠檢查點與懲罰機制對付</text>
+<rect x="740" y="349" width="52" height="19" rx="9" fill="#eb6834"/>
+<text x="766" y="363" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">記憶</text>
+<line x1="18" y1="372" x2="802" y2="372" stroke="#eeeeee"/>
+<text x="26" y="390" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">網路</text>
+<text x="150" y="390" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">日蝕、BGP 劫持、Sybil、DDoS</text>
+<text x="330" y="390" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">針對節點之間的連線</text>
+<rect x="740" y="377" width="52" height="19" rx="9" fill="#eb6834"/>
+<text x="766" y="391" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">記憶</text>
+<line x1="18" y1="400" x2="802" y2="400" stroke="#eeeeee"/>
+<text x="26" y="418" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">密碼學</text>
+<text x="150" y="418" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">量子、弱亂數、nonce 重複</text>
+<text x="330" y="418" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">量子是長期；後兩者是實作問題（見 §13）</text>
+<rect x="740" y="405" width="52" height="19" rx="9" fill="#1baf7a"/>
+<text x="766" y="419" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">已驗證</text>
+<rect x="10" y="472" width="800" height="360" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="496" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 模擬結果（我自己的玩具模型，小規模）</text>
+<rect x="18" y="506" width="384" height="150" rx="5" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="1"/>
+<text x="30" y="528" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">雙花：公式 vs 模擬（等 6 個確認）</text>
+<text x="30" y="548" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">攻擊者算力</text>
+<text x="180" y="548" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">Nakamoto 公式</text>
+<text x="300" y="548" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">模擬</text>
+<text x="30" y="570" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">10%</text>
+<text x="180" y="570" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.00024</text>
+<text x="300" y="570" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.0005</text>
+<text x="30" y="590" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">30%</text>
+<text x="180" y="590" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.132</text>
+<text x="300" y="590" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.156</text>
+<text x="30" y="610" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">45%</text>
+<text x="180" y="610" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.766</text>
+<text x="300" y="610" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.734</text>
+<text x="30" y="640" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">趨勢一致；數值不完全吻合（Poisson 近似、計法不同）</text>
+<rect x="418" y="506" width="384" height="150" rx="5" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="1"/>
+<text x="430" y="528" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">自私挖礦：開始有利可圖的算力門檻</text>
+<text x="430" y="558" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">γ = 0</text>
+<rect x="500" y="546" width="147.0" height="14" fill="#eb6834" opacity="0.88"/>
+<text x="655.0001220703125" y="558" text-anchor="start" font-size="11.5" font-weight="700" fill="#eb6834">模擬 0.334</text>
+<rect x="500" y="566" width="146.7" height="14" fill="#6f6d68" opacity="0.88"/>
+<text x="654.6666666666666" y="578" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">公式 0.333</text>
+<text x="430" y="608" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">γ = 0.5</text>
+<rect x="500" y="596" width="108.8" height="14" fill="#eb6834" opacity="0.88"/>
+<text x="616.7847900390625" y="608" text-anchor="start" font-size="11.5" font-weight="700" fill="#eb6834">模擬 0.247</text>
+<rect x="500" y="616" width="110.0" height="14" fill="#6f6d68" opacity="0.88"/>
+<text x="618.0" y="628" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">公式 0.250</text>
+<text x="430" y="640" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">公式 (1−γ)/(3−2γ) 是我記得的（Eyal–Sirer）</text>
+<rect x="18" y="666" width="384" height="150" rx="5" fill="#d94040" opacity="0.07" stroke="#d94040" stroke-width="1"/>
+<text x="30" y="688" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">三明治攻擊（x·y=k 池，手續費 0.3%）</text>
+<text x="30" y="708" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">受害者換 100 X：正常得 90.7 Y；被夾得 64.0 Y（差 29.5%）</text>
+<text x="30" y="728" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">攻擊者先買 200 X、賣回後獲利 30.3 X</text>
+<text x="30" y="752" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">受害者滑價容忍度 → 攻擊者最佳獲利：</text>
+<text x="30" y="774" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">0.5%</text>
+<text x="30" y="792" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.0 X</text>
+<text x="122" y="774" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">1%</text>
+<text x="122" y="792" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.0 X</text>
+<text x="214" y="774" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">5%</text>
+<text x="214" y="792" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">4.9 X</text>
+<text x="306" y="774" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">20%</text>
+<text x="306" y="792" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">20.3 X</text>
+<rect x="418" y="666" width="384" height="150" rx="5" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="1"/>
+<text x="430" y="688" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">重入：存入 100 的攻擊者</text>
+<text x="430" y="712" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">有漏洞</text>
+<rect x="500" y="700" width="200.0" height="16" fill="#d94040" opacity="0.88"/>
+<text x="708" y="713" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">提領 1000</text>
+<text x="430" y="748" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">先扣餘額</text>
+<rect x="500" y="736" width="20.0" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="528.0" y="749" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">提領 100</text>
+<text x="430" y="780" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">金庫共 1000：有漏洞時被掏空（含受害者的 900）</text>
+<rect x="10" y="842" width="800" height="268" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="866" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 2025 年數據（搜尋，二手來源）與沒有涵蓋</text>
+<text x="26" y="894" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">占被盜價值的比例（%）</text>
+<text x="26" y="917" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">Bybit 單一事件</text>
+<rect x="190" y="904" width="114.4" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="312.4" y="917" text-anchor="start" font-size="12" font-weight="700" fill="#2a78d6">44%</text>
+<text x="26" y="941" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">前三大事件合計</text>
+<rect x="190" y="928" width="179.4" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="377.4" y="941" text-anchor="start" font-size="12" font-weight="700" fill="#2a78d6">69%</text>
+<text x="26" y="965" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">北韓相關</text>
+<rect x="190" y="952" width="156.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="354.0" y="965" text-anchor="start" font-size="12" font-weight="700" fill="#2a78d6">60%</text>
+<text x="26" y="989" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">個人錢包（2025 年占當年）</text>
+<rect x="190" y="976" width="52.0" height="16" fill="#7c56c8" opacity="0.88"/>
+<text x="250.0" y="989" text-anchor="start" font-size="12" font-weight="700" fill="#7c56c8">20%</text>
+<text x="26" y="1013" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">個人錢包（2024 年占當年）</text>
+<rect x="190" y="1000" width="114.4" height="16" fill="#7c56c8" opacity="0.88"/>
+<text x="312.4" y="1013" text-anchor="start" font-size="12" font-weight="700" fill="#7c56c8">44%</text>
+<rect x="18" y="1030" width="384" height="72" rx="5" fill="#eda100" opacity="0.08" stroke="#eda100" stroke-width="1"/>
+<text x="30" y="1050" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">總額有兩個版本</text>
+<text x="30" y="1068" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">約 34 億美元（The Block 引述 Chainalysis）</text>
+<text x="30" y="1086" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">約 27 億美元（TechCrunch 引述 Chainalysis 與 TRM）</text>
+<rect x="418" y="886" width="384" height="214" rx="5" fill="#d94040" opacity="0.05" stroke="#d94040" stroke-width="1"/>
+<text x="430" y="908" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="430" y="934" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">各鏈實際遭遇的 51% 攻擊案例與金額</text>
+<text x="430" y="956" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">跨鏈橋事件、地址污染與三明治攻擊的現況統計</text>
+<text x="430" y="978" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">長程攻擊、日蝕與 BGP 劫持：沒有實驗</text>
+<text x="430" y="1000" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">模擬是玩具模型，不是真實鏈的行為</text>
+<text x="430" y="1022" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">搜尋數字是二手資料；總額有兩個版本，</text>
+<text x="430" y="1044" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">我無法判定差異的原因</text>
+</svg>
