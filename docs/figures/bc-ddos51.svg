@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1090" width="820" height="1090" font-family="system-ui,sans-serif">
+<rect width="820" height="1090" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="260" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① DDoS 不給控制權，但能讓「不到 51%」暫時像過半</text>
+<text x="26" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="150" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#2a78d6">DDoS 攻擊</text>
+<text x="470" y="56" text-anchor="start" font-size="13" font-weight="700" fill="#eb6834">51% 攻擊</text>
+<line x1="18" y1="66" x2="802" y2="66" stroke="#eeeeee"/>
+<text x="26" y="84" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">性質</text>
+<text x="150" y="84" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">可用性攻擊：讓目標離線或變慢</text>
+<text x="470" y="84" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">掌握多數算力（或質押），改寫歷史</text>
+<line x1="18" y1="99" x2="802" y2="99" stroke="#eeeeee"/>
+<text x="26" y="117" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">單獨能做到</text>
+<text x="150" y="117" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">只能拖慢、癱瘓；寫不出另一條鏈</text>
+<text x="470" y="117" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">可以雙花、審查交易</text>
+<line x1="18" y1="132" x2="802" y2="132" stroke="#eeeeee"/>
+<text x="26" y="150" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">關係</text>
+<text x="150" y="150" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">壓低誠實算力，讓有效占比上升</text>
+<text x="470" y="150" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">攻擊者自己仍需要一定的算力或質押</text>
+<line x1="18" y1="165" x2="802" y2="165" stroke="#eeeeee"/>
+<text x="26" y="183" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">PoS／BFT</text>
+<text x="150" y="183" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">打掉超過 1/3 的驗證者，最終性停擺</text>
+<text x="470" y="183" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">需要的是質押，不是流量</text>
+<text x="410" y="236" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0b0b0b">有效占比 = α / (α + (1 − α)(1 − e))，α 是攻擊者算力，e 是被打掉的誠實算力比例。</text>
+<text x="410" y="256" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">DDoS 加上自己的算力，才構成「少於 51% 的 51% 攻擊」。</text>
+<rect x="10" y="280" width="800" height="600" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="304" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 已驗證的結果（玩具模型，小規模）</text>
+<rect x="18" y="316" width="384" height="276" rx="5" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="338" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">要打掉多少誠實算力（e*）</text>
+<text x="30" y="356" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">攻擊者算力 α</text>
+<text x="30" y="387" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">10%</text>
+<rect x="90" y="374" width="204.4" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="302.44444444444446" y="387" text-anchor="start" font-size="12" font-weight="700" fill="#2a78d6">e* = 0.889</text>
+<text x="30" y="419" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">20%</text>
+<rect x="90" y="406" width="172.5" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="270.5" y="419" text-anchor="start" font-size="12" font-weight="700" fill="#2a78d6">e* = 0.750</text>
+<text x="30" y="451" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">30%</text>
+<rect x="90" y="438" width="131.4" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="229.42857142857144" y="451" text-anchor="start" font-size="12" font-weight="700" fill="#2a78d6">e* = 0.571</text>
+<text x="30" y="483" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">40%</text>
+<rect x="90" y="470" width="76.7" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="174.66666666666663" y="483" text-anchor="start" font-size="12" font-weight="700" fill="#2a78d6">e* = 0.333</text>
+<text x="30" y="515" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">45%</text>
+<rect x="90" y="502" width="41.8" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="139.8181818181818" y="515" text-anchor="start" font-size="12" font-weight="700" fill="#2a78d6">e* = 0.182</text>
+<text x="30" y="548" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">e* = (1 − 2α) / (1 − α)：有效占比剛好過半的門檻。</text>
+<text x="30" y="566" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">算力越接近一半，要打掉的誠實算力越少。</text>
+<rect x="418" y="316" width="384" height="276" rx="5" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="1"/>
+<text x="430" y="338" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">DDoS 只需持續一小段時間（α = 30%，e = 60%）</text>
+<text x="430" y="356" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">窗口 D（挖礦事件數）→ 6 個確認時追平機率：</text>
+<text x="430" y="385" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">沒有 DDoS</text>
+<rect x="520" y="372" width="31.4" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="559.3733333333333" y="385" text-anchor="start" font-size="12" font-weight="700" fill="#eb6834">0.157</text>
+<text x="430" y="413" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">D = 10</text>
+<rect x="520" y="400" width="122.5" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="650.5133333333333" y="413" text-anchor="start" font-size="12" font-weight="700" fill="#eb6834">0.613</text>
+<text x="430" y="441" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">D = 20</text>
+<rect x="520" y="428" width="158.0" height="16" fill="#d94040" opacity="0.88"/>
+<text x="685.9533333333334" y="441" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.790</text>
+<text x="430" y="469" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">D = 50</text>
+<rect x="520" y="456" width="178.1" height="16" fill="#d94040" opacity="0.88"/>
+<text x="706.1" y="469" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.890</text>
+<text x="430" y="497" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">D = 100</text>
+<rect x="520" y="484" width="186.6" height="16" fill="#d94040" opacity="0.88"/>
+<text x="714.6" y="497" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.933</text>
+<text x="430" y="525" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">D = 300</text>
+<rect x="520" y="512" width="194.5" height="16" fill="#d94040" opacity="0.88"/>
+<text x="722.48" y="525" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.972</text>
+<text x="430" y="552" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">幾十個區塊的窗口，就能把機率從約 16% 拉到約 80%。</text>
+<rect x="18" y="602" width="384" height="262" rx="5" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="1"/>
+<text x="30" y="624" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">礦池越集中越容易（假設分布，α = 30%）</text>
+<text x="30" y="642" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">誠實礦池占比假設：30%、25%、20%、15%、10%</text>
+<text x="30" y="671" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">打掉前 1 個池</text>
+<rect x="150" y="658" width="60.8" height="16" fill="#7c56c8" opacity="0.88"/>
+<text x="218.7594936708861" y="671" text-anchor="start" font-size="12" font-weight="700" fill="#7c56c8">0.380</text>
+<text x="30" y="699" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">打掉前 2 個池</text>
+<rect x="150" y="686" width="78.0" height="16" fill="#7c56c8" opacity="0.88"/>
+<text x="236.0487804878049" y="699" text-anchor="start" font-size="12" font-weight="700" fill="#7c56c8">0.488</text>
+<text x="30" y="727" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">打掉前 3 個池</text>
+<rect x="150" y="714" width="101.1" height="16" fill="#d94040" opacity="0.88"/>
+<text x="259.0526315789474" y="727" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.632（過半）</text>
+<text x="30" y="755" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">打掉前 4 個池</text>
+<rect x="150" y="742" width="129.7" height="16" fill="#d94040" opacity="0.88"/>
+<text x="287.7297297297297" y="755" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.811（過半）</text>
+<text x="30" y="783" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">打掉前 5 個池</text>
+<rect x="150" y="770" width="160.0" height="16" fill="#d94040" opacity="0.88"/>
+<text x="318.0" y="783" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.000（過半）</text>
+<text x="30" y="810" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">打掉 3 個礦池，30% 的攻擊者就有效過半。</text>
+<text x="30" y="830" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">這個分布是我假設的，不是真實礦池分布。</text>
+<rect x="418" y="602" width="384" height="262" rx="5" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="1"/>
+<text x="430" y="624" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">PoS／BFT 的活性（算術）</text>
+<text x="430" y="642" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">需超過 2/3 驗證者在線才能形成 quorum：</text>
+<text x="430" y="668" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">驗證者數</text>
+<text x="520" y="668" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">quorum</text>
+<text x="600" y="668" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">打掉多少</text>
+<text x="690" y="668" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">比例</text>
+<text x="430" y="694" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">10</text>
+<text x="520" y="694" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">7</text>
+<text x="600" y="694" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">4</text>
+<text x="690" y="694" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">40.0%</text>
+<text x="430" y="722" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">100</text>
+<text x="520" y="722" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">67</text>
+<text x="600" y="722" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">34</text>
+<text x="690" y="722" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">34.0%</text>
+<text x="430" y="750" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">1000</text>
+<text x="520" y="750" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">667</text>
+<text x="600" y="750" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">334</text>
+<text x="690" y="750" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">33.4%</text>
+<text x="430" y="800" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">不需要任何質押，就能讓鏈停擺；</text>
+<text x="430" y="820" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">但這是停擺，不是改寫歷史。</text>
+<rect x="10" y="890" width="800" height="190" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="914" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 記憶與沒有涵蓋</text>
+<rect x="18" y="924" width="384" height="146" rx="5" fill="#1baf7a" opacity="0.06" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="946" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">記憶（沒核對）</text>
+<text x="30" y="970" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">比特幣約每 2016 個區塊調整一次難度，</text>
+<text x="30" y="992" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">幾十個區塊的 DDoS 窗口不會被吸收。</text>
+<text x="30" y="1014" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">礦池入口常被視為 DDoS 弱點；對 PoS 公開</text>
+<text x="30" y="1036" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">出塊者的 DDoS 是已知擔憂（細節未核對）。</text>
+<rect x="418" y="924" width="384" height="146" rx="5" fill="#d94040" opacity="0.05" stroke="#d94040" stroke-width="1"/>
+<text x="430" y="946" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="430" y="970" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">攻擊的實際成本、真實礦池分布</text>
+<text x="430" y="992" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">DDoS 與難度調整的互動、PoS 實際鏈的案例</text>
+<text x="430" y="1014" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">BFT 算術沒考慮非同步網路與逾時規則</text>
+<text x="430" y="1036" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">模型都是玩具，只示意方向</text>
+</svg>
