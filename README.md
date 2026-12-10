@@ -39,7 +39,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [鏈式法則](docs/Chain-Rule.md) | 複合函數求導，反向傳播的數學根基 |
 | [泰勒展開](docs/Taylor.md) | 以多項式逼近函數的推導與證明 |
 | [對數](docs/Logarithm.md) | 定義、基本公式與證明 |
-| [傅立葉級數](docs/Fourier-Series.md) | 週期函數的頻率分解 |
+| [傅立葉級數](docs/Fourier-Series.md) | 週期函數的頻率分解；§11.1 由級數到變換：週期趨近無限長時 $T c_n$ 趨近 $F(n/T)$、Poisson 求和與混疊、週期函數的變換是尖峰（已驗證的數值例子，含一組圖示） |
 | [柯西方程](docs/Cauchy-Equation.md) | 函數方程與其解的結構 |
 | [歐拉恆等式](docs/Euler-Identity.md) | $e^{i\pi}+1=0$ 的多種證明 |
 | [三角函數](docs/Trigonometric-Functions.md) | 定義、單位圓與在 AI 的作用 |
