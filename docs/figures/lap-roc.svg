@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1230" width="820" height="1230" font-family="system-ui,sans-serif">
+<rect width="820" height="1230" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 收斂區域：虛軸（Fourier）在不在裡面</text>
+<rect x="50" y="70" width="300" height="225" fill="white" stroke="#d0d0d0"/>
+<line x1="50.0" y1="70.0" x2="50.0" y2="295.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="50.0" y="308" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">-3</text>
+<line x1="100.0" y1="70.0" x2="100.0" y2="295.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="100.0" y="308" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">-2</text>
+<line x1="150.0" y1="70.0" x2="150.0" y2="295.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="150.0" y="308" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">-1</text>
+<line x1="200.0" y1="70.0" x2="200.0" y2="295.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="200.0" y="308" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="250.0" y1="70.0" x2="250.0" y2="295.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="250.0" y="308" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1</text>
+<line x1="300.0" y1="70.0" x2="300.0" y2="295.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="300.0" y="308" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">2</text>
+<line x1="350.0" y1="70.0" x2="350.0" y2="295.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="350.0" y="308" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">3</text>
+<line x1="50.0" y1="295.0" x2="350.0" y2="295.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="45" y="298.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">-3</text>
+<line x1="50.0" y1="257.5" x2="350.0" y2="257.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="45" y="260.5" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">-2</text>
+<line x1="50.0" y1="220.0" x2="350.0" y2="220.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="45" y="223.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">-1</text>
+<line x1="50.0" y1="182.5" x2="350.0" y2="182.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="45" y="185.5" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="50.0" y1="145.0" x2="350.0" y2="145.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="45" y="148.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">1</text>
+<line x1="50.0" y1="107.5" x2="350.0" y2="107.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="45" y="110.5" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">2</text>
+<line x1="50.0" y1="70.0" x2="350.0" y2="70.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="45" y="73.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">3</text>
+<line x1="200.0" y1="70.0" x2="200.0" y2="295.0" stroke="#999" stroke-width="1"/>
+<line x1="50.0" y1="182.5" x2="350.0" y2="182.5" stroke="#999" stroke-width="1"/>
+<rect x="150.0" y="70" width="200.0" height="225" fill="#12805a" opacity="0.13"/>
+<line x1="200.0" y1="70.0" x2="200.0" y2="295.0" stroke="#12805a" stroke-width="3"/>
+<circle cx="150.0" cy="182.5" r="5" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1" opacity="1"/>
+<text x="158.0" y="202.5" text-anchor="start" font-size="11" font-weight="700" fill="#0b0b0b">極點 s = -1</text>
+<text x="200" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">f = e^(−t)u(t)：虛軸在區域內</text>
+<text x="210.0" y="92.5" text-anchor="start" font-size="11" font-weight="700" fill="#12805a">收斂區域 Re s &gt; -1</text>
+<rect x="450" y="70" width="300" height="225" fill="white" stroke="#d0d0d0"/>
+<line x1="450.0" y1="70.0" x2="450.0" y2="295.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="450.0" y="308" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">-3</text>
+<line x1="500.0" y1="70.0" x2="500.0" y2="295.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="500.0" y="308" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">-2</text>
+<line x1="550.0" y1="70.0" x2="550.0" y2="295.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="550.0" y="308" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">-1</text>
+<line x1="600.0" y1="70.0" x2="600.0" y2="295.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="600.0" y="308" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="650.0" y1="70.0" x2="650.0" y2="295.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="650.0" y="308" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1</text>
+<line x1="700.0" y1="70.0" x2="700.0" y2="295.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="700.0" y="308" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">2</text>
+<line x1="750.0" y1="70.0" x2="750.0" y2="295.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="750.0" y="308" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">3</text>
+<line x1="450.0" y1="295.0" x2="750.0" y2="295.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="445" y="298.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">-3</text>
+<line x1="450.0" y1="257.5" x2="750.0" y2="257.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="445" y="260.5" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">-2</text>
+<line x1="450.0" y1="220.0" x2="750.0" y2="220.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="445" y="223.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">-1</text>
+<line x1="450.0" y1="182.5" x2="750.0" y2="182.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="445" y="185.5" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="450.0" y1="145.0" x2="750.0" y2="145.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="445" y="148.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">1</text>
+<line x1="450.0" y1="107.5" x2="750.0" y2="107.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="445" y="110.5" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">2</text>
+<line x1="450.0" y1="70.0" x2="750.0" y2="70.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="445" y="73.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">3</text>
+<line x1="600.0" y1="70.0" x2="600.0" y2="295.0" stroke="#999" stroke-width="1"/>
+<line x1="450.0" y1="182.5" x2="750.0" y2="182.5" stroke="#999" stroke-width="1"/>
+<rect x="650.0" y="70" width="100.0" height="225" fill="#12805a" opacity="0.13"/>
+<line x1="600.0" y1="70.0" x2="600.0" y2="295.0" stroke="#d94040" stroke-width="3"/>
+<circle cx="650.0" cy="182.5" r="5" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1" opacity="1"/>
+<text x="588.0" y="202.5" text-anchor="start" font-size="11" font-weight="700" fill="#0b0b0b">極點 s = 1</text>
+<text x="600" y="62" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">f = e^(t)u(t)：虛軸在區域外</text>
+<text x="660.0" y="92.5" text-anchor="start" font-size="11" font-weight="700" fill="#12805a">收斂區域 Re s &gt; 1</text>
+<text x="400" y="322" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">橫軸 Re s，縱軸 Im s；綠色帶是收斂區域，粗線是虛軸（Fourier 的位置）</text>
+<rect x="10" y="350" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="374" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 增長函數：沒有 Fourier 變換，乘上衰減因子後就有</text>
+<rect x="60" y="396" width="360" height="230" fill="white" stroke="#d0d0d0"/>
+<line x1="60.0" y1="396.0" x2="60.0" y2="626.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="60.0" y="639" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="141.8" y1="396.0" x2="141.8" y2="626.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="141.8181818181818" y="639" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">5</text>
+<line x1="223.6" y1="396.0" x2="223.6" y2="626.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="223.63636363636363" y="639" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">10</text>
+<line x1="305.5" y1="396.0" x2="305.5" y2="626.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="305.45454545454544" y="639" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">15</text>
+<line x1="387.3" y1="396.0" x2="387.3" y2="626.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="387.27272727272725" y="639" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">20</text>
+<line x1="60.0" y1="604.1" x2="420.0" y2="604.1" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="607.0952380952381" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="60.0" y1="560.3" x2="420.0" y2="560.3" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="563.2857142857143" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">2</text>
+<line x1="60.0" y1="516.5" x2="420.0" y2="516.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="519.4761904761905" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">4</text>
+<line x1="60.0" y1="472.7" x2="420.0" y2="472.7" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="475.6666666666667" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">6</text>
+<line x1="60.0" y1="428.9" x2="420.0" y2="428.9" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="431.8571428571429" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">8</text>
+<line x1="60.0" y1="604.1" x2="420.0" y2="604.1" stroke="#999" stroke-width="1"/>
+<polyline fill="none" stroke="#d94040" stroke-width="2.4" opacity="1" points="61.6,625.5 62.7,620.4 63.8,616.8 64.9,614.1 66.0,611.9 67.1,610.0 68.2,608.3 69.3,606.8 70.3,605.4 71.4,604.2 72.5,603.0 73.6,601.9 74.7,600.8 75.8,599.8 76.9,598.9 78.0,598.0 79.1,597.1 80.2,596.2 81.2,595.4 82.3,594.6 83.4,593.8 84.5,593.1 85.6,592.3 86.7,591.6 87.8,590.9 88.9,590.2 90.0,589.5 91.0,588.8 92.1,588.1 93.2,587.5 94.3,586.8 95.4,586.2 96.5,585.5 97.6,584.9 98.7,584.3 99.8,583.7 100.8,583.0 101.9,582.4 103.0,581.8 104.1,581.2 105.2,580.6 106.3,580.0 107.4,579.4 108.5,578.7 109.6,578.1 110.6,577.5 111.7,576.9 112.8,576.3 113.9,575.7 115.0,575.1 116.1,574.5 117.2,573.9 118.3,573.3 119.4,572.7 120.4,572.1 121.5,571.4 122.6,570.8 123.7,570.2 124.8,569.6 125.9,569.0 127.0,568.4 128.1,567.7 129.2,567.1 130.2,566.5 131.3,565.9 132.4,565.3 133.5,564.6 134.6,564.0 135.7,563.4 136.8,562.8 137.9,562.1 139.0,561.5 140.1,560.9 141.1,560.2 142.2,559.6 143.3,559.0 144.4,558.3 145.5,557.7 146.6,557.1 147.7,556.4 148.8,555.8 149.9,555.2 150.9,554.6 152.0,553.9 153.1,553.3 154.2,552.6 155.3,552.0 156.4,551.4 157.5,550.7 158.6,550.1 159.7,549.5 160.7,548.8 161.8,548.2 162.9,547.6 164.0,546.9 165.1,546.3 166.2,545.7 167.3,545.0 168.4,544.4 169.5,543.8 170.5,543.1 171.6,542.5 172.7,541.9 173.8,541.2 174.9,540.6 176.0,540.0 177.1,539.3 178.2,538.7 179.3,538.1 180.3,537.4 181.4,536.8 182.5,536.2 183.6,535.5 184.7,534.9 185.8,534.3 186.9,533.6 188.0,533.0 189.1,532.4 190.1,531.7 191.2,531.1 192.3,530.5 193.4,529.8 194.5,529.2 195.6,528.6 196.7,527.9 197.8,527.3 198.9,526.7 200.0,526.0 201.0,525.4 202.1,524.8 203.2,524.1 204.3,523.5 205.4,522.9 206.5,522.2 207.6,521.6 208.7,521.0 209.8,520.3 210.8,519.7 211.9,519.1 213.0,518.4 214.1,517.8 215.2,517.2 216.3,516.5 217.4,515.9 218.5,515.3 219.6,514.6 220.6,514.0 221.7,513.4 222.8,512.7 223.9,512.1 225.0,511.5 226.1,510.8 227.2,510.2 228.3,509.6 229.4,508.9 230.4,508.3 231.5,507.7 232.6,507.0 233.7,506.4 234.8,505.8 235.9,505.1 237.0,504.5 238.1,503.9 239.2,503.2 240.2,502.6 241.3,502.0 242.4,501.3 243.5,500.7 244.6,500.1 245.7,499.4 246.8,498.8 247.9,498.2 249.0,497.5 250.0,496.9 251.1,496.3 252.2,495.6 253.3,495.0 254.4,494.4 255.5,493.7 256.6,493.1 257.7,492.5 258.8,491.8 259.8,491.2 260.9,490.6 262.0,489.9 263.1,489.3 264.2,488.7 265.3,488.0 266.4,487.4 267.5,486.8 268.6,486.1 269.7,485.5 270.7,484.9 271.8,484.2 272.9,483.6 274.0,483.0 275.1,482.3 276.2,481.7 277.3,481.1 278.4,480.4 279.5,479.8 280.5,479.2 281.6,478.5 282.7,477.9 283.8,477.3 284.9,476.6 286.0,476.0 287.1,475.4 288.2,474.7 289.3,474.1 290.3,473.5 291.4,472.8 292.5,472.2 293.6,471.6 294.7,470.9 295.8,470.3 296.9,469.7 298.0,469.0 299.1,468.4 300.1,467.8 301.2,467.1 302.3,466.5 303.4,465.9 304.5,465.2 305.6,464.6 306.7,464.0 307.8,463.3 308.9,462.7 309.9,462.1 311.0,461.5 312.1,460.8 313.2,460.2 314.3,459.6 315.4,458.9 316.5,458.3 317.6,457.7 318.7,457.0 319.7,456.4 320.8,455.8 321.9,455.1 323.0,454.5 324.1,453.9 325.2,453.2 326.3,452.6 327.4,452.0 328.5,451.3 329.6,450.7 330.6,450.1 331.7,449.4 332.8,448.8 333.9,448.2 335.0,447.5 336.1,446.9 337.2,446.3 338.3,445.6 339.4,445.0 340.4,444.4 341.5,443.7 342.6,443.1 343.7,442.5 344.8,441.8 345.9,441.2 347.0,440.6 348.1,439.9 349.2,439.3 350.2,438.7 351.3,438.0 352.4,437.4 353.5,436.8 354.6,436.1 355.7,435.5 356.8,434.9 357.9,434.2 359.0,433.6 360.0,433.0 361.1,432.3 362.2,431.7 363.3,431.1 364.4,430.4 365.5,429.8 366.6,429.2 367.7,428.5 368.8,427.9 369.8,427.3 370.9,426.6 372.0,426.0 373.1,425.4 374.2,424.7 375.3,424.1 376.4,423.5 377.5,422.8 378.6,422.2 379.6,421.6 380.7,420.9 381.8,420.3 382.9,419.7 384.0,419.0 385.1,418.4 386.2,417.8 387.3,417.1"/>
+<polyline fill="none" stroke="#12805a" stroke-width="2.4" opacity="1" points="62.7,621.9 63.8,619.1 64.9,617.0 66.0,615.4 67.1,614.1 68.2,613.1 69.3,612.2 70.3,611.5 71.4,610.8 72.5,610.3 73.6,609.8 74.7,609.4 75.8,609.0 76.9,608.7 78.0,608.4 79.1,608.2 80.2,607.9 81.2,607.8 82.3,607.6 83.4,607.4 84.5,607.3 85.6,607.2 86.7,607.1 87.8,607.0 88.9,607.0 90.0,606.9 91.0,606.9 92.1,606.8 93.2,606.8 94.3,606.8 95.4,606.8 96.5,606.8 97.6,606.8 98.7,606.8 99.8,606.8 100.8,606.8 101.9,606.8 103.0,606.8 104.1,606.8 105.2,606.8 106.3,606.9 107.4,606.9 108.5,606.9 109.6,606.9 110.6,607.0 111.7,607.0 112.8,607.0 113.9,607.0 115.0,607.1 116.1,607.1 117.2,607.1 118.3,607.1 119.4,607.2 120.4,607.2 121.5,607.2 122.6,607.2 123.7,607.3 124.8,607.3 125.9,607.3 127.0,607.3 128.1,607.3 129.2,607.3 130.2,607.3 131.3,607.3 132.4,607.4 133.5,607.4 134.6,607.4 135.7,607.4 136.8,607.4 137.9,607.4 139.0,607.4 140.1,607.4 141.1,607.4 142.2,607.4 143.3,607.4 144.4,607.4 145.5,607.4 146.6,607.4 147.7,607.4 148.8,607.4 149.9,607.4 150.9,607.4 152.0,607.4 153.1,607.4 154.2,607.4 155.3,607.4 156.4,607.4 157.5,607.4 158.6,607.4 159.7,607.4 160.7,607.4 161.8,607.4 162.9,607.4 164.0,607.4 165.1,607.4 166.2,607.4 167.3,607.4 168.4,607.4 169.5,607.4 170.5,607.4 171.6,607.4 172.7,607.4 173.8,607.4 174.9,607.4 176.0,607.4 177.1,607.4 178.2,607.4 179.3,607.4 180.3,607.4 181.4,607.4 182.5,607.4 183.6,607.4 184.7,607.4 185.8,607.4 186.9,607.4 188.0,607.4 189.1,607.4 190.1,607.4 191.2,607.4 192.3,607.4 193.4,607.4 194.5,607.4 195.6,607.4 196.7,607.4 197.8,607.4 198.9,607.4 200.0,607.4 201.0,607.4 202.1,607.4 203.2,607.4 204.3,607.4 205.4,607.4 206.5,607.4 207.6,607.4 208.7,607.4 209.8,607.4 210.8,607.4 211.9,607.4 213.0,607.4 214.1,607.4 215.2,607.4 216.3,607.4 217.4,607.4 218.5,607.4 219.6,607.4 220.6,607.4 221.7,607.4 222.8,607.4 223.9,607.4 225.0,607.4 226.1,607.4 227.2,607.4 228.3,607.4 229.4,607.4 230.4,607.4 231.5,607.4 232.6,607.4 233.7,607.4 234.8,607.4 235.9,607.4 237.0,607.4 238.1,607.4 239.2,607.4 240.2,607.4 241.3,607.4 242.4,607.4 243.5,607.4 244.6,607.4 245.7,607.4 246.8,607.4 247.9,607.4 249.0,607.4 250.0,607.4 251.1,607.4 252.2,607.4 253.3,607.4 254.4,607.4 255.5,607.4 256.6,607.4 257.7,607.4 258.8,607.4 259.8,607.4 260.9,607.4 262.0,607.4 263.1,607.4 264.2,607.4 265.3,607.4 266.4,607.4 267.5,607.4 268.6,607.4 269.7,607.4 270.7,607.4 271.8,607.4 272.9,607.4 274.0,607.4 275.1,607.4 276.2,607.4 277.3,607.4 278.4,607.4 279.5,607.4 280.5,607.4 281.6,607.4 282.7,607.4 283.8,607.4 284.9,607.4 286.0,607.4 287.1,607.4 288.2,607.4 289.3,607.4 290.3,607.4 291.4,607.4 292.5,607.4 293.6,607.4 294.7,607.4 295.8,607.4 296.9,607.4 298.0,607.4 299.1,607.4 300.1,607.4 301.2,607.4 302.3,607.4 303.4,607.4 304.5,607.4 305.6,607.4 306.7,607.4 307.8,607.4 308.9,607.4 309.9,607.4 311.0,607.4 312.1,607.4 313.2,607.4 314.3,607.4 315.4,607.4 316.5,607.4 317.6,607.4 318.7,607.4 319.7,607.4 320.8,607.4 321.9,607.4 323.0,607.4 324.1,607.4 325.2,607.4 326.3,607.4 327.4,607.4 328.5,607.4 329.6,607.4 330.6,607.4 331.7,607.4 332.8,607.4 333.9,607.4 335.0,607.4 336.1,607.4 337.2,607.4 338.3,607.4 339.4,607.4 340.4,607.4 341.5,607.4 342.6,607.4 343.7,607.4 344.8,607.4 345.9,607.4 347.0,607.4 348.1,607.4 349.2,607.4 350.2,607.4 351.3,607.4 352.4,607.4 353.5,607.4 354.6,607.4 355.7,607.4 356.8,607.4 357.9,607.4 359.0,607.4 360.0,607.4 361.1,607.4 362.2,607.4 363.3,607.4 364.4,607.4 365.5,607.4 366.6,607.4 367.7,607.4 368.8,607.4 369.8,607.4 370.9,607.4 372.0,607.4 373.1,607.4 374.2,607.4 375.3,607.4 376.4,607.4 377.5,607.4 378.6,607.4 379.6,607.4 380.7,607.4 381.8,607.4 382.9,607.4 384.0,607.4 385.1,607.4 386.2,607.4 387.3,607.4"/>
+<line x1="70.0" y1="420.0" x2="96.0" y2="420.0" stroke="#d94040" stroke-width="3"/>
+<text x="102" y="424" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">σ = 0（沒有衰減）：|積分| 暴增</text>
+<line x1="70.0" y1="446.0" x2="96.0" y2="446.0" stroke="#12805a" stroke-width="3"/>
+<text x="102" y="450" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">σ = 2（乘 e^(−2t)）：收斂到 |1/(s−1)|</text>
+<text x="240" y="650" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">截斷長度 T；縱軸是 |∫₀ᵀ e^t e^(−(σ+i)t) dt| 的 log₁₀（ω = 1）</text>
+<text x="450" y="404" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">σ = 0 時截到 T = 5、10、15、20：</text>
+<text x="450" y="432" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">T = 5：1.0e+02</text>
+<text x="450" y="458" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">T = 10：1.6e+04</text>
+<text x="450" y="484" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">T = 15：2.3e+06</text>
+<text x="450" y="510" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">T = 20：3.4e+08</text>
+<text x="450" y="545" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">乘上 e^(−σt)（σ = 2 或 1.5）後，</text>
+<text x="450" y="567" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">(σ, ω) = (2, 0)、(2, 3)、(1.5, −2) 的</text>
+<text x="450" y="589" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">結果是 1、0.1 − 0.3i、0.1176 + 0.4706i，</text>
+<text x="450" y="611" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">與 1/(s − 1) 一致。</text>
+<rect x="10" y="690" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="714" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 因果函數：Fourier 變換 = Laplace 變換在虛軸的值</text>
+<text x="26" y="732" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">f = e^(−2t)u(t)，L = 1/(s+2)；直接積分的 Fourier 變換對照 1/(iω+2)：</text>
+<text x="26" y="762" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">ω</text>
+<text x="106" y="762" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">Fourier（直接積分）</text>
+<text x="326" y="762" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">1/(iω + 2)</text>
+<text x="526" y="762" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">差距</text>
+<text x="26" y="790" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">0</text>
+<text x="106" y="790" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.500000 + 0.000000i</text>
+<text x="326" y="790" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.500000 + 0.000000i</text>
+<text x="526" y="790" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">2e-16</text>
+<text x="26" y="816" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">1</text>
+<text x="106" y="816" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.400000 − 0.200000i</text>
+<text x="326" y="816" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.400000 − 0.200000i</text>
+<text x="526" y="816" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">6e-17</text>
+<text x="26" y="842" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">3</text>
+<text x="106" y="842" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.153846 − 0.230769i</text>
+<text x="326" y="842" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.153846 − 0.230769i</text>
+<text x="526" y="842" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">3e-17</text>
+<text x="26" y="868" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">10</text>
+<text x="106" y="868" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.019231 − 0.096154i</text>
+<text x="326" y="868" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.019231 − 0.096154i</text>
+<text x="526" y="868" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">1e-14</text>
+<text x="26" y="918" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">雙邊 Laplace：e^(−|t|) 的 2/(1−s²) 收斂區域是 −1 &lt; Re s &lt; 1，虛軸在區域內。</text>
+<text x="26" y="942" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">s = iω 得 2/(1+ω²)：ω = 0、1、3 為 2、1、0.2（吻合 8 位）；s = 0.5 得 2.66666666，公式 2.66666667；</text>
+<text x="26" y="964" text-anchor="start" font-size="11.5" font-weight="700" fill="#d94040">s = 1.5（區域外）截到 T = 5、10、15：2.3e+01、3.0e+02、3.6e+03，發散。</text>
+<rect x="10" y="1000" width="800" height="220" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1024" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">記憶與沒有涵蓋</text>
+<rect x="18" y="1034" width="384" height="176" rx="5" fill="#1baf7a" opacity="0.06" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="1058" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">記憶（沒核對）</text>
+<text x="30" y="1084" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">單邊 Laplace 的收斂區域是某個右半平面；</text>
+<text x="30" y="1108" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">因果系統穩定 ⇔ 極點都在左半平面。</text>
+<text x="30" y="1132" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">極點在虛軸上時，Fourier 變換含 δ 函數，</text>
+<text x="30" y="1156" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不能直接代 s = iω。</text>
+<rect x="418" y="1034" width="384" height="176" rx="5" fill="#d94040" opacity="0.05" stroke="#d94040" stroke-width="1"/>
+<text x="430" y="1058" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="430" y="1084" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">收斂區域的一般證明、反變換的條件</text>
+<text x="430" y="1108" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">最終值與初值定理</text>
+<text x="430" y="1132" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">控制系統的穩定性判據（Routh–Hurwitz）</text>
+<text x="430" y="1156" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">只涵蓋具體例子</text>
+</svg>
