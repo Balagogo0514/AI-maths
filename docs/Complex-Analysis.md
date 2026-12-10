@@ -170,6 +170,42 @@ Taylor 級數是 Laurent 級數的特例：Laurent 級數允許負次方，在�
 
 **沒有涵蓋**：Laurent 展開的證明（用 Cauchy 積分公式加幾何級數）、環形區域內外半徑的嚴格推導、Casorati–Weierstrass 與 Picard 定理的內容、無窮遠點的奇點分類、Laurent 級數的收斂性證明；所有數值只涵蓋具體例子，不是一般性的證明。
 
+### 5.2 Laurent 級數與 Fourier 級數
+
+Laurent 級數和 Fourier 級數是同一個級數的兩種寫法：把 Laurent 級數限制在單位圓 $z=e^{i\theta}$ 上，就得到複數形式的 Fourier 級數。差別在於前者假設函數在一個環形區域內全純，後者只要求函數在圓周上可積。
+
+Laurent 係數是 $c_n=\dfrac{1}{2\pi i}\oint\dfrac{f(z)}{z^{n+1}}dz$。取 $z=e^{i\theta}$、 $dz=ie^{i\theta}d\theta$，代入後得到
+
+$$
+c_n=\frac{1}{2\pi}\int_0^{2\pi}f(e^{i\theta})\,e^{-in\theta}\,d\theta ,
+$$
+
+這就是週期函數 $g(\theta)=f(e^{i\theta})$ 的複數 Fourier 係數，而 $g(\theta)=\sum c_ne^{in\theta}$。半徑換成 $r$ 時，Fourier 係數是 $c_nr^n$。
+
+| | Laurent 級數 | Fourier 級數 |
+|---|---|---|
+| 變數 | 複數 $z$（環形區域內） | 實數 $\theta$（圓周上） |
+| 要求 | 環形區域內全純 | 圓周上可積（連續、分段平滑等） |
+| 係數 | $\dfrac{1}{2\pi i}\oint f\,z^{-n-1}dz$ | $\dfrac{1}{2\pi}\int g\,e^{-in\theta}d\theta$ |
+| 收斂 | 在整個環形區域內絕對收斂 | 依 $g$ 的光滑程度：不連續時很慢，全純時是指數收斂 |
+| 實函數 | — | $c_{-n}=\overline{c_n}$，可寫成 $\cos n\theta$、 $\sin n\theta$ |
+
+![Laurent 級數與 Fourier 級數：單位圓上的同一個級數、Poisson 核、衰減速度、Gibbs 現象與調和延拓](figures/cx-fourier.svg)
+
+**數值檢查（已驗證）**：
+
+- **係數一致**： $f=\dfrac{1}{(z-1)(z-2)}$ 在環形區域 $1<\lvert z\rvert<2$ 的 Laurent 係數 $c_n$，與 $f(1.5e^{it})$ 的 Fourier 係數除以 $1.5^n$， $n=-10,\dots,10$ 最大差距 $2.2\times10^{-15}$。
+- **Poisson 核**： $\dfrac{1-r^2}{1-2r\cos\theta+r^2}=\sum r^{\lvert n\rvert}e^{in\theta}$，在環形區域 $r<\lvert z\rvert<1/r$ 全純。 $r=0.5$、0.8、0.95 時，Fourier 係數與 $r^{\lvert n\rvert}$ 的最大差距分別是 $6.2\times10^{-17}$、 $1.1\times10^{-15}$、 $9.8\times10^{-15}$，相鄰係數的比值恰好是 $r$。**全純的區域越窄，衰減越慢**。
+- **光滑程度決定係數衰減的速度**： $\lvert c_n\rvert$ 在 $n=1,5,9,15,21,31$ 的值：方波（有跳躍）為 $0.637$、 $0.127$、 $0.0707$、 $0.0424$、 $0.0303$、 $0.0205$，約為 $1/n$；三角波（有折角）為 $0.637$、 $0.0255$、 $0.00786$、 $0.00283$、 $0.00144$、 $0.00066$，約為 $1/n^2$； $e^{\cos\theta}$（整函數）到 $n=15$ 已降到 $2.4\times10^{-17}$（浮點誤差的量級），比任何指數衰減都快； $\dfrac{1}{1-0.9\cos\theta}$（有極點）是幾何衰減，相鄰比值 $0.62679$，正好等於預測的 $\rho=(1-\sqrt{1-a^2})/a$（ $a=0.9$）：極點離單位圓多遠，衰減就有多快。
+- **Gibbs 現象**：方波（跳躍 2）的部分和最大值： $n\le9$ 為 $1.18233$、 $n\le49$ 為 $1.17911$、 $n\le199$ 為 $1.17899$、 $n\le999$ 為 $1.17893$。超出量約 $0.179$，不隨項數增加而消失（理論極限 $0.17898$ 是我記得的）。
+- **實函數的對稱性**：對實函數， $\lvert c_{-n}-\overline{c_n}\rvert$ 最大 $1.3\times10^{-17}$。
+- **單邊 Fourier 級數**： $1/(1-z/2)$ 在 $\lvert z\rvert<2$ 全純，單位圓上的 Fourier 係數 $c_{-n}$（ $n=1,\dots,39$）最大 2.3e-17，而 $c_0,\dots,c_4=1,0.5,0.25,0.125,0.0625=2^{-n}$。圓盤內全純 = 負頻率全是 0。
+- **調和延拓**：方波在 $r=0.7$、 $\theta=0.9$ 的調和延拓，用級數 $\sum c_nr^{\lvert n\rvert}e^{in\theta}$ 算得 $0.72291753$，用 Poisson 積分算得 $0.72291753$，一致。
+
+**記憶（未驗證）**：全純函數的 Fourier 係數指數衰減，衰減率由離單位圓最近的奇點決定（Paley–Wiener 型的結果）；Hardy 空間 $H^2$：圓盤內全純函數的邊界值，Fourier 係數只在 $n\ge0$ 非零；實函數的調和延拓是某個全純函數的實部；Gibbs 現象的極限值約為跳躍的 $0.0895$ 倍的兩邊（ $0.0895\times2=0.179$）。
+
+**沒有涵蓋**：Fourier 級數的收斂定理（Dirichlet、Fejér、Carleson）的證明、 $L^2$ 收斂與 Parseval 恆等式、Poisson 核的推導、Hardy 空間的嚴格定義、Paley–Wiener 定理的陳述、連續 Fourier 變換與 Laplace 變換；所有數值只涵蓋具體例子，不是一般性的證明。對照 `Fourier-Series.md`（Fourier 級數的推導與性質）。
+
 ---
 
 ## 6. 留數定理與實數積分
