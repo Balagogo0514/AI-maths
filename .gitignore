@@ -2,3 +2,6 @@
 __pycache__/
 *.pyc
 media/
+
+# 網頁建置輸出（見 tools/README.md）
+_site/

@@ -84,3 +84,4 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 - **GitHub**：直接點上方連結，GitHub 會渲染 Markdown 與 LaTeX 公式。
 - **本機**：`git clone` 或 `git pull` 後，用 VS Code（`Ctrl/Cmd+Shift+V` 預覽）、Typora 或 Obsidian 開 `docs/` 下的檔案。
 - **互動版**（含公式渲染與圖示）：每篇筆記皆有對應的 HTML 版本，可透過目錄頁一鍵開啟。
+- **網頁版建置**：`python3 tools/build_site.py` 把 `docs/*.md` 轉成靜態網頁（首頁索引加每篇一頁，數學式由 MathJax 渲染），做法與 [AI-models](https://github.com/Balagogo0514/AI-models) 筆記庫相同，細節見 `tools/README.md`。
