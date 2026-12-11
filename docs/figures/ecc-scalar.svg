@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1200" width="820" height="1200" font-family="system-ui,sans-serif">
+<rect width="820" height="1200" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 純量乘法：倍點再加點（以 k = 13 為例）</text>
+<text x="26" y="56" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">k = 13 = 1101（二進位）；G = (5, 1)；從左到右，每一位：先倍點，若該位是 1 再加 G。</text>
+<text x="26" y="88" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">位元</text>
+<text x="146" y="88" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">倍點後</text>
+<text x="366" y="88" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">加 G 後</text>
+<line x1="18" y1="96" x2="802" y2="96" stroke="#eeeeee"/>
+<text x="26" y="116" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">1</text>
+<text x="120" y="116" text-anchor="start" font-size="12.5" font-weight="400" fill="#0b0b0b">—</text>
+<text x="340" y="116" text-anchor="start" font-size="12.5" font-weight="700" fill="#12805a">(5, 1)</text>
+<line x1="18" y1="126" x2="802" y2="126" stroke="#eeeeee"/>
+<text x="26" y="146" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">1</text>
+<text x="120" y="146" text-anchor="start" font-size="12.5" font-weight="400" fill="#0b0b0b">(6, 3)</text>
+<text x="340" y="146" text-anchor="start" font-size="12.5" font-weight="700" fill="#12805a">(10, 6)</text>
+<line x1="18" y1="156" x2="802" y2="156" stroke="#eeeeee"/>
+<text x="26" y="176" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">0</text>
+<text x="120" y="176" text-anchor="start" font-size="12.5" font-weight="400" fill="#0b0b0b">(16, 13)</text>
+<text x="340" y="176" text-anchor="start" font-size="12.5" font-weight="700" fill="#6f6d68">（不加）</text>
+<line x1="18" y1="186" x2="802" y2="186" stroke="#eeeeee"/>
+<text x="26" y="206" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">1</text>
+<text x="120" y="206" text-anchor="start" font-size="12.5" font-weight="400" fill="#0b0b0b">(0, 11)</text>
+<text x="340" y="206" text-anchor="start" font-size="12.5" font-weight="700" fill="#12805a">(16, 4)</text>
+<text x="26" y="252" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">13G = (16, 4)。與「把 G 連加 13 次」的結果完全相同（已驗證）。</text>
+<text x="26" y="278" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">次數：2 個倍點加 2 個加點（左到右第一位不需要倍點），而不是 12 次加法。</text>
+<text x="26" y="304" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">一般地，k 有 n 位元時，約需 n 次倍點與平均 n/2 次加點；連加 k 次則要 k 次，n 很大時差別是天文數字。</text>
+<rect x="10" y="350" width="800" height="320" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="374" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 256 位元的純量乘法（secp256k1）</text>
+<text x="26" y="396" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">256 次倍點 + 122 次加點 = 378 次群運算，約 4.9 ms（純 Python，已驗證）。</text>
+<text x="26" y="424" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">若連加 k 次：k 約 2²⁵⁶ ≈ 1.2×10⁷⁷ 次，不可能。</text>
+<text x="26" y="464" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">double-and-add</text>
+<rect x="170" y="450" width="14.4" height="18" fill="#12805a" opacity="0.88"/>
+<text x="192.37899905023755" y="464" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">3.8e+02 次</text>
+<text x="26" y="504" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">連加 k 次</text>
+<rect x="170" y="490" width="429.9" height="18" fill="#d94040" opacity="0.88"/>
+<text x="607.917863678226" y="504" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">1.2e+77 次</text>
+<text x="26" y="545" text-anchor="start" font-size="10.5" font-weight="400" fill="#6f6d68">（長條為對數刻度）</text>
+<text x="26" y="576" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">所以「正方向」很快：任何 256 位元的私鑰 a，算公鑰 A = aG 都只需要幾百次運算。</text>
+<text x="26" y="602" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">同樣的二進位技巧在 RSA 叫「平方再乘」（模冪），ECC 是它在曲線上的版本。</text>
+<text x="26" y="640" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">難題在反方向：已知 G 與 A = aG，求 a。見 ecc-security 圖。</text>
+<rect x="10" y="680" width="800" height="260" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="704" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 用在哪裡：金鑰交換與簽章（secp256k1，已驗證）</text>
+<rect x="18" y="716" width="384" height="210" rx="5" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="740" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">ECDH 金鑰交換</text>
+<text x="30" y="766" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">Alice：私鑰 a，公開 A = aG</text>
+<text x="30" y="790" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">Bob：私鑰 b，公開 B = bG</text>
+<text x="30" y="814" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">兩人算出 aB = bA = abG 當共同祕密</text>
+<text x="30" y="838" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">驗證：aB 與 bA 相等；(a+b)G = aG + bG；</text>
+<text x="30" y="862" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">N·G 是單位元（N 是 G 的階）</text>
+<rect x="418" y="716" width="384" height="210" rx="5" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="1"/>
+<text x="430" y="740" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">ECDSA 簽章</text>
+<text x="430" y="766" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">簽章 (r, s)：r = (kG) 的 x 座標，</text>
+<text x="430" y="790" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">s = k⁻¹(z + r·a)，z 是訊息雜湊</text>
+<text x="430" y="814" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">驗證通過，換一個訊息則被拒</text>
+<text x="430" y="838" text-anchor="start" font-size="11.5" font-weight="700" fill="#d94040">同一個 nonce k 簽兩個訊息：</text>
+<text x="430" y="862" text-anchor="start" font-size="11.5" font-weight="700" fill="#d94040">私鑰直接被還原（已驗證）</text>
+<rect x="10" y="950" width="800" height="240" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="974" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">記憶與沒有涵蓋</text>
+<rect x="18" y="984" width="384" height="196" rx="5" fill="#1baf7a" opacity="0.06" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="1008" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">記憶（沒核對）</text>
+<text x="30" y="1034" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">實務上 ECDH 常用 X25519，簽章常用 ECDSA 或</text>
+<text x="30" y="1058" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">Ed25519（細節見 Blockchain §1.2）。</text>
+<text x="30" y="1082" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">ECDH 的共同祕密要再經過金鑰導出函數（KDF）</text>
+<text x="30" y="1106" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">才拿去當對稱金鑰用。</text>
+<rect x="418" y="984" width="384" height="196" rx="5" fill="#d94040" opacity="0.05" stroke="#d94040" stroke-width="1"/>
+<text x="430" y="1008" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="430" y="1034" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">常數時間實作、側通道防禦</text>
+<text x="430" y="1058" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">點壓縮與編碼格式</text>
+<text x="430" y="1082" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">ECIES 等混合加密</text>
+<text x="430" y="1106" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">只涵蓋一次 secp256k1 的計算</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1250" width="820" height="1250" font-family="system-ui,sans-serif">
+<rect width="820" height="1250" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="380" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 反方向很慢：橢圓曲線群上的通用攻擊（大步小步法）</text>
+<text x="26" y="52" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">在三條小曲線上，已知 G 與 Q = kG 求 k（質數階的子群，階的位元數 14、18、24）：</text>
+<text x="26" y="96" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">階 10627</text>
+<text x="26" y="114" text-anchor="start" font-size="10.5" font-weight="400" fill="#6f6d68">（14 位元）</text>
+<rect x="170" y="84" width="175.6" height="18" fill="#d94040" opacity="0.88"/>
+<text x="353.6231627500305" y="98" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">暴力平均 5313 步</text>
+<rect x="170" y="110" width="106.8" height="18" fill="#12805a" opacity="0.88"/>
+<text x="284.7699830847353" y="124" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">大步小步法 184 步（√階 = 103）</text>
+<text x="26" y="180" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">階 255149</text>
+<text x="26" y="198" text-anchor="start" font-size="10.5" font-weight="400" fill="#6f6d68">（18 位元）</text>
+<rect x="170" y="168" width="240.7" height="18" fill="#d94040" opacity="0.88"/>
+<text x="418.7002167159315" y="182" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">暴力平均 127574 步</text>
+<rect x="170" y="194" width="135.3" height="18" fill="#12805a" opacity="0.88"/>
+<text x="313.2914298047398" y="208" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">大步小步法 741 步（√階 = 505）</text>
+<text x="26" y="264" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">階 15964423</text>
+<text x="26" y="282" text-anchor="start" font-size="10.5" font-weight="400" fill="#6f6d68">（24 位元）</text>
+<rect x="170" y="252" width="325.4" height="18" fill="#d94040" opacity="0.88"/>
+<text x="503.3858081717891" y="266" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">暴力平均 7982211 步</text>
+<rect x="170" y="278" width="179.6" height="18" fill="#12805a" opacity="0.88"/>
+<text x="357.5554029821951" y="292" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">大步小步法 6438 步（√階 = 3995）</text>
+<text x="26" y="350" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">暴力約 階/2 步；大步小步法約 1.6 倍的 √階 步（含小步與大步）；兩者都是通用方法，不用到曲線的特殊性質。</text>
+<text x="26" y="372" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">（長條為對數刻度）。結果都驗證過：算出的 k 代回 kG = Q 成立。</text>
+<rect x="10" y="400" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="424" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② secp256k1：√N 是多大？</text>
+<text x="26" y="444" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">群階 N 約 2²⁵⁶（256 位元，質數階，余因子 1），通用攻擊要約 √N = 2¹²⁸ ≈ 3.4×10³⁸ 次群運算（已驗證的算術）。</text>
+<text x="26" y="478" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">每秒做幾次</text>
+<text x="250" y="478" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">所需時間</text>
+<text x="26" y="508" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">10⁹ 次</text>
+<text x="250" y="508" text-anchor="start" font-size="12.5" font-weight="700" fill="#d94040">1.1×10²² 年</text>
+<text x="26" y="538" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">10¹² 次</text>
+<text x="250" y="538" text-anchor="start" font-size="12.5" font-weight="700" fill="#d94040">1.1×10¹⁹ 年</text>
+<text x="26" y="568" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">10¹⁸ 次</text>
+<text x="250" y="568" text-anchor="start" font-size="12.5" font-weight="700" fill="#d94040">1.1×10¹³ 年</text>
+<text x="26" y="614" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">宇宙年齡約 1.4×10¹⁰ 年（記憶），所以即使每秒 10¹⁸ 次運算，也差上千倍。</text>
+<text x="26" y="640" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">這只是通用攻擊的成本；專用攻擊與量子電腦是下面兩格。</text>
+<rect x="10" y="710" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="734" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 什麼情況下不難？</text>
+<text x="26" y="754" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">情況</text>
+<text x="256" y="754" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">結果</text>
+<text x="626" y="754" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">依據</text>
+<line x1="18" y1="766" x2="802" y2="766" stroke="#eeeeee"/>
+<text x="26" y="784" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">群的階很「平滑」（小因數很多）</text>
+<text x="230" y="784" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">Pohlig–Hellman 拆成小問題，很快</text>
+<text x="600" y="784" text-anchor="start" font-size="10.5" font-weight="400" fill="#6f6d68">已驗證（Prime-Theory §13.2）</text>
+<line x1="18" y1="806" x2="802" y2="806" stroke="#eeeeee"/>
+<text x="26" y="824" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">nonce 重複使用（ECDSA）</text>
+<text x="230" y="824" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">私鑰直接被還原</text>
+<text x="600" y="824" text-anchor="start" font-size="10.5" font-weight="400" fill="#6f6d68">已驗證（上方與 Blockchain §1.2）</text>
+<line x1="18" y1="846" x2="802" y2="846" stroke="#eeeeee"/>
+<text x="26" y="864" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">私鑰由弱亂數產生</text>
+<text x="230" y="864" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">私鑰可預測</text>
+<text x="600" y="864" text-anchor="start" font-size="10.5" font-weight="400" fill="#6f6d68">已驗證（Blockchain §13.6）</text>
+<line x1="18" y1="886" x2="802" y2="886" stroke="#eeeeee"/>
+<text x="26" y="904" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">anomalous／supersingular 曲線</text>
+<text x="230" y="904" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">Smart 攻擊、MOV 攻擊</text>
+<text x="600" y="904" text-anchor="start" font-size="10.5" font-weight="400" fill="#6f6d68">記憶</text>
+<line x1="18" y1="926" x2="802" y2="926" stroke="#eeeeee"/>
+<text x="26" y="944" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">量子電腦（Shor）</text>
+<text x="230" y="944" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">多項式時間解 ECDLP</text>
+<text x="600" y="944" text-anchor="start" font-size="10.5" font-weight="400" fill="#6f6d68">理想電路已驗證；資源為記憶</text>
+<text x="410" y="988" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">實務上被破的幾乎都是實作與亂數問題，不是橢圓曲線的數學。</text>
+<rect x="10" y="1020" width="800" height="220" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1044" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">記憶與沒有涵蓋</text>
+<rect x="18" y="1054" width="384" height="176" rx="5" fill="#1baf7a" opacity="0.06" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="1078" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">記憶（沒核對）</text>
+<text x="30" y="1104" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">橢圓曲線沒有已知的 index calculus，</text>
+<text x="30" y="1128" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">所以 256 位元曲線約等於 3072 位元 RSA。</text>
+<text x="30" y="1152" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">標準曲線（secp256k1、P-256、Curve25519）</text>
+<text x="30" y="1176" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">都經過精挑，避開上述弱點。</text>
+<rect x="418" y="1054" width="384" height="176" rx="5" fill="#d94040" opacity="0.05" stroke="#d94040" stroke-width="1"/>
+<text x="430" y="1078" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="430" y="1104" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">「ECDLP 一定難」沒有證明</text>
+<text x="430" y="1128" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">Pollard rho 的細節、MOV／Smart 的推導</text>
+<text x="430" y="1152" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">後量子替代方案的比較</text>
+<text x="430" y="1176" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">只涵蓋 14 到 24 位元的小曲線</text>
+</svg>
