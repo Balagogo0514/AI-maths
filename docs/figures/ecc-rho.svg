@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1251" width="820" height="1251" font-family="system-ui,sans-serif">
+<rect width="820" height="1251" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="360" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 隨機走路會畫出 ρ：尾巴接一個圈（真實例子：g 的階 q=179，x=144）</text>
+<line x1="40.0" y1="145.0" x2="104.3" y2="145.0" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="104.3" y1="145.0" x2="168.6" y2="145.0" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="168.6" y1="145.0" x2="232.9" y2="145.0" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="232.9" y1="145.0" x2="297.1" y2="145.0" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="297.1" y1="145.0" x2="361.4" y2="145.0" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="361.4" y1="145.0" x2="425.7" y2="145.0" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="425.7" y1="145.0" x2="490.0" y2="145.0" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="490.0" y1="145.0" x2="498.4" y2="108.1" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="498.4" y1="108.1" x2="522.0" y2="78.5" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="522.0" y1="78.5" x2="556.1" y2="62.1" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="556.1" y1="62.1" x2="593.9" y2="62.1" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="593.9" y1="62.1" x2="628.0" y2="78.5" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="628.0" y1="78.5" x2="651.6" y2="108.1" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="651.6" y1="108.1" x2="660.0" y2="145.0" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="660.0" y1="145.0" x2="651.6" y2="181.9" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="651.6" y1="181.9" x2="628.0" y2="211.5" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="628.0" y1="211.5" x2="593.9" y2="227.9" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="593.9" y1="227.9" x2="556.1" y2="227.9" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="556.1" y1="227.9" x2="522.0" y2="211.5" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="522.0" y1="211.5" x2="498.4" y2="181.9" stroke="#6f6d68" stroke-width="1.4"/>
+<line x1="498.4" y1="181.9" x2="490.0" y2="145.0" stroke="#6f6d68" stroke-width="1.4"/>
+<circle cx="40.0" cy="145.0" r="11" fill="white" stroke="#2a78d6" stroke-width="2" opacity="1"/>
+<text x="40.0" y="149" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">0</text>
+<circle cx="104.3" cy="145.0" r="11" fill="white" stroke="#2a78d6" stroke-width="2" opacity="1"/>
+<text x="104.28571428571429" y="149" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">1</text>
+<circle cx="168.6" cy="145.0" r="11" fill="white" stroke="#2a78d6" stroke-width="2" opacity="1"/>
+<text x="168.57142857142858" y="149" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">2</text>
+<circle cx="232.9" cy="145.0" r="11" fill="white" stroke="#2a78d6" stroke-width="2" opacity="1"/>
+<text x="232.85714285714286" y="149" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">3</text>
+<circle cx="297.1" cy="145.0" r="11" fill="white" stroke="#2a78d6" stroke-width="2" opacity="1"/>
+<text x="297.14285714285717" y="149" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">4</text>
+<circle cx="361.4" cy="145.0" r="11" fill="white" stroke="#2a78d6" stroke-width="2" opacity="1"/>
+<text x="361.42857142857144" y="149" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">5</text>
+<circle cx="425.7" cy="145.0" r="11" fill="white" stroke="#2a78d6" stroke-width="2" opacity="1"/>
+<text x="425.7142857142857" y="149" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">6</text>
+<circle cx="490.0" cy="145.0" r="11" fill="white" stroke="#d94040" stroke-width="2" opacity="1"/>
+<text x="490.0" y="149.0" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">7</text>
+<circle cx="498.4" cy="108.1" r="11" fill="white" stroke="#eb6834" stroke-width="2" opacity="1"/>
+<text x="498.41764622829436" y="112.11988217500758" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">8</text>
+<circle cx="522.0" cy="78.5" r="11" fill="white" stroke="#eb6834" stroke-width="2" opacity="1"/>
+<text x="522.0033668420076" y="82.54432399021748" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">9</text>
+<circle cx="556.1" cy="62.1" r="11" fill="white" stroke="#eb6834" stroke-width="2" opacity="1"/>
+<text x="556.0857206137133" y="66.13112746454499" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">10</text>
+<circle cx="593.9" cy="62.1" r="11" fill="white" stroke="#eb6834" stroke-width="2" opacity="1"/>
+<text x="593.9142793862867" y="66.13112746454499" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">11</text>
+<circle cx="628.0" cy="78.5" r="11" fill="white" stroke="#eb6834" stroke-width="2" opacity="1"/>
+<text x="627.9966331579924" y="82.54432399021746" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">12</text>
+<circle cx="651.6" cy="108.1" r="11" fill="white" stroke="#eb6834" stroke-width="2" opacity="1"/>
+<text x="651.5823537717056" y="112.11988217500755" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">13</text>
+<circle cx="660.0" cy="145.0" r="11" fill="white" stroke="#eb6834" stroke-width="2" opacity="1"/>
+<text x="660.0" y="148.99999999999997" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">14</text>
+<circle cx="651.6" cy="181.9" r="11" fill="white" stroke="#eb6834" stroke-width="2" opacity="1"/>
+<text x="651.5823537717056" y="185.88011782499242" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">15</text>
+<circle cx="628.0" cy="211.5" r="11" fill="white" stroke="#eb6834" stroke-width="2" opacity="1"/>
+<text x="627.9966331579924" y="215.4556760097825" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">16</text>
+<circle cx="593.9" cy="227.9" r="11" fill="white" stroke="#eb6834" stroke-width="2" opacity="1"/>
+<text x="593.9142793862868" y="231.868872535455" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">17</text>
+<circle cx="556.1" cy="227.9" r="11" fill="white" stroke="#eb6834" stroke-width="2" opacity="1"/>
+<text x="556.0857206137133" y="231.868872535455" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">18</text>
+<circle cx="522.0" cy="211.5" r="11" fill="white" stroke="#eb6834" stroke-width="2" opacity="1"/>
+<text x="522.0033668420077" y="215.45567600978256" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">19</text>
+<circle cx="498.4" cy="181.9" r="11" fill="white" stroke="#eb6834" stroke-width="2" opacity="1"/>
+<text x="498.4176462282944" y="185.88011782499245" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">20</text>
+<text x="575" y="153" text-anchor="middle" font-size="15" font-weight="700" fill="#eb6834">圈</text>
+<text x="575" y="171" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">長 14</text>
+<text x="265.0" y="121" text-anchor="middle" font-size="13" font-weight="700" fill="#2a78d6">尾巴（長 7）</text>
+<text x="40" y="62" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">每個圓點是走到的第 i 個值（0 到 20）。</text>
+<text x="40" y="82" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">第 21 步的值又等於第 7 步（紅點）：碰撞。</text>
+<text x="40" y="265" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">碰撞時：第 7 步與第 21 步同值，且每一步都記得 x = g^a·h^b 的 (a,b)：</text>
+<text x="60" y="289" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">第 7 步 (a,b) = (145, 51)；第 21 步 (a,b) = (48, 38)</text>
+<text x="60" y="313" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">g^145·h^51 = g^48·h^38  →  h^(13) = g^(82)（指數都在 mod 179）</text>
+<text x="60" y="337" text-anchor="start" font-size="13" font-weight="700" fill="#d94040">x = (a2−a1)/(b1−b2) = (48−145)/(51−38) ≡ 144 (mod 179)，與真正的 x=144 相同</text>
+<rect x="10" y="382" width="800" height="190" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="406" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 走法：每一步看目前值 x 除以 3 的餘數，決定怎麼走（同時更新 a、b）</text>
+<text x="410" y="428" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">不變式：每個值都寫得成 x = g^a · h^b，所以碰撞兩邊的 (a,b) 就是一條方程</text>
+<rect x="30" y="448" width="244" height="100" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="152" y="474" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">x mod 3 = 0</text>
+<text x="152" y="500" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">平方：x ← x²</text>
+<text x="152" y="526" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">a ← 2a，b ← 2b</text>
+<rect x="292" y="448" width="244" height="100" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="414" y="474" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">x mod 3 = 1</text>
+<text x="414" y="500" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">乘 g：x ← x·g</text>
+<text x="414" y="526" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">a ← a+1，b 不變</text>
+<rect x="554" y="448" width="244" height="100" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="676" y="474" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">x mod 3 = 2</text>
+<text x="676" y="500" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">乘 h：x ← x·h</text>
+<text x="676" y="526" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">a 不變，b ← b+1</text>
+<rect x="10" y="584" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="608" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 群乘法次數：同樣解 30 個隨機問題，rho 比 BSGS 多（已驗證）</text>
+<text x="238" y="664" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q = 857137（20 位元）</text>
+<rect x="250" y="640" width="24.2" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="280.1798503899411" y="655" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 4,106（4.4√q）</text>
+<rect x="250" y="666" width="8.1" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="264.0972465382779" y="681" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">BSGS 1,375（1.5√q）</text>
+<text x="238" y="732" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q = 16589411（24 位元）</text>
+<rect x="250" y="708" width="68.2" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="324.1876492121598" y="723" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 11,579（2.8√q）</text>
+<rect x="250" y="734" width="37.3" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="293.341556581251" y="749" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">BSGS 6,341（1.6√q）</text>
+<text x="238" y="800" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q = 218293357（28 位元）</text>
+<rect x="250" y="776" width="370.0" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="626.0" y="791" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 62,830（4.3√q）</text>
+<rect x="250" y="802" width="133.3" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="389.2600668470476" y="817" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">BSGS 22,629（1.5√q）</text>
+<text x="410" y="864" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">兩者都是 √q 級；rho 的次數有隨機波動（30 次樣本，2.8～4.4√q），不能當精確比例。</text>
+<rect x="10" y="896" width="800" height="345" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="920" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 差別在記憶體：rho 只記幾個數，BSGS 要存一張表</text>
+<text x="238" y="944" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">需要存的數</text>
+<text x="238" y="980" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q 約 20 位元</text>
+<rect x="250" y="956" width="8.0" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="266" y="970" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho：6 個數（x,a,b 各兩份）</text>
+<rect x="250" y="980" width="303.5" height="18" fill="#2a78d6" opacity="0.88"/>
+<text x="559.4874984494362" y="994" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">BSGS：926 項</text>
+<text x="238" y="1044" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q 約 24 位元</text>
+<rect x="250" y="1020" width="8.0" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="266" y="1034" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho：6 個數（x,a,b 各兩份）</text>
+<rect x="250" y="1044" width="369.3" height="18" fill="#2a78d6" opacity="0.88"/>
+<text x="625.3090381730783" y="1058" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">BSGS：4,074 項</text>
+<text x="238" y="1108" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q 約 28 位元</text>
+<rect x="250" y="1084" width="8.0" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="266" y="1098" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho：6 個數（x,a,b 各兩份）</text>
+<rect x="250" y="1108" width="426.5" height="18" fill="#2a78d6" opacity="0.88"/>
+<text x="682.5471520200895" y="1122" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">BSGS：14,775 項</text>
+<text x="410" y="1146" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">BSGS 的條長是對數刻度，實際差距更大。</text>
+<rect x="30" y="1151" width="760" height="80" rx="5" fill="#d94040" opacity="0.07" stroke="#d94040" stroke-width="1"/>
+<text x="410" y="1177" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">256 位元的橢圓曲線：rho 與 BSGS 都約需 2^128 步</text>
+<text x="410" y="1201" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">但 BSGS 還要存約 2^128 項的表，存不下；rho 仍然只存幾個數，所以實務攻擊用 rho（記憶）</text>
+<text x="410" y="1221" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">rho 也能多台機器平行，BSGS 不易（記憶，沒有實測）</text>
+</svg>
