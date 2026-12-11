@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1450" width="820" height="1450" font-family="system-ui,sans-serif">
+<rect width="820" height="1450" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="600" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 同一台機器的實測（OpenSSL，100 位元組訊息，少次平均）</text>
+<rect x="18" y="48" width="384" height="262" rx="5" fill="#999999" opacity="0.04" stroke="#999999" stroke-width="1"/>
+<text x="30" y="70" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">金鑰產生（對數刻度）</text>
+<text x="30" y="101" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">RSA-2048</text>
+<rect x="130" y="88" width="137.6" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="273.6062557195554" y="101" text-anchor="start" font-size="10.5" font-weight="700" fill="#2a78d6">62.867 ms</text>
+<text x="30" y="131" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">RSA-3072</text>
+<rect x="130" y="118" width="141.2" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="277.23188931211484" y="131" text-anchor="start" font-size="10.5" font-weight="700" fill="#2a78d6">79.524 ms</text>
+<text x="30" y="161" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">RSA-4096</text>
+<rect x="130" y="148" width="172.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="308.0" y="161" text-anchor="start" font-size="10.5" font-weight="700" fill="#2a78d6">584.438 ms</text>
+<text x="30" y="191" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">ECDSA P-256</text>
+<rect x="130" y="178" width="5.5" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="141.50198488787998" y="191" text-anchor="start" font-size="10.5" font-weight="700" fill="#eb6834">0.012 ms</text>
+<text x="30" y="221" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">ECDSA secp256k1</text>
+<rect x="130" y="208" width="52.7" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="188.709011765848" y="221" text-anchor="start" font-size="10.5" font-weight="700" fill="#eb6834">0.256 ms</text>
+<text x="30" y="251" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">ECDSA P-384</text>
+<rect x="130" y="238" width="38.2" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="174.20867800647414" y="251" text-anchor="start" font-size="10.5" font-weight="700" fill="#eb6834">0.100 ms</text>
+<text x="30" y="281" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Ed25519</text>
+<rect x="130" y="268" width="18.0" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="154.01120615662688" y="281" text-anchor="start" font-size="10.5" font-weight="700" fill="#1baf7a">0.027 ms</text>
+<rect x="418" y="48" width="384" height="262" rx="5" fill="#999999" opacity="0.04" stroke="#999999" stroke-width="1"/>
+<text x="430" y="70" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">簽章時間</text>
+<text x="430" y="101" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">RSA-2048</text>
+<rect x="530" y="88" width="29.9" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="565.8676381299332" y="101" text-anchor="start" font-size="10.5" font-weight="700" fill="#2a78d6">0.286 ms</text>
+<text x="430" y="131" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">RSA-3072</text>
+<rect x="530" y="118" width="83.2" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="619.2325440194293" y="131" text-anchor="start" font-size="10.5" font-weight="700" fill="#2a78d6">0.797 ms</text>
+<text x="430" y="161" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">RSA-4096</text>
+<rect x="530" y="148" width="172.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="708.0" y="161" text-anchor="start" font-size="10.5" font-weight="700" fill="#2a78d6">1.647 ms</text>
+<text x="430" y="191" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">ECDSA P-256</text>
+<rect x="530" y="178" width="2.2" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="538.1930783242259" y="191" text-anchor="start" font-size="10.5" font-weight="700" fill="#eb6834">0.021 ms</text>
+<text x="430" y="221" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">ECDSA secp256k1</text>
+<rect x="530" y="208" width="27.4" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="563.3612629022465" y="221" text-anchor="start" font-size="10.5" font-weight="700" fill="#eb6834">0.262 ms</text>
+<text x="430" y="251" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">ECDSA P-384</text>
+<rect x="530" y="238" width="14.3" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="550.3072252580449" y="251" text-anchor="start" font-size="10.5" font-weight="700" fill="#eb6834">0.137 ms</text>
+<text x="430" y="281" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Ed25519</text>
+<rect x="530" y="268" width="2.8" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="538.8196721311475" y="281" text-anchor="start" font-size="10.5" font-weight="700" fill="#1baf7a">0.027 ms</text>
+<rect x="18" y="322" width="384" height="262" rx="5" fill="#999999" opacity="0.04" stroke="#999999" stroke-width="1"/>
+<text x="30" y="344" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">驗證時間：RSA 較快</text>
+<text x="30" y="375" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">RSA-2048</text>
+<rect x="130" y="362" width="12.1" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="148.1208053691275" y="375" text-anchor="start" font-size="10.5" font-weight="700" fill="#2a78d6">0.021 ms</text>
+<text x="30" y="405" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">RSA-3072</text>
+<rect x="130" y="392" width="22.5" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="158.51006711409397" y="405" text-anchor="start" font-size="10.5" font-weight="700" fill="#2a78d6">0.039 ms</text>
+<text x="30" y="435" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">RSA-4096</text>
+<rect x="130" y="422" width="38.7" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="174.6711409395973" y="435" text-anchor="start" font-size="10.5" font-weight="700" fill="#2a78d6">0.067 ms</text>
+<text x="30" y="465" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">ECDSA P-256</text>
+<rect x="130" y="452" width="36.4" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="172.36241610738256" y="465" text-anchor="start" font-size="10.5" font-weight="700" fill="#eb6834">0.063 ms</text>
+<text x="30" y="495" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">ECDSA secp256k1</text>
+<rect x="130" y="482" width="147.2" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="283.1812080536913" y="495" text-anchor="start" font-size="10.5" font-weight="700" fill="#eb6834">0.255 ms</text>
+<text x="30" y="525" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">ECDSA P-384</text>
+<rect x="130" y="512" width="172.0" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="308.0" y="525" text-anchor="start" font-size="10.5" font-weight="700" fill="#eb6834">0.298 ms</text>
+<text x="30" y="555" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Ed25519</text>
+<rect x="130" y="542" width="50.2" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="186.21476510067114" y="555" text-anchor="start" font-size="10.5" font-weight="700" fill="#1baf7a">0.087 ms</text>
+<rect x="418" y="322" width="384" height="262" rx="5" fill="#999999" opacity="0.04" stroke="#999999" stroke-width="1"/>
+<text x="430" y="344" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">簽章大小（位元組）</text>
+<text x="430" y="375" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">RSA-2048</text>
+<rect x="530" y="362" width="86.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="622.0" y="375" text-anchor="start" font-size="10.5" font-weight="700" fill="#2a78d6">256 B</text>
+<text x="430" y="405" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">RSA-3072</text>
+<rect x="530" y="392" width="129.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="665.0" y="405" text-anchor="start" font-size="10.5" font-weight="700" fill="#2a78d6">384 B</text>
+<text x="430" y="435" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">RSA-4096</text>
+<rect x="530" y="422" width="172.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="708.0" y="435" text-anchor="start" font-size="10.5" font-weight="700" fill="#2a78d6">512 B</text>
+<text x="430" y="465" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">ECDSA P-256</text>
+<rect x="530" y="452" width="23.9" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="559.8515625" y="465" text-anchor="start" font-size="10.5" font-weight="700" fill="#eb6834">71 B</text>
+<text x="430" y="495" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">ECDSA secp256k1</text>
+<rect x="530" y="482" width="24.2" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="560.1875" y="495" text-anchor="start" font-size="10.5" font-weight="700" fill="#eb6834">72 B</text>
+<text x="430" y="525" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">ECDSA P-384</text>
+<rect x="530" y="512" width="34.9" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="570.9375" y="525" text-anchor="start" font-size="10.5" font-weight="700" fill="#eb6834">104 B</text>
+<text x="430" y="555" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Ed25519</text>
+<rect x="530" y="542" width="21.5" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="557.5" y="555" text-anchor="start" font-size="10.5" font-weight="700" fill="#1baf7a">64 B</text>
+<text x="26" y="594" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">公鑰：RSA 294 到 550 B，ECC 32 到 49 B；ECDSA 簽章 71 到 104 B。</text>
+<rect x="10" y="620" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="644" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 安全強度與金鑰長度（強度為記憶，長度為實測）</text>
+<text x="26" y="662" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">大致對應的安全強度（位元）與金鑰長度（位元，對數刻度）：</text>
+<text x="26" y="690" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68"></text>
+<text x="226" y="690" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">安全強度（位元）</text>
+<text x="526" y="690" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">金鑰長度（位元）</text>
+<text x="26" y="725" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">RSA-2048</text>
+<rect x="200" y="712" width="128.3" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="336.33333333333337" y="725" text-anchor="start" font-size="11.5" font-weight="700" fill="#2a78d6">約 112</text>
+<rect x="500" y="712" width="151.9" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="659.9210787165208" y="725" text-anchor="start" font-size="11.5" font-weight="700" fill="#2a78d6">2048</text>
+<text x="26" y="763" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">RSA-3072</text>
+<rect x="200" y="750" width="146.7" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="354.66666666666663" y="763" text-anchor="start" font-size="11.5" font-weight="700" fill="#2a78d6">約 128</text>
+<rect x="500" y="750" width="160.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="668.0" y="763" text-anchor="start" font-size="11.5" font-weight="700" fill="#2a78d6">3072</text>
+<text x="26" y="801" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">P-256 / secp256k1</text>
+<rect x="200" y="788" width="146.7" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="354.66666666666663" y="801" text-anchor="start" font-size="11.5" font-weight="700" fill="#eb6834">約 128</text>
+<rect x="500" y="788" width="110.5" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="618.4880572483787" y="801" text-anchor="start" font-size="11.5" font-weight="700" fill="#eb6834">256</text>
+<text x="26" y="839" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">P-384</text>
+<rect x="200" y="826" width="220.0" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="428.0" y="839" text-anchor="start" font-size="11.5" font-weight="700" fill="#eb6834">約 192</text>
+<rect x="500" y="826" width="118.6" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="626.566978531858" y="839" text-anchor="start" font-size="11.5" font-weight="700" fill="#eb6834">384</text>
+<text x="26" y="880" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">同樣約 128 位元的強度：RSA 要 3072 位元，P-256 只要 256 位元，約差 12 倍。</text>
+<text x="26" y="904" text-anchor="start" font-size="10.5" font-weight="400" fill="#6f6d68">（NIST 對應表為記憶；RSA 的 2^87、2^117、2^139 與 ECC 的 2^128 見 Prime-Theory §13.2。）</text>
+<rect x="10" y="930" width="800" height="260" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="954" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 怎麼選（我的判斷，不是定論）</text>
+<text x="26" y="974" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">場景</text>
+<text x="356" y="974" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">傾向</text>
+<text x="586" y="974" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">理由</text>
+<line x1="18" y1="984" x2="802" y2="984" stroke="#eeeeee"/>
+<text x="26" y="1004" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">憑證、舊系統、驗證多簽章少</text>
+<text x="330" y="1004" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">RSA</text>
+<text x="560" y="1004" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">驗證快、相容性最好</text>
+<line x1="18" y1="1024" x2="802" y2="1024" stroke="#eeeeee"/>
+<text x="26" y="1044" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">行動裝置、IoT、區塊鏈、大量簽章</text>
+<text x="330" y="1044" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">ECC（Ed25519、P-256）</text>
+<text x="560" y="1044" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">金鑰與簽章短、簽章快</text>
+<line x1="18" y1="1064" x2="802" y2="1064" stroke="#eeeeee"/>
+<text x="26" y="1084" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">金鑰交換（TLS 等）</text>
+<text x="330" y="1084" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">ECDH（X25519）</text>
+<text x="560" y="1084" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">速度快、公開值 32 B</text>
+<line x1="18" y1="1104" x2="802" y2="1104" stroke="#eeeeee"/>
+<text x="26" y="1124" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">長期（十年以上）機密</text>
+<text x="330" y="1124" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">都需考慮後量子</text>
+<text x="560" y="1124" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">兩者都被 Shor 破解</text>
+<rect x="10" y="1200" width="800" height="240" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1224" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">記憶與沒有涵蓋</text>
+<rect x="18" y="1234" width="384" height="196" rx="5" fill="#1baf7a" opacity="0.06" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="1258" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">記憶（沒核對）</text>
+<text x="30" y="1284" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">NIST 對應：RSA-2048 約 112 位元、RSA-3072 與</text>
+<text x="30" y="1308" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">P-256 約 128 位元、P-384 約 192 位元。</text>
+<text x="30" y="1332" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">量子資源估計：ECDLP 256 位元約 2330 個、</text>
+<text x="30" y="1356" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">RSA-2048 約 4099 個邏輯量子位元（公式未核對）。</text>
+<rect x="418" y="1234" width="384" height="196" rx="5" fill="#d94040" opacity="0.05" stroke="#d94040" stroke-width="1"/>
+<text x="430" y="1258" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="430" y="1284" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">各標準的最新建議、硬體加速的影響</text>
+<text x="430" y="1308" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">其他函式庫的差異（只量了 OpenSSL）</text>
+<text x="430" y="1332" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">RSA-4096 金鑰產生只量 2 次，隨機性大</text>
+<text x="430" y="1356" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">後量子密碼與混合模式</text>
+</svg>
