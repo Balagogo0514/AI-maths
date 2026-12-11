@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 772" width="820" height="772" font-family="system-ui,sans-serif">
+<rect width="820" height="772" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 同階的循環群是同構的，但離散對數的難度不一樣（已驗證）</text>
+<rect x="40" y="60" width="350" height="200" rx="5" fill="#2a78d6" opacity="0.08" stroke="#2a78d6" stroke-width="1"/>
+<rect x="430" y="60" width="350" height="200" rx="5" fill="#d94040" opacity="0.08" stroke="#d94040" stroke-width="1"/>
+<text x="215" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">加法群 (Z/q, +)</text>
+<text x="215" y="122" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">已知 g、h = x·g mod q，求 x</text>
+<text x="215" y="152" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">x = h · g⁻¹ mod q</text>
+<text x="215" y="182" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">一次模反元素就解出</text>
+<text x="215" y="212" text-anchor="middle" font-size="13" font-weight="700" fill="#12805a">q ≈ 2⁶⁰：實測 0.000012 秒，答案正確</text>
+<text x="605" y="88" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">乘法子群或橢圓曲線</text>
+<text x="605" y="122" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">已知 g、h = gˣ，求 x</text>
+<text x="605" y="152" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">同階，抽象上與左邊同構</text>
+<text x="605" y="182" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">沒有已知的快速通法</text>
+<text x="605" y="212" text-anchor="middle" font-size="13" font-weight="700" fill="#d94040">通用法要約 √n（BSGS、rho）</text>
+<text x="410" y="290" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">「是一個群」不保證安全，要看群的表示有沒有可以利用的額外結構。</text>
+<rect x="10" y="322" width="800" height="440" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="346" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 哪些屬於群論，哪些需要別的數學</text>
+<text x="215" y="376" text-anchor="middle" font-size="15" font-weight="700" fill="#12805a">群論給的</text>
+<text x="605" y="376" text-anchor="middle" font-size="15" font-weight="700" fill="#eb6834">要靠別的</text>
+<rect x="24" y="392" width="380" height="62" rx="5" fill="#12805a" opacity="0.08" stroke="#12805a" stroke-width="1"/>
+<text x="36" y="417" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">群的階與拉格朗日</text>
+<text x="36" y="438" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">RSA 為何還原得回來</text>
+<rect x="24" y="464" width="380" height="62" rx="5" fill="#12805a" opacity="0.08" stroke="#12805a" stroke-width="1"/>
+<text x="36" y="489" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">群同構（CRT）</text>
+<text x="36" y="510" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">RSA 的陷門、RSA-CRT</text>
+<rect x="24" y="536" width="380" height="62" rx="5" fill="#12805a" opacity="0.08" stroke="#12805a" stroke-width="1"/>
+<text x="36" y="561" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">子群與循環群</text>
+<text x="36" y="582" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">DH 的生成元、Pohlig–Hellman</text>
+<rect x="24" y="608" width="380" height="62" rx="5" fill="#12805a" opacity="0.08" stroke="#12805a" stroke-width="1"/>
+<text x="36" y="633" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">只用群運算的演算法</text>
+<text x="36" y="654" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">大步小步法、rho，約 √n</text>
+<rect x="416" y="392" width="380" height="62" rx="5" fill="#eb6834" opacity="0.08" stroke="#eb6834" stroke-width="1"/>
+<text x="428" y="417" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">整數的環結構（光滑數）</text>
+<text x="428" y="438" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">分解與 index calculus 靠它，橢圓曲線沒有</text>
+<rect x="416" y="464" width="380" height="62" rx="5" fill="#eb6834" opacity="0.08" stroke="#eb6834" stroke-width="1"/>
+<text x="428" y="489" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">曲線本身（代數幾何）</text>
+<text x="428" y="510" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">點加法的幾何來源，有限體上的曲線</text>
+<rect x="416" y="536" width="380" height="62" rx="5" fill="#eb6834" opacity="0.08" stroke="#eb6834" stroke-width="1"/>
+<text x="428" y="561" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">機率（生日悖論）</text>
+<text x="428" y="582" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">rho 為什麼約 √n 步碰撞</text>
+<rect x="416" y="608" width="380" height="62" rx="5" fill="#eb6834" opacity="0.08" stroke="#eb6834" stroke-width="1"/>
+<text x="428" y="633" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">雜湊與歸約證明、複雜度假設</text>
+<text x="428" y="654" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">簽章的安全性證明、「難」只是假設</text>
+<rect x="416" y="680" width="380" height="62" rx="5" fill="#eb6834" opacity="0.08" stroke="#eb6834" stroke-width="1"/>
+<text x="428" y="705" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">量子計算與傅立葉</text>
+<text x="428" y="726" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">Shor 的隱藏子群問題（記憶）</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 692" width="820" height="692" font-family="system-ui,sans-serif">
+<rect width="820" height="692" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="350" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 同一份程式，換一個群：大步小步法與 rho 只用群運算（已驗證）</text>
+<text x="238" y="96" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">質數模數的乘法子群</text>
+<text x="238" y="116" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">階 n = 263,227</text>
+<rect x="250" y="66" width="101.2" height="22" fill="#2a78d6" opacity="0.88"/>
+<text x="357.1777716339508" y="82" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">BSGS 732（1.4√n）</text>
+<rect x="250" y="96" width="281.6" height="22" fill="#eb6834" opacity="0.88"/>
+<text x="537.6035388443461" y="112" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 2,037（4.0√n）</text>
+<text x="250" y="136" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">兩種演算法都 25/25 解對</text>
+<text x="238" y="236" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">橢圓曲線 E(F_p)</text>
+<text x="238" y="256" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">階 n = 454,777</text>
+<rect x="250" y="206" width="136.8" height="22" fill="#2a78d6" opacity="0.88"/>
+<text x="392.8150400884711" y="222" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">BSGS 990（1.5√n）</text>
+<rect x="250" y="236" width="420.0" height="22" fill="#eb6834" opacity="0.88"/>
+<text x="676.0" y="252" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 3,038（4.5√n）</text>
+<text x="250" y="276" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">兩種演算法都 25/25 解對</text>
+<text x="410" y="345" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">不同的群、同樣的程式碼，只換「乘法、取反、比較」三個函式；步數都落在 √n 的幾倍。</text>
+<rect x="10" y="372" width="800" height="310" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="396" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 群的階有小因數時，Pohlig–Hellman 把群拆開（已驗證）</text>
+<text x="238" y="432" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">p−1 光滑</text>
+<text x="238" y="452" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">（37 位元，p−1=2·3·5·7·11²·13·17·19·23·29）</text>
+<rect x="250" y="428" width="3.0" height="22" fill="#1baf7a" opacity="0.88"/>
+<text x="259" y="444" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Pohlig–Hellman 70 步</text>
+<rect x="250" y="458" width="420.0" height="22" fill="#2a78d6" opacity="0.88"/>
+<text x="676.0" y="474" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">直接 BSGS 401,289 步</text>
+<text x="238" y="550" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">p = 2q+1</text>
+<text x="238" y="570" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">（33 位元，q 是質數）</text>
+<rect x="250" y="546" width="91.2" height="22" fill="#1baf7a" opacity="0.88"/>
+<text x="347.15599979067457" y="562" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Pohlig–Hellman 87,095 步</text>
+<rect x="250" y="576" width="130.9" height="22" fill="#2a78d6" opacity="0.88"/>
+<text x="386.92155528808416" y="592" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">直接 BSGS 125,089 步</text>
+<text x="410" y="658" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">群的階完全分解成小質數時，只剩下一堆很小的子群，幾十步就解出；階含一個大質數時，PH 幫不上忙。</text>
+<text x="410" y="678" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">所以密碼學挑質數階（或大質數階的子群）。兩個質數大小不同（37 與 33 位元），只比較各自的兩條。</text>
+</svg>

@@ -2137,7 +2137,7 @@ $$\mathrm{Gal}(\mathbb{Q}(\zeta_{13})/\mathbb{Q}) \cong (\mathbb{Z}/13\mathbb{Z}
 
 | 領域 | 應用 |
 |------|------|
-| **數論／密碼學** | RSA 使用 $(\mathbb{Z}/n\mathbb{Z})^\times$；Diffie–Hellman 與橢圓曲線密碼（ECC）建立於離散對數問題，使用有限循環群與橢圓曲線群 |
+| **數論／密碼學** | RSA 使用 $(\mathbb{Z}/n\mathbb{Z})^\times$；Diffie–Hellman 與橢圓曲線密碼（ECC）建立於離散對數問題，使用有限循環群與橢圓曲線群（詳見 `Group-Theory-Cryptography.md`） |
 | **結晶學** | 晶體對稱由 **230 種空間群**、**32 種點群**分類；壁紙圖樣由 **17 種平面群**分類 |
 | **物理** | 諾特定理連結連續對稱與守恆律； $SU(3) \times SU(2) \times U(1)$ 為標準模型的規範群；洛倫茲群描述狹義相對論 |
 | **化學** | 分子點群用於預測紅外／拉曼光譜選擇規則、分子軌道 |

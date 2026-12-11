@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 662" width="820" height="662" font-family="system-ui,sans-serif">
+<rect width="820" height="662" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 密碼學用到的三種群</text>
+<rect x="22" y="54" width="245" height="240" rx="5" fill="#2a78d6" opacity="0.08" stroke="#2a78d6" stroke-width="1"/>
+<text x="144" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">RSA</text>
+<text x="34" y="108" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">群：(Z/nZ)ˣ</text>
+<text x="34" y="138" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">運算：乘法 mod n</text>
+<text x="34" y="168" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">階：φ(n)</text>
+<text x="34" y="198" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">例：n=3233=61×53</text>
+<text x="34" y="228" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">|G| = 60×52 = 3120</text>
+<text x="34" y="258" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">私鑰要知道 φ(n)（要分解 n）</text>
+<rect x="285" y="54" width="245" height="240" rx="5" fill="#eb6834" opacity="0.08" stroke="#eb6834" stroke-width="1"/>
+<text x="407" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">Diffie–Hellman</text>
+<text x="297" y="108" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">群：(Z/pZ)ˣ 的循環子群</text>
+<text x="297" y="138" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">運算：乘法 mod p</text>
+<text x="297" y="168" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">階：p−1 或其因數</text>
+<text x="297" y="198" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">例：p=23，g=5</text>
+<text x="297" y="228" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">5 的階 = 22，生成全部</text>
+<text x="297" y="258" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">求 x：5ˣ ≡ 8 (mod 23)</text>
+<rect x="548" y="54" width="245" height="240" rx="5" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="1"/>
+<text x="670" y="78" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">橢圓曲線</text>
+<text x="560" y="108" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">群：E(F_p) 的點</text>
+<text x="560" y="138" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">運算：弦切線加法</text>
+<text x="560" y="168" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">階：N（約 p）</text>
+<text x="560" y="198" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">例：y²=x³+2x+2 mod 17</text>
+<text x="560" y="228" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">19 個點，階 19 是質數</text>
+<text x="560" y="258" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">求 k：kG = Q</text>
+<rect x="10" y="322" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="346" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 同一個群，兩個方向難度不同：(Z/23)ˣ ≅ (Z/22, +) 的對照（已驗證）</text>
+<text x="410" y="370" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">對應：x ↔ 5ˣ mod 23。往右算很快（連續平方）；往左就是離散對數。</text>
+<text x="30" y="420" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">x</text>
+<text x="30" y="464" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">5ˣ</text>
+<rect x="35" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="51.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">0</text>
+<rect x="35" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="51.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">1</text>
+<line x1="51.0" y1="430.0" x2="51.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="69" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="85.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">1</text>
+<rect x="69" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="85.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">5</text>
+<line x1="85.0" y1="430.0" x2="85.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="103" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="119.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">2</text>
+<rect x="103" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="119.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">2</text>
+<line x1="119.0" y1="430.0" x2="119.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="137" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="153.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">3</text>
+<rect x="137" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="153.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">10</text>
+<line x1="153.0" y1="430.0" x2="153.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="171" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="187.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">4</text>
+<rect x="171" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="187.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">4</text>
+<line x1="187.0" y1="430.0" x2="187.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="205" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="221.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">5</text>
+<rect x="205" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="221.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">20</text>
+<line x1="221.0" y1="430.0" x2="221.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="239" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="255.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">6</text>
+<rect x="239" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="255.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">8</text>
+<line x1="255.0" y1="430.0" x2="255.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="273" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="289.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">7</text>
+<rect x="273" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="289.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">17</text>
+<line x1="289.0" y1="430.0" x2="289.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="307" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="323.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">8</text>
+<rect x="307" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="323.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">16</text>
+<line x1="323.0" y1="430.0" x2="323.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="341" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="357.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">9</text>
+<rect x="341" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="357.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">11</text>
+<line x1="357.0" y1="430.0" x2="357.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="375" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="391.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">10</text>
+<rect x="375" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="391.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">9</text>
+<line x1="391.0" y1="430.0" x2="391.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="409" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="425.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">11</text>
+<rect x="409" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="425.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">22</text>
+<line x1="425.0" y1="430.0" x2="425.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="443" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="459.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">12</text>
+<rect x="443" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="459.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">18</text>
+<line x1="459.0" y1="430.0" x2="459.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="477" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="493.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">13</text>
+<rect x="477" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="493.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">21</text>
+<line x1="493.0" y1="430.0" x2="493.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="511" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="527.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">14</text>
+<rect x="511" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="527.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">13</text>
+<line x1="527.0" y1="430.0" x2="527.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="545" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="561.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">15</text>
+<rect x="545" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="561.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">19</text>
+<line x1="561.0" y1="430.0" x2="561.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="579" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="595.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">16</text>
+<rect x="579" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="595.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">3</text>
+<line x1="595.0" y1="430.0" x2="595.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="613" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="629.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">17</text>
+<rect x="613" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="629.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">15</text>
+<line x1="629.0" y1="430.0" x2="629.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="647" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="663.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">18</text>
+<rect x="647" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="663.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">6</text>
+<line x1="663.0" y1="430.0" x2="663.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="681" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="697.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">19</text>
+<rect x="681" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="697.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">7</text>
+<line x1="697.0" y1="430.0" x2="697.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="715" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="731.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">20</text>
+<rect x="715" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="731.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">12</text>
+<line x1="731.0" y1="430.0" x2="731.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="749" y="402" width="32" height="28" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="765.0" y="421" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">21</text>
+<rect x="749" y="446" width="32" height="28" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="765.0" y="465" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">14</text>
+<line x1="765.0" y1="430.0" x2="765.0" y2="446.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="137" y="446" width="32" height="28" rx="5" fill="#d94040" opacity="0.25" stroke="#d94040" stroke-width="1"/>
+<text x="410" y="506" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">例：x=3 → 5³ = 125 ≡ 10 (mod 23)</text>
+<rect x="60" y="526" width="320" height="64" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="220" y="552" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">往右：x → 5ˣ</text>
+<text x="220" y="574" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">約 log₂x 次乘法，很快</text>
+<rect x="440" y="526" width="320" height="64" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="600" y="552" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">往左：5ˣ → x（離散對數）</text>
+<text x="600" y="574" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">沒有已知的快速通法（通用法約 √n）</text>
+<text x="410" y="614" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">5 是 (Z/23)ˣ 的 10 個生成元之一，10 = φ(22)（已驗證）；300 以內的質數，(Z/p)ˣ 全是循環群（已驗證）。</text>
+</svg>
