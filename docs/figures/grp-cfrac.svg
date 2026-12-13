@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1628" width="820" height="1628" font-family="system-ui,sans-serif">
+<rect width="820" height="1628" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 連分數給的關係（n = 1649，已驗證）</text>
+<text x="410" y="58" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">展開 √1649 的連分數，每個漸近分數的分子 p 滿足 p² ≡ ±Q (mod 1649)</text>
+<text x="40" y="90" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">第幾項</text>
+<text x="110" y="90" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">分子 p mod 1649</text>
+<text x="300" y="90" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">p² mod 1649</text>
+<text x="520" y="90" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">Q（取絕對值）</text>
+<text x="680" y="90" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">是否光滑</text>
+<rect x="30" y="100" width="740" height="32" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="122" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">1</text>
+<text x="110" y="122" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">40</text>
+<text x="300" y="122" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">−49 (mod 1649)</text>
+<text x="520" y="122" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">49</text>
+<text x="680" y="122" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">7²</text>
+<rect x="30" y="140" width="740" height="32" rx="5" fill="#d94040" opacity="0.14" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="162" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">2</text>
+<text x="110" y="162" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">41</text>
+<text x="300" y="162" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">32 (mod 1649)</text>
+<text x="520" y="162" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">32</text>
+<text x="680" y="162" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">2⁵ ✓</text>
+<rect x="30" y="180" width="740" height="32" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="202" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">3</text>
+<text x="110" y="202" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">81</text>
+<text x="300" y="202" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">−35 (mod 1649)</text>
+<text x="520" y="202" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">35</text>
+<text x="680" y="202" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">5·7</text>
+<rect x="30" y="220" width="740" height="32" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="242" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">4</text>
+<text x="110" y="242" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">122</text>
+<text x="300" y="242" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">43 (mod 1649)</text>
+<text x="520" y="242" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">43</text>
+<text x="680" y="242" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">43</text>
+<rect x="30" y="260" width="740" height="32" rx="5" fill="#1baf7a" opacity="0.14" stroke="#1baf7a" stroke-width="1"/>
+<text x="40" y="282" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">5</text>
+<text x="110" y="282" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">203</text>
+<text x="300" y="282" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">−16 (mod 1649)</text>
+<text x="520" y="282" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">16</text>
+<text x="680" y="282" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">2⁴ ✓</text>
+<text x="410" y="316" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">紅色那列 41² ≡ 32 正是二次篩法 §6.5 用的同一條關係。所有 Q 都小於 2√1649 ≈ 81.2（最大是 53）。</text>
+<rect x="10" y="352" width="800" height="370" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="376" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 被測的數有多大：連分數一直很小，QS 隨區間增長（n 為 38 位元，已驗證）</text>
+<rect x="70" y="412" width="680" height="240" fill="white" stroke="#d0d0d0"/>
+<line x1="70.0" y1="652.0" x2="750.0" y2="652.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="64" y="656.0" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">0</text>
+<line x1="70.0" y1="609.5" x2="750.0" y2="609.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="64" y="613.4541977570805" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">5</text>
+<line x1="70.0" y1="566.9" x2="750.0" y2="566.9" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="64" y="570.908395514161" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">10</text>
+<line x1="70.0" y1="524.4" x2="750.0" y2="524.4" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="64" y="528.3625932712416" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">15</text>
+<line x1="70.0" y1="481.8" x2="750.0" y2="481.8" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="64" y="485.8167910283221" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">20</text>
+<line x1="70.0" y1="439.3" x2="750.0" y2="439.3" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="64" y="443.2709887854026" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">25</text>
+<text x="70.0" y="668" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">1</text>
+<text x="240.85427135678393" y="668" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">51</text>
+<text x="411.70854271356785" y="668" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">101</text>
+<text x="582.5628140703518" y="668" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">151</text>
+<text x="750.0" y="668" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">200</text>
+<text x="410.0" y="686" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">第幾項（k 或 i）</text>
+<text x="70" y="400" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">縱軸：log₂（被測的數）</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="2" opacity="1" points="70.0,490.6 73.4,479.3 76.8,473.5 80.3,469.6 83.7,466.6 87.1,464.3 90.5,462.3 93.9,460.5 97.3,459.0 100.8,457.7 104.2,456.5 107.6,455.4 111.0,454.4 114.4,453.4 117.8,452.6 121.3,451.8 124.7,451.0 128.1,450.3 131.5,449.6 134.9,449.0 138.3,448.4 141.8,447.8 145.2,447.2 148.6,446.7 152.0,446.2 155.4,445.7 158.8,445.2 162.3,444.8 165.7,444.3 169.1,443.9 172.5,443.5 175.9,443.1 179.3,442.7 182.8,442.4 186.2,442.0 189.6,441.7 193.0,441.3 196.4,441.0 199.8,440.7 203.3,440.4 206.7,440.0 210.1,439.7 213.5,439.5 216.9,439.2 220.4,438.9 223.8,438.6 227.2,438.4 230.6,438.1 234.0,437.8 237.4,437.6 240.9,437.3 244.3,437.1 247.7,436.9 251.1,436.6 254.5,436.4 257.9,436.2 261.4,436.0 264.8,435.8 268.2,435.5 271.6,435.3 275.0,435.1 278.4,434.9 281.9,434.7 285.3,434.5 288.7,434.4 292.1,434.2 295.5,434.0 298.9,433.8 302.4,433.6 305.8,433.4 309.2,433.3 312.6,433.1 316.0,432.9 319.4,432.8 322.9,432.6 326.3,432.4 329.7,432.3 333.1,432.1 336.5,431.9 339.9,431.8 343.4,431.6 346.8,431.5 350.2,431.3 353.6,431.2 357.0,431.0 360.5,430.9 363.9,430.8 367.3,430.6 370.7,430.5 374.1,430.3 377.5,430.2 381.0,430.1 384.4,429.9 387.8,429.8 391.2,429.7 394.6,429.5 398.0,429.4 401.5,429.3 404.9,429.2 408.3,429.0 411.7,428.9 415.1,428.8 418.5,428.7 422.0,428.6 425.4,428.4 428.8,428.3 432.2,428.2 435.6,428.1 439.0,428.0 442.5,427.9 445.9,427.8 449.3,427.6 452.7,427.5 456.1,427.4 459.5,427.3 463.0,427.2 466.4,427.1 469.8,427.0 473.2,426.9 476.6,426.8 480.1,426.7 483.5,426.6 486.9,426.5 490.3,426.4 493.7,426.3 497.1,426.2 500.6,426.1 504.0,426.0 507.4,425.9 510.8,425.8 514.2,425.7 517.6,425.6 521.1,425.5 524.5,425.4 527.9,425.3 531.3,425.3 534.7,425.2 538.1,425.1 541.6,425.0 545.0,424.9 548.4,424.8 551.8,424.7 555.2,424.6 558.6,424.6 562.1,424.5 565.5,424.4 568.9,424.3 572.3,424.2 575.7,424.1 579.1,424.0 582.6,424.0 586.0,423.9 589.4,423.8 592.8,423.7 596.2,423.6 599.6,423.6 603.1,423.5 606.5,423.4 609.9,423.3 613.3,423.3 616.7,423.2 620.2,423.1 623.6,423.0 627.0,423.0 630.4,422.9 633.8,422.8 637.2,422.7 640.7,422.7 644.1,422.6 647.5,422.5 650.9,422.4 654.3,422.4 657.7,422.3 661.2,422.2 664.6,422.2 668.0,422.1 671.4,422.0 674.8,421.9 678.2,421.9 681.7,421.8 685.1,421.7 688.5,421.7 691.9,421.6 695.3,421.5 698.7,421.5 702.2,421.4 705.6,421.3 709.0,421.3 712.4,421.2 715.8,421.1 719.2,421.1 722.7,421.0 726.1,420.9 729.5,420.9 732.9,420.8 736.3,420.8 739.7,420.7 743.2,420.6 746.6,420.6 750.0,420.5"/>
+<polyline fill="none" stroke="#1baf7a" stroke-width="1.6" opacity="1" points="70.0,498.8 73.4,490.9 76.8,522.5 80.3,490.1 83.7,500.8 87.1,495.9 90.5,492.5 93.9,534.6 97.3,518.9 100.8,514.8 104.2,489.1 107.6,505.5 111.0,506.7 114.4,498.0 117.8,495.4 121.3,493.9 124.7,502.6 128.1,497.2 131.5,501.3 134.9,508.2 138.3,521.3 141.8,504.7 145.2,491.9 148.6,499.4 152.0,501.5 155.4,500.8 158.8,507.2 162.3,494.1 165.7,494.4 169.1,505.9 172.5,491.7 175.9,499.4 179.3,502.3 182.8,494.7 186.2,494.1 189.6,504.5 193.0,510.9 196.4,491.6 199.8,498.5 203.3,545.3 206.7,492.3 210.1,496.1 213.5,499.9 216.9,492.6 220.4,500.3 223.8,493.9 227.2,496.1 230.6,494.9 234.0,496.3 237.4,493.6 240.9,502.0 244.3,506.1 247.7,516.0 251.1,489.9 254.5,502.2 257.9,489.6 261.4,523.0 264.8,495.2 268.2,510.4 271.6,516.0 275.0,489.2 278.4,504.8 281.9,489.4 285.3,513.4 288.7,488.2 292.1,512.4 295.5,527.9 298.9,494.1 302.4,494.0 305.8,531.8 309.2,486.0 312.6,539.5 316.0,517.4 319.4,498.4 322.9,492.5 326.3,503.0 329.7,496.0 333.1,519.2 336.5,519.8 339.9,505.7 343.4,512.7 346.8,487.5 350.2,522.2 353.6,487.8 357.0,510.1 360.5,495.5 363.9,514.0 367.3,491.3 370.7,498.6 374.1,549.1 377.5,492.1 381.0,496.4 384.4,498.3 387.8,501.1 391.2,510.1 394.6,512.3 398.0,490.8 401.5,500.3 404.9,497.1 408.3,505.2 411.7,495.0 415.1,493.3 418.5,518.0 422.0,494.7 425.4,524.4 428.8,503.5 432.2,501.6 435.6,497.0 439.0,504.1 442.5,515.7 445.9,496.2 449.3,502.3 452.7,497.0 456.1,503.5 459.5,489.7 463.0,513.2 466.4,489.7 469.8,503.6 473.2,496.1 476.6,514.2 480.1,488.5 483.5,509.0 486.9,488.8 490.3,511.5 493.7,497.3 497.1,497.3 500.6,511.3 504.0,490.2 507.4,502.3 510.8,526.9 514.2,488.2 517.6,507.3 521.1,488.5 524.5,518.2 527.9,493.8 531.3,494.4 534.7,511.1 538.1,494.5 541.6,493.7 545.0,519.0 548.4,489.4 551.8,503.3 555.2,501.3 558.6,499.9 562.1,490.8 565.5,514.7 568.9,519.6 572.3,486.4 575.7,554.4 579.1,518.7 582.6,488.2 586.0,508.9 589.4,490.1 592.8,503.6 596.2,495.4 599.6,492.8 603.1,533.9 606.5,489.6 609.9,501.6 613.3,492.2 616.7,500.3 620.2,494.5 623.6,494.9 627.0,498.9 630.4,498.8 633.8,495.1 637.2,494.1 640.7,502.1 644.1,502.3 647.5,493.0 650.9,497.5 654.3,491.9 657.7,512.5 661.2,498.4 664.6,492.9 668.0,501.2 671.4,490.4 674.8,512.8 678.2,495.8 681.7,506.8 685.1,506.0 688.5,512.0 691.9,495.3 695.3,514.2 698.7,488.9 702.2,506.9 705.6,490.3 709.0,503.9 712.4,492.8 715.8,497.3 719.2,492.6 722.7,505.8 726.1,493.5 729.5,495.5 732.9,498.6 736.3,500.2 739.7,490.7 743.2,513.5 746.6,522.9 750.0,488.4"/>
+<line x1="70.0" y1="485.5" x2="750.0" y2="485.5" stroke="#d94040" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text x="746" y="479.53431059070317" text-anchor="end" font-size="12" font-weight="700" fill="#d94040">2√n</text>
+<text x="90" y="604" text-anchor="start" font-size="12" font-weight="700" fill="#eb6834">橘線：QS 的 x² − n（隨 i 增長）</text>
+<text x="90" y="626" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">綠線：連分數的 Q_k（恆小於 2√n）</text>
+<rect x="10" y="734" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="758" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 同樣的骨架，不同的關係來源</text>
+<text x="30" y="788" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="170" y="788" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">連分數分解法（CFRAC）</text>
+<text x="500" y="788" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">二次篩法（QS）</text>
+<rect x="24" y="798" width="772" height="46" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="36" y="827" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">關係來源</text>
+<text x="170" y="827" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">√n 的連分數</text>
+<text x="500" y="827" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x² − n，x 靠近 √n</text>
+<rect x="24" y="852" width="772" height="46" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="36" y="881" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">被測數大小</text>
+<text x="170" y="881" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">恆小於 2√n</text>
+<text x="500" y="881" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">約 2√n × 區間</text>
+<rect x="24" y="906" width="772" height="46" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="935" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">找光滑數</text>
+<text x="170" y="935" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">逐個試除</text>
+<text x="500" y="935" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">篩（一次標記一整段）</text>
+<rect x="24" y="960" width="772" height="46" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="36" y="989" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">符號</text>
+<text x="170" y="989" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有正有負，因子基加 −1</text>
+<text x="500" y="989" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">恆正</text>
+<rect x="10" y="1046" width="800" height="380" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1070" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 玩具版 CFRAC 的實測（已驗證，四個大小都分解成功、因數正確）</text>
+<text x="190" y="1096" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">最大 Q 與 2√n 的指數（log₂）</text>
+<text x="178" y="1138" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">n 約 38 位元</text>
+<rect x="190" y="1108" width="190.0" height="18" fill="#6f6d68" opacity="0.88"/>
+<text x="386.0" y="1122" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2√n ≈ 2^20.0</text>
+<rect x="190" y="1132" width="188.1" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="384.1" y="1146" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">最大 Q ≈ 2^19.8；關係 1952（需 21）</text>
+<text x="178" y="1204" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">n 約 56 位元</text>
+<rect x="190" y="1174" width="275.5" height="18" fill="#6f6d68" opacity="0.88"/>
+<text x="471.5" y="1188" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2√n ≈ 2^29.0</text>
+<rect x="190" y="1198" width="272.6" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="468.65" y="1212" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">最大 Q ≈ 2^28.7；關係 424（需 40）</text>
+<text x="178" y="1270" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">n 約 61 位元</text>
+<rect x="190" y="1240" width="299.2" height="18" fill="#6f6d68" opacity="0.88"/>
+<text x="495.25" y="1254" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2√n ≈ 2^31.5</text>
+<rect x="190" y="1264" width="298.3" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="494.3" y="1278" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">最大 Q ≈ 2^31.4；關係 368（需 51）</text>
+<text x="178" y="1336" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">n 約 70 位元</text>
+<rect x="190" y="1306" width="342.0" height="18" fill="#6f6d68" opacity="0.88"/>
+<text x="538.0" y="1320" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2√n ≈ 2^36.0</text>
+<rect x="190" y="1330" width="337.2" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="533.25" y="1344" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">最大 Q ≈ 2^35.5；關係 285（需 86）</text>
+<text x="410" y="1380" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">連分數項數只取 20,000，關係已遠多於需要，沒有測「最少要多少項」。</text>
+<rect x="10" y="1438" width="800" height="180" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1462" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">⑤ 演化線：讓要測光滑的數愈來愈小、愈來愈好篩</text>
+<rect x="30" y="1492" width="170" height="80" rx="5" fill="#2a78d6" opacity="0.12" stroke="#2a78d6" stroke-width="1"/>
+<text x="115" y="1524" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">Fermat 法</text>
+<text x="115" y="1550" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">x² − n</text>
+<line x1="202.0" y1="1532.0" x2="222.0" y2="1532.0" stroke="#6f6d68" stroke-width="1.6"/>
+<text x="212" y="1524" text-anchor="middle" font-size="16" font-weight="400" fill="#6f6d68">›</text>
+<rect x="224" y="1492" width="170" height="80" rx="5" fill="#1baf7a" opacity="0.12" stroke="#1baf7a" stroke-width="1"/>
+<text x="309" y="1524" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">連分數法</text>
+<text x="309" y="1550" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">Q 小於 2√n</text>
+<line x1="396.0" y1="1532.0" x2="416.0" y2="1532.0" stroke="#6f6d68" stroke-width="1.6"/>
+<text x="406" y="1524" text-anchor="middle" font-size="16" font-weight="400" fill="#6f6d68">›</text>
+<rect x="418" y="1492" width="170" height="80" rx="5" fill="#eb6834" opacity="0.12" stroke="#eb6834" stroke-width="1"/>
+<text x="503" y="1524" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">二次篩法</text>
+<text x="503" y="1550" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">用篩</text>
+<line x1="590.0" y1="1532.0" x2="610.0" y2="1532.0" stroke="#6f6d68" stroke-width="1.6"/>
+<text x="600" y="1524" text-anchor="middle" font-size="16" font-weight="400" fill="#6f6d68">›</text>
+<rect x="612" y="1492" width="170" height="80" rx="5" fill="#7c56c8" opacity="0.12" stroke="#7c56c8" stroke-width="1"/>
+<text x="697" y="1524" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">數域篩</text>
+<text x="697" y="1550" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">範數更小</text>
+<text x="410" y="1598" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">每一步都是同一套「收集光滑關係、解線性方程組、取 gcd」。</text>
+</svg>
