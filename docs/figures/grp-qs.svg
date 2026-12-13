@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1466" width="820" height="1466" font-family="system-ui,sans-serif">
+<rect width="820" height="1466" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 二次篩法的流程（n = 1649 的最小版，已驗證）</text>
+<rect x="24" y="56" width="772" height="74" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="86" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">1 算 Q(x) = x² − n，只留光滑的（因子基 {2,5}）</text>
+<text x="40" y="112" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">41² − 1649 ≡ 32 = 2⁵；43² ≡ 200 = 2³·5²；42² ≡ 115 = 5·23 太大，丟掉</text>
+<rect x="24" y="142" width="772" height="74" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="40" y="172" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">2 指數取模 2，在 GF(2) 上找一組乘起來是平方的</text>
+<text x="40" y="198" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">32 的指數 (5,0) 與 200 的指數 (3,2) 相加得 (8,2)，全是偶數</text>
+<rect x="24" y="228" width="772" height="74" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="40" y="258" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">3 湊出 x² ≡ y² (mod n)</text>
+<text x="40" y="284" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">32 × 200 = 6400 = 80²；(41·43)² ≡ 114² ≡ 80² (mod 1649)</text>
+<rect x="24" y="314" width="772" height="74" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="40" y="344" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">4 取 gcd 得因數</text>
+<text x="40" y="370" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">gcd(114 − 80, 1649) = 17，gcd(114 + 80, 1649) = 97，所以 1649 = 17 × 97</text>
+<text x="410" y="412" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">真正的 QS 用篩（對每個質數 p 跳著標記）代替逐個試除，並收集比因子基多的關係。</text>
+<rect x="10" y="442" width="800" height="310" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="466" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 同一條路線：QS 與 NFS 差在「被測光滑的數」</text>
+<text x="30" y="498" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">步驟</text>
+<text x="190" y="498" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">二次篩法（QS）</text>
+<text x="500" y="498" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">數域篩（NFS，記憶）</text>
+<rect x="24" y="510" width="772" height="46" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="36" y="539" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">被測的數</text>
+<text x="190" y="539" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x² − n（大小約 √n × 區間）</text>
+<text x="500" y="539" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">整數裡的 a − bm 與數域裡的範數</text>
+<rect x="24" y="564" width="772" height="46" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="36" y="593" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">線性代數</text>
+<text x="190" y="593" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">GF(2) 高斯消去</text>
+<text x="500" y="593" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">GF(2) 消去，還要處理單位與類群</text>
+<rect x="24" y="618" width="772" height="46" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="647" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">最後一步</text>
+<text x="190" y="647" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x² ≡ y²，取 gcd</text>
+<text x="500" y="647" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">同樣取 gcd</text>
+<rect x="24" y="672" width="772" height="46" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="36" y="701" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">複雜度</text>
+<text x="190" y="701" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">L[1/2]</text>
+<text x="500" y="701" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">L[1/3]</text>
+<rect x="10" y="764" width="800" height="340" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="788" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 被測的數有多大：Q(x) 遠小於 n，但遠大於 √n（已驗證）</text>
+<text x="190" y="816" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">大小的指數（log₂）</text>
+<text x="178" y="864" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">n 約 2^39</text>
+<rect x="190" y="830" width="316.9" height="18" fill="#6f6d68" opacity="0.88"/>
+<text x="512.875" y="844" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">n ≈ 2^39</text>
+<rect x="190" y="854" width="282.8" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="478.75" y="868" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">最大 Q(x) ≈ 2^34.8</text>
+<rect x="190" y="878" width="158.4" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="354.4375" y="892" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">√n ≈ 2^19.5</text>
+<text x="178" y="948" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">n 約 2^56</text>
+<rect x="190" y="914" width="455.0" height="18" fill="#6f6d68" opacity="0.88"/>
+<text x="651.0" y="928" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">n ≈ 2^56</text>
+<rect x="190" y="938" width="376.2" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="572.1875" y="952" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">最大 Q(x) ≈ 2^46.3</text>
+<rect x="190" y="962" width="227.5" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="423.5" y="976" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">√n ≈ 2^28</text>
+<text x="178" y="1032" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">n 約 2^63</text>
+<rect x="190" y="998" width="511.9" height="18" fill="#6f6d68" opacity="0.88"/>
+<text x="707.875" y="1012" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">n ≈ 2^63</text>
+<rect x="190" y="1022" width="425.8" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="621.75" y="1036" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">最大 Q(x) ≈ 2^52.4</text>
+<rect x="190" y="1046" width="255.9" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="451.9375" y="1060" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">√n ≈ 2^31.5</text>
+<text x="410" y="1096" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">Q(x) ≈ 2√n × 篩區間，所以比 n 小很多，光滑率才夠高。</text>
+<rect x="10" y="1116" width="800" height="340" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1140" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 關係夠不夠：要比因子基大小多至少 1 條（已驗證，我的玩具版）</text>
+<text x="178" y="1200" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">n 約 2^39</text>
+<rect x="190" y="1172" width="81.7" height="18" fill="#6f6d68" opacity="0.88"/>
+<text x="277.7142857142857" y="1186" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">需要 22 條</text>
+<rect x="190" y="1196" width="156.0" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="352.0" y="1210" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">找到 42 條 → 成功分解</text>
+<text x="178" y="1262" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">n 約 2^56</text>
+<rect x="190" y="1234" width="167.1" height="18" fill="#6f6d68" opacity="0.88"/>
+<text x="363.1428571428571" y="1248" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">需要 45 條</text>
+<rect x="190" y="1258" width="274.9" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="470.85714285714283" y="1272" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">找到 74 條 → 成功分解</text>
+<text x="178" y="1324" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">n 約 2^63</text>
+<rect x="190" y="1296" width="260.0" height="18" fill="#6f6d68" opacity="0.88"/>
+<text x="456.0" y="1310" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">需要 70 條</text>
+<rect x="190" y="1320" width="479.1" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="675.1428571428571" y="1334" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">找到 129 條 → 成功分解</text>
+<text x="178" y="1386" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">n 約 2^71</text>
+<rect x="190" y="1358" width="304.6" height="18" fill="#6f6d68" opacity="0.88"/>
+<text x="500.57142857142856" y="1372" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">需要 82 條</text>
+<rect x="190" y="1382" width="85.4" height="18" fill="#d94040" opacity="0.88"/>
+<text x="281.42857142857144" y="1396" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">找到 23 條 → 不夠，失敗</text>
+<text x="410" y="1430" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">71 位元那組在篩區間 100 萬只找到 23 條，要加大區間或因子基，我沒有繼續調。</text>
+</svg>
