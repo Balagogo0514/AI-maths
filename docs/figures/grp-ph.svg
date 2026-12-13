@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1396" width="820" height="1396" font-family="system-ui,sans-serif">
+<rect width="820" height="1396" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="380" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① Pohlig–Hellman：拆成子群，各自解，再用 CRT 合併（p=31，g=3，h=22，群的階 30=2·3·5）</text>
+<text x="410" y="58" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">目標：找 x 使 3ˣ ≡ 22 (mod 31)。對每個質因數 ℓ，兩邊都取 30/ℓ 次方，變成階 ℓ 的小問題。</text>
+<text x="40" y="86" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">質因數 ℓ</text>
+<text x="150" y="86" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">小問題</text>
+<text x="470" y="86" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">小答案（用 BSGS 解）</text>
+<rect x="30" y="98" width="740" height="42" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="50" y="125" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">ℓ = 2</text>
+<text x="150" y="125" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">(3^(30/2))ˣ ≡ 22^(30/2)，即 30ˣ ≡ 30  （mod 31）</text>
+<text x="480" y="125" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">x ≡ 1 (mod 2)</text>
+<rect x="30" y="150" width="740" height="42" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="50" y="177" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">ℓ = 3</text>
+<text x="150" y="177" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">(3^(30/3))ˣ ≡ 22^(30/3)，即 25ˣ ≡ 5  （mod 31）</text>
+<text x="480" y="177" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">x ≡ 2 (mod 3)</text>
+<rect x="30" y="202" width="740" height="42" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="50" y="229" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">ℓ = 5</text>
+<text x="150" y="229" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">(3^(30/5))ˣ ≡ 22^(30/5)，即 16ˣ ≡ 8  （mod 31）</text>
+<text x="480" y="229" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">x ≡ 2 (mod 5)</text>
+<line x1="410.0" y1="262.0" x2="410.0" y2="288.0" stroke="#6f6d68" stroke-width="1.5"/>
+<text x="424" y="280" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">中國剩餘定理（CRT）</text>
+<rect x="30" y="294" width="740" height="86" rx="5" fill="#d94040" opacity="0.08" stroke="#d94040" stroke-width="1"/>
+<text x="410" y="320" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">x ≡ 1 (mod 2)、x ≡ 2 (mod 3)、x ≡ 2 (mod 5)  ⇒  x ≡ 17 (mod 30)</text>
+<text x="410" y="346" text-anchor="middle" font-size="13" font-weight="700" fill="#12805a">驗算：3¹⁷ ≡ 22 (mod 31) 成立（已驗證）</text>
+<text x="410" y="368" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">每個小問題只有 2、3、5 種可能，不用掃整個 30 個。</text>
+<rect x="10" y="402" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="426" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 質數冪再省：逐位提升（p=17，g=3，h=7，群的階 16=2⁴，答案 x=11）</text>
+<text x="410" y="450" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">把 x 寫成二進位 x = x₀ + 2x₁ + 4x₂ + 8x₃，一位一位解；每一位只在階 2 的子群裡判斷。</text>
+<rect x="30" y="474" width="172" height="126" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="116" y="500" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">k = 0</text>
+<text x="116" y="528" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">hₖ = 16</text>
+<text x="116" y="550" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">（hₖ = 1 → 位元 0；</text>
+<text x="116" y="566" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">hₖ = 16 = −1 → 位元 1）</text>
+<text x="116" y="590" text-anchor="middle" font-size="14" font-weight="700" fill="#d94040">x₀ = 1</text>
+<rect x="218" y="474" width="172" height="126" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="304" y="500" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">k = 1</text>
+<text x="304" y="528" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">hₖ = 16</text>
+<text x="304" y="550" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">（hₖ = 1 → 位元 0；</text>
+<text x="304" y="566" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">hₖ = 16 = −1 → 位元 1）</text>
+<text x="304" y="590" text-anchor="middle" font-size="14" font-weight="700" fill="#d94040">x₁ = 1</text>
+<rect x="406" y="474" width="172" height="126" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="492" y="500" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">k = 2</text>
+<text x="492" y="528" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">hₖ = 1</text>
+<text x="492" y="550" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">（hₖ = 1 → 位元 0；</text>
+<text x="492" y="566" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">hₖ = 16 = −1 → 位元 1）</text>
+<text x="492" y="590" text-anchor="middle" font-size="14" font-weight="700" fill="#d94040">x₂ = 0</text>
+<rect x="594" y="474" width="172" height="126" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="680" y="500" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">k = 3</text>
+<text x="680" y="528" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">hₖ = 16</text>
+<text x="680" y="550" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">（hₖ = 1 → 位元 0；</text>
+<text x="680" y="566" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">hₖ = 16 = −1 → 位元 1）</text>
+<text x="680" y="590" text-anchor="middle" font-size="14" font-weight="700" fill="#d94040">x₃ = 1</text>
+<rect x="30" y="618" width="740" height="90" rx="5" fill="#d94040" opacity="0.08" stroke="#d94040" stroke-width="1"/>
+<text x="410" y="646" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">x = 1 + 2 + 0 + 8 = 11</text>
+<text x="410" y="670" text-anchor="middle" font-size="13" font-weight="400" fill="#12805a">驗算：3¹¹ ≡ 7 (mod 17) 成立（已驗證）。每一位只在階 2 的子群判斷，共 4 次，而不是掃 16 個。</text>
+<text x="410" y="692" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">hₖ 的算法：把「已解出的位元」除掉，再取 2^(3−k) 次方，只剩下 ±1。</text>
+<rect x="10" y="744" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="768" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 質數冪的子群：直接 BSGS 與逐位提升的步數（各 10 個隨機 x，已驗證）</text>
+<line x1="230.0" y1="794.0" x2="230.0" y2="1006.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="230.0" y="1022" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10</text>
+<line x1="335.0" y1="794.0" x2="335.0" y2="1006.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="335.0" y="1022" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">100</text>
+<line x1="440.0" y1="794.0" x2="440.0" y2="1006.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="440.0" y="1022" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">1000</text>
+<line x1="545.0" y1="794.0" x2="545.0" y2="1006.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="545.0" y="1022" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^4</text>
+<line x1="650.0" y1="794.0" x2="650.0" y2="1006.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="650.0" y="1022" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^5</text>
+<text x="218" y="834" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">階 2¹⁶</text>
+<rect x="230" y="804" width="167.4" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="403.41121778941977" y="819" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">直接 BSGS 393</text>
+<rect x="230" y="830" width="71.5" height="20" fill="#1baf7a" opacity="0.88"/>
+<text x="307.53032992443667" y="845" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">逐位提升 48</text>
+<text x="218" y="904" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">階 2²⁴</text>
+<rect x="230" y="874" width="299.4" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="535.4142286376664" y="889" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">直接 BSGS 7,105</text>
+<rect x="230" y="900" width="90.0" height="20" fill="#1baf7a" opacity="0.88"/>
+<text x="326.0199121252832" y="915" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">逐位提升 72</text>
+<text x="218" y="974" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">階 2³²</text>
+<rect x="230" y="944" width="416.4" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="652.4286105984324" y="959" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">直接 BSGS 92,467</text>
+<rect x="230" y="970" width="103.1" height="20" fill="#1baf7a" opacity="0.88"/>
+<text x="339.1384794691547" y="985" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">逐位提升 96</text>
+<text x="410" y="1062" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">橫軸是對數刻度。直接做約 2^(e/2)，逐位提升只與位數 e 成正比（兩種做法答案一致 10/10）。</text>
+<rect x="10" y="1086" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1110" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 瓶頸是階裡最大的質因數（已驗證）</text>
+<text x="238" y="1158" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">p−1 光滑（37 位元）</text>
+<text x="238" y="1178" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">2·3·5·7·11²·13·17·19·23·29</text>
+<rect x="250" y="1144" width="64.2" height="20" fill="#1baf7a" opacity="0.88"/>
+<text x="320.22745104108355" y="1159" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">PH 70 步</text>
+<rect x="250" y="1170" width="349.9" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="605.8627513922936" y="1185" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">直接 BSGS 401,289 步</text>
+<text x="238" y="1250" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">p = 2q+1（33 位元）</text>
+<text x="238" y="1270" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">2·q，q 是 32 位元質數</text>
+<rect x="250" y="1236" width="299.4" height="20" fill="#1baf7a" opacity="0.88"/>
+<text x="555.4394849856322" y="1251" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">PH 87,095 步</text>
+<rect x="250" y="1262" width="311.4" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="567.3886531693928" y="1277" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">直接 BSGS 125,089 步</text>
+<text x="410" y="1336" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">PH 的成本約 √（最大質因數）：左邊最大是 29，右邊是 32 位元質數。</text>
+<text x="410" y="1360" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">所以密碼學要選質數階；兩個質數大小不同（37、33 位元），只比較各自的兩條。</text>
+</svg>
