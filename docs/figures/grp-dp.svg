@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1738" width="820" height="1738" font-family="system-ui,sans-serif">
+<rect width="820" height="1738" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="360" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 同一條數列，兩種「特徵點」規則：x_{i+1} = x_i² + 1 (mod 83)，x₀ = 2（已驗證）</text>
+<text x="410" y="56" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">數列：每格上方是第幾項，下方是值。有顏色的格 = 該規則下的特徵點。</text>
+<text x="24" y="98" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">規則 A：x mod 4 = 0（θ ≈ 1/4）</text>
+<rect x="25" y="106" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="46.5" y="125" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">0</text>
+<text x="46.5" y="145" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">2</text>
+<rect x="72" y="106" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="93.5" y="125" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">1</text>
+<text x="93.5" y="145" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">5</text>
+<rect x="119" y="106" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="140.5" y="125" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">2</text>
+<text x="140.5" y="145" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">26</text>
+<rect x="166" y="106" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="187.5" y="125" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">3</text>
+<text x="187.5" y="145" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">13</text>
+<rect x="213" y="106" width="43" height="50" rx="5" fill="#1baf7a" opacity="0.28" stroke="#1baf7a" stroke-width="1"/>
+<text x="234.5" y="125" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">4</text>
+<text x="234.5" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">4</text>
+<rect x="260" y="106" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="281.5" y="125" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">5</text>
+<text x="281.5" y="145" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">17</text>
+<rect x="307" y="106" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="328.5" y="125" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">6</text>
+<text x="328.5" y="145" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">41</text>
+<rect x="354" y="106" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="375.5" y="125" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">7</text>
+<text x="375.5" y="145" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">22</text>
+<rect x="401" y="106" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="422.5" y="125" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">8</text>
+<text x="422.5" y="145" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">70</text>
+<rect x="448" y="106" width="43" height="50" rx="5" fill="#1baf7a" opacity="0.28" stroke="#1baf7a" stroke-width="1"/>
+<text x="469.5" y="125" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">9</text>
+<text x="469.5" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">4</text>
+<rect x="495" y="106" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="516.5" y="125" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">10</text>
+<text x="516.5" y="145" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">17</text>
+<rect x="542" y="106" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="563.5" y="125" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">11</text>
+<text x="563.5" y="145" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">41</text>
+<rect x="589" y="106" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="610.5" y="125" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">12</text>
+<text x="610.5" y="145" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">22</text>
+<rect x="636" y="106" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="657.5" y="125" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">13</text>
+<text x="657.5" y="145" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">70</text>
+<rect x="683" y="106" width="43" height="50" rx="5" fill="#1baf7a" opacity="0.28" stroke="#1baf7a" stroke-width="1"/>
+<text x="704.5" y="125" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">14</text>
+<text x="704.5" y="145" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">4</text>
+<rect x="730" y="106" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="751.5" y="125" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">15</text>
+<text x="751.5" y="145" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">17</text>
+<text x="24" y="178" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">特徵點只有 x₄ = 4 與 x₉ = 4（圈上唯一的特徵點）。第 9 步又走到存過的 4：命中，週期 9 − 4 = 5 = λ，只存了 1 個值。</text>
+<text x="24" y="250" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">規則 B：x mod 10 = 3（θ ≈ 1/10）</text>
+<rect x="25" y="258" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="46.5" y="277" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">0</text>
+<text x="46.5" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">2</text>
+<rect x="72" y="258" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="93.5" y="277" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">1</text>
+<text x="93.5" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">5</text>
+<rect x="119" y="258" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="140.5" y="277" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">2</text>
+<text x="140.5" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">26</text>
+<rect x="166" y="258" width="43" height="50" rx="5" fill="#d94040" opacity="0.28" stroke="#d94040" stroke-width="1"/>
+<text x="187.5" y="277" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">3</text>
+<text x="187.5" y="297" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">13</text>
+<rect x="213" y="258" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="234.5" y="277" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">4</text>
+<text x="234.5" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">4</text>
+<rect x="260" y="258" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="281.5" y="277" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">5</text>
+<text x="281.5" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">17</text>
+<rect x="307" y="258" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="328.5" y="277" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">6</text>
+<text x="328.5" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">41</text>
+<rect x="354" y="258" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="375.5" y="277" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">7</text>
+<text x="375.5" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">22</text>
+<rect x="401" y="258" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="422.5" y="277" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">8</text>
+<text x="422.5" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">70</text>
+<rect x="448" y="258" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="469.5" y="277" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">9</text>
+<text x="469.5" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">4</text>
+<rect x="495" y="258" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="516.5" y="277" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">10</text>
+<text x="516.5" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">17</text>
+<rect x="542" y="258" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="563.5" y="277" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">11</text>
+<text x="563.5" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">41</text>
+<rect x="589" y="258" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="610.5" y="277" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">12</text>
+<text x="610.5" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">22</text>
+<rect x="636" y="258" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="657.5" y="277" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">13</text>
+<text x="657.5" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">70</text>
+<rect x="683" y="258" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="704.5" y="277" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">14</text>
+<text x="704.5" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">4</text>
+<rect x="730" y="258" width="43" height="50" rx="5" fill="#6f6d68" opacity="0.05" stroke="#6f6d68" stroke-width="1"/>
+<text x="751.5" y="277" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">15</text>
+<text x="751.5" y="297" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">17</text>
+<text x="24" y="330" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">特徵點只有 x₃ = 13（在尾巴上）。圈（4、17、41、22、70）上沒有特徵點，永遠不會再走到 13：永遠偵測不到。</text>
+<rect x="10" y="382" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="406" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 與 Nivasch 的對照</text>
+<text x="30" y="436" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="170" y="436" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">特徵點</text>
+<text x="500" y="436" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">Nivasch</text>
+<rect x="24" y="446" width="772" height="48" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="36" y="476" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">存什麼</text>
+<text x="170" y="476" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">滿足固定性質的值（如 h(x) 小於 θ）</text>
+<text x="500" y="476" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">目前為止比後面都小的值（遞增堆疊）</text>
+<rect x="24" y="502" width="772" height="48" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="36" y="532" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">事先要選</text>
+<text x="170" y="532" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">門檻 θ</text>
+<text x="500" y="532" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不用</text>
+<rect x="24" y="558" width="772" height="48" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="588" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">保證命中？</text>
+<text x="170" y="588" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不保證：圈上沒有特徵點就永遠不會命中</text>
+<text x="500" y="588" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">保證：圈上最小值第二次出現時命中</text>
+<rect x="24" y="614" width="772" height="48" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="36" y="644" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">主要用途</text>
+<text x="170" y="644" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">平行 rho：多台機器把特徵點交給中央（記憶）</text>
+<text x="500" y="644" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">單一走法的判圈</text>
+<rect x="10" y="724" width="800" height="430" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="748" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 成功率與記憶體的取捨（p = 1237739，隨機 c 與起點 3000 組，已驗證）</text>
+<text x="30" y="778" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">做法</text>
+<text x="240" y="778" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">成功（共 3000）</text>
+<text x="430" y="778" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">存的值（平均）</text>
+<text x="610" y="778" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">成功者平均步數</text>
+<rect x="24" y="788" width="772" height="50" rx="5" fill="#eb6834" opacity="0.12" stroke="#eb6834" stroke-width="1"/>
+<text x="34" y="819" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">特徵點 θ=1/8</text>
+<text x="240" y="819" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">2975</text>
+<rect x="300" y="804" width="59.5" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="430" y="819" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">177.5 個</text>
+<text x="610" y="819" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">1.280 √p</text>
+<rect x="24" y="846" width="772" height="50" rx="5" fill="#eb6834" opacity="0.12" stroke="#eb6834" stroke-width="1"/>
+<text x="34" y="877" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">特徵點 θ=1/32</text>
+<text x="240" y="877" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">2895</text>
+<rect x="300" y="862" width="57.9" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="430" y="877" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">44.5 個</text>
+<text x="610" y="877" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">1.310 √p</text>
+<rect x="24" y="904" width="772" height="50" rx="5" fill="#eb6834" opacity="0.12" stroke="#eb6834" stroke-width="1"/>
+<text x="34" y="935" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">特徵點 θ=1/128</text>
+<text x="240" y="935" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">2610</text>
+<rect x="300" y="920" width="52.2" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="430" y="935" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">11.7 個</text>
+<text x="610" y="935" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">1.430 √p</text>
+<rect x="24" y="962" width="772" height="50" rx="5" fill="#eb6834" opacity="0.12" stroke="#eb6834" stroke-width="1"/>
+<text x="34" y="993" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">特徵點 θ=1/512</text>
+<text x="240" y="993" text-anchor="start" font-size="13" font-weight="700" fill="#d94040">1770</text>
+<rect x="300" y="978" width="35.4" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="430" y="993" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">3.6 個</text>
+<text x="610" y="993" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">1.720 √p</text>
+<rect x="24" y="1020" width="772" height="50" rx="5" fill="#1baf7a" opacity="0.12" stroke="#1baf7a" stroke-width="1"/>
+<text x="34" y="1051" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">Nivasch</text>
+<text x="240" y="1051" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">3000</text>
+<rect x="300" y="1036" width="60.0" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="430" y="1051" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">14.8 個</text>
+<text x="610" y="1051" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">1.586 √p</text>
+<text x="410" y="1092" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">特徵點 θ 越小，記憶體越省，但圈上越可能沒有特徵點而失敗；Nivasch 用 14.8 個就是 100%。</text>
+<text x="410" y="1116" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">特徵點成功時，回報的週期都是 λ 的倍數（各組 100%）。上限是 60√p 步，未偵測到的算失敗。</text>
+<rect x="10" y="1166" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1190" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 圈上沒有特徵點的比例，與理論 e^(−θλ) 吻合（已驗證）</text>
+<text x="178" y="1250" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">θ = 1/32</text>
+<rect x="190" y="1222" width="26.6" height="22" fill="#d94040" opacity="0.88"/>
+<text x="222.6" y="1238" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">實測 0.035</text>
+<rect x="190" y="1248" width="28.9" height="22" fill="#6f6d68" opacity="0.88"/>
+<text x="224.88" y="1264" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">理論 0.038</text>
+<text x="178" y="1320" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">θ = 1/128</text>
+<rect x="190" y="1292" width="98.8" height="22" fill="#d94040" opacity="0.88"/>
+<text x="294.8" y="1308" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">實測 0.130</text>
+<rect x="190" y="1318" width="103.4" height="22" fill="#6f6d68" opacity="0.88"/>
+<text x="299.36" y="1334" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">理論 0.136</text>
+<text x="178" y="1390" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">θ = 1/512</text>
+<rect x="190" y="1362" width="311.6" height="22" fill="#d94040" opacity="0.88"/>
+<text x="507.59999999999997" y="1378" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">實測 0.410</text>
+<rect x="190" y="1388" width="304.0" height="22" fill="#6f6d68" opacity="0.88"/>
+<text x="500.0" y="1404" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">理論 0.400</text>
+<text x="410" y="1448" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">理論值是 e^(−θλ) 對每組實際 λ 取平均。θ=1/32 的 3.5% 就對應表③中的 105 組失敗。</text>
+<rect x="10" y="1478" width="800" height="250" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1502" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">⑤ 限制</text>
+<rect x="30" y="1528" width="740" height="54" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1551" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">只比較單一走法</text>
+<text x="48" y="1571" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">沒有實作多台機器的平行 rho，也沒有量通訊成本</text>
+<rect x="30" y="1590" width="740" height="54" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1613" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">只試一種特徵點規則</text>
+<text x="48" y="1633" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">雜湊值小於門檻；沒有試低位元全為 0 等其他規則</text>
+<rect x="30" y="1652" width="740" height="54" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1675" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">「Nivasch 是自動調低門檻的特徵點」是我的整理</text>
+<text x="48" y="1695" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不是文獻上的說法</text>
+</svg>
