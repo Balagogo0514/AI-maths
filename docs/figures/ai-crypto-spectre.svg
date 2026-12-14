@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1726" width="820" height="1726" font-family="system-ui,sans-serif">
+<rect width="820" height="1726" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="520" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① Spectre 變種 1（越界檢查繞過）：推測執行留下快取痕跡（記憶）</text>
+<rect x="24" y="64" width="772" height="80" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="92" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">1 訓練預測器</text>
+<text x="40" y="122" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">用正常（在範圍內）的輸入呼叫多次，分支預測器學到「通過檢查」</text>
+<rect x="24" y="156" width="772" height="80" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="40" y="184" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">2 清掉快取</text>
+<text x="40" y="214" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">把探測用的陣列從快取清掉（Flush）</text>
+<rect x="24" y="248" width="772" height="80" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="276" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">3 丟越界索引</text>
+<text x="40" y="300" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">if (x 小於 len(array1)) { y = array2[array1[x] * 64]; } 真正</text>
+<text x="40" y="316" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">的結果是「不通過」，但 CPU 先猜「通過」往下執行</text>
+<rect x="24" y="340" width="772" height="80" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="368" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">4 推測讀取</text>
+<text x="40" y="398" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">越界讀到祕密位元組 s，並依 s 載入 array2 的一條快取線；猜錯後結果被丟棄，快取痕跡留下</text>
+<rect x="24" y="432" width="772" height="80" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="40" y="460" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">5 掃描讀出</text>
+<text x="40" y="490" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">用 Flush+Reload 量測 array2 每條快取線的存取時間，最快的那一條的編號就是 s（§3.7）</text>
+<rect x="10" y="542" width="800" height="310" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="566" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 與一般的快取側信道（§3.7）的差別（記憶）</text>
+<text x="30" y="596" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="170" y="596" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">一般的快取側信道</text>
+<text x="500" y="596" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">Spectre</text>
+<rect x="24" y="606" width="772" height="48" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="36" y="636" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">祕密來自</text>
+<text x="170" y="636" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">正常執行時的資料依賴存取</text>
+<text x="500" y="636" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">推測地讀到、本不該讀的資料</text>
+<rect x="24" y="662" width="772" height="48" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="36" y="692" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">受害者要有的漏洞</text>
+<text x="170" y="692" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">依祕密位址的程式（如查表）</text>
+<text x="500" y="692" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">可被利用的分支小工具</text>
+<rect x="24" y="718" width="772" height="48" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="748" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">傳輸管道</text>
+<text x="170" y="748" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">快取狀態</text>
+<text x="500" y="748" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">同樣是快取狀態</text>
+<rect x="24" y="774" width="772" height="48" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="36" y="804" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">常數時間實作</text>
+<text x="170" y="804" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有用</text>
+<text x="500" y="804" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不夠：祕密是被推測地讀出來的</text>
+<rect x="10" y="864" width="800" height="410" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="888" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 玩具模型：位元組還原正確率（18 位元組祕密 × 20 組，已驗證）</text>
+<text x="410" y="910" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">推測視窗 90% 機率發生；探測時 20% 的雜訊；每個位元組重複 R 次、投票。</text>
+<text x="188" y="966" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">R = 1</text>
+<rect x="200" y="936" width="355.7" height="26" fill="#d94040" opacity="0.88"/>
+<text x="561.74" y="955" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">無緩解 0.847</text>
+<rect x="200" y="968" width="3.0" height="26" fill="#1baf7a" opacity="0.88"/>
+<text x="209" y="987" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有推測屏障 0.000（隨機猜約 0.004）</text>
+<text x="188" y="1046" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">R = 3</text>
+<rect x="200" y="1016" width="420.0" height="26" fill="#d94040" opacity="0.88"/>
+<text x="626.0" y="1035" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">無緩解 1.000</text>
+<rect x="200" y="1048" width="3.0" height="26" fill="#1baf7a" opacity="0.88"/>
+<text x="209" y="1067" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有推測屏障 0.003（隨機猜約 0.004）</text>
+<text x="188" y="1126" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">R = 10</text>
+<rect x="200" y="1096" width="420.0" height="26" fill="#d94040" opacity="0.88"/>
+<text x="626.0" y="1115" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">無緩解 1.000</text>
+<rect x="200" y="1128" width="3.4" height="26" fill="#1baf7a" opacity="0.88"/>
+<text x="209.36" y="1147" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有推測屏障 0.008（隨機猜約 0.004）</text>
+<text x="188" y="1206" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">R = 30</text>
+<rect x="200" y="1176" width="420.0" height="26" fill="#d94040" opacity="0.88"/>
+<text x="626.0" y="1195" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">無緩解 1.000</text>
+<rect x="200" y="1208" width="4.6" height="26" fill="#1baf7a" opacity="0.88"/>
+<text x="210.62" y="1227" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有推測屏障 0.011（隨機猜約 0.004）</text>
+<text x="410" y="1264" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">無緩解時重複 3 次就能全部還原；有屏障時推測的越界讀取不會發生，等於亂猜。</text>
+<rect x="10" y="1286" width="800" height="430" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1310" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 防禦與限制</text>
+<rect x="30" y="1336" width="740" height="84" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1364" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">防禦（記憶）</text>
+<text x="48" y="1386" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">推測屏障（如 lfence）、索引遮罩、作業系統與微碼的緩解（Retpoline 等）、瀏覽</text>
+<text x="48" y="1404" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">器降低計時精度與隔離行程；有效能代價，且後續出現很多變種</text>
+<rect x="30" y="1430" width="740" height="84" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1458" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">對密碼學函式庫</text>
+<text x="48" y="1486" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Spectre 之後增加了額外防護（記憶，我沒有逐項核對）</text>
+<rect x="30" y="1524" width="740" height="84" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1552" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">本模型的限制</text>
+<text x="48" y="1574" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">沒有真實 CPU 的預測器、視窗長度、計時精度；快取簡化成被載入的位元組值集合；沒有變種 2</text>
+<text x="48" y="1592" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">、Meltdown</text>
+<rect x="30" y="1618" width="740" height="84" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1646" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">結論</text>
+<text x="48" y="1674" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Spectre = 推測執行漏洞 + 快取側信道；常數時間實作不夠</text>
+</svg>
