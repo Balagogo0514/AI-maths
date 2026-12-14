@@ -57,7 +57,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [矩陣、內積與外積](docs/Matrix.md) | 向量運算的幾何意義與相對關係 |
 | [群、環、域、模](docs/Group-Theory.md) | 代數結構與對稱性，含群論在 AI 的應用 |
 | [黎曼幾何](docs/Riemannian-Geometry.md) | 流形、度量、測地線與曲率 |
-| [碎形幾何](docs/Fractal.md) | 自相似性、碎形維度、IFS、Mandelbrot 集合、分岔圖與費根鮑姆常數、混沌密碼學；§8.6 實測 Logistic Map keystream 為何不可靠（週期變短、r=4 時位元是種子位數的 XOR、r=3.9999 看 40 位元就能還原種子）與 §8.7 和 Pollard rho 的二次映射連結 |
+| [碎形幾何](docs/Fractal.md) | 自相似性、碎形維度、IFS、Mandelbrot 集合、分岔圖與費根鮑姆常數、混沌密碼學；§8.6 實測 Logistic Map keystream 為何不可靠（週期變短、r=4 時位元是種子位數的 XOR、r=3.9999 看 40 位元就能還原種子）與 §8.7 和 Pollard rho 的二次映射連結、§8.8 實測 x²+c 的入度分布與 rho 長度（c=0、−2 是壞參數） |
 | [奇異值分解](docs/SVD.md) | $A=U\Sigma V^\top$ 幾何直覺；Eckart-Young 定理；PCA、推薦系統、LSA、LoRA 微調、譜正規化 |
 
 ## 數論與計算理論

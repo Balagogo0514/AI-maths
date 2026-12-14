@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1406" width="820" height="1406" font-family="system-ui,sans-serif">
+<rect width="820" height="1406" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 同一個映射，兩個世界</text>
+<text x="30" y="64" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="170" y="64" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">複數域：碎形</text>
+<text x="500" y="64" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">有限域／環：Pollard rho</text>
+<rect x="24" y="74" width="772" height="48" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="36" y="104" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">映射</text>
+<text x="170" y="104" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">z → z² + c</text>
+<text x="500" y="104" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x → x² + c (mod p 或 mod n)</text>
+<rect x="24" y="130" width="772" height="48" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="36" y="160" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">看什麼</text>
+<text x="170" y="160" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">軌道是否發散；Julia 集的邊界</text>
+<text x="500" y="160" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">軌道多久繞圈（尾巴加圈）</text>
+<rect x="24" y="186" width="772" height="48" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="216" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">結構</text>
+<text x="170" y="216" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">自相似、非整數維度</text>
+<text x="500" y="216" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有限集合上的函數圖</text>
+<rect x="24" y="242" width="772" height="48" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="36" y="272" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">c = 0 與 c = −2</text>
+<text x="170" y="272" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Julia 集是圓與區間（不是碎形）</text>
+<text x="500" y="272" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 的壞參數（長度約是隨機映射的 35 到 80 倍）</text>
+<rect x="10" y="322" width="800" height="370" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="346" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 入度分布：x²+c 的結構與隨機映射不同（p = 1463719，已驗證）</text>
+<text x="190" y="372" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">每個點有幾個前驅（比例）</text>
+<text x="178" y="412" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">入度 0</text>
+<rect x="190" y="384" width="381.8" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="577.8181818181818" y="399" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x²+c：0.500</text>
+<rect x="190" y="408" width="281.0" height="20" fill="#1baf7a" opacity="0.88"/>
+<text x="477.0181818181818" y="423" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">隨機映射：0.368</text>
+<text x="178" y="466" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">入度 1</text>
+<rect x="190" y="438" width="2.0" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="198" y="453" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x²+c：0.000</text>
+<rect x="190" y="462" width="281.0" height="20" fill="#1baf7a" opacity="0.88"/>
+<text x="477.0181818181818" y="477" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">隨機映射：0.368</text>
+<text x="178" y="520" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">入度 2</text>
+<rect x="190" y="492" width="381.8" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="577.8181818181818" y="507" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x²+c：0.500</text>
+<rect x="190" y="516" width="140.5" height="20" fill="#1baf7a" opacity="0.88"/>
+<text x="336.5090909090909" y="531" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">隨機映射：0.184</text>
+<text x="178" y="574" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">入度 3</text>
+<rect x="190" y="546" width="2.0" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="198" y="561" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x²+c：0.000</text>
+<rect x="190" y="570" width="46.6" height="20" fill="#1baf7a" opacity="0.88"/>
+<text x="242.58181818181816" y="585" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">隨機映射：0.061</text>
+<text x="178" y="628" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">入度 4</text>
+<rect x="190" y="600" width="2.0" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="198" y="615" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x²+c：0.000</text>
+<rect x="190" y="624" width="11.5" height="20" fill="#1baf7a" opacity="0.88"/>
+<text x="207.45454545454544" y="639" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">隨機映射：0.015</text>
+<text x="410" y="678" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">x²+c：一半的點沒有前驅、一半有兩個前驅（只有 c 本身入度 1）。隨機映射是 Poisson 分布。</text>
+<rect x="10" y="704" width="800" height="400" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="728" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ rho 的長度（尾巴加圈，以 √p 為單位，已驗證）</text>
+<line x1="190.0" y1="752.0" x2="190.0" y2="1042.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="190.0" y="1056" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">0.5</text>
+<line x1="238.6" y1="752.0" x2="238.6" y2="1042.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="238.58942476354943" y="1056" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">1</text>
+<line x1="400.0" y1="752.0" x2="400.0" y2="1042.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="400.0" y="1056" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10</text>
+<line x1="561.4" y1="752.0" x2="561.4" y2="1042.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="561.4105752364505" y="1056" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">100</text>
+<text x="178" y="776" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">理論（隨機映射）</text>
+<rect x="190" y="760" width="64.4" height="22" fill="#1baf7a" opacity="0.88"/>
+<text x="260.39976347774154" y="776" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1.253 √p</text>
+<text x="178" y="824" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">隨機映射（模擬）</text>
+<rect x="190" y="808" width="64.8" height="22" fill="#1baf7a" opacity="0.88"/>
+<text x="260.8459048222994" y="824" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1.261 √p</text>
+<text x="178" y="872" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">x²+c，隨機 c</text>
+<rect x="190" y="856" width="64.8" height="22" fill="#eb6834" opacity="0.88"/>
+<text x="260.79029218777134" y="872" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1.260 √p</text>
+<text x="178" y="920" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">c = 1</text>
+<rect x="190" y="904" width="28.5" height="22" fill="#eb6834" opacity="0.88"/>
+<text x="224.51639545895102" y="920" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.751 √p</text>
+<text x="178" y="968" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">c = −2</text>
+<rect x="190" y="952" width="313.2" height="22" fill="#d94040" opacity="0.88"/>
+<text x="509.1571501479782" y="968" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">43.561 √p</text>
+<text x="178" y="1016" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">c = 0</text>
+<rect x="190" y="1000" width="372.0" height="22" fill="#d94040" opacity="0.88"/>
+<text x="567.9830490102528" y="1016" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">100.820 √p</text>
+<text x="410" y="1088" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">橫軸是對數刻度。c = 0 與 −2 的映射有代數結構（冪映射、Chebyshev 多項式），偽隨機性差。</text>
+<rect x="10" y="1116" width="800" height="280" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1140" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 解讀（我的推論與限制）</text>
+<rect x="30" y="1168" width="740" height="62" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1194" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">碎形的幾何沒有被用到</text>
+<text x="48" y="1218" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 只用到「這個映射像隨機映射」，沒用到自相似或維度</text>
+<rect x="30" y="1240" width="740" height="62" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1266" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">共用的是動力系統</text>
+<text x="48" y="1290" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">迭代、軌道、繞圈；有限域上沒有「逃逸」與「邊界」</text>
+<rect x="30" y="1312" width="740" height="62" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1338" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">c = 0、−2 的對應是推論</text>
+<text x="48" y="1362" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Julia 集不是碎形 → 有代數結構 → 偽隨機性差；這個解釋沒有證明</text>
+</svg>
