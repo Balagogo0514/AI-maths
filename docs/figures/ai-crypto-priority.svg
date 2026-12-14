@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 947" width="820" height="947" font-family="system-ui,sans-serif">
+<rect width="820" height="947" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="495" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 優先順序（我的整理）</text>
+<rect x="24" y="60" width="772" height="70" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<circle cx="58.0" cy="95.0" r="16" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="58" y="101" text-anchor="middle" font-size="14" font-weight="700" fill="white">1</text>
+<text x="90" y="102" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">抗釣魚的多因素驗證；金流與重大變更用另一管道確認</text>
+<rect x="24" y="142" width="772" height="70" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<circle cx="58.0" cy="177.0" r="16" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="58" y="183" text-anchor="middle" font-size="14" font-weight="700" fill="white">2</text>
+<text x="90" y="184" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">密碼用標準函式庫與標準演算法；AI 寫的程式碼一律審查與掃描</text>
+<rect x="24" y="224" width="772" height="70" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<circle cx="58.0" cy="259.0" r="16" fill="#7c56c8" stroke="#7c56c8" stroke-width="1.5" opacity="1"/>
+<text x="58" y="265" text-anchor="middle" font-size="14" font-weight="700" fill="white">3</text>
+<text x="90" y="266" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">金鑰與憑證的保管、輪替、最小權限，包含給 AI 代理的憑證</text>
+<rect x="24" y="306" width="772" height="70" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<circle cx="58.0" cy="341.0" r="16" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="58" y="347" text-anchor="middle" font-size="14" font-weight="700" fill="white">4</text>
+<text x="90" y="348" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">盤點密碼資產，建立遷移後量子的計畫</text>
+<rect x="24" y="388" width="772" height="70" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<circle cx="58.0" cy="423.0" r="16" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<text x="58" y="429" text-anchor="middle" font-size="14" font-weight="700" fill="white">5</text>
+<text x="90" y="430" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">持續關注 AI 輔助密碼分析的研究，但不必因此放棄標準演算法</text>
+<text x="410" y="480" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">這個順序是我的判斷，沒有依據風險評估數據排序。</text>
+<rect x="10" y="517" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="541" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 後量子標準進度（搜尋，請以 NIST 官方頁面為準）</text>
+<rect x="24" y="571" width="772" height="62" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="38" y="597" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">2024-08-13</text>
+<text x="200" y="597" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">FIPS 203（ML-KEM）、FIPS 204（ML-DSA）、FIPS 205（SLH-DSA）發布</text>
+<rect x="24" y="645" width="772" height="62" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="38" y="671" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">2025-03-11</text>
+<text x="200" y="671" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">選定 HQC，作為 ML-KEM 的備用（不是取代）</text>
+<rect x="24" y="719" width="772" height="62" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="38" y="745" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">制定中</text>
+<text x="200" y="745" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">FALCON 將成為 FIPS 206</text>
+<rect x="24" y="793" width="772" height="62" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="38" y="819" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">2035</text>
+<text x="200" y="819" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">美國政府遷移期限；見於 NIST IR 8547 草案，是否定稿與中間時程我沒有確認</text>
+<text x="410" y="877" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">搜尋結果中的日期有互相矛盾之處（例如 IR 8547 草案的意見期），使用前請回 csrc.nist.gov 確認。</text>
+<text x="410" y="901" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">這條時間表與 AI 無關，但常被一起討論；HQC 的標準草案時程我沒有搜到。</text>
+</svg>

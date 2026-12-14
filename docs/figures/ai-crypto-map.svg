@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 660" width="820" height="660" font-family="system-ui,sans-serif">
+<rect width="820" height="660" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="640" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① AI 對密碼學的五種影響，與對應建議</text>
+<rect x="24" y="60" width="772" height="104" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="38" y="86" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">1 直接破密碼演算法</text>
+<text x="700" y="86" text-anchor="end" font-size="12" font-weight="700" fill="#6f6d68">搜尋＋已驗證</text>
+<text x="38" y="114" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">現況：目前沒有證據威脅標準演算法（縮減輪數的 Speck、極弱的產生器除外）</text>
+<text x="38" y="142" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">建議：用標準、完整輪數的演算法；保持密碼敏捷性；不自創密碼</text>
+<rect x="24" y="176" width="772" height="104" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="38" y="202" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">2 攻擊更便宜、更逼真</text>
+<text x="700" y="202" text-anchor="end" font-size="12" font-weight="700" fill="#6f6d68">記憶</text>
+<text x="38" y="230" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">現況：深偽語音與影像、個人化釣魚、加速找漏洞、側信道分析</text>
+<text x="38" y="258" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">建議：抗釣魚多因素驗證；重大事項用另一管道確認；常數時間實作</text>
+<rect x="24" y="292" width="772" height="104" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="38" y="318" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">3 AI 寫的程式碼</text>
+<text x="700" y="318" text-anchor="end" font-size="12" font-weight="700" fill="#6f6d68">搜尋</text>
+<text x="38" y="346" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">現況：常有固定 IV、寫死金鑰、缺認證等誤用；能編譯、功能測試也過</text>
+<text x="38" y="374" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">建議：高階函式庫；靜態分析與密鑰掃描；人工審查</text>
+<rect x="24" y="408" width="772" height="104" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="38" y="434" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">4 AI 系統是新資產</text>
+<text x="700" y="434" text-anchor="end" font-size="12" font-weight="700" fill="#6f6d68">記憶</text>
+<text x="38" y="462" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">現況：模型權重、訓練資料、握有金鑰的 AI 代理（提示注入）</text>
+<text x="38" y="490" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">建議：短效最小權限憑證；祕密管理；簽章與來源驗證</text>
+<rect x="24" y="524" width="772" height="104" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="38" y="550" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">5 量子（獨立的時間表）</text>
+<text x="700" y="550" text-anchor="end" font-size="12" font-weight="700" fill="#6f6d68">搜尋＋記憶</text>
+<text x="38" y="578" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">現況：先蒐集、日後解密；RSA 與 ECC 長期不安全</text>
+<text x="38" y="606" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">建議：盤點、密碼敏捷、混合式金鑰交換、遷移後量子</text>
+</svg>
