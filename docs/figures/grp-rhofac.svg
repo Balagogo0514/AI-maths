@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1536" width="820" height="1536" font-family="system-ui,sans-serif">
+<rect width="820" height="1536" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="440" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① Pollard rho 分解：同一條數列，在模 p 與模 q 下各自繞圈（n = 8051 = 83 × 97，已驗證）</text>
+<text x="410" y="58" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">x₀ = 2，x_{i+1} = xᵢ² + 1 (mod 8051)。我們不知道 83 與 97，只看模 n 的數列。</text>
+<text x="30" y="88" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">i</text>
+<text x="70" y="88" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">xᵢ mod 8051</text>
+<text x="250" y="88" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">mod 83</text>
+<text x="380" y="88" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">mod 97</text>
+<rect x="24" y="96" width="520" height="26" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="114" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0</text>
+<text x="70" y="114" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">2</text>
+<text x="250" y="114" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">2</text>
+<text x="380" y="114" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">2</text>
+<rect x="24" y="128" width="520" height="26" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="146" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1</text>
+<text x="70" y="146" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">5</text>
+<text x="250" y="146" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">5</text>
+<text x="380" y="146" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">5</text>
+<rect x="24" y="160" width="520" height="26" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="178" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2</text>
+<text x="70" y="178" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">26</text>
+<text x="250" y="178" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">26</text>
+<text x="380" y="178" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">26</text>
+<rect x="24" y="192" width="520" height="26" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="210" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">3</text>
+<text x="70" y="210" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">677</text>
+<text x="250" y="210" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">13</text>
+<text x="380" y="210" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">95</text>
+<rect x="24" y="224" width="520" height="26" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="242" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">4</text>
+<text x="70" y="242" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">7474</text>
+<text x="250" y="242" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">4</text>
+<text x="380" y="242" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">5</text>
+<rect x="24" y="256" width="520" height="26" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="274" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">5</text>
+<text x="70" y="274" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">2839</text>
+<text x="250" y="274" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">17</text>
+<text x="380" y="274" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">26</text>
+<rect x="24" y="288" width="520" height="26" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="306" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">6</text>
+<text x="70" y="306" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">871</text>
+<text x="250" y="306" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">41</text>
+<text x="380" y="306" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">95</text>
+<rect x="24" y="320" width="520" height="26" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="338" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">7</text>
+<text x="70" y="338" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">1848</text>
+<text x="250" y="338" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">22</text>
+<text x="380" y="338" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">5</text>
+<rect x="570" y="96" width="226" height="250" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="683" y="122" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">模 97 先繞圈</text>
+<text x="683" y="150" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">x₁ ≡ x₄ (mod 97)</text>
+<text x="683" y="176" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">（圈長 3）</text>
+<text x="683" y="208" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">模 83：x₄ ≡ x₉</text>
+<text x="683" y="234" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">（圈長 5，較晚）</text>
+<text x="683" y="266" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">模 n：x₄ ≡ x₁₉</text>
+<text x="683" y="292" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">（圈長 15 = lcm(3,5)）</text>
+<text x="410" y="366" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">在模 97 的圈閉合、模 83 還沒閉合的時候：xᵢ ≡ xⱼ (mod 97)，但 xᵢ ≢ xⱼ (mod 8051)，所以 gcd(xᵢ − xⱼ, n) = 97。</text>
+<text x="410" y="390" text-anchor="middle" font-size="13" font-weight="700" fill="#12805a">Floyd 偵測圈：第 3 輪 x = 677，y = 871，gcd(|677 − 871|, 8051) = gcd(194, 8051) = 97 ✓</text>
+<rect x="10" y="462" width="800" height="270" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="486" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 兩種方法抓的東西不同</text>
+<text x="30" y="518" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="170" y="518" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">Lehman 分解法</text>
+<text x="500" y="518" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">Pollard rho 分解法</text>
+<rect x="24" y="528" width="772" height="42" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="36" y="555" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">核心</text>
+<text x="170" y="555" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">對 4kn 做 Fermat，用 k 調靠近</text>
+<text x="500" y="555" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">偽隨機數列，在模 p 碰撞</text>
+<rect x="24" y="578" width="772" height="42" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="36" y="605" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">偵測</text>
+<text x="170" y="605" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">a² − 4kn 是否完全平方</text>
+<text x="500" y="605" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">gcd(xᵢ − xⱼ, n) 不為 1</text>
+<rect x="24" y="628" width="772" height="42" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="655" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">性質</text>
+<text x="170" y="655" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">確定性，有最壞上界</text>
+<text x="500" y="655" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">隨機性，只有期望</text>
+<rect x="24" y="678" width="772" height="42" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="36" y="705" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">成本</text>
+<text x="170" y="705" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">約 n^(1/3)（記憶）</text>
+<text x="500" y="705" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">約 √p，p 是最小因數（記憶）</text>
+<rect x="10" y="744" width="800" height="470" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="768" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 次數對比：rho 的輪數 vs Lehman 的測試次數（各 30 次平均與 1 次，已驗證）</text>
+<line x1="230.0" y1="792.0" x2="230.0" y2="1144.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="230.0" y="1158" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^2</text>
+<line x1="310.0" y1="792.0" x2="310.0" y2="1144.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="310.0" y="1158" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^3</text>
+<line x1="390.0" y1="792.0" x2="390.0" y2="1144.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="390.0" y="1158" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^4</text>
+<line x1="470.0" y1="792.0" x2="470.0" y2="1144.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="470.0" y="1158" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^5</text>
+<line x1="550.0" y1="792.0" x2="550.0" y2="1144.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="550.0" y="1158" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^6</text>
+<line x1="630.0" y1="792.0" x2="630.0" y2="1144.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="630.0" y="1158" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^7</text>
+<text x="218" y="824" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">37 位元（18、19）</text>
+<rect x="230" y="800" width="48.7" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="284.68208268617553" y="814" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 406 輪</text>
+<rect x="230" y="822" width="144.1" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="380.145213486515" y="836" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Lehman 6,336 次</text>
+<text x="218" y="874" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">40 位元（20、20）</text>
+<rect x="230" y="850" width="61.6" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="297.55018608609106" y="864" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 588 輪</text>
+<rect x="230" y="872" width="155.6" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="391.625667263382" y="886" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Lehman 8,817 次</text>
+<text x="218" y="924" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">48 位元（24、24）</text>
+<rect x="230" y="900" width="114.1" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="350.13391104170984" y="914" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 2,671 輪</text>
+<rect x="230" y="922" width="226.7" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="462.713446488969" y="936" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Lehman 68,221 次</text>
+<text x="218" y="974" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">56 位元（28、28）</text>
+<rect x="230" y="950" width="163.0" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="398.95903982455246" y="964" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 10,889 輪</text>
+<rect x="230" y="972" width="300.1" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="536.0760142792021" y="986" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Lehman 563,573 次</text>
+<text x="218" y="1024" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">64 位元（32、32）</text>
+<rect x="230" y="1000" width="202.4" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="438.44363670312055" y="1014" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 33,927 輪</text>
+<rect x="230" y="1022" width="348.4" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="584.4293009655696" y="1036" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Lehman 2,266,555 次</text>
+<text x="218" y="1074" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">53 位元（22、32）</text>
+<rect x="230" y="1050" width="107.6" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="343.55138189480886" y="1064" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 2,210 輪</text>
+<rect x="230" y="1072" width="268.7" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="504.74311613209454" y="1086" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Lehman 228,712 次</text>
+<text x="218" y="1124" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">53 位元（18、36）</text>
+<rect x="230" y="1100" width="51.1" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="287.079140556371" y="1114" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 435 輪</text>
+<rect x="230" y="1122" width="254.7" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="490.72759447166726" y="1136" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Lehman 152,790 次</text>
+<text x="410" y="1200" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">兩者的「一次」成本不同（rho：3 次平方取模加 1 次 gcd）；只比較量級，不比較耗時。</text>
+<rect x="10" y="1226" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1250" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 怎麼選（我的整理）</text>
+<rect x="30" y="1274" width="740" height="50" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1305" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">平衡半素數（p ≈ q）</text>
+<text x="330" y="1305" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">rho 約 n^(1/4)，勝過 Lehman 的 n^(1/3)</text>
+<rect x="30" y="1334" width="740" height="50" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1365" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">最小因數很小</text>
+<text x="330" y="1365" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">rho 幾乎立刻成功，只看最小因數 p</text>
+<rect x="30" y="1394" width="740" height="50" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1425" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">需要確定性、有最壞上界</text>
+<text x="330" y="1425" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">Lehman；rho 沒有最壞上界，只有期望</text>
+<rect x="30" y="1454" width="740" height="50" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1485" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">數很大（上百位）</text>
+<text x="330" y="1485" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">兩者都被 CFRAC、QS、NFS 取代</text>
+</svg>
