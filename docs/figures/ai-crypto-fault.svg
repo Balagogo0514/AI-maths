@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1601" width="820" height="1601" font-family="system-ui,sans-serif">
+<rect width="820" height="1601" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="320" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 側信道攻擊（被動）與故障注入（主動）</text>
+<text x="30" y="64" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="170" y="64" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">側信道攻擊</text>
+<text x="500" y="64" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">故障注入</text>
+<rect x="24" y="74" width="772" height="48" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="36" y="104" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">性質</text>
+<text x="170" y="104" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">被動：只觀察</text>
+<text x="500" y="104" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">主動：干擾裝置</text>
+<rect x="24" y="130" width="772" height="48" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="36" y="160" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">利用什麼</text>
+<text x="170" y="160" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">洩漏與祕密的統計關係</text>
+<text x="500" y="160" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">錯誤輸出與正確輸出的關係</text>
+<rect x="24" y="186" width="772" height="48" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="216" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">常見手段</text>
+<text x="170" y="216" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">計時、功耗、電磁、快取</text>
+<text x="500" y="216" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">電壓或時脈毛刺、雷射、電磁脈衝（記憶）</text>
+<rect x="24" y="242" width="772" height="48" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="36" y="272" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">需要的資料</text>
+<text x="170" y="272" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">常要成百上千條波形</text>
+<text x="500" y="272" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有時只要 1 到幾個錯誤輸出</text>
+<rect x="10" y="342" width="800" height="470" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="366" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② RSA-CRT 故障攻擊：一個錯誤簽章就分解 n（256 位元，300 個，已驗證）</text>
+<rect x="24" y="396" width="772" height="64" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="422" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">簽章用 CRT 加速</text>
+<text x="40" y="446" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">s_p = m^d mod p，s_q = m^d mod q，再合併成 s</text>
+<rect x="24" y="472" width="772" height="64" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="40" y="498" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">在 s_q 的運算中翻一個位元</text>
+<text x="40" y="522" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">得到錯誤簽章 s′：s′ ≡ s (mod p)，但 s′ ≢ s (mod q)</text>
+<rect x="24" y="548" width="772" height="64" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="40" y="574" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">取 gcd</text>
+<text x="40" y="598" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">gcd(s′^e − m, n) = p；或 gcd(s − s′, n) = p</text>
+<text x="30" y="634" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">攻擊或對策</text>
+<text x="520" y="634" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">結果</text>
+<rect x="24" y="642" width="772" height="36" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="36" y="666" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">只用一個錯誤簽章與明文，gcd(s′^e − m, n) 恰為 p</text>
+<text x="520" y="666" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">300 / 300</text>
+<rect x="24" y="686" width="772" height="36" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="36" y="710" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">用正確與錯誤簽章，gcd(s − s′, n) 恰為 p</text>
+<text x="520" y="710" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">300 / 300</text>
+<rect x="24" y="730" width="772" height="36" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="754" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">對策：輸出前驗證 s^e = m，偵測到錯誤簽章</text>
+<text x="520" y="754" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">300 / 300</text>
+<rect x="10" y="824" width="800" height="395" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="848" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ AES 最後一輪差分故障分析：單位元錯誤模型（3000 次，已驗證）</text>
+<text x="410" y="870" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">對每個金鑰位元組的猜測 g，保留使 HW(SB⁻¹(C⊕g) ⊕ SB⁻¹(C′⊕g)) = 1 者；一對錯誤與正確密文之後平均剩 9.0 個候選。</text>
+<text x="210" y="908" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">需要幾對錯誤與正確密文，金鑰位元組才確定（共 3000 次，全部恰為真實金鑰）</text>
+<text x="198" y="944" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">2 對</text>
+<rect x="210" y="922" width="400.9" height="30" fill="#eb6834" opacity="0.88"/>
+<text x="616.925" y="944" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2291 次（76.4%）</text>
+<text x="198" y="1002" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">3 對</text>
+<rect x="210" y="980" width="118.0" height="30" fill="#eb6834" opacity="0.88"/>
+<text x="333.95" y="1002" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">674 次（22.5%）</text>
+<text x="198" y="1060" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">4 對</text>
+<rect x="210" y="1038" width="6.0" height="30" fill="#d94040" opacity="0.88"/>
+<text x="221.95" y="1060" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">34 次（1.1%）</text>
+<text x="198" y="1118" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">5 對</text>
+<rect x="210" y="1096" width="3.0" height="30" fill="#d94040" opacity="0.88"/>
+<text x="219" y="1118" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1 次（0.0%）</text>
+<text x="410" y="1176" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">平均 2.25 對。這是簡化模型（錯誤位置與型態已知）；真實攻擊要處理錯誤落在中間輪（記憶）。</text>
+<rect x="10" y="1231" width="800" height="360" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1255" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 防禦不能互相替代（記憶）</text>
+<text x="30" y="1285" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="150" y="1285" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">防被動洩漏</text>
+<text x="450" y="1285" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">防故障注入</text>
+<rect x="24" y="1295" width="772" height="62" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="36" y="1329" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">手段</text>
+<text x="150" y="1321" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">常數時間、遮罩、隱藏（§3.2–§3.4）</text>
+<text x="150" y="1321" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">常數時間、遮罩、隱藏（§3.2–§3.4）</text>
+<text x="450" y="1321" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">輸出前驗證、重複計算比對、傳感器、無窮擴散</text>
+<rect x="24" y="1365" width="772" height="62" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="36" y="1399" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">能防另一邊嗎</text>
+<text x="150" y="1391" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不能防故障注入</text>
+<text x="150" y="1391" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不能防故障注入</text>
+<text x="450" y="1391" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不能防被動洩漏</text>
+<rect x="24" y="1435" width="772" height="62" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="36" y="1469" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">組合攻擊</text>
+<text x="150" y="1469" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">故障可破壞遮罩或隱藏的假設（如讓亂數失效）；也有故障加統計的攻擊（SIFA，沒有驗證）</text>
+<rect x="24" y="1505" width="772" height="62" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="1539" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">評估</text>
+<text x="150" y="1539" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">實作的安全評估通常兩邊都要測</text>
+</svg>
