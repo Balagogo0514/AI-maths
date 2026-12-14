@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1571" width="820" height="1571" font-family="system-ui,sans-serif">
+<rect width="820" height="1571" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="450" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① Rowhammer 與側信道攻擊的關係（記憶）</text>
+<rect x="290" y="60" width="240" height="56" rx="5" fill="#d94040" opacity="0.12" stroke="#d94040" stroke-width="1"/>
+<text x="410" y="86" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">Rowhammer</text>
+<text x="410" y="106" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">故障注入：軟體觸發的位元翻轉</text>
+<rect x="30" y="180" width="350" height="86" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="205" y="206" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">側信道輔助 Rowhammer</text>
+<text x="205" y="230" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">DRAMA：用列緩衝的存取時間差</text>
+<text x="205" y="250" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">推出哪些位址在同一 bank、相鄰列</text>
+<rect x="440" y="180" width="350" height="86" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="615" y="206" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">Rowhammer 當側信道</text>
+<text x="615" y="230" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">RAMBleed：翻轉是否發生取決於鄰近資料</text>
+<text x="615" y="250" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">可以讀出不屬於自己的記憶體（沒有驗證）</text>
+<line x1="340.0" y1="116.0" x2="205.0" y2="180.0" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="480.0" y1="116.0" x2="615.0" y2="180.0" stroke="#6f6d68" stroke-width="1.5"/>
+<rect x="30" y="300" width="760" height="70" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="410" y="328" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">對密碼學：翻轉儲存的金鑰或模數（Flip Feng Shui 等），本質上是 §3.5 的故障攻擊，只是改由軟體觸發</text>
+<text x="410" y="352" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">不需要物理接觸或特權；常數時間、遮罩、隱藏都不能防翻轉（§3.4、§3.5）</text>
+<text x="410" y="402" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">防禦：提高刷新率、目標列刷新（TRR）、ECC 記憶體；已被後續研究繞過一些（TRRespass、Blacksmith、ECCploit）。</text>
+<text x="410" y="424" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">以上描述都來自記憶，我沒有搜尋，也沒有真實的 DRAM 實驗。</text>
+<rect x="10" y="472" width="800" height="445" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="496" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 翻一個位元的公開模數 n′ 有多容易被分解？（模擬翻轉，已驗證）</text>
+<text x="410" y="518" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">對 n = p×q 的每一個位元各翻轉一次，檢查 n′ 能否用「試除到 2^17 加一個質數餘因數」完全分解。</text>
+<text x="250" y="552" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">512 位元 n（512 種翻轉）與 1024 位元 n（1024 種翻轉）</text>
+<text x="238" y="594" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">含 2^17 以下小因數</text>
+<rect x="250" y="566" width="361.4" height="24" fill="#2a78d6" opacity="0.88"/>
+<text x="617.38" y="583" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">512 位元：95.1%</text>
+<rect x="250" y="596" width="359.9" height="24" fill="#2a78d6" opacity="0.88"/>
+<text x="615.86" y="613" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1024 位元：94.7%</text>
+<text x="238" y="674" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">可完全分解</text>
+<rect x="250" y="646" width="20.1" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="276.14" y="663" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">512 位元：5.3%</text>
+<rect x="250" y="676" width="11.0" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="267.02" y="693" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1024 位元：2.9%</text>
+<text x="238" y="754" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">可完全分解且無平方因子</text>
+<rect x="250" y="726" width="14.8" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="270.82" y="743" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">512 位元：3.9%</text>
+<rect x="250" y="756" width="8.0" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="263.98" y="773" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1024 位元：2.1%</text>
+<rect x="30" y="812" width="740" height="76" rx="5" fill="#d94040" opacity="0.08" stroke="#d94040" stroke-width="1"/>
+<text x="410" y="840" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">對照：隨機 512 位元整數能這樣完全分解的比例約 4.7%（300 個）。翻轉後的 n′ 表現得像隨機整數。</text>
+<text x="410" y="866" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">對 512 位元的一個新模數，21 個可分解且無平方因子的 n′ 全部成功偽造簽章（e=65537）：21/21。</text>
+<rect x="10" y="929" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="953" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 與 RSA-CRT 故障攻擊（§3.5）的比較</text>
+<text x="30" y="983" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="170" y="983" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">RSA-CRT 故障（§3.5）</text>
+<text x="500" y="983" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">Rowhammer 翻轉公開模數（本節）</text>
+<rect x="24" y="993" width="772" height="50" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="36" y="1024" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">錯誤出現的位置</text>
+<text x="170" y="1024" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">簽章運算中間</text>
+<text x="500" y="1024" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">儲存的資料</text>
+<rect x="24" y="1051" width="772" height="50" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="36" y="1082" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">攻擊者要什麼</text>
+<text x="170" y="1082" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">觸發錯誤的簽章</text>
+<text x="500" y="1082" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">取得翻轉後的 n′ 並能分解它</text>
+<rect x="24" y="1109" width="772" height="50" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="1140" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">需要幾次</text>
+<text x="170" y="1140" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">一個錯誤簽章</text>
+<text x="500" y="1140" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">要試多種翻轉，約 3% 到 5% 可完全分解</text>
+<rect x="24" y="1167" width="772" height="50" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="36" y="1198" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">觸發方式</text>
+<text x="170" y="1198" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">硬體毛刺、雷射（記憶）</text>
+<text x="500" y="1198" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">純軟體，不需物理接觸（記憶）</text>
+<rect x="10" y="1271" width="800" height="290" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1295" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 限制</text>
+<rect x="30" y="1321" width="740" height="68" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1349" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">翻轉是模擬的，不是真實 DRAM</text>
+<text x="48" y="1373" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">我沒有量 Rowhammer 翻轉的機率、位置或可重現性</text>
+<rect x="30" y="1399" width="740" height="68" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1427" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">只驗證了「翻轉後可分解並偽造」</text>
+<text x="48" y="1451" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">沒有驗證攻擊者如何讓受害者載入 n′，也沒有驗證 Flip Feng Shui 的位置控制（記憶）</text>
+<rect x="30" y="1477" width="740" height="68" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1505" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">只測了兩個模數</text>
+<text x="48" y="1529" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">可分解比例隨 n 的不同會有小幅變動；沒有涵蓋私鑰被翻轉的攻擊</text>
+</svg>
