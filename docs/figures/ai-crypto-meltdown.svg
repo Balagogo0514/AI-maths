@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1776" width="820" height="1776" font-family="system-ui,sans-serif">
+<rect width="820" height="1776" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="520" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① Meltdown：權限例外發生前，亂序執行已把核心資料轉出去（記憶）</text>
+<rect x="24" y="64" width="772" height="80" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="40" y="92" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">1 清掉探測陣列的快取</text>
+<text x="40" y="122" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">把探測用的陣列從快取清掉（Flush）</text>
+<rect x="24" y="156" width="772" height="80" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="184" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">2 使用者模式讀核心位址</text>
+<text x="40" y="214" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">正常情況這會引發權限例外；但在某些 CPU 上，例外要等到指令退休才發出</text>
+<rect x="24" y="248" width="772" height="80" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="276" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">3 暫態轉送</text>
+<text x="40" y="306" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">在例外發生前，讀到的核心資料已轉給後面的相依指令</text>
+<rect x="24" y="340" width="772" height="80" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="368" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">4 依祕密載入快取線</text>
+<text x="40" y="398" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">相依指令用讀到的值當索引，載入探測陣列的一條快取線；例外後架構結果被丟棄，快取痕跡留下</text>
+<rect x="24" y="432" width="772" height="80" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="40" y="460" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">5 掃描讀出</text>
+<text x="40" y="490" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">用 Flush+Reload 量測每條快取線的存取時間，最快的那一條的編號就是祕密位元組（§3.7）</text>
+<rect x="10" y="542" width="800" height="370" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="566" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 與 Spectre 的比較（記憶）</text>
+<text x="30" y="596" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="170" y="596" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">Spectre</text>
+<text x="500" y="596" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">Meltdown</text>
+<rect x="24" y="606" width="772" height="48" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="36" y="636" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">祕密從哪裡來</text>
+<text x="170" y="636" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">受害者被誘騙後「推測地」讀到</text>
+<text x="500" y="636" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">使用者直接讀核心位址，例外前暫態轉出</text>
+<rect x="24" y="662" width="772" height="48" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="36" y="692" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">需要受害者有漏洞</text>
+<text x="170" y="692" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">要有可被利用的分支小工具</text>
+<text x="500" y="692" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不需要，是 CPU 行為</text>
+<rect x="24" y="718" width="772" height="48" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="748" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">影響的 CPU</text>
+<text x="170" y="748" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">幾乎所有有推測執行的 CPU</text>
+<text x="500" y="748" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">特定 CPU（主要是部分 Intel）</text>
+<rect x="24" y="774" width="772" height="48" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="36" y="804" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">傳輸管道</text>
+<text x="170" y="804" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">快取側信道</text>
+<text x="500" y="804" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">快取側信道</text>
+<rect x="24" y="830" width="772" height="48" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="36" y="860" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">主要緩解</text>
+<text x="170" y="860" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">推測屏障、索引遮罩等；很難根除</text>
+<text x="500" y="860" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">KPTI 與後續 CPU 的硬體修正</text>
+<rect x="10" y="924" width="800" height="410" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="948" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 玩具模型：位元組還原正確率（18 位元組祕密 × 20 組，已驗證）</text>
+<text x="410" y="970" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">暫態轉送的競賽成功機率 60%；探測時 20% 的雜訊；每個位元組重複 R 次、投票。</text>
+<text x="188" y="1026" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">R = 1</text>
+<rect x="200" y="996" width="241.5" height="26" fill="#d94040" opacity="0.88"/>
+<text x="447.5" y="1015" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">無 KPTI 0.575</text>
+<rect x="200" y="1028" width="3.0" height="26" fill="#1baf7a" opacity="0.88"/>
+<text x="209" y="1047" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有 KPTI 0.000（隨機猜約 0.004）</text>
+<text x="188" y="1106" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">R = 3</text>
+<rect x="200" y="1076" width="366.2" height="26" fill="#d94040" opacity="0.88"/>
+<text x="572.24" y="1095" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">無 KPTI 0.872</text>
+<rect x="200" y="1108" width="3.0" height="26" fill="#1baf7a" opacity="0.88"/>
+<text x="209" y="1127" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有 KPTI 0.006（隨機猜約 0.004）</text>
+<text x="188" y="1186" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">R = 10</text>
+<rect x="200" y="1156" width="420.0" height="26" fill="#d94040" opacity="0.88"/>
+<text x="626.0" y="1175" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">無 KPTI 1.000</text>
+<rect x="200" y="1188" width="3.0" height="26" fill="#1baf7a" opacity="0.88"/>
+<text x="209" y="1207" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有 KPTI 0.000（隨機猜約 0.004）</text>
+<text x="188" y="1266" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">R = 30</text>
+<rect x="200" y="1236" width="420.0" height="26" fill="#d94040" opacity="0.88"/>
+<text x="626.0" y="1255" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">無 KPTI 1.000</text>
+<rect x="200" y="1268" width="3.0" height="26" fill="#1baf7a" opacity="0.88"/>
+<text x="209" y="1287" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有 KPTI 0.006（隨機猜約 0.004）</text>
+<text x="410" y="1324" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">無 KPTI 時重複約 10 次就能全部還原；有 KPTI 時核心不在使用者的分頁表，沒有資料可讀。</text>
+<rect x="10" y="1346" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1370" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 防禦與限制</text>
+<rect x="30" y="1396" width="740" height="80" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1422" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">KPTI（記憶）</text>
+<text x="48" y="1444" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">使用者模式的分頁表不映射核心，只留一小段進入點；每次系統呼叫要切換分頁表，有效能代價；後續 </text>
+<text x="48" y="1462" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">CPU 在硬體上修正（沒有核對型號）</text>
+<rect x="30" y="1486" width="740" height="80" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1512" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">一般性的教訓</text>
+<text x="48" y="1540" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">架構層的隔離（權限、位址空間）不保證微架構層的隔離；常數時間實作（§3.4）不能防</text>
+<rect x="30" y="1576" width="740" height="80" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1602" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">本模型的限制</text>
+<text x="48" y="1624" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">競賽機率 60% 與雜訊 20% 是我設的參數，不是量測值；沒有真實的例外處理與快取計時；快</text>
+<text x="48" y="1642" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">取簡化成被載入的位元組值集合</text>
+<rect x="30" y="1666" width="740" height="80" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1692" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1720" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">其他變種（如 Foreshadow）、KPTI 的效能代價、各 CPU 型號是否受影響</text>
+</svg>
