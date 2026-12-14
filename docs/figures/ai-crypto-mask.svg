@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1596" width="820" height="1596" font-family="system-ui,sans-serif">
+<rect width="820" height="1596" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="360" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 遮罩：把祕密拆成份額，每個份額單獨看都與祕密無關</text>
+<rect x="300" y="58" width="220" height="44" rx="5" fill="#0b0b0b" opacity="0.06" stroke="#0b0b0b" stroke-width="1"/>
+<text x="410" y="86" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">敏感值 v（S-box 輸出）</text>
+<line x1="380.0" y1="102.0" x2="200.0" y2="140.0" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="440.0" y1="102.0" x2="620.0" y2="140.0" stroke="#6f6d68" stroke-width="1.5"/>
+<rect x="60" y="140" width="280" height="56" rx="5" fill="#2a78d6" opacity="0.12" stroke="#2a78d6" stroke-width="1"/>
+<text x="200" y="165" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">份額 1：x = v ⊕ m</text>
+<text x="200" y="186" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">洩漏 HW(x)（均勻隨機，與 v 無關）</text>
+<rect x="480" y="140" width="280" height="56" rx="5" fill="#eb6834" opacity="0.12" stroke="#eb6834" stroke-width="1"/>
+<text x="620" y="165" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">份額 2：m（每次新抽的隨機遮罩）</text>
+<text x="620" y="186" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">洩漏 HW(m)（也與 v 無關）</text>
+<line x1="200.0" y1="196.0" x2="360.0" y2="242.0" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="620.0" y1="196.0" x2="460.0" y2="242.0" stroke="#6f6d68" stroke-width="1.5"/>
+<rect x="240" y="242" width="340" height="56" rx="5" fill="#d94040" opacity="0.12" stroke="#d94040" stroke-width="1"/>
+<text x="410" y="267" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">組合兩個洩漏（二階攻擊）</text>
+<text x="410" y="288" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">中心化後相乘，期望正比於 HW(v) − 4</text>
+<text x="410" y="328" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">一階遮罩要用 2 個洩漏點；d 階遮罩要 d+1 個點（d+1 階攻擊）。</text>
+<text x="410" y="350" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">推導：(xᵢ − ½) = −2(vᵢ − ½)(mᵢ − ½)，對 m 取期望後只剩 v 的位元（我自己算的，與實驗一致）。</text>
+<rect x="10" y="382" width="800" height="380" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="406" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 每多一階遮罩，所需波形數乘以約 20–30 倍（σ = 2，N90，已驗證）</text>
+<line x1="250.0" y1="434.0" x2="250.0" y2="674.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="250.0" y="690" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^1</text>
+<line x1="345.0" y1="434.0" x2="345.0" y2="674.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="345.0" y="690" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^2</text>
+<line x1="440.0" y1="434.0" x2="440.0" y2="674.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="440.0" y="690" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^3</text>
+<line x1="535.0" y1="434.0" x2="535.0" y2="674.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="535.0" y="690" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^4</text>
+<line x1="630.0" y1="434.0" x2="630.0" y2="674.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="630.0" y="690" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^5</text>
+<text x="238" y="460" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">無遮罩（d = 0）</text>
+<text x="238" y="480" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">1 階 CPA</text>
+<rect x="250" y="442" width="73.2" height="26" fill="#1baf7a" opacity="0.88"/>
+<text x="329.2309411060037" y="460" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">N90 59</text>
+<text x="238" y="540" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">一階遮罩（d = 1）</text>
+<text x="238" y="560" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">2 階 CPA</text>
+<rect x="250" y="522" width="208.3" height="26" fill="#eb6834" opacity="0.88"/>
+<text x="464.3468368436738" y="540" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">N90 約 1,400 – 1,700</text>
+<text x="238" y="620" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">二階遮罩（d = 2）</text>
+<text x="238" y="640" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">3 階 CPA</text>
+<rect x="250" y="602" width="337.2" height="26" fill="#d94040" opacity="0.88"/>
+<text x="593.1553098924498" y="620" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">N90 約 31,600 – 39,200</text>
+<text x="410" y="714" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">N90 = 成功率（金鑰位元組排第一名）達 90% 的最小波形數。網格逐步放大 1.25 倍，每個 N 重複 60 次；</text>
+<text x="410" y="736" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">兩次不同網格的估計有差距，長條取中間值，只能當量級。</text>
+<rect x="10" y="774" width="800" height="470" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="798" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 雜訊越大，遮罩越吃虧（N90 對 σ，已驗證）</text>
+<rect x="100" y="836" width="640" height="300" fill="white" stroke="#d0d0d0"/>
+<line x1="100.0" y1="1136.0" x2="740.0" y2="1136.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="1140.0" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">10^1</text>
+<line x1="100.0" y1="1061.0" x2="740.0" y2="1061.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="1065.0" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">10^2</text>
+<line x1="100.0" y1="986.0" x2="740.0" y2="986.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="990.0" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">10^3</text>
+<line x1="100.0" y1="911.0" x2="740.0" y2="911.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="915.0" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">10^4</text>
+<line x1="100.0" y1="836.0" x2="740.0" y2="836.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="840.0" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">10^5</text>
+<line x1="133.8" y1="836.0" x2="133.8" y2="1136.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="133.8434597186965" y="1152" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">1</text>
+<line x1="356.5" y1="836.0" x2="356.5" y2="1136.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="356.4932686907166" y="1152" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">2</text>
+<line x1="486.7" y1="836.0" x2="486.7" y2="1136.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="486.73505773207717" y="1152" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">3</text>
+<line x1="579.1" y1="836.0" x2="579.1" y2="1136.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="579.1430776627367" y="1152" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">4</text>
+<line x1="709.4" y1="836.0" x2="709.4" y2="1136.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="709.3848667040974" y="1152" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">6</text>
+<text x="420.0" y="1172" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">雜訊標準差 σ</text>
+<text x="100" y="826" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">縱軸：N90（對數）</text>
+<polyline fill="none" stroke="#1baf7a" stroke-width="2.2" opacity="1" points="133.8,1108.9 356.5,1078.2 486.7,1063.4 579.1,1041.1 709.4,1011.8"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.2" opacity="1" points="133.8,1011.8 356.5,975.3 486.7,939.0 579.1,909.9 709.4,851.7"/>
+<circle cx="133.8" cy="1108.9" r="4" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="356.5" cy="1078.2" r="4" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="486.7" cy="1063.4" r="4" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="579.1" cy="1041.1" r="4" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="709.4" cy="1011.8" r="4" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="133.8" cy="1011.8" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="356.5" cy="975.3" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="486.7" cy="939.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="579.1" cy="909.9" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="709.4" cy="851.7" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="116.0" cy="858.0" r="5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<text x="128" y="862" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">無遮罩（對數斜率約 1.63）</text>
+<circle cx="116.0" cy="882.0" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="128" y="886" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">一階遮罩（對數斜率約 2.68）</text>
+<text x="410" y="1214" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">漸近上 N 應隨 σ^(2(d+1)) 成長（斜率 2 與 4，記憶）；這裡 σ 不大、訊號本身也有變異，斜率較低。</text>
+<rect x="10" y="1256" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1280" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 遮罩的限制（記憶，沒有實驗）</text>
+<rect x="30" y="1306" width="740" height="58" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1330" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">份額洩漏必須彼此獨立</text>
+<text x="48" y="1352" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">硬體的毛刺、電容耦合、份額重組可能破壞這個假設</text>
+<rect x="30" y="1374" width="740" height="58" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1398" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">遮罩要新鮮且隨機</text>
+<text x="48" y="1420" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">每次執行用新遮罩，需要高品質的隨機數來源</text>
+<rect x="30" y="1442" width="740" height="58" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1466" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">非線性運算（S-box）較難</text>
+<text x="48" y="1488" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">需要專門的遮罩方法；階數越高，效能與面積代價越大</text>
+<rect x="30" y="1510" width="740" height="58" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1534" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">常與「隱藏」併用</text>
+<text x="48" y="1556" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">隨機延遲、時鐘抖動、洗牌，提高對手的成本</text>
+</svg>
