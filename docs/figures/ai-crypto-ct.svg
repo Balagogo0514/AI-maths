@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1576" width="820" height="1576" font-family="system-ui,sans-serif">
+<rect width="820" height="1576" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="400" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 時間與快取側信道的洩漏來源與常數時間的做法（記憶）</text>
+<text x="30" y="64" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">洩漏來源</text>
+<text x="200" y="64" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">例子</text>
+<text x="520" y="64" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">常數時間的做法</text>
+<rect x="24" y="74" width="772" height="60" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="36" y="99" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">依祕密的分支或提早離開</text>
+<text x="200" y="99" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">逐位元組比較 MAC、密碼；memcmp 遇到不同就回傳</text>
+<text x="520" y="99" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">比較整段、累積差異再判斷（compare_digest）</text>
+<rect x="24" y="142" width="772" height="60" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="36" y="167" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">依祕密的運算次數</text>
+<text x="200" y="167" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">平方再乘：指數位元為 1 才多乘一次</text>
+<text x="520" y="167" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">固定運算序列（如 Montgomery ladder）</text>
+<rect x="24" y="210" width="772" height="60" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="235" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">依祕密的記憶體位址</text>
+<text x="200" y="235" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">AES 查表（T-table）的快取命中與否</text>
+<text x="520" y="235" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不查表的實作（位元切片、AES-NI）</text>
+<rect x="24" y="278" width="772" height="60" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="36" y="303" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">變動延遲的指令</text>
+<text x="200" y="303" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">部分 CPU 的除法、乘法</text>
+<text x="520" y="303" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">避免依祕密的除法，用固定延遲的運算</text>
+<text x="410" y="364" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">常數時間只防時間與快取；功耗與電磁側信道不受影響，要靠遮罩與隱藏（§3.2、§3.3）。</text>
+<rect x="10" y="422" width="800" height="400" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="446" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 計時攻擊提早離開的比較（8 個十六進位字元，各 5 次，已驗證）</text>
+<text x="410" y="468" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">為了讓差異大到 Python 能量測，每個相符字元後多做一個 30 次的小迴圈；真實 C 版的差異小得多（記憶）。</text>
+<line x1="273.6" y1="488.0" x2="273.6" y2="740.0" stroke="#6f6d68" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="277.56" y="484" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">隨機猜 0.062</text>
+<text x="238" y="520" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">提早離開，每候選 200 次</text>
+<rect x="250" y="500" width="296.4" height="26" fill="#d94040" opacity="0.88"/>
+<text x="552.4000000000001" y="519" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.78（還原 2/5）</text>
+<text x="238" y="586" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">提早離開，每候選 1000 次</text>
+<rect x="250" y="566" width="380.0" height="26" fill="#d94040" opacity="0.88"/>
+<text x="636.0" y="585" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1.00（還原 5/5）</text>
+<text x="238" y="652" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">常數時間，每候選 200 次</text>
+<rect x="250" y="632" width="11.4" height="26" fill="#1baf7a" opacity="0.88"/>
+<text x="267.4" y="651" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.03（還原 0/5）</text>
+<text x="238" y="718" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">常數時間，每候選 1000 次</text>
+<rect x="250" y="698" width="11.4" height="26" fill="#1baf7a" opacity="0.88"/>
+<text x="267.4" y="717" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.03（還原 0/5）</text>
+<text x="410" y="780" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">橫條是逐位置正確率；每種設定只有 5 次、共 40 個位置，樣本小；沒有做顯著性檢定。</text>
+<rect x="10" y="834" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="858" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 平方再乘的運算總數隨指數漢明重量變動；Montgomery ladder 固定（已驗證）</text>
+<text x="410" y="880" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">1000 個隨機 64 位元指數（最高位為 1）；運算總數 = 64 + HW(d)，1000/1000 符合；相關係數 1.0000。</text>
+<rect x="90" y="904" width="650" height="230" fill="white" stroke="#d0d0d0"/>
+<rect x="102.20689655172414" y="1132.063973063973" width="20.4" height="1.9360269360269358" fill="#eb6834" opacity="0.88"/>
+<rect x="124.62068965517243" y="1128.1919191919192" width="20.4" height="5.808080808080808" fill="#eb6834" opacity="0.88"/>
+<rect x="169.44827586206898" y="1126.2558922558921" width="20.4" height="7.744107744107743" fill="#eb6834" opacity="0.88"/>
+<rect x="191.86206896551727" y="1132.063973063973" width="20.4" height="1.9360269360269358" fill="#eb6834" opacity="0.88"/>
+<rect x="214.27586206896552" y="1106.8956228956229" width="20.4" height="27.1043771043771" fill="#eb6834" opacity="0.88"/>
+<rect x="236.6896551724138" y="1089.4713804713804" width="20.4" height="44.52861952861952" fill="#eb6834" opacity="0.88"/>
+<rect x="259.1034482758621" y="1085.5993265993266" width="20.4" height="48.4006734006734" fill="#eb6834" opacity="0.88"/>
+<rect x="281.51724137931035" y="1066.2390572390573" width="20.4" height="67.76094276094275" fill="#eb6834" opacity="0.88"/>
+<rect x="303.93103448275866" y="1029.4545454545455" width="20.4" height="104.54545454545453" fill="#eb6834" opacity="0.88"/>
+<rect x="326.3448275862069" y="996.5420875420875" width="20.4" height="137.45791245791244" fill="#eb6834" opacity="0.88"/>
+<rect x="348.7586206896552" y="982.9898989898991" width="20.4" height="151.01010101010098" fill="#eb6834" opacity="0.88"/>
+<rect x="371.17241379310343" y="938.4612794612794" width="20.4" height="195.53872053872053" fill="#eb6834" opacity="0.88"/>
+<rect x="393.58620689655174" y="959.7575757575758" width="20.4" height="174.24242424242422" fill="#eb6834" opacity="0.88"/>
+<rect x="416.0" y="944.2693602693603" width="20.4" height="189.73063973063972" fill="#eb6834" opacity="0.88"/>
+<rect x="438.4137931034483" y="924.909090909091" width="20.4" height="209.09090909090907" fill="#eb6834" opacity="0.88"/>
+<rect x="460.82758620689657" y="973.3097643097643" width="20.4" height="160.69023569023568" fill="#eb6834" opacity="0.88"/>
+<rect x="483.2413793103448" y="994.6060606060606" width="20.4" height="139.39393939393938" fill="#eb6834" opacity="0.88"/>
+<rect x="505.6551724137931" y="1043.006734006734" width="20.4" height="90.99326599326598" fill="#eb6834" opacity="0.88"/>
+<rect x="528.0689655172414" y="1072.047138047138" width="20.4" height="61.952861952861944" fill="#eb6834" opacity="0.88"/>
+<rect x="550.4827586206895" y="1081.7272727272727" width="20.4" height="52.272727272727266" fill="#eb6834" opacity="0.88"/>
+<rect x="572.8965517241379" y="1108.8316498316499" width="20.4" height="25.168350168350166" fill="#eb6834" opacity="0.88"/>
+<rect x="595.3103448275862" y="1116.5757575757575" width="20.4" height="17.424242424242422" fill="#eb6834" opacity="0.88"/>
+<rect x="617.7241379310344" y="1124.3198653198654" width="20.4" height="9.68013468013468" fill="#eb6834" opacity="0.88"/>
+<rect x="640.1379310344827" y="1124.3198653198654" width="20.4" height="9.68013468013468" fill="#eb6834" opacity="0.88"/>
+<rect x="707.3793103448276" y="1132.063973063973" width="20.4" height="1.9360269360269358" fill="#eb6834" opacity="0.88"/>
+<text x="157.24137931034483" y="1150" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">85</text>
+<text x="269.3103448275862" y="1150" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">90</text>
+<text x="381.37931034482756" y="1150" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">95</text>
+<text x="493.44827586206895" y="1150" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">100</text>
+<text x="605.5172413793103" y="1150" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">105</text>
+<text x="717.5862068965517" y="1150" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">110</text>
+<text x="415.0" y="1170" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">運算總數（平方再乘）</text>
+<text x="90" y="894" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">個數（1000 個指數）</text>
+<circle cx="104.0" cy="924.0" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="116" y="928" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">平方再乘：83 到 110（隨 HW(d)）</text>
+<circle cx="104.0" cy="946.0" r="5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<text x="116" y="950" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Montgomery ladder：全部是 128（固定）</text>
+<text x="410" y="1226" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">只洩漏 HW(d) 不足以直接還原指數（HW=32 仍約有 2^60.7 種）；真實的時間攻擊利用的是每個位元的細微差異（記憶）。</text>
+<rect x="10" y="1266" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1290" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 常數時間實作的限制（記憶，沒有實驗）</text>
+<rect x="30" y="1316" width="740" height="70" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1344" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">編譯器可能破壞它</text>
+<text x="48" y="1370" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">「多餘」的運算可能被最佳化掉或改成分支；需檢查組合語言或用專門函式庫</text>
+<rect x="30" y="1396" width="740" height="70" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1424" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">CPU 本身</text>
+<text x="48" y="1450" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">部分指令延遲依運算元而變；工具如 ctgrind、dudect 可輔助檢查</text>
+<rect x="30" y="1476" width="740" height="70" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1504" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">高階語言的整數運算不是常數時間</text>
+<text x="48" y="1530" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">密碼學程式應呼叫專門的密碼學函式庫，不要自己用 Python 或 JavaScript 寫</text>
+</svg>
