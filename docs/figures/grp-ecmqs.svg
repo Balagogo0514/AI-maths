@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1678" width="820" height="1678" font-family="system-ui,sans-serif">
+<rect width="820" height="1678" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 兩條路線，交會在「光滑」</text>
+<rect x="24" y="58" width="364" height="260" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="206" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">Pollard 族：用 gcd 抓因數</text>
+<text x="206" y="128" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">Pollard rho → Pollard p−1 → ECM</text>
+<text x="206" y="180" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">光滑的是「群階」（ECM：曲線群階）</text>
+<text x="206" y="214" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">成本看最小因數 p</text>
+<text x="206" y="272" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">（對照 §6.9–§6.11）</text>
+<rect x="416" y="58" width="364" height="260" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="598" y="90" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">關係族：收集關係湊平方差</text>
+<text x="598" y="128" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">Fermat → 連分數 → 二次篩法 → 數域篩</text>
+<text x="598" y="180" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">光滑的是「元素」（QS：x² − n）</text>
+<text x="598" y="214" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">成本看整個 n</text>
+<text x="598" y="272" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">（對照 §6.4–§6.7）</text>
+<rect x="10" y="352" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="376" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② ECM 需要的曲線數隨最小因數變小而驟降（n 約 64 位元，已驗證）</text>
+<text x="218" y="426" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p 32 位元、q 32 位元</text>
+<rect x="230" y="408" width="321.1" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="557.12" y="426" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">223 條曲線</text>
+<text x="218" y="476" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p 28 位元、q 36 位元</text>
+<rect x="230" y="458" width="347.0" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="583.04" y="476" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">241 條曲線</text>
+<text x="218" y="526" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p 24 位元、q 40 位元</text>
+<rect x="230" y="508" width="4.0" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="240" y="526" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2 條曲線</text>
+<text x="218" y="576" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p 20 位元、q 44 位元</text>
+<rect x="230" y="558" width="4.0" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="240" y="576" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2 條曲線</text>
+<text x="218" y="626" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p 16 位元、q 48 位元</text>
+<rect x="230" y="608" width="4.0" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="240" y="626" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1 條曲線</text>
+<text x="410" y="668" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">ECM 的成本只看最小因數 p；p 越小，越快找到。</text>
+<rect x="10" y="694" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="718" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ QS 的成本看整個 n，不看 p（同一批 n，已驗證）</text>
+<text x="218" y="768" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p 32 位元、q 32 位元</text>
+<rect x="230" y="750" width="188.3" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="424.3076923076923" y="768" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">關係 68 條（篩區間 20 萬）</text>
+<text x="218" y="818" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p 28 位元、q 36 位元</text>
+<rect x="230" y="800" width="221.5" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="457.53846153846155" y="818" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">關係 80 條（篩區間 100 萬）</text>
+<text x="218" y="868" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p 24 位元、q 40 位元</text>
+<rect x="230" y="850" width="335.1" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="571.0769230769231" y="868" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">關係 121 條（篩區間 100 萬）</text>
+<text x="218" y="918" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p 20 位元、q 44 位元</text>
+<rect x="230" y="900" width="243.7" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="479.6923076923077" y="918" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">關係 88 條（篩區間 100 萬）</text>
+<text x="218" y="968" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p 16 位元、q 48 位元</text>
+<rect x="230" y="950" width="329.5" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="565.5384615384615" y="968" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">關係 119 條（篩區間 100 萬）</text>
+<text x="410" y="1010" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">n 差不多大時，QS 的關係數與篩區間在同一量級（第一組篩區間較短就夠，所以較快）。</text>
+<rect x="10" y="1036" width="800" height="360" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1060" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 對照（成本公式與適用情形來自記憶）</text>
+<text x="30" y="1092" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="170" y="1092" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">橢圓曲線分解法（ECM）</text>
+<text x="500" y="1092" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">二次篩法（QS）</text>
+<rect x="24" y="1102" width="772" height="44" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="36" y="1130" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">光滑的是</text>
+<text x="170" y="1130" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">曲線群階 #E(F_p)</text>
+<text x="500" y="1130" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">整數 x² − n</text>
+<rect x="24" y="1154" width="772" height="44" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="36" y="1182" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">成本依賴</text>
+<text x="170" y="1182" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">最小因數 p：L_p[1/2, √2]</text>
+<text x="500" y="1182" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">整個 n：L_n[1/2, 1]</text>
+<rect x="24" y="1206" width="772" height="44" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="1234" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">記憶體</text>
+<text x="170" y="1234" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">幾乎沒有</text>
+<text x="500" y="1234" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">要存關係與矩陣</text>
+<rect x="24" y="1258" width="772" height="44" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="36" y="1286" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">適合</text>
+<text x="170" y="1286" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">因數懸殊、找中等大小因數</text>
+<text x="500" y="1286" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">兩因數相近的大半素數</text>
+<rect x="24" y="1310" width="772" height="44" rx="5" fill="#6f6d68" opacity="0.1" stroke="#6f6d68" stroke-width="1"/>
+<text x="36" y="1338" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">失敗時</text>
+<text x="170" y="1338" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">換一條曲線</text>
+<text x="500" y="1338" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">加大篩區間或因子基</text>
+<rect x="10" y="1408" width="800" height="260" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1432" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">⑤ 實務上的分解流程（記憶，我沒有驗證）</text>
+<rect x="30" y="1468" width="170" height="90" rx="5" fill="#2a78d6" opacity="0.12" stroke="#2a78d6" stroke-width="1"/>
+<text x="115" y="1502" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">試除</text>
+<text x="115" y="1530" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">小因數</text>
+<text x="212" y="1518" text-anchor="middle" font-size="18" font-weight="400" fill="#6f6d68">›</text>
+<rect x="224" y="1468" width="170" height="90" rx="5" fill="#1baf7a" opacity="0.12" stroke="#1baf7a" stroke-width="1"/>
+<text x="309" y="1502" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">p−1、rho</text>
+<text x="309" y="1530" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">中小因數</text>
+<text x="406" y="1518" text-anchor="middle" font-size="18" font-weight="400" fill="#6f6d68">›</text>
+<rect x="418" y="1468" width="170" height="90" rx="5" fill="#eb6834" opacity="0.12" stroke="#eb6834" stroke-width="1"/>
+<text x="503" y="1502" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">ECM</text>
+<text x="503" y="1530" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">中等因數</text>
+<text x="600" y="1518" text-anchor="middle" font-size="18" font-weight="400" fill="#6f6d68">›</text>
+<rect x="612" y="1468" width="170" height="90" rx="5" fill="#7c56c8" opacity="0.12" stroke="#7c56c8" stroke-width="1"/>
+<text x="697" y="1502" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">QS／NFS</text>
+<text x="697" y="1530" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">剩下的難因數</text>
+<text x="410" y="1598" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">先清掉小因數，剩下兩個大小相近的大因數再交給篩法。</text>
+<text x="410" y="1626" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">本文的 63、64 位元太小，看不出大半素數時 ECM 輸給 QS 的趨勢。</text>
+</svg>
