@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1624" width="820" height="1624" font-family="system-ui,sans-serif">
+<rect width="820" height="1624" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① Pollard p−1 的最小例子：n = 8051 = 83 × 97，a = 2（已驗證）</text>
+<text x="410" y="58" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">M = B 以內所有質數的冪相乘。算 2^M mod n，再取 gcd(2^M − 1, n)。</text>
+<text x="410" y="80" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">97 − 1 = 96 = 2⁵·3，很光滑；83 − 1 = 82 = 2·41，含一個較大的質因數 41。</text>
+<text x="40" y="108" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">B</text>
+<text x="120" y="108" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">2^M mod 83</text>
+<text x="270" y="108" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">2^M mod 97</text>
+<text x="420" y="108" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">gcd(2^M − 1, 8051)</text>
+<text x="620" y="108" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">結果</text>
+<rect x="30" y="118" width="740" height="36" rx="5" fill="#6f6d68" opacity="0.12" stroke="#6f6d68" stroke-width="1"/>
+<text x="40" y="142" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">10</text>
+<text x="120" y="142" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">23</text>
+<text x="270" y="142" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">96</text>
+<text x="420" y="142" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">1</text>
+<text x="620" y="142" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">失敗：B 太小</text>
+<rect x="30" y="162" width="740" height="36" rx="5" fill="#1baf7a" opacity="0.12" stroke="#1baf7a" stroke-width="1"/>
+<text x="40" y="186" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">20</text>
+<text x="120" y="186" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">25</text>
+<text x="270" y="186" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">1  （≡ 1）</text>
+<text x="420" y="186" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">97</text>
+<text x="620" y="186" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">成功：找到 97</text>
+<rect x="30" y="206" width="740" height="36" rx="5" fill="#1baf7a" opacity="0.12" stroke="#1baf7a" stroke-width="1"/>
+<text x="40" y="230" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">32</text>
+<text x="120" y="230" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">78</text>
+<text x="270" y="230" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">1  （≡ 1）</text>
+<text x="420" y="230" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">97</text>
+<text x="620" y="230" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">成功：找到 97</text>
+<rect x="30" y="250" width="740" height="36" rx="5" fill="#1baf7a" opacity="0.12" stroke="#1baf7a" stroke-width="1"/>
+<text x="40" y="274" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">40</text>
+<text x="120" y="274" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">17</text>
+<text x="270" y="274" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">1  （≡ 1）</text>
+<text x="420" y="274" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">97</text>
+<text x="620" y="274" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">成功：找到 97</text>
+<rect x="30" y="294" width="740" height="36" rx="5" fill="#d94040" opacity="0.12" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="318" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">41</text>
+<text x="120" y="318" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">1</text>
+<text x="270" y="318" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">1  （≡ 1）</text>
+<text x="420" y="318" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">8051</text>
+<text x="620" y="318" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">失敗：83、97 同時命中</text>
+<text x="410" y="354" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">B ≥ 41 時 41 也進了 M，模 83 也變成 1，gcd 取到 n 本身，抓不出因數。</text>
+<rect x="10" y="442" width="800" height="270" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="466" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 同一招式（用 gcd 抓出 p），不同的「發生的事」</text>
+<text x="30" y="498" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="170" y="498" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">Pollard rho</text>
+<text x="500" y="498" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">Pollard p−1</text>
+<rect x="24" y="508" width="772" height="42" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="36" y="535" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">做什麼</text>
+<text x="170" y="535" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">偽隨機數列，找碰撞</text>
+<text x="500" y="535" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">算 a^M mod n</text>
+<rect x="24" y="558" width="772" height="42" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="36" y="585" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">為什麼有效</text>
+<text x="170" y="585" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">模 p 先繞圈（生日悖論）</text>
+<text x="500" y="585" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">若 p − 1 整除 M，則 a^M ≡ 1 (mod p)（拉格朗日）</text>
+<rect x="24" y="608" width="772" height="42" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="635" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">成功條件</text>
+<text x="170" y="635" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">任何 n（期望成立）</text>
+<text x="500" y="635" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">只有 p − 1 光滑時</text>
+<rect x="24" y="658" width="772" height="42" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="36" y="685" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">成本</text>
+<text x="170" y="685" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">約 √p</text>
+<text x="500" y="685" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">約 B 次模乘</text>
+<rect x="10" y="724" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="748" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ p−1 光滑時很快，安全質數時沒用（40 到 44 位元，已驗證）</text>
+<line x1="250.0" y1="776.0" x2="250.0" y2="976.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="250.0" y="992" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^2</text>
+<line x1="343.0" y1="776.0" x2="343.0" y2="976.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="343.0009789290598" y="992" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^3</text>
+<line x1="436.0" y1="776.0" x2="436.0" y2="976.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="436.00195785811957" y="992" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^4</text>
+<line x1="529.0" y1="776.0" x2="529.0" y2="976.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="529.0029367871794" y="992" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^5</text>
+<line x1="622.0" y1="776.0" x2="622.0" y2="976.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="622.0039157162391" y="992" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^6</text>
+<text x="238" y="808" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">p−1 為 1000-光滑</text>
+<rect x="250" y="784" width="109.8" height="20" fill="#1baf7a" opacity="0.88"/>
+<text x="365.80618154129024" y="799" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">p−1（B=1000）約 1,516 次模乘</text>
+<rect x="250" y="810" width="358.2" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="614.2380947197325" y="825" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 711,184 輪</text>
+<text x="238" y="908" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">p 為安全質數</text>
+<rect x="250" y="884" width="380" height="20" rx="5" fill="#d94040" opacity="0.15" stroke="#d94040" stroke-width="1"/>
+<text x="258" y="899" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">p−1：B 到 10^5 全部失敗</text>
+<rect x="250" y="910" width="333.5" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="589.5057686545615" y="925" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 385,519 輪</text>
+<text x="410" y="1040" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">p−1 的成本是模乘次數，rho 是輪數（每輪 3 次平方取模加 1 次 gcd），只比較量級。</text>
+<rect x="10" y="1066" width="800" height="336" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1090" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ p−1 是機率性的：隨機 64 位元半素數的成功率（各 300 個，已驗證）</text>
+<text x="188" y="1144" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">B = 10^3</text>
+<rect x="200" y="1126" width="42.0" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="248.0" y="1144" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.10（30/300）</text>
+<text x="188" y="1208" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">B = 10^4</text>
+<rect x="200" y="1190" width="128.9" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="334.94" y="1208" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.31（92/300）</text>
+<text x="188" y="1272" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">B = 10^5</text>
+<rect x="200" y="1254" width="228.1" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="434.06" y="1272" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.54（163/300）</text>
+<text x="188" y="1332" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">rho</text>
+<rect x="200" y="1316" width="420.0" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="612.0" y="1333" text-anchor="end" font-size="12" font-weight="400" fill="#0b0b0b">成功率 100%（約 √p 輪）</text>
+<text x="410" y="1384" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">B 越大越容易成功，但越慢，而且 B 太大時可能兩個因數同時命中。</text>
+<rect x="10" y="1414" width="800" height="200" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1438" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">⑤ 演化線：Pollard 兩兄弟，再到橢圓曲線分解法（記憶）</text>
+<rect x="30" y="1468" width="170" height="90" rx="5" fill="#2a78d6" opacity="0.12" stroke="#2a78d6" stroke-width="1"/>
+<text x="115" y="1500" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">Pollard rho</text>
+<text x="115" y="1526" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">碰撞，約 √p</text>
+<text x="212" y="1518" text-anchor="middle" font-size="18" font-weight="400" fill="#6f6d68">›</text>
+<rect x="224" y="1468" width="170" height="90" rx="5" fill="#1baf7a" opacity="0.12" stroke="#1baf7a" stroke-width="1"/>
+<text x="309" y="1500" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">Pollard p−1</text>
+<text x="309" y="1526" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">p−1 光滑</text>
+<text x="406" y="1518" text-anchor="middle" font-size="18" font-weight="400" fill="#6f6d68">›</text>
+<rect x="418" y="1468" width="170" height="90" rx="5" fill="#eb6834" opacity="0.12" stroke="#eb6834" stroke-width="1"/>
+<text x="503" y="1500" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">ECM（記憶）</text>
+<text x="503" y="1526" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">換一條曲線換群階</text>
+<text x="600" y="1518" text-anchor="middle" font-size="18" font-weight="400" fill="#6f6d68">›</text>
+<rect x="612" y="1468" width="170" height="90" rx="5" fill="#7c56c8" opacity="0.12" stroke="#7c56c8" stroke-width="1"/>
+<text x="697" y="1500" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">QS／NFS</text>
+<text x="697" y="1526" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">子指數時間</text>
+<text x="410" y="1588" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">p−1 的群階固定，不光滑就沒轍；ECM 換成隨機曲線，每換一條階就不同（記憶，我沒有實作 ECM）。</text>
+</svg>
