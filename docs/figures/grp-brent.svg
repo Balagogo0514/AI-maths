@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1451" width="820" height="1451" font-family="system-ui,sans-serif">
+<rect width="820" height="1451" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="515" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① Brent 的軌跡：同一個例子 x_{i+1} = x_i² + 1 (mod 83)，x₀ = 2（μ = 4，λ = 5，已驗證）</text>
+<text x="410" y="56" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">兔子每輪走 1 步；烏龜不動，只在兔子走滿 2 的冪次步時跳到兔子所在處。</text>
+<text x="30" y="86" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">兔子走到</text>
+<text x="140" y="86" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">烏龜在</text>
+<text x="300" y="86" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">本輪走了幾步 λ'</text>
+<text x="470" y="86" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">power</text>
+<text x="580" y="86" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">說明</text>
+<rect x="24" y="94" width="772" height="28" rx="5" fill="#1baf7a" opacity="0.16" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="113" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_2 = 26</text>
+<text x="140" y="113" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_1 = 5</text>
+<text x="300" y="113" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1</text>
+<text x="470" y="113" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2</text>
+<text x="580" y="113" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">第 1 次跳：烏龜跳到 x_1</text>
+<rect x="24" y="128" width="772" height="28" rx="5" fill="#2a78d6" opacity="0.05" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="147" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_3 = 13</text>
+<text x="140" y="147" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_1 = 5</text>
+<text x="300" y="147" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2</text>
+<text x="470" y="147" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2</text>
+<text x="580" y="147" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b"></text>
+<rect x="24" y="162" width="772" height="28" rx="5" fill="#1baf7a" opacity="0.16" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="181" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_4 = 4</text>
+<text x="140" y="181" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_3 = 13</text>
+<text x="300" y="181" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1</text>
+<text x="470" y="181" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">4</text>
+<text x="580" y="181" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">第 2 次跳：烏龜跳到 x_3</text>
+<rect x="24" y="196" width="772" height="28" rx="5" fill="#2a78d6" opacity="0.05" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="215" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_5 = 17</text>
+<text x="140" y="215" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_3 = 13</text>
+<text x="300" y="215" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2</text>
+<text x="470" y="215" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">4</text>
+<text x="580" y="215" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b"></text>
+<rect x="24" y="230" width="772" height="28" rx="5" fill="#2a78d6" opacity="0.05" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="249" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_6 = 41</text>
+<text x="140" y="249" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_3 = 13</text>
+<text x="300" y="249" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">3</text>
+<text x="470" y="249" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">4</text>
+<text x="580" y="249" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b"></text>
+<rect x="24" y="264" width="772" height="28" rx="5" fill="#2a78d6" opacity="0.05" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="283" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_7 = 22</text>
+<text x="140" y="283" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_3 = 13</text>
+<text x="300" y="283" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">4</text>
+<text x="470" y="283" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">4</text>
+<text x="580" y="283" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b"></text>
+<rect x="24" y="298" width="772" height="28" rx="5" fill="#1baf7a" opacity="0.16" stroke="#1baf7a" stroke-width="1"/>
+<text x="30" y="317" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_8 = 70</text>
+<text x="140" y="317" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_7 = 22</text>
+<text x="300" y="317" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1</text>
+<text x="470" y="317" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">8</text>
+<text x="580" y="317" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">第 3 次跳：烏龜跳到 x_7</text>
+<rect x="24" y="332" width="772" height="28" rx="5" fill="#2a78d6" opacity="0.05" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="351" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_9 = 4</text>
+<text x="140" y="351" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_7 = 22</text>
+<text x="300" y="351" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2</text>
+<text x="470" y="351" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">8</text>
+<text x="580" y="351" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b"></text>
+<rect x="24" y="366" width="772" height="28" rx="5" fill="#2a78d6" opacity="0.05" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="385" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_10 = 17</text>
+<text x="140" y="385" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_7 = 22</text>
+<text x="300" y="385" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">3</text>
+<text x="470" y="385" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">8</text>
+<text x="580" y="385" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b"></text>
+<rect x="24" y="400" width="772" height="28" rx="5" fill="#2a78d6" opacity="0.05" stroke="#2a78d6" stroke-width="1"/>
+<text x="30" y="419" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_11 = 41</text>
+<text x="140" y="419" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_7 = 22</text>
+<text x="300" y="419" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">4</text>
+<text x="470" y="419" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">8</text>
+<text x="580" y="419" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b"></text>
+<rect x="24" y="434" width="772" height="28" rx="5" fill="#d94040" opacity="0.16" stroke="#d94040" stroke-width="1"/>
+<text x="30" y="453" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_12 = 22</text>
+<text x="140" y="453" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x_7 = 22</text>
+<text x="300" y="453" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">5</text>
+<text x="470" y="453" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">8</text>
+<text x="580" y="453" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">相遇！兔子走了 λ' = 5 步 = 圈長</text>
+<text x="410" y="484" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">偵測圈共 12 次函數求值（Floyd 同一例子要 15 次）。已知 λ = 5，再用兩指標相距 5 同步走找出 μ = 4。</text>
+<rect x="10" y="537" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="561" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 與 Floyd 的對照</text>
+<text x="30" y="591" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="170" y="591" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">Floyd（龜兔賽跑）</text>
+<text x="500" y="591" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">Brent</text>
+<rect x="24" y="601" width="772" height="42" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="36" y="628" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">烏龜</text>
+<text x="170" y="628" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">每輪走 1 步</text>
+<text x="500" y="628" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不動；在 2 的冪次處跳到兔子處</text>
+<rect x="24" y="651" width="772" height="42" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="36" y="678" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">兔子</text>
+<text x="170" y="678" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">每輪走 2 步（2 次求值）</text>
+<text x="500" y="678" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">每輪走 1 步（1 次求值）</text>
+<rect x="24" y="701" width="772" height="42" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="728" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">第一階段直接得到</text>
+<text x="170" y="728" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">相遇點</text>
+<text x="500" y="728" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">圈長 λ</text>
+<rect x="24" y="751" width="772" height="42" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="36" y="778" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">再求 μ 與 λ</text>
+<text x="170" y="778" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">再兩階段</text>
+<text x="500" y="778" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">只要再一階段（已知 λ）</text>
+<rect x="24" y="801" width="772" height="42" rx="5" fill="#6f6d68" opacity="0.1" stroke="#6f6d68" stroke-width="1"/>
+<text x="36" y="828" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">記憶體</text>
+<text x="170" y="828" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2 個值</text>
+<text x="500" y="828" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2 個值</text>
+<rect x="10" y="879" width="800" height="340" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="903" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 函數求值次數（單位 √p，p 約 190 萬，隨機 c 與起點各 4000 組，已驗證）</text>
+<text x="198" y="967" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">只偵測有圈</text>
+<rect x="210" y="939" width="208.4" height="26" fill="#eb6834" opacity="0.88"/>
+<text x="424.4" y="957" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Floyd 3.126</text>
+<rect x="210" y="973" width="133.5" height="26" fill="#1baf7a" opacity="0.88"/>
+<text x="349.5333333333333" y="991" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Brent 2.003（Floyd 的 64%）</text>
+<text x="198" y="1067" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">完整找出 μ 與 λ</text>
+<rect x="210" y="1039" width="328.7" height="26" fill="#eb6834" opacity="0.88"/>
+<text x="544.7333333333333" y="1057" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Floyd 4.931</text>
+<rect x="210" y="1073" width="254.9" height="26" fill="#1baf7a" opacity="0.88"/>
+<text x="470.8666666666667" y="1091" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Brent 3.823（Floyd 的 78%）</text>
+<text x="410" y="1169" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">4000 組中，每一組 Brent 的求值都比 Floyd 少。完整版相對 μ+λ：Floyd 3.00–5.00 倍、Brent 2.51–3.95 倍。</text>
+<text x="410" y="1191" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">兩者在 4000 組都完整求出正確的 (μ, λ)（4000/4000）。</text>
+<rect x="10" y="1231" width="800" height="210" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1255" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 為什麼 Brent 較省（記憶，與上面的數字吻合）</text>
+<rect x="30" y="1283" width="740" height="60" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1309" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">Floyd：每輪 3 次求值（烏龜 1、兔子 2），烏龜走過的路兔子都已經走過一遍。</text>
+<text x="48" y="1331" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">Brent：烏龜「傳送」不算求值，每輪只有兔子的 1 次求值。</text>
+<rect x="30" y="1355" width="740" height="60" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1381" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">代價：Brent 可能多走幾步才相遇，但整體仍更省（本實驗每一組都更省）。</text>
+<text x="48" y="1403" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">實務上 Pollard rho 偏好 Brent（記憶）。</text>
+</svg>
