@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1652" width="820" height="1652" font-family="system-ui,sans-serif">
+<rect width="820" height="1652" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="310" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① Fermat 分解法：找 x 使 x² − n 是完全平方（n = 1649，已驗證）</text>
+<text x="40" y="66" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">x</text>
+<text x="120" y="66" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">x² − 1649</text>
+<text x="330" y="66" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">是平方嗎</text>
+<rect x="30" y="74" width="520" height="28" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="93" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">41</text>
+<text x="120" y="93" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">32</text>
+<text x="330" y="93" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">不是平方</text>
+<rect x="30" y="108" width="520" height="28" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="127" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">42</text>
+<text x="120" y="127" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">115</text>
+<text x="330" y="127" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">不是平方</text>
+<rect x="30" y="142" width="520" height="28" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="161" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">43</text>
+<text x="120" y="161" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">200</text>
+<text x="330" y="161" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">不是平方</text>
+<rect x="30" y="176" width="520" height="28" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="195" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">……</text>
+<text x="120" y="195" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b"></text>
+<text x="330" y="195" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b"></text>
+<rect x="30" y="210" width="520" height="28" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="229" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">56</text>
+<text x="120" y="229" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">1487</text>
+<text x="330" y="229" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">不是平方</text>
+<rect x="30" y="244" width="520" height="28" rx="5" fill="#d94040" opacity="0.16" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="263" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">57</text>
+<text x="120" y="263" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">1600</text>
+<text x="330" y="263" text-anchor="start" font-size="13" font-weight="700" fill="#d94040">= 40²  ✓</text>
+<rect x="580" y="74" width="210" height="198" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="685" y="100" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">x = 57，y = 40</text>
+<text x="685" y="130" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">x − y = 17</text>
+<text x="685" y="156" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">x + y = 97</text>
+<text x="685" y="190" text-anchor="middle" font-size="13" font-weight="700" fill="#12805a">1649 = 17 × 97</text>
+<text x="685" y="218" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">共試了 17 個 x</text>
+<rect x="10" y="332" width="800" height="370" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="356" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② Fermat 的步數由兩個因數的距離決定（已驗證，理論值與實跑逐個吻合）</text>
+<line x1="210.0" y1="380.0" x2="210.0" y2="632.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="210.0" y="648" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">1</text>
+<line x1="285.0" y1="380.0" x2="285.0" y2="632.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="285.0" y="648" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10</text>
+<line x1="360.0" y1="380.0" x2="360.0" y2="632.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="360.0" y="648" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">100</text>
+<line x1="435.0" y1="380.0" x2="435.0" y2="632.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="435.0" y="648" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">1000</text>
+<line x1="510.0" y1="380.0" x2="510.0" y2="632.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="510.0" y="648" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^4</text>
+<line x1="585.0" y1="380.0" x2="585.0" y2="632.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="585.0" y="648" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^5</text>
+<line x1="660.0" y1="380.0" x2="660.0" y2="632.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="660.0" y="648" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^6</text>
+<text x="198" y="404" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q − p = 2</text>
+<rect x="210" y="388" width="3.0" height="22" fill="#eb6834" opacity="0.88"/>
+<text x="216.0" y="404" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1 步</text>
+<text x="198" y="454" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q − p = 494</text>
+<rect x="210" y="438" width="35.8" height="22" fill="#eb6834" opacity="0.88"/>
+<text x="251.78409410397467" y="454" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">3 步</text>
+<text x="198" y="504" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q − p = 10,004</text>
+<rect x="210" y="488" width="220.0" height="22" fill="#eb6834" opacity="0.88"/>
+<text x="436.04948728734314" y="504" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">859 步</text>
+<text x="198" y="554" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q − p = 89,996</text>
+<rect x="210" y="538" width="327.7" height="22" fill="#eb6834" opacity="0.88"/>
+<text x="543.6507971559589" y="554" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">23,371 步</text>
+<text x="198" y="604" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q − p = 998,994</text>
+<rect x="210" y="588" width="425.3" height="22" fill="#eb6834" opacity="0.88"/>
+<text x="641.3200401535025" y="604" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">468,742 步</text>
+<text x="410" y="682" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">橫軸是對數刻度。n = 10007 × q 與 1009 × 1000003；步數 = (p+q)/2 − ⌊√n⌋。</text>
+<rect x="10" y="714" width="800" height="384" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="738" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 同樣的 n：兩因數很遠時，連分數找到平方 Q 的項數遠少於 Fermat 步數（已驗證）</text>
+<line x1="210.0" y1="762.0" x2="210.0" y2="1042.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="210.0" y="1058" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">1</text>
+<line x1="285.0" y1="762.0" x2="285.0" y2="1042.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="285.0" y="1058" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10</text>
+<line x1="360.0" y1="762.0" x2="360.0" y2="1042.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="360.0" y="1058" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">100</text>
+<line x1="435.0" y1="762.0" x2="435.0" y2="1042.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="435.0" y="1058" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">1000</text>
+<line x1="510.0" y1="762.0" x2="510.0" y2="1042.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="510.0" y="1058" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^4</text>
+<line x1="585.0" y1="762.0" x2="585.0" y2="1042.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="585.0" y="1058" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^5</text>
+<line x1="660.0" y1="762.0" x2="660.0" y2="1042.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="660.0" y="1058" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^6</text>
+<text x="198" y="800" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q − p = 494</text>
+<rect x="210" y="770" width="35.8" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="251.78409410397467" y="785" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Fermat 3 步</text>
+<rect x="210" y="796" width="184.7" height="20" fill="#1baf7a" opacity="0.88"/>
+<text x="400.67984984242173" y="811" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">連分數 290 項</text>
+<text x="198" y="870" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q − p = 10,004</text>
+<rect x="210" y="840" width="220.0" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="436.04948728734314" y="855" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Fermat 859 步</text>
+<rect x="210" y="866" width="200.3" height="20" fill="#1baf7a" opacity="0.88"/>
+<text x="416.26843898055927" y="881" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">連分數 468 項</text>
+<text x="198" y="940" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q − p = 89,996</text>
+<rect x="210" y="910" width="327.7" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="543.6507971559589" y="925" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Fermat 23,371 步</text>
+<rect x="210" y="936" width="145.8" height="20" fill="#1baf7a" opacity="0.88"/>
+<text x="361.83620041126267" y="951" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">連分數 88 項</text>
+<text x="198" y="1010" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q − p = 998,994</text>
+<rect x="210" y="980" width="425.3" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="641.3200401535025" y="995" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Fermat 468,742 步</text>
+<rect x="210" y="1006" width="180.1" height="20" fill="#1baf7a" opacity="0.88"/>
+<text x="396.10504055861577" y="1021" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">連分數 252 項</text>
+<text x="410" y="1082" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">兩者很近時 Fermat 贏（3 步對 290 項）；差距拉大後連分數遠遠更少。這是我碰到的現象，不是保證。</text>
+<rect x="10" y="1110" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1134" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 隨機 n = p×q：Fermat 的上限在哪（已驗證）</text>
+<line x1="210.0" y1="1158.0" x2="210.0" y2="1368.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="210.0" y="1384" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^3</text>
+<line x1="292.5" y1="1158.0" x2="292.5" y2="1368.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="292.5" y="1384" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^4</text>
+<line x1="375.0" y1="1158.0" x2="375.0" y2="1368.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="375.0" y="1384" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^5</text>
+<line x1="457.5" y1="1158.0" x2="457.5" y2="1368.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="457.5" y="1384" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^6</text>
+<line x1="540.0" y1="1158.0" x2="540.0" y2="1368.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="540.0" y="1384" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10^7</text>
+<text x="198" y="1182" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">37 位元</text>
+<rect x="210" y="1166" width="65.3" height="22" fill="#1baf7a" opacity="0.88"/>
+<text x="281.326053183174" y="1182" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">6,192 步，成功</text>
+<text x="198" y="1234" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">48 位元</text>
+<rect x="210" y="1218" width="196.4" height="22" fill="#1baf7a" opacity="0.88"/>
+<text x="412.42724226480055" y="1234" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">240,401 步，成功</text>
+<text x="198" y="1286" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">56 位元</text>
+<rect x="210" y="1270" width="184.5" height="22" fill="#1baf7a" opacity="0.88"/>
+<text x="400.47127813220436" y="1286" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">172,193 步，成功</text>
+<text x="198" y="1338" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">64 位元</text>
+<rect x="210" y="1322" width="292.6" height="22" fill="#d94040" opacity="0.88"/>
+<text x="508.60580789927764" y="1338" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">理論 3,521,576 步，跑到 200 萬未成功</text>
+<text x="410" y="1420" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">CFRAC 這四組都成功。64 位元那組的「失敗」只是我設的上限，不代表永遠不會成功。</text>
+<rect x="10" y="1452" width="800" height="190" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1476" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">⑤ 演化線：從「一個就是平方」到「一組乘起來是平方」</text>
+<rect x="30" y="1506" width="170" height="86" rx="5" fill="#2a78d6" opacity="0.12" stroke="#2a78d6" stroke-width="1"/>
+<text x="115" y="1538" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">Fermat 法</text>
+<text x="115" y="1564" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">一個 x² − n 是平方</text>
+<text x="212" y="1552" text-anchor="middle" font-size="18" font-weight="400" fill="#6f6d68">›</text>
+<rect x="224" y="1506" width="170" height="86" rx="5" fill="#1baf7a" opacity="0.12" stroke="#1baf7a" stroke-width="1"/>
+<text x="309" y="1538" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">連分數法</text>
+<text x="309" y="1564" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">一組 Q 的乘積是平方</text>
+<text x="406" y="1552" text-anchor="middle" font-size="18" font-weight="400" fill="#6f6d68">›</text>
+<rect x="418" y="1506" width="170" height="86" rx="5" fill="#eb6834" opacity="0.12" stroke="#eb6834" stroke-width="1"/>
+<text x="503" y="1538" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">二次篩法</text>
+<text x="503" y="1564" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">用篩加速</text>
+<text x="600" y="1552" text-anchor="middle" font-size="18" font-weight="400" fill="#6f6d68">›</text>
+<rect x="612" y="1506" width="170" height="86" rx="5" fill="#7c56c8" opacity="0.12" stroke="#7c56c8" stroke-width="1"/>
+<text x="697" y="1538" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">數域篩</text>
+<text x="697" y="1564" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">範數更小</text>
+<text x="410" y="1622" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">每一步都在放寬「剛好一個平方」的要求，換來不受兩因數距離影響。</text>
+</svg>
