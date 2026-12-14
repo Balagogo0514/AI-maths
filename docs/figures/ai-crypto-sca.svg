@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1481" width="820" height="1481" font-family="system-ui,sans-serif">
+<rect width="820" height="1481" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="305" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 深度學習在側信道攻擊裡的位置：剖析式攻擊的分類器</text>
+<text x="30" y="64" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="170" y="64" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">非剖析式（CPA、DPA）</text>
+<text x="500" y="64" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">剖析式（模板、深度學習）</text>
+<rect x="24" y="74" width="772" height="48" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="36" y="104" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">要不要同型裝置</text>
+<text x="170" y="104" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不用</text>
+<text x="500" y="104" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">要（已知金鑰、可大量收集波形）</text>
+<rect x="24" y="130" width="772" height="48" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="36" y="160" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">做法</text>
+<text x="170" y="160" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">假設洩漏模型，算相關係數</text>
+<text x="500" y="160" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">先訓練分類器，再對目標波形做最大似然</text>
+<rect x="24" y="186" width="772" height="48" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="216" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">前處理</text>
+<text x="170" y="216" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">需要對齊、挑點</text>
+<text x="500" y="216" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">深度學習可吃整條波形（記憶）</text>
+<rect x="24" y="242" width="772" height="48" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="36" y="272" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">對遮罩與抖動</text>
+<text x="170" y="272" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">手動組合高階、重新對齊</text>
+<text x="500" y="272" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有時能自己學到組合、容忍位移（記憶）</text>
+<rect x="10" y="327" width="800" height="410" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="351" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 無防護（模擬：漢明重量加高斯雜訊，已驗證，各 40 次重複）</text>
+<rect x="90" y="389" width="660" height="260" fill="white" stroke="#d0d0d0"/>
+<line x1="90.0" y1="649.0" x2="750.0" y2="649.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="84" y="653" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">0.00</text>
+<line x1="90.0" y1="584.0" x2="750.0" y2="584.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="84" y="588.0" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">0.25</text>
+<line x1="90.0" y1="519.0" x2="750.0" y2="519.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="84" y="523.0" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">0.50</text>
+<line x1="90.0" y1="454.0" x2="750.0" y2="454.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="84" y="458.0" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">0.75</text>
+<line x1="90.0" y1="389.0" x2="750.0" y2="389.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="84" y="393.0" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">1.00</text>
+<line x1="90.0" y1="389.0" x2="90.0" y2="649.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="90.0" y="665" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">5</text>
+<line x1="176.3" y1="389.0" x2="176.3" y2="649.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="176.3438536275564" y="665" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">10</text>
+<line x1="262.7" y1="389.0" x2="262.7" y2="649.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="262.68770725511285" y="665" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">20</text>
+<line x1="376.8" y1="389.0" x2="376.8" y2="649.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="376.82807318622173" y="665" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">50</text>
+<line x1="463.2" y1="389.0" x2="463.2" y2="649.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="463.1719268137782" y="665" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">100</text>
+<line x1="549.5" y1="389.0" x2="549.5" y2="649.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="549.5157804413346" y="665" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">200</text>
+<line x1="663.7" y1="389.0" x2="663.7" y2="649.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="663.6561463724436" y="665" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">500</text>
+<line x1="750.0" y1="389.0" x2="750.0" y2="649.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="750.0" y="665" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">1000</text>
+<text x="420.0" y="685" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">攻擊用的波形數 N</text>
+<text x="90" y="379" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">縱軸：金鑰位元組排第一名的成功率</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="2" opacity="1" points="90.0,649.0 176.3,641.2 262.7,610.0 376.8,446.2 463.2,389.0 549.5,389.0 663.7,389.0 750.0,389.0"/>
+<circle cx="90.0" cy="649.0" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="176.3" cy="641.2" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="262.7" cy="610.0" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="376.8" cy="446.2" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="463.2" cy="389.0" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="549.5" cy="389.0" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="663.7" cy="389.0" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="750.0" cy="389.0" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="540.0" cy="559.0" r="4.5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="552" y="563" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">CPA（不需剖析）</text>
+<polyline fill="none" stroke="#1baf7a" stroke-width="2" opacity="1" points="90.0,630.8 176.3,563.2 262.7,506.0 376.8,420.2 463.2,389.0 549.5,389.0 663.7,389.0 750.0,389.0"/>
+<circle cx="90.0" cy="630.8" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="176.3" cy="563.2" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="262.7" cy="506.0" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="376.8" cy="420.2" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="463.2" cy="389.0" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="549.5" cy="389.0" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="663.7" cy="389.0" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="750.0" cy="389.0" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="540.0" cy="581.0" r="4.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<text x="552" y="585" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">高斯模板（剖析 5 萬條）</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" opacity="1" points="90.0,636.0 176.3,641.2 262.7,623.0 376.8,511.2 463.2,402.0 549.5,389.0 663.7,389.0 750.0,389.0"/>
+<circle cx="90.0" cy="636.0" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="176.3" cy="641.2" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="262.7" cy="623.0" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="376.8" cy="511.2" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="463.2" cy="402.0" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="549.5" cy="389.0" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="663.7" cy="389.0" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="750.0" cy="389.0" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="540.0" cy="603.0" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="552" y="607" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">MLP（剖析 5 萬條）</text>
+<text x="410" y="709" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">模板最好，因為模擬的洩漏剛好符合它的假設；我的 MLP 沒有比 CPA 好。</text>
+<rect x="10" y="749" width="800" height="410" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="773" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 一階遮罩（已驗證，各 30 次重複）</text>
+<rect x="90" y="811" width="660" height="260" fill="white" stroke="#d0d0d0"/>
+<line x1="90.0" y1="1071.0" x2="750.0" y2="1071.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="84" y="1075" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">0.00</text>
+<line x1="90.0" y1="1006.0" x2="750.0" y2="1006.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="84" y="1010.0" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">0.25</text>
+<line x1="90.0" y1="941.0" x2="750.0" y2="941.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="84" y="945.0" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">0.50</text>
+<line x1="90.0" y1="876.0" x2="750.0" y2="876.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="84" y="880.0" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">0.75</text>
+<line x1="90.0" y1="811.0" x2="750.0" y2="811.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="84" y="815.0" text-anchor="end" font-size="11" font-weight="400" fill="#6f6d68">1.00</text>
+<line x1="90.0" y1="811.0" x2="90.0" y2="1071.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="90.0" y="1087" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">20</text>
+<line x1="282.4" y1="811.0" x2="282.4" y2="1071.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="282.38187827611597" y="1087" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">100</text>
+<line x1="474.8" y1="811.0" x2="474.8" y2="1071.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="474.76375655223194" y="1087" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">500</text>
+<line x1="557.6" y1="811.0" x2="557.6" y2="1071.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="557.6181217238841" y="1087" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">1000</text>
+<line x1="640.5" y1="811.0" x2="640.5" y2="1071.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="640.4724868955361" y="1087" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">2000</text>
+<line x1="750.0" y1="811.0" x2="750.0" y2="1071.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="750.0" y="1087" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">5000</text>
+<text x="420.0" y="1107" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">攻擊用的波形數 N</text>
+<text x="90" y="801" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">縱軸：金鑰位元組排第一名的成功率</text>
+<polyline fill="none" stroke="#d94040" stroke-width="2" opacity="1" points="90.0,1071.0 282.4,1071.0 474.8,1071.0 557.6,1071.0 640.5,1071.0 750.0,1071.0"/>
+<circle cx="90.0" cy="1071.0" r="3.5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="282.4" cy="1071.0" r="3.5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="474.8" cy="1071.0" r="3.5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="557.6" cy="1071.0" r="3.5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="640.5" cy="1071.0" r="3.5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="750.0" cy="1071.0" r="3.5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="540.0" cy="981.0" r="4.5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="552" y="985" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">一階 CPA</text>
+<polyline fill="none" stroke="#1baf7a" stroke-width="2" opacity="1" points="90.0,1071.0 282.4,1063.2 474.8,948.8 557.6,863.0 640.5,818.8 750.0,811.0"/>
+<circle cx="90.0" cy="1071.0" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="282.4" cy="1063.2" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="474.8" cy="948.8" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="557.6" cy="863.0" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="640.5" cy="818.8" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="750.0" cy="811.0" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="540.0" cy="1003.0" r="4.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<text x="552" y="1007" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">二階 CPA（兩點中心化相乘）</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" opacity="1" points="90.0,1071.0 282.4,1071.0 474.8,1071.0 557.6,1071.0 640.5,1063.2 750.0,1071.0"/>
+<circle cx="90.0" cy="1071.0" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="282.4" cy="1071.0" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="474.8" cy="1071.0" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="557.6" cy="1071.0" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="640.5" cy="1063.2" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="750.0" cy="1071.0" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="540.0" cy="1025.0" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="552" y="1029" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">MLP（剖析 20 萬條，128×128）</text>
+<text x="410" y="1131" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">遮罩讓一階 CPA 完全失效；二階 CPA 約需 500–5000 條；我的 MLP 沒學到兩點的 XOR 組合（失敗）。</text>
+<rect x="10" y="1171" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1195" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 限制</text>
+<rect x="30" y="1221" width="740" height="70" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1249" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">模擬不是真實裝置</text>
+<text x="48" y="1275" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">只有漢明重量加高斯雜訊、單一金鑰；沒有用 ASCAD 或真實波形</text>
+<rect x="30" y="1301" width="740" height="70" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1329" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">MLP 失敗不代表深度學習做不到</text>
+<text x="48" y="1355" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">小網路、沒調參、沒有卷積網路；文獻中的成功案例用更大的網路與資料（記憶）</text>
+<rect x="30" y="1381" width="740" height="70" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1409" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有測波形位移（抖動）</text>
+<text x="48" y="1435" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">卷積網路對位移較不敏感是記憶，我的環境沒有裝深度學習框架</text>
+</svg>
