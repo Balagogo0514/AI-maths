@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1546" width="820" height="1546" font-family="system-ui,sans-serif">
+<rect width="820" height="1546" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="470" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① Nivasch 堆疊的軌跡：x_{i+1} = x_i² + 1 (mod 83)，x₀ = 2（μ = 4，λ = 5，已驗證）</text>
+<text x="410" y="56" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">新值來時：先彈出堆疊頂端所有比它大的；若頂端等於它就命中，否則推入。堆疊從底到頂值嚴格遞增。</text>
+<text x="24" y="86" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">步 n</text>
+<text x="76" y="86" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">x_n</text>
+<text x="130" y="86" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">彈出</text>
+<text x="360" y="86" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">結果堆疊（底 → 頂）</text>
+<rect x="18" y="94" width="784" height="32" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="24" y="115" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1</text>
+<text x="76" y="115" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">5</text>
+<text x="130" y="115" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">—</text>
+<text x="360" y="115" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x₀=2　x₁=5</text>
+<rect x="18" y="132" width="784" height="32" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="24" y="153" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2</text>
+<text x="76" y="153" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">26</text>
+<text x="130" y="153" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">—</text>
+<text x="360" y="153" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x₀=2　x₁=5　x₂=26</text>
+<rect x="18" y="170" width="784" height="32" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="24" y="191" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">3</text>
+<text x="76" y="191" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">13</text>
+<text x="130" y="191" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x₂=26</text>
+<text x="360" y="191" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x₀=2　x₁=5　x₃=13</text>
+<rect x="18" y="208" width="784" height="32" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="24" y="229" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">4</text>
+<text x="76" y="229" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">4</text>
+<text x="130" y="229" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x₃=13、x₁=5</text>
+<text x="360" y="229" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x₀=2　x₄=4</text>
+<rect x="18" y="246" width="784" height="32" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="24" y="267" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">5</text>
+<text x="76" y="267" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">17</text>
+<text x="130" y="267" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">—</text>
+<text x="360" y="267" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x₀=2　x₄=4　x₅=17</text>
+<rect x="18" y="284" width="784" height="32" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="24" y="305" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">6</text>
+<text x="76" y="305" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">41</text>
+<text x="130" y="305" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">—</text>
+<text x="360" y="305" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x₀=2　x₄=4　x₅=17　x₆=41</text>
+<rect x="18" y="322" width="784" height="32" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="24" y="343" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">7</text>
+<text x="76" y="343" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">22</text>
+<text x="130" y="343" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x₆=41</text>
+<text x="360" y="343" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x₀=2　x₄=4　x₅=17　x₇=22</text>
+<rect x="18" y="360" width="784" height="32" rx="5" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1"/>
+<text x="24" y="381" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">8</text>
+<text x="76" y="381" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">70</text>
+<text x="130" y="381" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">—</text>
+<text x="360" y="381" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x₀=2　x₄=4　x₅=17　x₇=22　x₈=70</text>
+<rect x="18" y="398" width="784" height="32" rx="5" fill="#d94040" opacity="0.16" stroke="#d94040" stroke-width="1"/>
+<text x="24" y="419" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">9</text>
+<text x="76" y="419" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">4</text>
+<text x="130" y="419" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">x₈=70、x₇=22、x₅=17</text>
+<text x="360" y="419" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">頂端 x₄=4 等於 x₉=4：命中</text>
+<text x="410" y="452" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">周期 = 9 − 4 = 5 = λ。圈上的最小值是 4（x₄），它第二次出現時命中。偵測用了 9 次求值，與類 Gosper 相同。</text>
+<rect x="10" y="492" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="516" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 與（類）Gosper 的對照</text>
+<text x="30" y="546" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68"></text>
+<text x="170" y="546" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">類 Gosper（我的實作）</text>
+<text x="500" y="546" text-anchor="start" font-size="13" font-weight="700" fill="#6f6d68">Nivasch</text>
+<rect x="24" y="556" width="772" height="42" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="36" y="583" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">存什麼</text>
+<text x="170" y="583" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">按 ctz(n) 分槽的檢查點表</text>
+<text x="500" y="583" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">遞增堆疊</text>
+<rect x="24" y="606" width="772" height="42" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="36" y="633" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">怎麼挑檢查點</text>
+<text x="170" y="633" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">看步數的二進位結構</text>
+<text x="500" y="633" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">看值的大小</text>
+<rect x="24" y="656" width="772" height="42" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="36" y="683" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">什麼時候命中</text>
+<text x="170" y="683" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有檢查點的間距對準 λ 的倍數</text>
+<text x="500" y="683" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">圈上最小值第二次出現</text>
+<rect x="24" y="706" width="772" height="42" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="36" y="733" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">靠什麼</text>
+<text x="170" y="733" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">步數</text>
+<text x="500" y="733" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">值能比大小（否則用雜湊，記憶）</text>
+<rect x="24" y="756" width="772" height="42" rx="5" fill="#6f6d68" opacity="0.1" stroke="#6f6d68" stroke-width="1"/>
+<text x="36" y="783" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">偵測的上界</text>
+<text x="170" y="783" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">約 2(μ+λ)（本實驗，沒有證明）</text>
+<text x="500" y="783" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">μ+2λ（本實驗 3000/3000）</text>
+<rect x="10" y="834" width="800" height="430" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="858" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 三種做法的比較（p 約 100–200 萬，各 3000 組，已驗證）</text>
+<text x="230" y="884" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">偵測步數（單位 √p，每步 1 次求值）</text>
+<text x="218" y="914" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">Brent</text>
+<rect x="230" y="896" width="317.1" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="553.1130434782608" y="914" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2.026</text>
+<text x="218" y="960" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">類 Gosper</text>
+<rect x="230" y="942" width="244.8" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="480.8" y="960" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1.564</text>
+<text x="218" y="1006" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">Nivasch</text>
+<rect x="230" y="988" width="251.4" height="24" fill="#2a78d6" opacity="0.88"/>
+<text x="487.3739130434783" y="1006" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1.606</text>
+<text x="230" y="1052" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">記憶體：同時存的值（平均 / 最大）</text>
+<text x="218" y="1082" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">Brent</text>
+<rect x="230" y="1064" width="28.8" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="264.8" y="1082" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2 / 2</text>
+<text x="218" y="1128" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">類 Gosper</text>
+<rect x="230" y="1110" width="159.8" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="395.84000000000003" y="1128" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">11.1 / 13</text>
+<text x="218" y="1174" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">Nivasch</text>
+<rect x="230" y="1156" width="214.6" height="24" fill="#2a78d6" opacity="0.88"/>
+<text x="450.56" y="1174" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">14.9 / 23</text>
+<text x="410" y="1248" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">週期都精確等於 λ（類 Gosper 與 Nivasch 各 3000/3000）；Nivasch 偵測步數 ≤ μ+2λ 共 3000/3000。</text>
+<rect x="10" y="1276" width="800" height="260" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1300" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 誠實的限制</text>
+<rect x="30" y="1326" width="740" height="56" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1350" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">偵測速度兩者差不多</text>
+<text x="48" y="1372" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1.564 對 1.606，差約 2.7%，在隨機波動範圍內；我沒有做顯著性檢定</text>
+<rect x="30" y="1390" width="740" height="56" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1414" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">記憶體這次 Nivasch 較多</text>
+<text x="48" y="1436" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">這是執行期間的最大值；任一時刻的期望約 ln n（記憶），我沒有量</text>
+<rect x="30" y="1454" width="740" height="56" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1478" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">類 Gosper 是我依記憶實作的</text>
+<text x="48" y="1500" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">沒有和 HAKMEM 原文逐行對照；Nivasch 依堆疊版本的描述實作（記憶）</text>
+</svg>
