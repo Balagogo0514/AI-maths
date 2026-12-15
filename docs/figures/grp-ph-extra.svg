@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1666" width="820" height="1666" font-family="system-ui,sans-serif">
+<rect width="820" height="1666" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="380" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 小子群攻擊：把 Pohlig–Hellman 用在別人的祕密上（已驗證，玩具規模）</text>
+<rect x="24" y="56" width="772" height="68" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="83" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">1　攻擊者</text>
+<text x="40" y="108" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">對每個小質數 ℓ，送出階為 ℓ 的元素 h = g 的 (p−1)/ℓ 次方</text>
+<rect x="24" y="136" width="772" height="68" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="40" y="163" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">2　受害者（沒有驗證）</text>
+<text x="40" y="188" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">回傳 K = h 的 x 次方</text>
+<rect x="24" y="216" width="772" height="68" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="243" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">3　攻擊者</text>
+<text x="40" y="268" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">K 只有 ℓ 種可能，比對得到 x mod ℓ；對 9 個 ℓ（2 到 23）做完，用 CRT 合併</text>
+<rect x="24" y="296" width="772" height="68" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="40" y="323" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">4　攻擊者</text>
+<text x="40" y="348" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">剩下的 x mod q 在階 q 的子群裡做 BSGS（約 3 萬步）</text>
+<text x="410" y="382" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">p 為 58 位元；p − 1 = 2·3·5·7·11·13·17·19·23·q，q 約 2 的 29.8 次方</text>
+<rect x="10" y="402" width="800" height="410" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="426" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 洩漏多少位元，與防禦的效果（已驗證）</text>
+<text x="180" y="480" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">x 的總位元數</text>
+<rect x="190" y="462" width="500.0" height="22" fill="#6f6d68" opacity="0.88"/>
+<text x="696" y="478" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">57.5</text>
+<text x="180" y="520" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">9 次查詢洩漏</text>
+<rect x="190" y="502" width="240.9" height="22" fill="#d94040" opacity="0.88"/>
+<text x="436.94811432115364" y="518" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">27.7 位元（100/100 正確）</text>
+<text x="180" y="560" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">BSGS 還原其餘</text>
+<rect x="190" y="542" width="259.1" height="22" fill="#1baf7a" opacity="0.88"/>
+<text x="455.0518856788463" y="558" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">完整還原 5/5，不到 1 秒</text>
+<text x="24" y="610" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">防禦：安全質數 p = 2q + 1，g 的階為 q（q 約 2 的 29.4 次方）</text>
+<text x="24" y="650" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">沒有驗證：攻擊者送 −1（階 2）洩漏 x 的奇偶</text>
+<rect x="24" y="658" width="500.0" height="18" fill="#d94040" opacity="0.88"/>
+<text x="532.0" y="672" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">200/200</text>
+<text x="24" y="710" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">驗證 h 的 q 次方等於 1：攻擊者的元素被拒絕</text>
+<rect x="24" y="718" width="500.0" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="532.0" y="732" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">200/200</text>
+<text x="410" y="798" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">洩漏的位元數等於小質因數乘積的 log2；最大質因數的部分仍要解離散對數（這就是 PH 的瓶頸）</text>
+<rect x="10" y="824" width="800" height="400" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="848" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ PH 加量子步驟：三種做法的平均量子執行次數（已驗證，精確 QFT 模擬）</text>
+<text x="410" y="870" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">(a) 直接做、不互質就重來；(b) 直接做、合併每次的同餘式；(c) PH：每個質因數各做一次。</text>
+<text x="24" y="900" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">r = 210（2·3·5·7）：全部還原正確</text>
+<text x="162" y="927" text-anchor="end" font-size="12" font-weight="400" fill="#0b0b0b">(a) 重來</text>
+<rect x="170" y="913" width="249.7" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="427.7" y="926" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">4.54 次</text>
+<text x="162" y="953" text-anchor="end" font-size="12" font-weight="400" fill="#0b0b0b">(b) 合併</text>
+<rect x="170" y="939" width="127.9" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="305.875" y="952" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">2.33 次</text>
+<text x="162" y="979" text-anchor="end" font-size="12" font-weight="400" fill="#0b0b0b">(c) PH</text>
+<rect x="170" y="965" width="315.2" height="18" fill="#2a78d6" opacity="0.88"/>
+<text x="493.15000000000003" y="978" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">5.73 次</text>
+<text x="24" y="1006" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">r = 2310（2·3·5·7·11）：全部還原正確</text>
+<text x="162" y="1033" text-anchor="end" font-size="12" font-weight="400" fill="#0b0b0b">(a) 重來</text>
+<rect x="170" y="1019" width="231.0" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="409.0" y="1032" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">4.20 次</text>
+<text x="162" y="1059" text-anchor="end" font-size="12" font-weight="400" fill="#0b0b0b">(b) 合併</text>
+<rect x="170" y="1045" width="147.1" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="325.125" y="1058" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">2.67 次</text>
+<text x="162" y="1085" text-anchor="end" font-size="12" font-weight="400" fill="#0b0b0b">(c) PH</text>
+<rect x="170" y="1071" width="375.4" height="18" fill="#2a78d6" opacity="0.88"/>
+<text x="553.375" y="1084" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">6.83 次</text>
+<text x="24" y="1116" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">粗略成本代理（暫存器位元數 × 執行次數；我的簡化，不是真實電路成本）：</text>
+<text x="24" y="1142" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">r = 210：(a) 35.0、(b) 17.9、(c) PH 10.6</text>
+<text x="24" y="1164" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">r = 2310：(a) 46.9、(b) 29.9、(c) PH 14.4</text>
+<rect x="10" y="1236" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1260" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 要點與限制</text>
+<rect x="30" y="1286" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1312" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">PH 是難度的來源，也是攻擊</text>
+<text x="48" y="1334" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">難度由最大質因數決定；沒驗證子群成員就會洩漏 x 對小因數的餘數</text>
+<rect x="30" y="1374" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1400" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">量子版 PH 的執行次數較多</text>
+<text x="48" y="1422" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">每次只做小群，暫存器較小；代理成本最低（只是代理）</text>
+<rect x="30" y="1462" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1488" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">直接合併同餘式次數最少</text>
+<text x="48" y="1510" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">但每次要做整個 r 的大暫存器；取捨取決於真實電路成本（沒有測）</text>
+<rect x="30" y="1550" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1576" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1598" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">橢圓曲線的 PH、質數冪階的量子版、真實協定的案例、更大的規模</text>
+</svg>
