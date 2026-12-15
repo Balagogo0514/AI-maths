@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1711" width="820" height="1711" font-family="system-ui,sans-serif">
+<rect width="820" height="1711" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="390" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 暫態洩漏的資料來源，一代比一代更內部（記憶）</text>
+<rect x="24" y="64" width="772" height="80" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="92" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">Meltdown（§3.9）</text>
+<text x="260" y="92" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">資料來源：核心記憶體</text>
+<text x="260" y="118" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">要指定位址；KPTI 可擋</text>
+<text x="410" y="162" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">▼ 更內部、更難隔離</text>
+<rect x="24" y="172" width="772" height="80" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="40" y="200" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">Foreshadow（§3.10）</text>
+<text x="260" y="200" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">資料來源：L1 資料快取（L1D）</text>
+<text x="260" y="226" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">要指定位址（分頁表項內的實體位址）</text>
+<text x="410" y="270" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">▼ 更內部、更難隔離</text>
+<rect x="24" y="280" width="772" height="80" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="308" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">MDS（本節）</text>
+<text x="260" y="308" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">資料來源：CPU 內部緩衝區（填充、儲存緩衝區、載入埠）</text>
+<text x="260" y="334" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不指定位址，抽樣陳舊資料；可跨超執行緒</text>
+<rect x="10" y="412" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="436" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 與 Meltdown、Foreshadow 比較（記憶）</text>
+<text x="24" y="466" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68"></text>
+<text x="150" y="466" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">Meltdown</text>
+<text x="330" y="466" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">Foreshadow</text>
+<text x="540" y="466" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">MDS</text>
+<rect x="24" y="476" width="772" height="50" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="34" y="506" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">資料從哪裡來</text>
+<text x="150" y="506" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">核心記憶體</text>
+<text x="330" y="506" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">L1D 裡的資料</text>
+<text x="540" y="506" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">CPU 內部緩衝區</text>
+<rect x="24" y="534" width="772" height="50" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="34" y="564" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">是否要指定位址</text>
+<text x="150" y="564" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">要</text>
+<text x="330" y="564" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">要（實體位址）</text>
+<text x="540" y="564" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">不指定，抽樣</text>
+<rect x="24" y="592" width="772" height="50" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="34" y="622" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">能否跨超執行緒</text>
+<text x="150" y="622" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">不是重點</text>
+<text x="330" y="622" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">不是重點</text>
+<text x="540" y="622" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">能</text>
+<rect x="24" y="650" width="772" height="50" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="34" y="680" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">主要緩解</text>
+<text x="150" y="680" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">KPTI</text>
+<text x="330" y="680" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">微碼、PTE 反轉、清 L1D、關 SMT</text>
+<text x="540" y="680" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">微碼（VERW）、關閉 SMT</text>
+<rect x="10" y="754" width="800" height="525" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="778" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 玩具模型：五個情境的位元組還原正確率（20 組 × 18 位元組，已驗證）</text>
+<text x="410" y="800" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">命中機率 0.4、探測雜訊 0.2（都是我設的參數）；每個位元組重複 R 次、投票。</text>
+<text x="290" y="832" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">R = 1、3、10、30（由上到下的四條細長條）</text>
+<text x="278" y="870" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">同一執行緒輪流，無緩解</text>
+<rect x="290" y="840" width="142.5" height="13" fill="#d94040" opacity="0.88"/>
+<text x="438.5" y="851" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=1：0.375</text>
+<rect x="290" y="857" width="272.5" height="13" fill="#d94040" opacity="0.88"/>
+<text x="568.46" y="868" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=3：0.717</text>
+<rect x="290" y="874" width="369.4" height="13" fill="#d94040" opacity="0.88"/>
+<text x="665.36" y="885" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=10：0.972</text>
+<rect x="290" y="891" width="380.0" height="13" fill="#d94040" opacity="0.88"/>
+<text x="676.0" y="902" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=30：1.000</text>
+<text x="278" y="954" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">同一執行緒輪流，切換時 VERW</text>
+<rect x="290" y="924" width="2.0" height="13" fill="#1baf7a" opacity="0.88"/>
+<text x="298" y="935" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=1：0.000</text>
+<rect x="290" y="941" width="2.0" height="13" fill="#1baf7a" opacity="0.88"/>
+<text x="298" y="952" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=3：0.000</text>
+<rect x="290" y="958" width="2.0" height="13" fill="#1baf7a" opacity="0.88"/>
+<text x="298" y="969" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=10：0.000</text>
+<rect x="290" y="975" width="2.0" height="13" fill="#1baf7a" opacity="0.88"/>
+<text x="298" y="986" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=30：0.003</text>
+<text x="278" y="1038" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">SMT 同時執行，無緩解</text>
+<rect x="290" y="1008" width="168.0" height="13" fill="#d94040" opacity="0.88"/>
+<text x="463.96000000000004" y="1019" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=1：0.442</text>
+<rect x="290" y="1025" width="263.7" height="13" fill="#d94040" opacity="0.88"/>
+<text x="559.72" y="1036" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=3：0.694</text>
+<rect x="290" y="1042" width="368.2" height="13" fill="#d94040" opacity="0.88"/>
+<text x="664.22" y="1053" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=10：0.969</text>
+<rect x="290" y="1059" width="380.0" height="13" fill="#d94040" opacity="0.88"/>
+<text x="676.0" y="1070" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=30：1.000</text>
+<text x="278" y="1122" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">SMT 同時執行，切換時 VERW（不夠）</text>
+<rect x="290" y="1092" width="130.7" height="13" fill="#d94040" opacity="0.88"/>
+<text x="426.72" y="1103" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=1：0.344</text>
+<rect x="290" y="1109" width="268.3" height="13" fill="#d94040" opacity="0.88"/>
+<text x="564.28" y="1120" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=3：0.706</text>
+<rect x="290" y="1126" width="370.5" height="13" fill="#d94040" opacity="0.88"/>
+<text x="666.5" y="1137" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=10：0.975</text>
+<rect x="290" y="1143" width="380.0" height="13" fill="#d94040" opacity="0.88"/>
+<text x="676.0" y="1154" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=30：1.000</text>
+<text x="278" y="1206" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">關閉 SMT</text>
+<rect x="290" y="1176" width="2.0" height="13" fill="#1baf7a" opacity="0.88"/>
+<text x="298" y="1187" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=1：0.000</text>
+<rect x="290" y="1193" width="2.0" height="13" fill="#1baf7a" opacity="0.88"/>
+<text x="298" y="1204" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=3：0.000</text>
+<rect x="290" y="1210" width="2.0" height="13" fill="#1baf7a" opacity="0.88"/>
+<text x="298" y="1221" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=10：0.003</text>
+<rect x="290" y="1227" width="2.0" height="13" fill="#1baf7a" opacity="0.88"/>
+<text x="298" y="1238" text-anchor="start" font-size="10.5" font-weight="400" fill="#0b0b0b">R=30：0.003</text>
+<rect x="10" y="1291" width="800" height="410" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1315" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 要點與限制</text>
+<rect x="30" y="1341" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1367" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">切換時清緩衝區不夠</text>
+<text x="48" y="1389" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">能擋「同一執行緒輪流執行」，擋不住「兩個超執行緒同時執行」：沒有切換的時刻可以清。要完整</text>
+<text x="48" y="1407" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">緩解必須關閉 SMT（記憶）</text>
+<rect x="30" y="1429" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1455" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">延續的教訓</text>
+<text x="48" y="1477" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">架構層的隔離不保證微架構層的隔離；MDS 更進一步：只要共用同一個核心，即使位址空間、權</text>
+<text x="48" y="1495" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">限、虛擬機都隔離，仍可能洩漏</text>
+<rect x="30" y="1517" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1543" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">對密碼學的意義（我的推論）</text>
+<text x="48" y="1571" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">金鑰在處理時會經過這些緩衝區，同核心的惡意程式可能抽樣到；沒有核對具體案例</text>
+<rect x="30" y="1605" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1631" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">限制與沒有涵蓋</text>
+<text x="48" y="1653" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">命中機率、雜訊、VERW 能清掉的假設是模型設定；沒有真實 CPU 實驗，也沒有核對各變</text>
+<text x="48" y="1671" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">種的差別、CPU 型號、緩解代價；TAA、CacheOut 等沒有實作</text>
+</svg>
