@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1953" width="820" height="1953" font-family="system-ui,sans-serif">
+<rect width="820" height="1953" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="452" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 目前加密貨幣的五類挑戰（搜尋；技術老問題為記憶）</text>
+<rect x="24" y="54" width="772" height="68" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="82" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">安全與盜竊</text>
+<text x="40" y="106" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">營運入侵為主，北韓關聯組織占大宗；2026 年上半年創半年紀錄</text>
+<rect x="24" y="134" width="772" height="68" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="40" y="162" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">量子</text>
+<text x="40" y="186" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">比特幣社群爭論何時、怎麼遷移；BIP-360 已進倉庫但不含後量子簽章</text>
+<rect x="24" y="214" width="772" height="68" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="242" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">監管與穩定幣</text>
+<text x="40" y="266" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">規則已訂，難在執行：GENIUS Act、CLARITY Act 待參議院、MiCA</text>
+<rect x="24" y="294" width="772" height="68" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="40" y="322" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">市場</text>
+<text x="40" y="346" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2025 年交易所與挖礦收入縮水，持幣公司轉向回購與賣出</text>
+<rect x="24" y="374" width="772" height="68" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="40" y="402" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">技術老問題</text>
+<text x="40" y="426" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">擴展性三難、MEV、跨鏈橋、使用者保管私鑰（Blockchain.md §9、§15）</text>
+<rect x="10" y="474" width="800" height="600" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="498" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 損失數字（億美元，搜尋；各來源口徑不同）</text>
+<text x="410" y="520" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">不同報告的範圍與方法不同，不能把這些長條相加或直接比較。</text>
+<text x="230" y="565" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">2025 全年被盜（Chainalysis）</text>
+<rect x="240" y="548" width="406.1" height="24" fill="#d94040" opacity="0.88"/>
+<text x="654.1111111111111" y="566" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">約 34 億</text>
+<text x="230" y="623" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">2025 北韓關聯</text>
+<rect x="240" y="606" width="241.3" height="24" fill="#d94040" opacity="0.88"/>
+<text x="489.27777777777777" y="624" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">至少約 20.2 億</text>
+<text x="230" y="681" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">Bybit（2025，§15）</text>
+<rect x="240" y="664" width="173.2" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="421.19444444444446" y="682" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">約 14 到 15 億</text>
+<text x="230" y="739" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">2026 上半年（CertiK）</text>
+<rect x="240" y="722" width="157.7" height="24" fill="#2a78d6" opacity="0.88"/>
+<text x="405.66666666666663" y="740" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">約 13.2 億</text>
+<text x="230" y="797" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">2026 上半年（Blockaid）</text>
+<rect x="240" y="780" width="119.4" height="24" fill="#2a78d6" opacity="0.88"/>
+<text x="367.44444444444446" y="798" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">超過 10 億</text>
+<text x="230" y="855" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">2026 上半年（TRM）</text>
+<rect x="240" y="838" width="116.1" height="24" fill="#2a78d6" opacity="0.88"/>
+<text x="364.1" y="856" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">約 9.72 億</text>
+<text x="230" y="913" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">KelpDAO（2026-04）</text>
+<rect x="240" y="896" width="34.9" height="24" fill="#7c56c8" opacity="0.88"/>
+<text x="282.8777777777778" y="914" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">約 2.92 億</text>
+<text x="230" y="971" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">Drift（2026）</text>
+<rect x="240" y="954" width="34.0" height="24" fill="#7c56c8" opacity="0.88"/>
+<text x="282.0416666666667" y="972" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">約 2.85 億</text>
+<text x="410" y="1062" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">另有來源給 2025 約 27 億（TechCrunch 引述 Chainalysis 與 TRM）；一個 DefiLlama 摘要的 88.55 億沒有佐證，不採信</text>
+<rect x="10" y="1086" width="800" height="425" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1110" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 比特幣量子遷移：各方立場（搜尋，部分為評論文章）</text>
+<rect x="24" y="1130" width="772" height="62" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="40" y="1155" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">威脅還很遠</text>
+<text x="40" y="1177" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Lopp、Back：約數十年；Back 主張可選的抗量子功能，不強制凍結</text>
+<rect x="24" y="1202" width="772" height="62" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="1227" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">盡早強制</text>
+<text x="40" y="1249" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Edwards：2028 年前沒遷移到 BIP-360 的幣應銷毀</text>
+<rect x="24" y="1274" width="772" height="62" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="40" y="1299" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">BIP-360（P2MR）</text>
+<text x="40" y="1321" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2026-02 併入 BIP 倉庫；停用金鑰路徑花費，不含後量子簽章</text>
+<rect x="24" y="1346" width="772" height="62" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="1371" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">BIP-361</text>
+<text x="40" y="1393" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有抗量子地址後，經多年窗口，舊 ECDSA 與 Schnorr 花費失效；爭議：像有期限的沒收</text>
+<text x="40" y="1434" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">規模：一個來源稱約 670 萬 BTC 暴露；Galaxy 估計即使活躍用戶都遷移，仍至少 260 萬 BTC 易受攻擊</text>
+<text x="40" y="1460" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Taproot 占交易比例由 2024 年 42% 降到 20%（Cointelegraph 報導，單一來源）</text>
+<text x="40" y="1486" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">各來源對 Core 開發者是否「忽視」量子提案說法不一；細節要查原始提案</text>
+<rect x="10" y="1523" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1547" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 要點與限制</text>
+<rect x="30" y="1573" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1599" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">風險在營運，不在密碼學</text>
+<text x="48" y="1621" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">損失集中在私鑰與簽署流程被入侵；與 §15 一致</text>
+<rect x="30" y="1661" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1687" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">量子是治理問題</text>
+<text x="48" y="1709" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">技術路線已有 BIP-360，爭議在時程與是否強制遷移</text>
+<rect x="30" y="1749" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1775" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">監管進入執行階段</text>
+<text x="48" y="1797" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">法律已訂，最終規則與參議院進度會變；資料到 2026 年初</text>
+<rect x="30" y="1837" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1863" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1885" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2026 下半年事件、各國監管最新進度、稅務與反洗錢、</text>
+<text x="48" y="1903" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">價格分析、能源；沒有開任何報告全文</text>
+</svg>

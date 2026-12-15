@@ -764,3 +764,37 @@ DDoS 本身不給你任何一條鏈，但它能讓一個「不到 51%」的攻�
 **記憶（未驗證）**：比特幣約每 2016 個區塊調整一次難度，所以幾十個區塊的 DDoS 窗口不會被難度調整吸收；現實中礦池的集中度與連線結構（Stratum 伺服器、礦池入口）常被視為 DDoS 的弱點；對 PoS 領導者（預先公開的出塊者）的 DDoS 是已知的擔憂，細節我沒有核對；對策包括礦池的 DDoS 防護、分散入口、領導者隨機化與隱藏、增加驗證者的連線冗餘。
 
 **沒有涵蓋**：攻擊的實際成本（DDoS 流量與租用算力的比較）、真實礦池分布、DDoS 與難度調整的互動、PoS 實際鏈的 DDoS 案例；我的 BFT 算術沒有考慮非同步網路與逾時規則；模型都是玩具，只示意方向。
+
+## 16. 目前遇到的挑戰（2026 年，搜尋）
+
+**一句話**：目前加密貨幣的挑戰可分五類：**安全與盜竊**（損失集中在營運入侵，北韓關聯組織占大宗）、**量子**（比特幣社群在爭論何時與如何遷移）、**監管與穩定幣**（規則已訂，難在執行）、**市場**，以及前面章節已寫過的**技術老問題**（§9 擴展性三難、§15 的各種攻擊）。**這一節全部來自搜尋（新聞與研究機構的二手整理，只讀摘要，沒有開任何報告全文），沒有做實驗**；資料大多是 2025 年底到 2026 年中，之後可能有變動（寫作時間：2026-12）。
+
+![目前加密貨幣的挑戰：五類挑戰地圖、損失數字、比特幣量子遷移的各方立場、要點與限制](figures/bc-challenges.svg)
+
+**1. 安全與盜竊（搜尋）**：
+
+- **2025 年**：Chainalysis 統計被盜約 34 億美元；北韓至少約 20.2 億美元，比前一年多 51%；前三大事件占超過三分之二；Bybit 單一事件占約 40%（各來源約 40% 到 44%，與 §15.2 一致）。來源：[The Block](https://www.theblock.co/post/382477)、[Help Net Security](https://www.helpnetsecurity.com/2026/01/12/nation-state-crypto-crime-activity/)。另有來源給約 27 億（見 §15.2 的 TechCrunch），口徑不同。
+- **2026 年上半年**：Blockaid 報告損失超過 10 億美元，創半年紀錄；最大單一事件是 KelpDAO 約 2.92 億美元（4 月 18 日）、Drift 約 2.85 億美元，兩者都被歸因於北韓關聯組織。CertiK 約 13.2 億、TRM 約 9.72 億，各家口徑不同。來源：[The Block 的 Blockaid 報導](https://theblock.co/news/ecosystems/2026-07-28-crypto-hacks-hit-record-high-in-h1-2026-as-losses-top-1-billion-blockaid-says-409944)、[Cointelegraph 的 Q2 報導標題](https://cointelegraph.com/news/q2-2026-most-hacked-quarter-record-83-incidents)。
+- **一個我不採信的數字**：DefiLlama 的一個頁面摘要寫 2026 年累計 88.55 億美元、含 Binance 中心化交易所 63.6 億美元（10 月）；這與其他所有來源差距極大，也沒有第二個來源佐證，**不當作事實**；要引用請直接查 DefiLlama。
+- 與 §15 一致：多數損失是私鑰、簽署流程、社交工程等營運問題，不是密碼學被破解。
+
+**2. 量子：比特幣社群在爭論「何時、怎麼遷移」（搜尋，部分來源是評論文章）**：
+
+- **BIP-360（Pay-to-Merkle-Root，P2MR）**在 2026 年 2 月併入比特幣的 BIP 倉庫；它本身**不加入後量子簽章**，只是停用「金鑰路徑花費」（避免花費時暴露公開金鑰），並為日後軟分叉加入後量子簽章鋪路。
+- **時程爭議很大**：Lopp、Back 認為威脅還要數十年；Charles Edwards 主張 2028 年前沒遷移的幣應銷毀；BIP-360 共同作者 Heilman 說精確預測不可靠。
+- **強制遷移的治理爭議**：BIP-361 提案在有抗量子地址後，經過多年窗口，舊的 ECDSA 與 Schnorr 花費將失效；批評者說這像有期限的沒收，支持者說另一種選擇是一次量子盜竊影響約 670 萬 BTC。Galaxy Research 估計即使所有活躍用戶都遷移，仍至少有 260 萬 BTC 留在易受攻擊的狀態。Cointelegraph 報導 Taproot 占交易比例由 2024 年 42% 降到 20%（單一來源）。
+- 來源：[Decrypt](https://decrypt.co/358068/bitcoin-quantum-fix-experts-diverge-urgency-threat?amp=1&rand=52368)、[Galaxy Research](https://www.galaxy.com/insights/research/bitcoin-quantum-computing-risk)、[Cointelegraph 對 BIP-360 的說明](https://cointelegraph.com/features/bitcoin-s-quantum-upgrade-path-what-bip-360-changes-and-what-it-does-not)。各來源對 Core 開發者是否「忽視」量子提案說法不一，細節要查原始提案。
+- 技術面見 §13 與 `Group-Theory-Cryptography.md` §6.22 到 §6.26。
+
+**3. 監管與穩定幣：規則出來了，執行才是難題（搜尋，資料多為 2025 年底到 2026 年初）**：
+
+- 美國：GENIUS Act 是目前唯一為加密產品訂的聯邦法律；銀行監管機關的最終規則原定 2026 年 7 月；利息或收益的限制是否被繞過有爭議；市場結構法案（CLARITY Act）已通過眾議院，當時待參議院。
+- 歐盟：MiCA 已在全部 27 個成員國執行，穩定幣要 1 比 1 準備金；DeFi 監管、跨境流動仍是開放問題。
+- 會計：公司在問穩定幣是否算「約當現金」。
+- 來源：[The Block 2026 監管展望](https://www.theblock.co/news/regulation/2025-12-29-2026-crypto-regulation-outlook-383653)、[KPMG](https://kpmg.com/us/en/articles/2025/ten-key-regulatory-challenges-of-2026-09-expanding-digital-assets.html)、[Skadden](https://www.skadden.com/insights/publications/2026/2026-insights/sector-spotlights/with-supportive-new-regulations-digital-assets-are-likely-to-proliferate-in-2026)。**之後的立法與規則進度我沒有查**。
+
+**4. 市場（搜尋）**：Chambers 的整理描述 2025 年很艱難：交易所與挖礦收入縮水，持有加密資產的上市公司轉向回購與賣出資產（細節沒有核對）。
+
+**5. 技術老問題（記憶，這次沒有搜尋）**：擴展性三難、MEV 與三明治攻擊、跨鏈橋、使用者保管私鑰的難度：見 §9、§15。
+
+**沒有涵蓋**：2026 年下半年的事件與數字（搜尋結果主要到 2026 年中，部分來源互相矛盾）；各國監管的最新進度、稅務、反洗錢規則、央行數位貨幣；價格與市場結構的量化分析、能源與環境議題、擴展性的最新數據；沒有開任何一份報告全文。
