@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1209" width="820" height="1209" font-family="system-ui,sans-serif">
+<rect width="820" height="1209" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① MDS 三個成員抽樣的資料來源（記憶）</text>
+<rect x="24" y="54" width="772" height="68" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="81" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">RIDL</text>
+<text x="230" y="81" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">來源：載入埠與填充緩衝區</text>
+<text x="230" y="106" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">最近載入的資料</text>
+<rect x="24" y="134" width="772" height="68" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="40" y="161" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">Fallout</text>
+<text x="230" y="161" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">來源：儲存緩衝區</text>
+<text x="230" y="186" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">最近儲存的資料</text>
+<rect x="24" y="214" width="772" height="68" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="241" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">ZombieLoad（本節）</text>
+<text x="230" y="241" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">來源：填充緩衝區（LFB）</text>
+<text x="230" y="266" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">最近經過 LFB 的資料；同核心另一個超執行緒也可能抽到</text>
+<text x="410" y="302" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">三者共通：暫態轉送陳舊資料，再用快取側信道傳出（§3.7）</text>
+<rect x="10" y="322" width="800" height="445" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="346" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 玩具模型：位元組還原正確率與抽樣次數 N（已驗證）</text>
+<text x="410" y="368" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">每次抽樣以機率 p 得到祕密位元組，否則是均勻隨機雜訊；取眾數，並列算失敗。</text>
+<rect x="80" y="388" width="690" height="330" fill="white" stroke="#d0d0d0"/>
+<line x1="80.0" y1="718.0" x2="770.0" y2="718.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="75" y="721.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="80.0" y1="635.5" x2="770.0" y2="635.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="75" y="638.5" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.25</text>
+<line x1="80.0" y1="553.0" x2="770.0" y2="553.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="75" y="556.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.5</text>
+<line x1="80.0" y1="470.5" x2="770.0" y2="470.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="75" y="473.5" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.75</text>
+<line x1="80.0" y1="388.0" x2="770.0" y2="388.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="75" y="391.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">1</text>
+<line x1="80.0" y1="388.0" x2="80.0" y2="718.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="80.0" y="732" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">10</text>
+<line x1="218.0" y1="388.0" x2="218.0" y2="718.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="218.0" y="732" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">30</text>
+<line x1="356.0" y1="388.0" x2="356.0" y2="718.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="356.0" y="732" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">100</text>
+<line x1="494.0" y1="388.0" x2="494.0" y2="718.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="494.0" y="732" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">300</text>
+<line x1="632.0" y1="388.0" x2="632.0" y2="718.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="632.0" y="732" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">1000</text>
+<line x1="770.0" y1="388.0" x2="770.0" y2="718.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="770.0" y="732" text-anchor="middle" font-size="10.5" font-weight="400" fill="#6f6d68">3000</text>
+<text x="425.0" y="750" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">抽樣次數 N（等距刻度，非線性比例）</text>
+<polyline fill="none" stroke="#1baf7a" stroke-width="2.2" opacity="1" points="80.0,393.3 218.0,388.0 356.0,388.0 494.0,388.0 632.0,388.0 770.0,388.0"/>
+<circle cx="80.0" cy="393.3" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1" opacity="1"/>
+<circle cx="218.0" cy="388.0" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1" opacity="1"/>
+<circle cx="356.0" cy="388.0" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1" opacity="1"/>
+<circle cx="494.0" cy="388.0" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1" opacity="1"/>
+<circle cx="632.0" cy="388.0" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1" opacity="1"/>
+<circle cx="770.0" cy="388.0" r="3.5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1" opacity="1"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2.2" opacity="1" points="80.0,532.2 218.0,399.2 356.0,388.0 494.0,388.0 632.0,388.0 770.0,388.0"/>
+<circle cx="80.0" cy="532.2" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="218.0" cy="399.2" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="356.0" cy="388.0" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="494.0" cy="388.0" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="632.0" cy="388.0" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="770.0" cy="388.0" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<polyline fill="none" stroke="#7c56c8" stroke-width="2.2" opacity="1" points="80.0,639.1 218.0,506.1 356.0,388.0 494.0,388.0 632.0,388.0 770.0,388.0"/>
+<circle cx="80.0" cy="639.1" r="3.5" fill="#7c56c8" stroke="#7c56c8" stroke-width="1" opacity="1"/>
+<circle cx="218.0" cy="506.1" r="3.5" fill="#7c56c8" stroke="#7c56c8" stroke-width="1" opacity="1"/>
+<circle cx="356.0" cy="388.0" r="3.5" fill="#7c56c8" stroke="#7c56c8" stroke-width="1" opacity="1"/>
+<circle cx="494.0" cy="388.0" r="3.5" fill="#7c56c8" stroke="#7c56c8" stroke-width="1" opacity="1"/>
+<circle cx="632.0" cy="388.0" r="3.5" fill="#7c56c8" stroke="#7c56c8" stroke-width="1" opacity="1"/>
+<circle cx="770.0" cy="388.0" r="3.5" fill="#7c56c8" stroke="#7c56c8" stroke-width="1" opacity="1"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.2" opacity="1" points="80.0,692.9 218.0,608.4 356.0,456.6 494.0,388.0 632.0,388.0 770.0,388.0"/>
+<circle cx="80.0" cy="692.9" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="218.0" cy="608.4" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="356.0" cy="456.6" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="494.0" cy="388.0" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="632.0" cy="388.0" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="770.0" cy="388.0" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<polyline fill="none" stroke="#d94040" stroke-width="2.2" opacity="1" points="80.0,712.1 218.0,705.1 356.0,657.9 494.0,484.4 632.0,389.6 770.0,388.0"/>
+<circle cx="80.0" cy="712.1" r="3.5" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="1"/>
+<circle cx="218.0" cy="705.1" r="3.5" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="1"/>
+<circle cx="356.0" cy="657.9" r="3.5" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="1"/>
+<circle cx="494.0" cy="484.4" r="3.5" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="1"/>
+<circle cx="632.0" cy="389.6" r="3.5" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="1"/>
+<circle cx="770.0" cy="388.0" r="3.5" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="1"/>
+<rect x="572" y="588" width="196" height="128" rx="5" fill="#ffffff" opacity="1.0" stroke="#ffffff" stroke-width="1"/>
+<line x1="580.0" y1="606.0" x2="606.0" y2="606.0" stroke="#1baf7a" stroke-width="2.5"/>
+<text x="614" y="610" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">p = 0.5</text>
+<line x1="580.0" y1="628.0" x2="606.0" y2="628.0" stroke="#2a78d6" stroke-width="2.5"/>
+<text x="614" y="632" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">p = 0.2</text>
+<line x1="580.0" y1="650.0" x2="606.0" y2="650.0" stroke="#7c56c8" stroke-width="2.5"/>
+<text x="614" y="654" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">p = 0.1</text>
+<line x1="580.0" y1="672.0" x2="606.0" y2="672.0" stroke="#eb6834" stroke-width="2.5"/>
+<text x="614" y="676" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">p = 0.05</text>
+<line x1="580.0" y1="694.0" x2="606.0" y2="694.0" stroke="#d94040" stroke-width="2.5"/>
+<text x="614" y="698" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">p = 0.02</text>
+<rect x="10" y="779" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="803" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 要點與限制</text>
+<rect x="30" y="829" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="855" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">訊號弱也能還原</text>
+<text x="48" y="877" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">p 只有 2% 時，抽樣約 1000 次仍有 0.995；p 越小所需 N 越大，趨勢約</text>
+<text x="48" y="895" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">與 1/p 同量級（沒有擬合）</text>
+<rect x="30" y="917" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="943" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">為什麼要統計</text>
+<text x="48" y="965" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">緩衝區同時有很多來源的資料，攻擊者要靠重複抽樣與取眾數把訊號挑出來，邏輯與 §3.1 到</text>
+<text x="48" y="983" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b"> §3.3 的波形數相同</text>
+<rect x="30" y="1005" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1031" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">缺口：雜訊有結構</text>
+<text x="48" y="1053" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">真實雜訊不是均勻的；受害者自己的重複載入可能讓眾數被錯誤的值佔住（我的推論，沒有實驗）</text>
+<text x="48" y="1071" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b"></text>
+<rect x="30" y="1093" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1119" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">緩解與限制</text>
+<text x="48" y="1141" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">與 MDS 相同：微碼清緩衝區加關閉 SMT（§3.11）。p 與雜訊是我設的參數，沒有</text>
+<text x="48" y="1159" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">真實 CPU 實驗，也沒有核對各變種與 CPU 型號</text>
+</svg>
