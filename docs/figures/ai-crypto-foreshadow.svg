@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1866" width="820" height="1866" font-family="system-ui,sans-serif">
+<rect width="820" height="1866" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="520" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① Foreshadow（L1TF）：分頁表項「不存在」，CPU 仍推測地讀 L1D（記憶）</text>
+<rect x="24" y="64" width="772" height="80" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="92" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">1 祕密在 L1D 裡</text>
+<text x="40" y="122" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">受害者（enclave、核心或虛擬機）剛存取過祕密，資料留在 L1 資料快取</text>
+<rect x="24" y="156" width="772" height="80" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="40" y="184" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">2 讀「不存在」的分頁表項</text>
+<text x="40" y="214" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">分頁表項的 Present 位元是 0，正常會引發頁面錯誤（terminal fault）</text>
+<rect x="24" y="248" width="772" height="80" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="276" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">3 CPU 仍用項內的實體位址</text>
+<text x="40" y="306" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">受影響的 CPU 推測地拿項內剩下的位元當實體位址，去 L1D 取資料，轉給相依指令</text>
+<rect x="24" y="340" width="772" height="80" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="368" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">4 依祕密載入快取線</text>
+<text x="40" y="398" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">相依指令用讀到的值當索引，載入探測陣列的一條快取線；錯誤發生後架構結果被丟棄，快取痕跡留下</text>
+<rect x="24" y="432" width="772" height="80" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="40" y="460" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">5 掃描讀出</text>
+<text x="40" y="490" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">用 Flush+Reload 量測每條快取線的存取時間，最快的那一條的編號就是祕密位元組（§3.7）</text>
+<rect x="10" y="542" width="800" height="400" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="566" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 與 Spectre、Meltdown 的比較（記憶）</text>
+<text x="24" y="596" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68"></text>
+<text x="140" y="596" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">Spectre（§3.8）</text>
+<text x="340" y="596" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">Meltdown（§3.9）</text>
+<text x="570" y="596" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">Foreshadow</text>
+<rect x="24" y="606" width="772" height="68" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="34" y="632" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">祕密從哪裡來</text>
+<text x="140" y="632" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">受害者被誘騙後推測地讀到</text>
+<text x="340" y="632" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">使用者直接讀核心位址</text>
+<text x="570" y="632" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">分頁表項「不存在」時</text>
+<text x="570" y="652" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">仍用項內位址讀 L1D</text>
+<rect x="24" y="684" width="772" height="68" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="34" y="710" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">祕密要在哪</text>
+<text x="140" y="710" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">受害者的位址空間</text>
+<text x="340" y="710" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">核心已映射在同一位址空間</text>
+<text x="570" y="710" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">要在 L1D 裡</text>
+<rect x="24" y="762" width="772" height="68" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="34" y="788" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">影響的防護</text>
+<text x="140" y="788" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">軟體邊界檢查</text>
+<text x="340" y="788" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">使用者與核心隔離</text>
+<text x="570" y="788" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">SGX enclave、虛擬機、核心</text>
+<rect x="24" y="840" width="772" height="68" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="34" y="866" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">主要緩解</text>
+<text x="140" y="866" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">推測屏障等</text>
+<text x="340" y="866" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">KPTI</text>
+<text x="570" y="866" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">微碼、PTE 反轉、</text>
+<text x="570" y="886" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">清空 L1D、關 SMT</text>
+<rect x="10" y="954" width="800" height="470" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="978" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 玩具模型：祕密在 L1D 的機率 q 與重複次數 R（位元組還原正確率，已驗證）</text>
+<text x="410" y="1000" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">祕密 19 位元組 × 20 組；暫態競賽 60%、探測雜訊 20%（都是我設的參數）。顏色越深，正確率越高。</text>
+<text x="178" y="1034" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">R →</text>
+<text x="248.0" y="1034" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">R = 1</text>
+<text x="364.0" y="1034" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">R = 3</text>
+<text x="480.0" y="1034" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">R = 10</text>
+<text x="596.0" y="1034" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">R = 30</text>
+<text x="712.0" y="1034" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">R = 100</text>
+<text x="178" y="1073.0" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">q = 1.00</text>
+<rect x="192" y="1046" width="112" height="44" rx="5" fill="#d94040" opacity="0.4052" stroke="#d94040" stroke-width="1"/>
+<text x="248.0" y="1073.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">0.542</text>
+<rect x="308" y="1046" width="112" height="44" rx="5" fill="#d94040" opacity="0.6103999999999999" stroke="#d94040" stroke-width="1"/>
+<text x="364.0" y="1073.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">0.884</text>
+<rect x="424" y="1046" width="112" height="44" rx="5" fill="#d94040" opacity="0.6799999999999999" stroke="#d94040" stroke-width="1"/>
+<text x="480.0" y="1073.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">1.000</text>
+<rect x="540" y="1046" width="112" height="44" rx="5" fill="#d94040" opacity="0.6799999999999999" stroke="#d94040" stroke-width="1"/>
+<text x="596.0" y="1073.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">1.000</text>
+<rect x="656" y="1046" width="112" height="44" rx="5" fill="#d94040" opacity="0.6799999999999999" stroke="#d94040" stroke-width="1"/>
+<text x="712.0" y="1073.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">1.000</text>
+<text x="178" y="1121.0" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">q = 0.50</text>
+<rect x="192" y="1094" width="112" height="44" rx="5" fill="#d94040" opacity="0.24559999999999998" stroke="#d94040" stroke-width="1"/>
+<text x="248.0" y="1121.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">0.276</text>
+<rect x="308" y="1094" width="112" height="44" rx="5" fill="#d94040" opacity="0.4334" stroke="#d94040" stroke-width="1"/>
+<text x="364.0" y="1121.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">0.589</text>
+<rect x="424" y="1094" width="112" height="44" rx="5" fill="#d94040" opacity="0.6217999999999999" stroke="#d94040" stroke-width="1"/>
+<text x="480.0" y="1121.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">0.903</text>
+<rect x="540" y="1094" width="112" height="44" rx="5" fill="#d94040" opacity="0.6799999999999999" stroke="#d94040" stroke-width="1"/>
+<text x="596.0" y="1121.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">1.000</text>
+<rect x="656" y="1094" width="112" height="44" rx="5" fill="#d94040" opacity="0.6799999999999999" stroke="#d94040" stroke-width="1"/>
+<text x="712.0" y="1121.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">1.000</text>
+<text x="178" y="1169.0" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">q = 0.20</text>
+<rect x="192" y="1142" width="112" height="44" rx="5" fill="#d94040" opacity="0.15439999999999998" stroke="#d94040" stroke-width="1"/>
+<text x="248.0" y="1169.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">0.124</text>
+<rect x="308" y="1142" width="112" height="44" rx="5" fill="#d94040" opacity="0.25339999999999996" stroke="#d94040" stroke-width="1"/>
+<text x="364.0" y="1169.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">0.289</text>
+<rect x="424" y="1142" width="112" height="44" rx="5" fill="#d94040" opacity="0.39740000000000003" stroke="#d94040" stroke-width="1"/>
+<text x="480.0" y="1169.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">0.529</text>
+<rect x="540" y="1142" width="112" height="44" rx="5" fill="#d94040" opacity="0.6182" stroke="#d94040" stroke-width="1"/>
+<text x="596.0" y="1169.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">0.897</text>
+<rect x="656" y="1142" width="112" height="44" rx="5" fill="#d94040" opacity="0.6799999999999999" stroke="#d94040" stroke-width="1"/>
+<text x="712.0" y="1169.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">1.000</text>
+<text x="178" y="1217.0" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">q = 0.05</text>
+<rect x="192" y="1190" width="112" height="44" rx="5" fill="#d94040" opacity="0.0956" stroke="#d94040" stroke-width="1"/>
+<text x="248.0" y="1217.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">0.026</text>
+<rect x="308" y="1190" width="112" height="44" rx="5" fill="#d94040" opacity="0.1382" stroke="#d94040" stroke-width="1"/>
+<text x="364.0" y="1217.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">0.097</text>
+<rect x="424" y="1190" width="112" height="44" rx="5" fill="#d94040" opacity="0.1904" stroke="#d94040" stroke-width="1"/>
+<text x="480.0" y="1217.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">0.184</text>
+<rect x="540" y="1190" width="112" height="44" rx="5" fill="#d94040" opacity="0.24259999999999998" stroke="#d94040" stroke-width="1"/>
+<text x="596.0" y="1217.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">0.271</text>
+<rect x="656" y="1190" width="112" height="44" rx="5" fill="#d94040" opacity="0.5582" stroke="#d94040" stroke-width="1"/>
+<text x="712.0" y="1217.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">0.797</text>
+<text x="410" y="1258" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">緩解（q = 1）：</text>
+<rect x="60" y="1272" width="320" height="64" rx="5" fill="#1baf7a" opacity="0.12" stroke="#1baf7a" stroke-width="1"/>
+<text x="220" y="1298" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">PTE 反轉</text>
+<text x="220" y="1320" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">R=10：0.008　R=100：0.003</text>
+<rect x="440" y="1272" width="320" height="64" rx="5" fill="#1baf7a" opacity="0.12" stroke="#1baf7a" stroke-width="1"/>
+<text x="600" y="1298" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">退出時清空 L1D</text>
+<text x="600" y="1320" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">R=10：0.003　R=100：0.003</text>
+<text x="410" y="1362" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">兩種緩解都使還原正確率與亂猜（約 0.004）相當。</text>
+<rect x="10" y="1436" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1460" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 為什麼與密碼學特別有關，以及限制</text>
+<rect x="30" y="1486" width="740" height="80" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1512" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">可信執行環境（TEE）的賣點被打破</text>
+<text x="48" y="1534" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">SGX 等的賣點是作業系統被攻陷時 enclave 仍受保護；Foreshadow 顯示</text>
+<text x="48" y="1552" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">微架構側信道可越過這個隔離，據報導曾取出 SGX 證明金鑰（記憶，沒有核對細節）</text>
+<rect x="30" y="1576" width="740" height="80" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1602" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">與 AI 資產的關聯（我的推論）</text>
+<text x="48" y="1630" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">機密運算常被拿來保護模型與資料，但它的安全性依賴硬體與微碼，不是絕對的（見 §5）</text>
+<rect x="30" y="1666" width="740" height="80" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1692" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">本模型的限制</text>
+<text x="48" y="1714" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">q、競賽機率、雜訊都是我設的參數；沒有真實 L1D 與 CPU 型號；沒有核對 SGX </text>
+<text x="48" y="1732" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">證明細節與緩解的效能代價</text>
+<rect x="30" y="1756" width="740" height="80" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1782" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1810" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">MDS、ZombieLoad 等後續相關漏洞（記憶中存在，沒有實作）</text>
+</svg>
