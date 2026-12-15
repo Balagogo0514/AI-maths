@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 2038" width="820" height="2038" font-family="system-ui,sans-serif">
+<rect width="820" height="2038" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="380" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① Grover 迭代 G 是二維平面上的旋轉：本徵相位 ±2θ（示意圖，θ 取大一點）</text>
+<line x1="70.0" y1="340.0" x2="335.0" y2="340.0" stroke="#999" stroke-width="1.4"/>
+<line x1="90.0" y1="360.0" x2="90.0" y2="165.0" stroke="#999" stroke-width="1.4"/>
+<text x="309" y="362" text-anchor="end" font-size="12" font-weight="400" fill="#0b0b0b">非目標</text>
+<text x="98" y="159" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">目標</text>
+<line x1="90.0" y1="340.0" x2="294.1" y2="272.4" stroke="#2a78d6" stroke-width="2.4"/>
+<circle cx="294.1" cy="272.4" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<text x="302.0856148877248" y="276.36818946753465" text-anchor="start" font-size="12" font-weight="400" fill="#2a78d6">|s⟩（角度 θ）</text>
+<line x1="90.0" y1="340.0" x2="213.3" y2="163.9" stroke="#eb6834" stroke-width="2.4"/>
+<circle cx="213.3" cy="163.9" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<text x="221.30679700557818" y="167.87381281528536" text-anchor="start" font-size="12" font-weight="400" fill="#eb6834">G|s⟩（角度 3θ）</text>
+<line x1="90.0" y1="340.0" x2="83.7" y2="125.1" stroke="#d94040" stroke-width="2.4"/>
+<circle cx="83.7" cy="125.1" r="4" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="1"/>
+<text x="93.72210270522291" y="141.0916753460764" text-anchor="start" font-size="12" font-weight="400" fill="#d94040">G²|s⟩（角度 5θ）</text>
+<text x="180" y="328" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">θ</text>
+<text x="500" y="100" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">sin θ = √(M/N)</text>
+<text x="500" y="136" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• 每次 G 旋轉 2θ，</text>
+<text x="512" y="154" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">所以 k 次後角度是 (2k+1)θ</text>
+<text x="500" y="186" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• 本徵值是 e 的 ±2iθ 次方，</text>
+<text x="512" y="204" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">即相位 φ = ±θ/π</text>
+<text x="500" y="236" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• 對 G 做相位估計 → 得到 θ</text>
+<text x="512" y="254" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">→ 得到 M = N·sin²θ（量子計數）</text>
+<text x="500" y="286" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• Grover 搜尋 = 重複施加 G；</text>
+<text x="512" y="304" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">計數 = 把 G 的冪當受控操作</text>
+<text x="500" y="355" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">量子計數：記憶；本徵值與下方數字：已驗證</text>
+<rect x="10" y="402" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="426" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 量子計數：估計值落在誤差界內的機率（N = 1024，已驗證）</text>
+<text x="410" y="448" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">每格是機率；全部不低於 8/π² ≈ 0.811（記憶的理論保證）。綠：高；橘：較低。</text>
+<text x="235.0" y="476" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">t = 4</text>
+<text x="365.0" y="476" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">t = 6</text>
+<text x="495.0" y="476" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">t = 8</text>
+<text x="625.0" y="476" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">t = 10</text>
+<text x="158" y="518.0" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">M = 1</text>
+<rect x="173" y="491" width="124" height="44" rx="5" fill="#1baf7a" opacity="0.68" stroke="#1baf7a"/>
+<text x="235.0" y="518.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.971</text>
+<rect x="303" y="491" width="124" height="44" rx="5" fill="#eb6834" opacity="0.43" stroke="#eb6834"/>
+<text x="365.0" y="518.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.873</text>
+<rect x="433" y="491" width="124" height="44" rx="5" fill="#eb6834" opacity="0.43" stroke="#eb6834"/>
+<text x="495.0" y="518.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.872</text>
+<rect x="563" y="491" width="124" height="44" rx="5" fill="#1baf7a" opacity="0.59" stroke="#1baf7a"/>
+<text x="625.0" y="518.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.937</text>
+<text x="158" y="568.0" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">M = 4</text>
+<rect x="173" y="541" width="124" height="44" rx="5" fill="#1baf7a" opacity="0.52" stroke="#1baf7a"/>
+<text x="235.0" y="568.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.906</text>
+<rect x="303" y="541" width="124" height="44" rx="5" fill="#1baf7a" opacity="0.60" stroke="#1baf7a"/>
+<text x="365.0" y="568.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.940</text>
+<rect x="433" y="541" width="124" height="44" rx="5" fill="#1baf7a" opacity="0.72" stroke="#1baf7a"/>
+<text x="495.0" y="568.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.989</text>
+<rect x="563" y="541" width="124" height="44" rx="5" fill="#eb6834" opacity="0.33" stroke="#eb6834"/>
+<text x="625.0" y="568.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.833</text>
+<text x="158" y="618.0" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">M = 16</text>
+<rect x="173" y="591" width="124" height="44" rx="5" fill="#eb6834" opacity="0.44" stroke="#eb6834"/>
+<text x="235.0" y="618.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.876</text>
+<rect x="303" y="591" width="124" height="44" rx="5" fill="#eb6834" opacity="0.43" stroke="#eb6834"/>
+<text x="365.0" y="618.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.872</text>
+<rect x="433" y="591" width="124" height="44" rx="5" fill="#1baf7a" opacity="0.56" stroke="#1baf7a"/>
+<text x="495.0" y="618.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.923</text>
+<rect x="563" y="591" width="124" height="44" rx="5" fill="#1baf7a" opacity="0.64" stroke="#1baf7a"/>
+<text x="625.0" y="618.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.957</text>
+<text x="158" y="668.0" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">M = 64</text>
+<rect x="173" y="641" width="124" height="44" rx="5" fill="#1baf7a" opacity="0.60" stroke="#1baf7a"/>
+<text x="235.0" y="668.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.939</text>
+<rect x="303" y="641" width="124" height="44" rx="5" fill="#1baf7a" opacity="0.69" stroke="#1baf7a"/>
+<text x="365.0" y="668.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.974</text>
+<rect x="433" y="641" width="124" height="44" rx="5" fill="#eb6834" opacity="0.31" stroke="#eb6834"/>
+<text x="495.0" y="668.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.824</text>
+<rect x="563" y="641" width="124" height="44" rx="5" fill="#eb6834" opacity="0.36" stroke="#eb6834"/>
+<text x="625.0" y="668.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.842</text>
+<text x="158" y="718.0" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">M = 256</text>
+<rect x="173" y="691" width="124" height="44" rx="5" fill="#1baf7a" opacity="0.50" stroke="#1baf7a"/>
+<text x="235.0" y="718.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.900</text>
+<rect x="303" y="691" width="124" height="44" rx="5" fill="#eb6834" opacity="0.39" stroke="#eb6834"/>
+<text x="365.0" y="718.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.856</text>
+<rect x="433" y="691" width="124" height="44" rx="5" fill="#eb6834" opacity="0.39" stroke="#eb6834"/>
+<text x="495.0" y="718.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.855</text>
+<rect x="563" y="691" width="124" height="44" rx="5" fill="#eb6834" opacity="0.39" stroke="#eb6834"/>
+<text x="625.0" y="718.0" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">0.855</text>
+<text x="410" y="802" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">最小值 0.824；t 小時誤差界本身很寬（例如 M=1、t=4 為 ±52），機率高不代表估得準</text>
+<rect x="10" y="834" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="858" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 成本：量子計數的 oracle 次數 vs 古典抽樣（N = 1024，已驗證）</text>
+<text x="410" y="880" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">橘：量子（2 的 t 次方減 1）；藍：古典隨機抽樣達到同樣的相對精度（正態近似，約 81% 信賴）。</text>
+<text x="140" y="938" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">M=4，t=8</text>
+<rect x="150" y="914" width="46.1" height="22" fill="#eb6834" opacity="0.88"/>
+<text x="204.09615384615384" y="930" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">量子 255 次（相對誤差界 0.43）</text>
+<rect x="150" y="940" width="425.3" height="22" fill="#2a78d6" opacity="0.88"/>
+<text x="583.3481873586463" y="956" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">古典約 2353 次</text>
+<text x="140" y="1010" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">M=16，t=8</text>
+<rect x="150" y="986" width="46.1" height="22" fill="#eb6834" opacity="0.88"/>
+<text x="204.09615384615384" y="1002" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">量子 255 次（相對誤差界 0.21）</text>
+<rect x="150" y="1012" width="460.6" height="22" fill="#2a78d6" opacity="0.88"/>
+<text x="618.6006440668973" y="1028" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">古典約 2548 次</text>
+<text x="140" y="1082" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">M=64，t=8</text>
+<rect x="150" y="1058" width="46.1" height="22" fill="#eb6834" opacity="0.88"/>
+<text x="204.09615384615384" y="1074" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">量子 255 次（相對誤差界 0.10）</text>
+<rect x="150" y="1084" width="459.9" height="22" fill="#2a78d6" opacity="0.88"/>
+<text x="617.9362114356587" y="1100" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">古典約 2544 次</text>
+<text x="140" y="1154" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">M=16，t=6</text>
+<rect x="150" y="1130" width="11.4" height="22" fill="#eb6834" opacity="0.88"/>
+<text x="169.38846153846154" y="1146" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">量子 63 次（相對誤差界 0.94）</text>
+<rect x="150" y="1156" width="22.1" height="22" fill="#2a78d6" opacity="0.88"/>
+<text x="180.13664056842654" y="1172" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">古典約 122 次</text>
+<text x="410" y="1232" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">古典也可窮舉 1024 次得到精確值，所以這個規模的優勢只有數倍；漸近 √N 對 N 未模擬</text>
+<rect x="10" y="1266" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1290" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 先計數再搜尋：N = 1024，M = 7（未知），t = 8（已驗證）</text>
+<text x="240" y="1345" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">已知 M：9 次迭代</text>
+<rect x="250" y="1328" width="420.0" height="26" fill="#1baf7a" opacity="0.88"/>
+<text x="677.9984616623625" y="1347" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1.000</text>
+<text x="240" y="1407" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">先計數（255 次 G）再搜尋</text>
+<rect x="250" y="1390" width="406.5" height="26" fill="#2a78d6" opacity="0.88"/>
+<text x="664.5306945714206" y="1409" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.968</text>
+<text x="240" y="1469" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">誤以為 M = 1：25 次迭代</text>
+<rect x="250" y="1452" width="326.7" height="26" fill="#d94040" opacity="0.88"/>
+<text x="584.6592746219965" y="1471" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.778</text>
+<text x="410" y="1556" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">計數花的 255 次比搜尋的 9 次多很多；只有 M 未知又不想轉過頭時才有意義</text>
+<rect x="10" y="1608" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1632" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">⑤ 要點與限制</text>
+<rect x="30" y="1658" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1684" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">同一個 G，兩種用法</text>
+<text x="48" y="1706" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">重複施加 = 搜尋；受控的冪加逆 QFT = 計數（相位估計）</text>
+<rect x="30" y="1746" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1772" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">計數的保證</text>
+<text x="48" y="1794" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">落在誤差界內的機率不低於 8/π²（20 組最小 0.824）</text>
+<rect x="30" y="1834" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1860" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有量子速度的萬靈丹</text>
+<text x="48" y="1882" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">窮舉 1024 次可得精確 M；優勢要在更大的 N 才明顯（未模擬）</text>
+<rect x="30" y="1922" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1948" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1970" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">雜訊、M = 0 或 N 的邊界、N 大於 1024、振幅估計的變體、不需計數的搜尋</text>
+</svg>
