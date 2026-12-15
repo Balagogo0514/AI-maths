@@ -180,7 +180,7 @@ $$
 \log p_Y(\mathbf{y})=\log p_X(\mathbf{x})-\log\lvert\det J_f(\mathbf{x})\rvert
 $$
 
-行列式的計算是 $O(n^3)$，所以流模型的設計重點，是讓 $J$ 是三角矩陣之類的形狀，使行列式只要把對角線相乘。兩層線性流的例子（已驗證）： $\det A_1=2$、 $\det A_2=3$、 $\det(A_2A_1)=6$， $\ln2+\ln3=\ln6$，所以逐層累加 $\log\lvert\det J\rvert$ 就好，不必算整個合成的行列式。擴散模型的機率流 ODE 用到的是雅可比矩陣的跡（瞬時的變數變換公式），細節見 `Diffusion-Model.md`（記憶）。
+行列式的計算是 $O(n^3)$，所以流模型的設計重點，是讓 $J$ 是三角矩陣之類的形狀，使行列式只要把對角線相乘。兩層線性流的例子（已驗證）： $\det A_1=2$、 $\det A_2=3$、 $\det(A_2A_1)=6$， $\ln2+\ln3=\ln6$，所以逐層累加 $\log\lvert\det J\rvert$ 就好，不必算整個合成的行列式。擴散模型的機率流 ODE 用到的是雅可比矩陣的跡（瞬時的變數變換公式），細節見 [`Diffusion-Model.md`](Diffusion-Model.md)（記憶）。
 
 ![機率密度的變數變換：一維 Y = exp(X)、二維標準常態的半徑密度、流模型的對數行列式相加](figures/jacobian-density.svg)
 
@@ -211,7 +211,7 @@ $$
 
 一個特徵值在單位圓內、一個在外，所以不動點是鞍點，不穩定；每步面積縮成 $0.3$ 倍，所以吸引子的面積是 0，是碎形（已知事實，記憶）。
 
-**一維的特例：Collatz**。Collatz 映射 $T$ 在實數軸上的導數就是 $1\times1$ 的雅可比矩陣：偶數分支的斜率是 $\frac12$，奇數分支是 $\frac32$。長度 $k$、含 $s$ 個奇數步的循環，其乘數 $\lambda=3^s/2^k$ 就是 $T^k$ 在週期點的導數。五個已知的整數循環是 $\frac12,\ \frac32,\ \frac34,\ \frac98,\ \frac{2187}{2048}$， $\lvert\lambda\rvert<1$ 的吸引，其餘排斥（已驗證，見 `Collatz-Functions.md` §3.19）。
+**一維的特例：Collatz**。Collatz 映射 $T$ 在實數軸上的導數就是 $1\times1$ 的雅可比矩陣：偶數分支的斜率是 $\frac12$，奇數分支是 $\frac32$。長度 $k$、含 $s$ 個奇數步的循環，其乘數 $\lambda=3^s/2^k$ 就是 $T^k$ 在週期點的導數。五個已知的整數循環是 $\frac12,\ \frac32,\ \frac34,\ \frac98,\ \frac{2187}{2048}$， $\lvert\lambda\rvert<1$ 的吸引，其餘排斥（已驗證，見 [`Collatz-Functions.md` §3.19](Collatz-Functions.md#319-selberg-跡公式)）。
 
 ![動力系統：Hénon 映射的不動點與特徵方向、特徵值與單位圓、Collatz 循環的乘數](figures/jacobian-dynamics.svg)
 

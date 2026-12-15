@@ -2,7 +2,7 @@
 
 冰雹猜想又稱 **3n+1 問題**、**考拉茲猜想**：任取一個正整數，偶數就除以 2，奇數就乘 3 再加 1，反覆進行，最後一定會到達 1 嗎？規則小學生就看得懂，卻自 1937 年提出以來無人能證明，Erdős 曾說：「數學還沒有準備好面對這類問題。」
 
-與本庫其他筆記的關係：它是離散動力系統的極簡範例，與 `Markov-Chain.md`（隨機漂移模型）、`Fractal.md`（複平面延拓出碎形）、`NP.md`／`Prime-Theory.md`（可計算性與數論）都有交會；「簡單規則、不可預測行為」的特質也呼應 `Percolation.md` 與 `Information-Theory.md` 的主題。
+與本庫其他筆記的關係：它是離散動力系統的極簡範例，與 [`Markov-Chain.md`](Markov-Chain.md)（隨機漂移模型）、[`Fractal.md`](Fractal.md)（複平面延拓出碎形）、[`NP.md`](NP.md)／[`Prime-Theory.md`](Prime-Theory.md)（可計算性與數論）都有交會；「簡單規則、不可預測行為」的特質也呼應 [`Percolation.md`](Percolation.md) 與 [`Information-Theory.md`](Information-Theory.md) 的主題。
 
 貫穿全文的主線：
 
@@ -90,7 +90,7 @@ $$
 
 其中 $v_2(m)$ 是 $m$ 的 2-進位賦值； $T$ 把「一次乘 3 加 1 與其後所有除 2」打包成一步。
 
-§3.0–§3.12（`Collatz-Connections.md`）：
+§3.0–§3.12（[`Collatz-Connections.md`](Collatz-Connections.md)）：
 
 - [§3.0 特殊數列對照總表（§3.3–§3.26）](Collatz-Connections.md#30-特殊數列對照總表33326)
 - [§3.1 2-進位觀點](Collatz-Connections.md#31-2-進位觀點)
@@ -106,7 +106,7 @@ $$
 - [§3.11 Motzkin 數](Collatz-Connections.md#311-motzkin-數)
 - [§3.12 Fermat 數](Collatz-Connections.md#312-fermat-數)
 
-§3.13–§3.26（`Collatz-Functions.md`）：
+§3.13–§3.26（[`Collatz-Functions.md`](Collatz-Functions.md)）：
 
 - [§3.13 Riemann zeta 與動力 zeta](Collatz-Functions.md#313-riemann-zeta-與動力-zeta)
 - [§3.14 Dirichlet 級數](Collatz-Functions.md#314-dirichlet-級數)
@@ -363,25 +363,25 @@ collatz_steps(837799)  # 524
 
 | 主題 | 連結 |
 |---|---|
-| 隨機遊走與漂移 | 軌道的 $\ln n$ 是帶負漂移的隨機遊走，與 `Markov-Chain.md` 的轉移鏈思想一致 |
-| 漂移符號 ≈ 相變 | $\ln(q/4)$ 的正負決定收斂或發散（ $3n+1$ vs $5n+1$），類似序參數過零，參見 `Percolation.md` |
-| 混沌與碎形 | 複平面延拓出碎形，參見 `Fractal.md`；軌道對初值極度敏感 |
-| 不可判定性 | 廣義 Collatz 可編碼圖靈機，與 `NP.md`、可計算性主題相通 |
-| 數論 | 2-進位／3-進位的交互作用，參見 `Prime-Theory.md` |
-| Möbius 函數 | Möbius 反演從動力 zeta 取出恰好週期 $k$ 的點數（ $\mathbb{Z}$ 只剩 $k=1,2,3,11$， $\mathbb{Z}_2$ 為 Lyndon 字數）； $\mu$ 與步數、停止時間未見相關（數值，非定理）；無已知直接關係（§3.15），參見 `Prime-Theory.md`、`Riemann-Hypothesis.md` |
-| Bernoulli 多項式 | $B_n$ 是加倍映射轉移算子的本徵函數（對應 $U_2$ 一支，完整的 $L=U_2+R$ 不成立）；殘餘類的正規化冪和與 Faulhaber 同餘類和是 Bernoulli 多項式的通用恆等式；無已知直接關係（§3.26），參見 `Taylor.md`、`Fourier-Series.md` |
-| Gauss 求和 | 2 是模 $3^m$ 的原根、 $\mathrm{ord}_{2^k}(3)=2^{k-2}$，與 3-進／2-進對偶一致（推論）；Gauss 和需要函數方程，Collatz 沒有；三角形數當起點無特殊性；無已知直接關係（§3.25），參見 `Prime-Theory.md`、`Group-Theory.md` |
-| Laplace 變換 | Dirichlet 級數是 $\ln n$ 上的 Laplace 變換（等價於 Mellin）；首次通過時間的矩母函數預測平均 $6.952\ln n$、變異數 $101.4\ln n$，數值吻合；指數增長率即收斂橫坐標（ $\ln2$、 $\ln\lambda$）；無已知直接關係（§3.24），參見 `Markov-Chain.md`、`Taylor.md` |
-| Fourier 變換 | Tao 2019 把「幾乎所有軌道」歸結為 $\mathbb{Z}/3^n$ 上偏斜隨機游走特徵函數的高頻估計（搜尋摘要）； $\mathrm{Syr}^K\bmod27$ 收斂到非均勻穩態； $\text{steps}(n)$ 有 dyadic 譜線；只給「幾乎所有」，不是猜想的證明（§3.23），參見 `Fourier-Series.md`、`Harmonic-Analysis.md` |
-| Mellin 變換 | Mellin–Perron 把 $S(N)$ 的公式讀成 $s=1$ 雙重極點的留數（推導）；伸縮的矩條件 $M(1)=1$ 預測軌道最大值尾巴 $\sim C/x$，數值吻合（ $x\cdot P\approx0.82$）；無已知直接關係（§3.22），參見 `Fourier-Series.md`、`Harmonic-Analysis.md` |
-| Ramanujan 求和 | 幾何級數的正規化值等於分支不動點與 $p$-進極限（通用）；層級和 $S_d$ 幾何發散， $1+2+3+\cdots=-\tfrac1{12}$ 未出現；Ramanujan 和只是 2-進同餘類的標準展開；無已知直接關係（§3.21），參見 `Riemann-Hypothesis.md` |
-| Hecke 算子 | 轉移算子 $L=U_2+R$ 中的 $U_p$ 是 Hecke 型算子且 $U_pU_q$ 交換，但 $R$ 使 $L$ 與 $U_p$ 不交換；分支是 Hecke 陪集的元素，用奇偶性挑一個像；無已知直接關係（§3.20），參見 `Group-Theory.md`、`Prime-Theory.md` |
-| Selberg 跡公式 | 位移的離散跡公式 $\mathrm{tr}(A^k)=2^k$（譜只有 $\{2\}$）對應動力 zeta； $L_kk/2^k\to1$ 類比質測地線定理；無雙曲曲面與 Laplacian，無已知直接關係（§3.19），參見 `Riemannian-Geometry.md`、`Group-Theory.md` |
-| Euler 乘積 | $\mathbb{Z}_2$ 上的動力 zeta 是取遍 Lyndon 字的 Euler 乘積，與 $\mathbb{F}_2[x]$ 的 zeta 同式；Syracuse 像的局部密度吻合 $\prod(1-1/p)$；步數不乘性，無 Euler 乘積（§3.18），參見 `Prime-Theory.md` |
+| 隨機遊走與漂移 | 軌道的 $\ln n$ 是帶負漂移的隨機遊走，與 [`Markov-Chain.md`](Markov-Chain.md) 的轉移鏈思想一致 |
+| 漂移符號 ≈ 相變 | $\ln(q/4)$ 的正負決定收斂或發散（ $3n+1$ vs $5n+1$），類似序參數過零，參見 [`Percolation.md`](Percolation.md) |
+| 混沌與碎形 | 複平面延拓出碎形，參見 [`Fractal.md`](Fractal.md)；軌道對初值極度敏感 |
+| 不可判定性 | 廣義 Collatz 可編碼圖靈機，與 [`NP.md`](NP.md)、可計算性主題相通 |
+| 數論 | 2-進位／3-進位的交互作用，參見 [`Prime-Theory.md`](Prime-Theory.md) |
+| Möbius 函數 | Möbius 反演從動力 zeta 取出恰好週期 $k$ 的點數（ $\mathbb{Z}$ 只剩 $k=1,2,3,11$， $\mathbb{Z}_2$ 為 Lyndon 字數）； $\mu$ 與步數、停止時間未見相關（數值，非定理）；無已知直接關係（§3.15），參見 [`Prime-Theory.md`](Prime-Theory.md)、[`Riemann-Hypothesis.md`](Riemann-Hypothesis.md) |
+| Bernoulli 多項式 | $B_n$ 是加倍映射轉移算子的本徵函數（對應 $U_2$ 一支，完整的 $L=U_2+R$ 不成立）；殘餘類的正規化冪和與 Faulhaber 同餘類和是 Bernoulli 多項式的通用恆等式；無已知直接關係（§3.26），參見 [`Taylor.md`](Taylor.md)、[`Fourier-Series.md`](Fourier-Series.md) |
+| Gauss 求和 | 2 是模 $3^m$ 的原根、 $\mathrm{ord}_{2^k}(3)=2^{k-2}$，與 3-進／2-進對偶一致（推論）；Gauss 和需要函數方程，Collatz 沒有；三角形數當起點無特殊性；無已知直接關係（§3.25），參見 [`Prime-Theory.md`](Prime-Theory.md)、[`Group-Theory.md`](Group-Theory.md) |
+| Laplace 變換 | Dirichlet 級數是 $\ln n$ 上的 Laplace 變換（等價於 Mellin）；首次通過時間的矩母函數預測平均 $6.952\ln n$、變異數 $101.4\ln n$，數值吻合；指數增長率即收斂橫坐標（ $\ln2$、 $\ln\lambda$）；無已知直接關係（§3.24），參見 [`Markov-Chain.md`](Markov-Chain.md)、[`Taylor.md`](Taylor.md) |
+| Fourier 變換 | Tao 2019 把「幾乎所有軌道」歸結為 $\mathbb{Z}/3^n$ 上偏斜隨機游走特徵函數的高頻估計（搜尋摘要）； $\mathrm{Syr}^K\bmod27$ 收斂到非均勻穩態； $\text{steps}(n)$ 有 dyadic 譜線；只給「幾乎所有」，不是猜想的證明（§3.23），參見 [`Fourier-Series.md`](Fourier-Series.md)、[`Harmonic-Analysis.md`](Harmonic-Analysis.md) |
+| Mellin 變換 | Mellin–Perron 把 $S(N)$ 的公式讀成 $s=1$ 雙重極點的留數（推導）；伸縮的矩條件 $M(1)=1$ 預測軌道最大值尾巴 $\sim C/x$，數值吻合（ $x\cdot P\approx0.82$）；無已知直接關係（§3.22），參見 [`Fourier-Series.md`](Fourier-Series.md)、[`Harmonic-Analysis.md`](Harmonic-Analysis.md) |
+| Ramanujan 求和 | 幾何級數的正規化值等於分支不動點與 $p$-進極限（通用）；層級和 $S_d$ 幾何發散， $1+2+3+\cdots=-\tfrac1{12}$ 未出現；Ramanujan 和只是 2-進同餘類的標準展開；無已知直接關係（§3.21），參見 [`Riemann-Hypothesis.md`](Riemann-Hypothesis.md) |
+| Hecke 算子 | 轉移算子 $L=U_2+R$ 中的 $U_p$ 是 Hecke 型算子且 $U_pU_q$ 交換，但 $R$ 使 $L$ 與 $U_p$ 不交換；分支是 Hecke 陪集的元素，用奇偶性挑一個像；無已知直接關係（§3.20），參見 [`Group-Theory.md`](Group-Theory.md)、[`Prime-Theory.md`](Prime-Theory.md) |
+| Selberg 跡公式 | 位移的離散跡公式 $\mathrm{tr}(A^k)=2^k$（譜只有 $\{2\}$）對應動力 zeta； $L_kk/2^k\to1$ 類比質測地線定理；無雙曲曲面與 Laplacian，無已知直接關係（§3.19），參見 [`Riemannian-Geometry.md`](Riemannian-Geometry.md)、[`Group-Theory.md`](Group-Theory.md) |
+| Euler 乘積 | $\mathbb{Z}_2$ 上的動力 zeta 是取遍 Lyndon 字的 Euler 乘積，與 $\mathbb{F}_2[x]$ 的 zeta 同式；Syracuse 像的局部密度吻合 $\prod(1-1/p)$；步數不乘性，無 Euler 乘積（§3.18），參見 [`Prime-Theory.md`](Prime-Theory.md) |
 | Gamma 函數 | 循環乘積 $\prod(1+\frac1{3(m+2j)})$ 的 Gamma 閉式精確，但只有 $s\gtrsim n_{\min}$ 才比粗上界更緊，實務上不改變 §3.8 的結論；二項係數延拓見 §3.9；無已知直接關係（§3.17） |
 | Lambert W 函數 | 可用 $W$ 反解 $N\ln N$ 型的逐一驗證預算（誤差約 $0.3\%$），但通用且實務上用不到（早停使成本線性）；Cayley 樹的 $W$ 與反向樹無關；無已知直接關係（§3.16） |
 | Dirichlet 級數 | 反向樹各層的 Dirichlet 級數分割 $\zeta(s)$（猜想 $\iff E(s)\equiv0$）；殘餘類是 Hurwitz zeta；步數不乘性，無 Euler 乘積／ $L$ 函數（§3.14） |
-| Riemann zeta | 動力 zeta 把循環寫成 Euler 乘積（ $\mathbb{Z}_2$ 上 $1/(1-2z)$；無非平凡正循環 $\Leftrightarrow1/(1-z^2)$）；對數密度對應 $\zeta$ 在 $s=1$ 的極點；與零點、RH 無已知關係（§3.13；動力 zeta 無零點， $b_N$ 在零點週期上無振盪），參見 `Riemann-Hypothesis.md` |
+| Riemann zeta | 動力 zeta 把循環寫成 Euler 乘積（ $\mathbb{Z}_2$ 上 $1/(1-2z)$；無非平凡正循環 $\Leftrightarrow1/(1-z^2)$）；對數密度對應 $\zeta$ 在 $s=1$ 的極點；與零點、RH 無已知關係（§3.13；動力 zeta 無零點， $b_N$ 在零點週期上無振盪），參見 [`Riemann-Hypothesis.md`](Riemann-Hypothesis.md) |
 | Fermat 數 | $2^{2^n}-1=\prod_{k < n}F_k$、崩落極端數 $=\prod F_k$；貼近 1 的吸引（乘數 $3/4$）對貼近 $-1$ 的排斥（乘數 $3/2$）（§3.12） |
 | Motzkin 數 | 與 Catalan 同屬路徑計數（加水平步）；成長率 3 與 Collatz 乘數無關；偶數項 $n=m4^j-1,\,m4^j-2$；反向樹形狀屬一元—二元樹（§3.11） |
 | Pell 數 | $U_n(2,-1)$，根 $1\pm\sqrt2$；為 $\sqrt2$ 的收斂分母，對比 $\log_2 3$ 像典型實數（§3.10） |
@@ -391,7 +391,7 @@ collatz_steps(837799)  # 524
 | Catalan 數／猜想 | 首次穿越計數：Catalan 是零漂移類比，Collatz 為次臨界（§3.6）； $C_n$ 奇數 ⇔ $n=2^k-1$； $2^k-3^s=\pm1$ 對應三個最小循環 |
 | Lucas 數／序列 | $L_n$ 本身無特殊性；Lucas 序列 $U_n(P,Q)$ 統一 Mersenne 數、 $(4^i-1)/3$、 $3^n-2^n$、Fibonacci（§3.5） |
 | Fibonacci | 標準版 O/E 步序列是黃金分割位移，合法序列數 $=F_{m+2}$（§3.4）；費氏數當起點則看不出特殊性 |
-| Mersenne 數／質數 | $2^k-1$ 是全 1 的極端案例（§3.3）；與 Mersenne 質數本身無已知深層關係，Lucas–Lehmer 為二次映射，參見 `Prime-Theory.md` |
+| Mersenne 數／質數 | $2^k-1$ 是全 1 的極端案例（§3.3）；與 Mersenne 質數本身無已知深層關係，Lucas–Lehmer 為二次映射，參見 [`Prime-Theory.md`](Prime-Theory.md) |
 | 神經網路的學習難度 | 步驟函數對輸入奇偶位元極度敏感、不平滑；常被用作測試模型能否做「長鏈精確計算」的簡單任務（此為觀察性描述，非定理） |
 
 ---

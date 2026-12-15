@@ -196,7 +196,7 @@ $$x\equiv(A-a)\,(b-B)^{-1}\pmod{n}\qquad(\text{需要 } b\not\equiv B)$$
 
 **ECDH 金鑰交換**：Alice 公開 $A=aG$，Bob 公開 $B=bG$，兩人都算出 $aB=bA=abG$ 當共同祕密。竊聽者只知道 $A$ 與 $B$，要算出 $abG$ 就得解 ECDLP。
 
-**ECDSA 簽章**：簽章 $(r,s)$，其中 $r$ 是 $kG$ 的 $x$ 座標， $s=k^{-1}(z+ra)$， $z$ 是訊息雜湊， $k$ 是每次簽章用的隨機數（nonce）；驗證用公鑰，細節見 `Blockchain.md` §1.2。
+**ECDSA 簽章**：簽章 $(r,s)$，其中 $r$ 是 $kG$ 的 $x$ 座標， $s=k^{-1}(z+ra)$， $z$ 是訊息雜湊， $k$ 是每次簽章用的隨機數（nonce）；驗證用公鑰，細節見 [`Blockchain.md` §1.2](Blockchain.md#12-非對稱加密與數位簽章)。
 
 **數值檢查（已驗證）**：secp256k1 上， $aB$ 與 $bA$ 相等； $(a+b)G=aG+bG$； $N\cdot G$ 是單位元（ $N$ 是 $G$ 的階）；ECDSA 簽章驗證通過，換一個訊息則被拒；**同一個 nonce 簽兩個訊息，私鑰可以直接算出**。
 
@@ -207,7 +207,7 @@ $$x\equiv(A-a)\,(b-B)^{-1}\pmod{n}\qquad(\text{需要 } b\not\equiv B)$$
 1. **正反方向的落差**：正方向約 $\log_2k\approx256$ 步（約 4.9 ms，已驗證），反方向通用做法要約 $\sqrt{N}$ 步。
 2. **安全強度的算術（已驗證的算術）**：secp256k1 的群階 $N$ 約 $2^{256}$（質數階、余因子 1），通用攻擊要約 $\sqrt{N}=2^{128}\approx3.4\times10^{38}$ 次群運算。每秒做 $10^{9}$ 次要約 $1.1\times10^{22}$ 年； $10^{12}$ 次要約 $1.1\times10^{19}$ 年；就算每秒 $10^{18}$ 次也要約 $1.1\times10^{13}$ 年（宇宙年齡約 $1.4\times10^{10}$ 年，記憶）。
 3. **沒有已知的結構可以利用**（記憶）：模 $p$ 的離散對數有指數演算（index calculus），可以利用「光滑數」把問題拆小，所以 RSA 與 DH 需要更長的金鑰；橢圓曲線的點沒有類似的分解結構，目前最好的一般攻擊就是 $\sqrt{N}$。這是為什麼 256 位元曲線大約等於 3072 位元的 RSA（粗估，記憶）。
-4. **群的階是質數**：階有很多小因數時，Pohlig–Hellman 會把問題拆成小問題（已驗證，見 `Prime-Theory.md` §13.2）。secp256k1 的階是質數、余因子是 1，沒有這個弱點。
+4. **群的階是質數**：階有很多小因數時，Pohlig–Hellman 會把問題拆成小問題（已驗證，見 [`Prime-Theory.md` §13.2](Prime-Theory.md#132-diffiehellman-與離散對數)）。secp256k1 的階是質數、余因子是 1，沒有這個弱點。
 
 ![ECDLP 的通用攻擊成本、secp256k1 的 √N、什麼情況下不難](figures/ecc-security.svg)
 
@@ -248,13 +248,13 @@ $$x\equiv(A-a)\,(b-B)^{-1}\pmod{n}\qquad(\text{需要 } b\not\equiv B)$$
 
 **安全強度與金鑰長度**：
 
-- RSA 的攻擊用數域篩，是子指數時間，我在 `Prime-Theory.md` §13.2 粗估約 $2^{87}$（1024 位元）、 $2^{117}$（2048）、 $2^{139}$（3072）；ECC 的通用攻擊約是群階的平方根，256 位元曲線約 $2^{128}$（已驗證的算術）。
+- RSA 的攻擊用數域篩，是子指數時間，我在 [`Prime-Theory.md` §13.2](Prime-Theory.md#132-diffiehellman-與離散對數) 粗估約 $2^{87}$（1024 位元）、 $2^{117}$（2048）、 $2^{139}$（3072）；ECC 的通用攻擊約是群階的平方根，256 位元曲線約 $2^{128}$（已驗證的算術）。
 - 大致對應（記憶）：RSA-2048 約 112 位元安全強度，RSA-3072 與 P-256 約 128 位元，P-384 約 192 位元；所以同樣約 128 位元的強度，RSA 要 3072 位元，ECC 只要 256 位元，約差 12 倍。
 - 原因：模 $n$ 的結構給了分解攻擊可以利用的「光滑數」性質，橢圓曲線的點群沒有已知的類似結構（見上面 §6）。
 
 **量子電腦**：兩者都被 Shor 演算法破解。邏輯量子位元的估計：ECDLP（256 位元）約 2330 個、RSA-2048 約 4099 個（記憶的公式，我只做了算術），所以 ECC 通常被估計需要較少的量子資源；這是邏輯位元，真實機器還要加糾錯。
 
-**弱點與實作風險**：RSA 的課本版不能直接用（確定性、乘法同態、 $e=3$ 且訊息短可開立方根，皆已驗證，見 `Prime-Theory.md` §13.1），必須用 OAEP 與 PSS 填充；ECC 的 nonce 重複使用會洩漏私鑰（已驗證）、弱亂數、弱曲線與側通道（記憶）。兩者的共同點：實務上被破的多半是實作與亂數問題，不是數學。
+**弱點與實作風險**：RSA 的課本版不能直接用（確定性、乘法同態、 $e=3$ 且訊息短可開立方根，皆已驗證，見 [`Prime-Theory.md` §13.1](Prime-Theory.md#131-rsa)），必須用 OAEP 與 PSS 填充；ECC 的 nonce 重複使用會洩漏私鑰（已驗證）、弱亂數、弱曲線與側通道（記憶）。兩者的共同點：實務上被破的多半是實作與亂數問題，不是數學。
 
 **怎麼選（我的判斷，不是定論）**：
 
@@ -307,7 +307,7 @@ $$x\equiv(A-a)\,(b-B)^{-1}\pmod{n}\qquad(\text{需要 } b\not\equiv B)$$
 
 **4. RSA 另一個「結構」：陷門（已驗證）**： $n=pq$ 時， $\mathbb{Z}_n^\times$ 同構於 $\mathbb{Z}_p^\times\times\mathbb{Z}_q^\times$（中國剩餘定理）。 $n=3571\times2999$ 時， $x^{17}\bmod n$ 完全由 $x^{17}\bmod p$ 與 $x^{17}\bmod q$ 決定。知道 $p,q$ 就能算 $\varphi(n)$ 與私鑰 $d$；不知道就只能去分解 $n$。橢圓曲線的群是循環群、階是質數，沒有這種可以拆開的結構（記憶，secp256k1 的階為質數、余因子為 1）。
 
-**5. 另一種「規律」：確定性**：課本 RSA 是確定性的，同一個明文永遠得到同一個密文（已驗證，見 `Prime-Theory.md` §13.1），所以要加 OAEP 填充才有隨機性。ECC 也有類似問題：ECDSA 的 nonce 重複會洩漏私鑰（已驗證，見上方與 `Blockchain.md` §1.2），所以要用隨機或決定性的 nonce（RFC 6979、Ed25519 的做法）。這些是「使用方式」的規律，與難題的結構無關。
+**5. 另一種「規律」：確定性**：課本 RSA 是確定性的，同一個明文永遠得到同一個密文（已驗證，見 [`Prime-Theory.md` §13.1](Prime-Theory.md#131-rsa)），所以要加 OAEP 填充才有隨機性。ECC 也有類似問題：ECDSA 的 nonce 重複會洩漏私鑰（已驗證，見上方與 [`Blockchain.md` §1.2](Blockchain.md#12-非對稱加密與數位簽章)），所以要用隨機或決定性的 nonce（RFC 6979、Ed25519 的做法）。這些是「使用方式」的規律，與難題的結構無關。
 
 **比較準確的說法**：RSA 的難題建立在整數的乘法結構上，這個結構留下了子指數時間的捷徑；橢圓曲線目前沒有已知的對應結構，只剩 $\sqrt{N}$ 的通用攻擊。「目前沒有」不是「不可能有」：沒有證明橢圓曲線一定沒有更快的攻擊（記憶）。
 
@@ -321,11 +321,11 @@ $$x\equiv(A-a)\,(b-B)^{-1}\pmod{n}\qquad(\text{需要 } b\not\equiv B)$$
 
 | 情況 | 結果 | 依據 |
 |---|---|---|
-| 群的階很「平滑」（小因數很多） | Pohlig–Hellman 拆成小問題，很快 | 已驗證（`Prime-Theory.md` §13.2） |
-| nonce 重複使用（ECDSA） | 私鑰直接被還原 | 已驗證（上方與 `Blockchain.md` §1.2） |
-| 私鑰由弱亂數產生 | 私鑰可預測 | 已驗證（`Blockchain.md` §13.6） |
+| 群的階很「平滑」（小因數很多） | Pohlig–Hellman 拆成小問題，很快 | 已驗證（[`Prime-Theory.md` §13.2](Prime-Theory.md#132-diffiehellman-與離散對數)） |
+| nonce 重複使用（ECDSA） | 私鑰直接被還原 | 已驗證（上方與 [`Blockchain.md` §1.2](Blockchain.md#12-非對稱加密與數位簽章)） |
+| 私鑰由弱亂數產生 | 私鑰可預測 | 已驗證（[`Blockchain.md` §13.6](Blockchain.md#136-加強密碼學避開-ai-相關攻擊)） |
 | anomalous 或 supersingular 曲線 | Smart 攻擊、MOV 攻擊 | 記憶 |
-| 量子電腦（Shor） | 多項式時間解 ECDLP | 理想電路已驗證（`Prime-Theory.md` §13.2）；資源估計為記憶 |
+| 量子電腦（Shor） | 多項式時間解 ECDLP | 理想電路已驗證（[`Prime-Theory.md` §13.2](Prime-Theory.md#132-diffiehellman-與離散對數)）；資源估計為記憶 |
 
 實務上被破的幾乎都是實作與亂數問題，不是橢圓曲線的數學。標準曲線（secp256k1、P-256、Curve25519）都經過精挑，避開上述弱點（記憶）。
 
@@ -335,11 +335,11 @@ $$x\equiv(A-a)\,(b-B)^{-1}\pmod{n}\qquad(\text{需要 } b\not\equiv B)$$
 
 | 筆記 | 關係 |
 |---|---|
-| `Prime-Theory.md` §13.2 | 離散對數與橢圓曲線的關係、BSGS 與 Pohlig–Hellman 的小規模驗證、橢圓曲線與 Shor 演算法 |
-| `Blockchain.md` §1.2 | 為什麼區塊鏈用橢圓曲線而非 RSA、ECDSA、Ed25519、Schnorr、BIP340、MuSig2 的關係與驗證 |
-| `Blockchain.md` §13 | 量子威脅與後量子密碼學 |
-| `Group-Theory.md` | 群、循環群與離散對數的代數背景 |
-| `Complex-Analysis.md` | 橢圓曲線在複數上的版本與橢圓函數（本文沒有涵蓋） |
+| [`Prime-Theory.md` §13.2](Prime-Theory.md#132-diffiehellman-與離散對數) | 離散對數與橢圓曲線的關係、BSGS 與 Pohlig–Hellman 的小規模驗證、橢圓曲線與 Shor 演算法 |
+| [`Blockchain.md` §1.2](Blockchain.md#12-非對稱加密與數位簽章) | 為什麼區塊鏈用橢圓曲線而非 RSA、ECDSA、Ed25519、Schnorr、BIP340、MuSig2 的關係與驗證 |
+| [`Blockchain.md` §13](Blockchain.md#13-量子計算的威脅與後量子密碼學) | 量子威脅與後量子密碼學 |
+| [`Group-Theory.md`](Group-Theory.md) | 群、循環群與離散對數的代數背景 |
+| [`Complex-Analysis.md`](Complex-Analysis.md) | 橢圓曲線在複數上的版本與橢圓函數（本文沒有涵蓋） |
 
 ---
 
@@ -350,7 +350,7 @@ $$x\equiv(A-a)\,(b-B)^{-1}\pmod{n}\qquad(\text{需要 } b\not\equiv B)$$
 | 「ECDLP 已被證明很難」 | 沒有證明，只是沒有已知的快速演算法（§6） |
 | 「橢圓曲線的『橢圓』是指橢圓形」 | 與橢圓形無關，名稱來自計算橢圓弧長的橢圓積分（記憶） |
 | 「金鑰越長一定越安全」 | 曲線的選擇、亂數與 nonce 的處理同樣關鍵（§7） |
-| 「ECC 比 RSA 快」 | 簽章速度與大小因實作而異，我在 `Prime-Theory.md` §13.2 量過一組數字，但不能一概而論 |
+| 「ECC 比 RSA 快」 | 簽章速度與大小因實作而異，我在 [`Prime-Theory.md` §13.2](Prime-Theory.md#132-diffiehellman-與離散對數) 量過一組數字，但不能一概而論 |
 | 「量子電腦出現前，ECC 都安全」 | 量子威脅是長期威脅；眼前的風險多半是實作與亂數 |
 
 ---

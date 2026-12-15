@@ -154,7 +154,7 @@ $$
 f(t)=\frac{1}{2\pi i}\int_{c-i\infty}^{c+i\infty}F(s)\,e^{st}\,ds .
 $$
 
-這是複平面上的一條積分線，可以用留數定理（`Complex-Analysis.md` §6）把它封成閉曲線來算。Fourier 反變換就是 $c=0$ 的特例。
+這是複平面上的一條積分線，可以用留數定理（[`Complex-Analysis.md` §6](Complex-Analysis.md#6-留數定理與實數積分)）把它封成閉曲線來算。Fourier 反變換就是 $c=0$ 的特例。
 
 **數值檢查（已驗證）**： $F=\dfrac{1}{s+1}$、 $t=1$、 $c=0.5$，精確值 $e^{-1}=0.36787944$。積分截到 $\pm W$： $W=50,500,5000,50000$ 時算得 $0.35773072$、 $0.36880645$、 $0.36786320$、 $0.36787963$，誤差 $1.0\times10^{-2}$、 $9.3\times10^{-4}$、 $1.6\times10^{-5}$、 $1.9\times10^{-7}$。
 
@@ -164,10 +164,10 @@ $$
 
 | 筆記 | 關係 |
 |---|---|
-| `Fourier-Series.md`（§11.1）、`Harmonic-Analysis.md` | Fourier 級數與變換；Laplace 變換是把 Fourier 變換延拓到整個複平面 |
-| `Complex-Analysis.md` | $F(s)$ 是複變函數：極點、留數、Bromwich 積分用的都是複分析 |
-| `PDE.md` | Laplace 變換可把時間變數消掉，把熱方程、波方程變成常微分方程；不要和拉普拉斯方程（ $\Delta u=0$）搞混，只是名稱同源 |
-| `Euler-Identity.md`、`Taylor.md` | 複指數 $e^{st}$ 是兩個變換共同的核心 |
+| [`Fourier-Series.md`（§11.1](Fourier-Series.md#111-由級數到變換週期趨近無限長)）、[`Harmonic-Analysis.md`](Harmonic-Analysis.md) | Fourier 級數與變換；Laplace 變換是把 Fourier 變換延拓到整個複平面 |
+| [`Complex-Analysis.md`](Complex-Analysis.md) | $F(s)$ 是複變函數：極點、留數、Bromwich 積分用的都是複分析 |
+| [`PDE.md`](PDE.md) | Laplace 變換可把時間變數消掉，把熱方程、波方程變成常微分方程；不要和拉普拉斯方程（ $\Delta u=0$）搞混，只是名稱同源 |
+| [`Euler-Identity.md`](Euler-Identity.md)、[`Taylor.md`](Taylor.md) | 複指數 $e^{st}$ 是兩個變換共同的核心 |
 
 ---
 

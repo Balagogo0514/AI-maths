@@ -371,7 +371,7 @@ $$
 | | GeGLU（以 GELU 當閘控） | Gemma 7B（Gemma 3 為 tanh 近似的 GELU）；T5 v1.1 | Gemma 為網路搜尋；T5 v1.1 為記憶 |
 | 輸出層 | softmax（詞表上的機率） | 幾乎所有語言模型 | 記憶 |
 | MoE 路由 | DeepSeek-V3：sigmoid 算專家親和度，再對選中的專家歸一化；其他模型多用 softmax 加 top-k | DeepSeek-V3 | V3 為網路搜尋；其他為記憶 |
-| 狀態空間層 | SiLU | Mamba 系列 | 記憶（見 `Transformer.md`） |
+| 狀態空間層 | SiLU | Mamba 系列 | 記憶（見 [`Transformer.md`](Transformer.md)） |
 
 層正規化（LayerNorm、RMSNorm）不是激活函數。「網路搜尋」指我用搜尋找到的論文摘要與二手資料核對，不是各模型的原始 `config.json`；DeepSeek-V3 專家內部的激活與 Gemma 2 沒有查到。
 

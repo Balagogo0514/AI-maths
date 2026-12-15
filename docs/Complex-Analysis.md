@@ -43,7 +43,7 @@ $$
 |zw|=|z|\,|w|,\qquad \arg(zw)=\arg z+\arg w .
 $$
 
-所以「乘以 $e^{i\alpha}$」是旋轉 $\alpha$，「乘以 $r$」是縮放 $r$。歐拉公式 $e^{i\theta}=\cos\theta+i\sin\theta$ 把指數與三角連起來（見 `Euler-Identity.md`）。
+所以「乘以 $e^{i\alpha}$」是旋轉 $\alpha$，「乘以 $r$」是縮放 $r$。歐拉公式 $e^{i\theta}=\cos\theta+i\sin\theta$ 把指數與三角連起來（見 [`Euler-Identity.md`](Euler-Identity.md)）。
 
 ---
 
@@ -136,7 +136,7 @@ $\dfrac{1}{1+x^2}$ 在整條實數線上光滑，但冪級數 $\sum(-1)^kx^{2k}$
 | $1.0$ | $0$（交錯，不收斂） | $0.500000$ |
 | $1.1$ | $-4.2\times10^{4}$（發散） | $0.452489$ |
 
-這不是實數上的問題，是複平面上 $\pm i$ 的問題。對照 `Taylor.md`（泰勒展開的推導）。
+這不是實數上的問題，是複平面上 $\pm i$ 的問題。對照 [`Taylor.md`](Taylor.md)（泰勒展開的推導）。
 
 ### 5.1 Laurent 級數與 Taylor 級數
 
@@ -163,7 +163,7 @@ Taylor 級數是 Laurent 級數的特例：Laurent 級數允許負次方，在�
 - **區域內係數唯一**：半徑 1.2 與 1.8（都在 $1<\lvert z\rvert<2$）算出來的係數，差距最大 $2.5\times10^{-14}$。
 - **Taylor 係數就是 $f^{(n)}(a)/n!$**： $e^z$ 的 $c_0,\dots,c_9$ 由積分算出，與 $1/n!$ 差距最大 $1.2\times10^{-16}$。
 - **主部決定奇點的類型**：負次方係數 $c_{-1},\dots,c_{-8}$ 中非零的個數： $e^z$（全純）0 個； $\sin z/z$（可去奇點）0 個； $e^z/z^3$（三階極點）3 個（ $c_{-1},c_{-2},c_{-3}=0.5,1,1$）； $e^{1/z}$（本性奇點）8 個全不為 0（ $c_{-k}=1/k!$，負次方有無窮多項）。
-- **Laurent 級數在圓周上就是 Fourier 級數**：在 $\lvert z\rvert=1.5$ 取 4096 個點做 FFT，得到的 Fourier 係數與 $c_nr^n$ 差距最大 $1.3\times10^{-16}$；這就是 `Fourier-Series.md` 的複指數展開與留數共用同一套公式的原因。
+- **Laurent 級數在圓周上就是 Fourier 級數**：在 $\lvert z\rvert=1.5$ 取 4096 個點做 FFT，得到的 Fourier 係數與 $c_nr^n$ 差距最大 $1.3\times10^{-16}$；這就是 [`Fourier-Series.md`](Fourier-Series.md) 的複指數展開與留數共用同一套公式的原因。
 - **換中心，級數跟著換**：同一個 $f$ 以 $z=1$ 為中心、在 $0<\lvert z-1\rvert<1$ 展開， $c_{-3},\dots,c_3=0,0,-1,-1,-1,-1,-1$（ $c_{-1}=-1$ 就是 $z=1$ 的留數，見 §6.1）。以 $z=3$ 為中心的 Taylor 級數， $\lvert c_n\rvert^{1/n}$ 在 $n=10,20,30,40$ 都等於 1.0，所以收斂半徑是 1：到最近奇點 $2$ 的距離。
 
 **記憶（未驗證）**：Taylor 定理（圓盤內全純的函數必能展開成冪級數，收斂半徑等於到最近奇點的距離）；Laurent 定理（環形區域 $r<\lvert z-a\rvert<R$ 內全純的函數必有唯一的 Laurent 展開， $r$ 與 $R$ 由內外奇點決定）；Casorati–Weierstrass 與 Picard 定理（本性奇點附近函數的行為極端複雜）；實變函數的 Taylor 級數不一定收斂到函數本身（例如 $e^{-1/x^2}$ 的 Taylor 級數是 0），複變函數沒有這個問題。
@@ -204,7 +204,7 @@ $$
 
 **記憶（未驗證）**：全純函數的 Fourier 係數指數衰減，衰減率由離單位圓最近的奇點決定（Paley–Wiener 型的結果）；Hardy 空間 $H^2$：圓盤內全純函數的邊界值，Fourier 係數只在 $n\ge0$ 非零；實函數的調和延拓是某個全純函數的實部；Gibbs 現象的極限值約為跳躍的 $0.0895$ 倍的兩邊（ $0.0895\times2=0.179$）。
 
-**沒有涵蓋**：Fourier 級數的收斂定理（Dirichlet、Fejér、Carleson）的證明、 $L^2$ 收斂與 Parseval 恆等式、Poisson 核的推導、Hardy 空間的嚴格定義、Paley–Wiener 定理的陳述、連續 Fourier 變換與 Laplace 變換；所有數值只涵蓋具體例子，不是一般性的證明。對照 `Fourier-Series.md`（Fourier 級數的推導與性質）。
+**沒有涵蓋**：Fourier 級數的收斂定理（Dirichlet、Fejér、Carleson）的證明、 $L^2$ 收斂與 Parseval 恆等式、Poisson 核的推導、Hardy 空間的嚴格定義、Paley–Wiener 定理的陳述、連續 Fourier 變換與 Laplace 變換；所有數值只涵蓋具體例子，不是一般性的證明。對照 [`Fourier-Series.md`](Fourier-Series.md)（Fourier 級數的推導與性質）。
 
 ---
 
@@ -314,12 +314,12 @@ $$
 
 | 筆記 | 關係 |
 |---|---|
-| `Euler-Identity.md` | $e^{i\theta}=\cos\theta+i\sin\theta$ 是複指數函數的基本例子 |
-| `Analytic-Continuation.md` | 全純函數由一小塊區域決定，所以可唯一地延拓；是複分析的核心技巧 |
-| `Zeta-Function.md`、`Riemann-Hypothesis.md` | $\zeta(s)$ 是複變數 $s$ 的函數，用解析延拓定義在整個複平面（除了 $s=1$ 的極點），零點的位置是黎曼猜想的內容 |
-| `Taylor.md` | 冪級數的收斂半徑由複平面的奇點決定（§5） |
-| `Fourier-Series.md`、`Harmonic-Analysis.md` | Fourier 與 Laplace 變換用複指數；留數常用來求反變換與實數積分 |
-| `Cauchy-Equation.md` | 其中提到 Cauchy–Riemann 方程 |
+| [`Euler-Identity.md`](Euler-Identity.md) | $e^{i\theta}=\cos\theta+i\sin\theta$ 是複指數函數的基本例子 |
+| [`Analytic-Continuation.md`](Analytic-Continuation.md) | 全純函數由一小塊區域決定，所以可唯一地延拓；是複分析的核心技巧 |
+| [`Zeta-Function.md`](Zeta-Function.md)、[`Riemann-Hypothesis.md`](Riemann-Hypothesis.md) | $\zeta(s)$ 是複變數 $s$ 的函數，用解析延拓定義在整個複平面（除了 $s=1$ 的極點），零點的位置是黎曼猜想的內容 |
+| [`Taylor.md`](Taylor.md) | 冪級數的收斂半徑由複平面的奇點決定（§5） |
+| [`Fourier-Series.md`](Fourier-Series.md)、[`Harmonic-Analysis.md`](Harmonic-Analysis.md) | Fourier 與 Laplace 變換用複指數；留數常用來求反變換與實數積分 |
+| [`Cauchy-Equation.md`](Cauchy-Equation.md) | 其中提到 Cauchy–Riemann 方程 |
 
 ---
 

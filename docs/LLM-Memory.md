@@ -98,7 +98,7 @@ H100 有 132 個 SM，若每個 SM 的暫存器 256 KB、共享記憶體 228 KB�
 | 啟動值 | 小 | 逐層用完即丟（記憶） |
 | 暫存緩衝、框架開銷 | 依實作 | 要預留一部分（記憶） |
 
-每 token 的 KV 為 $2 \times 80 \times 8 \times 128 \times 2$ B（K 與 V 兩份、80 層、8 個 KV 頭、128 維、bf16 兩個 bytes），等於 327,680 B。若改成 64 個 KV 頭（MHA）則是 2,621,440 B，剛好 8 倍（已驗證）。細節見 `KV-Cache.md` §5.1。
+每 token 的 KV 為 $2 \times 80 \times 8 \times 128 \times 2$ B（K 與 V 兩份、80 層、8 個 KV 頭、128 維、bf16 兩個 bytes），等於 327,680 B。若改成 64 個 KV 頭（MHA）則是 2,621,440 B，剛好 8 倍（已驗證）。細節見 [`KV-Cache.md` §5.1](KV-Cache.md#51-實際算一遍kv-cache-到底多大)。
 
 **decode 速度的上限（已驗證：算術）**：每步至少要讀完整份權重。
 
@@ -116,7 +116,7 @@ H100 有 132 個 SM，若每個 SM 的暫存器 256 KB、共享記憶體 228 KB�
 
 HBM 是 GPU 的主記憶體，KV cache 住在這裡。它有兩個獨立的影響：**容量**決定放得下多少，**頻寬**決定 decode 多快。以下數字都是用假設的規格算出來的算術，不是實測。
 
-**假設**：70B 等級 GQA 模型，bf16，每個 token 的 KV 為 327,680 B（`KV-Cache.md` §5.1）；8 張 GPU，每張 80 GB HBM、3.35 TB/s（規格依印象設定）；權重 140 GB。
+**假設**：70B 等級 GQA 模型，bf16，每個 token 的 KV 為 327,680 B（[`KV-Cache.md` §5.1](KV-Cache.md#51-實際算一遍kv-cache-到底多大)）；8 張 GPU，每張 80 GB HBM、3.35 TB/s（規格依印象設定）；權重 140 GB。
 
 **容量（算術已驗證）**
 
@@ -149,10 +149,10 @@ decode 每產生一個 token，要讀整份權重，再加上批次中每個請�
 | 手段 | 省容量 | 省頻寬 |
 |---|---|---|
 | GQA／MQA、KV 量化、滑動視窗 | 是 | 是 |
-| Paged Attention（`KV-Cache.md` §7.3） | 是（減少碎片） | 否 |
-| 前綴共享（`KV-Cache.md` §12.7） | 是 | 否（各請求仍各自讀完整 prefix，記憶） |
-| Flash Attention（`KV-Cache.md` §15.3） | 否 | 主要省 prefill 的矩陣讀寫，對 decode 幫助小 |
-| 多 GPU 切分（`KV-Cache.md` §12.9） | 是 | 是（總頻寬變大） |
+| Paged Attention（[`KV-Cache.md` §7.3](KV-Cache.md#73-paged-attention)） | 是（減少碎片） | 否 |
+| 前綴共享（[`KV-Cache.md` §12.7](KV-Cache.md#127-跨請求的-prefix-caching)） | 是 | 否（各請求仍各自讀完整 prefix，記憶） |
+| Flash Attention（[`KV-Cache.md` §15.3](KV-Cache.md#153-kv-cache-與-flash-attention-的分工)） | 否 | 主要省 prefill 的矩陣讀寫，對 decode 幫助小 |
+| 多 GPU 切分（[`KV-Cache.md` §12.9](KV-Cache.md#129-超長上下文與多-gpu-協同)） | 是 | 是（總頻寬變大） |
 
 **HBM 與 SRAM 不同**：HBM 容量大、較慢，KV cache 住在這裡；SRAM（晶片上快取，每個 SM 約數百 KB，記憶）極小但極快，Flash Attention 把分塊資料留在 SRAM 內。KV cache 放不進 SRAM，decode 每步都得從 HBM 讀它。
 
@@ -181,7 +181,7 @@ decode 每產生一個 token，要讀整份權重，再加上批次中每個請�
 
 以 top-k 為例：只讀 4,096 個 token 的 KV 共 1.34 GB，從 DRAM 讀約 3.4 ms，經 PCIe 約 21 ms，可以接受。代價是結果不再與完整 attention 精確相等，是近似，品質要另外驗證。
 
-此外，百萬 token 的 prefill 是 $n^2$ 級的計算（`KV-Cache.md` §12.9），那是算力問題，換成非 HBM 的記憶體不能解決，只會更慢。
+此外，百萬 token 的 prefill 是 $n^2$ 級的計算（[`KV-Cache.md` §12.9](KV-Cache.md#129-超長上下文與多-gpu-協同)），那是算力問題，換成非 HBM 的記憶體不能解決，只會更慢。
 
 ![HBM 對 KV cache 的影響：容量、每個 decode 步的頻寬分配、離開 HBM 後的讀取時間](figures/llmmem-hbm-tiers.svg)
 
@@ -249,7 +249,7 @@ $$
 
 可見切 8 張並不夠，要切到 64 張以上，還得再留空間給啟動值。代價是每一步要額外通訊（收集權重、同步梯度）。
 
-**其他切法**（`KV-Cache.md` §12.9 有圖）：
+**其他切法**（[`KV-Cache.md` §12.9](KV-Cache.md#129-超長上下文與多-gpu-協同) 有圖）：
 
 | 切法 | 切什麼 | 主要用途 |
 |---|---|---|
@@ -281,7 +281,7 @@ MoE 把每層的前饋網路換成多個「專家」，加一個 router；每個
 
 - 每個 token 的計算量與**啟用的參數**成正比：約 25.8 GFLOPs，是同總參數稠密模型（93.4 GFLOPs）的約 28%。
 - 記憶體容量與**總參數**成正比：下一個 token 可能選到任何專家，所以全部都得常駐。
-- KV cache 與 MoE 無關：MoE 只改前饋層，不改 attention。這組設定每 token 的 KV 為 131,072 B（已驗證：算術），所有 KV 的討論（`KV-Cache.md`）照舊適用。
+- KV cache 與 MoE 無關：MoE 只改前饋層，不改 attention。這組設定每 token 的 KV 為 131,072 B（已驗證：算術），所有 KV 的討論（[`KV-Cache.md`](KV-Cache.md)）照舊適用。
 
 我記得 DeepSeek-V3 約 671B 總參數、約 37B 啟用（記憶）：啟用比例約 5.5%，但 bf16 權重仍要約 1.34 TB，FP8 約 671 GB。
 
@@ -1185,7 +1185,7 @@ $T$ 越小，每個專家的負載隨機波動越大，同樣的 $cf$ 丟得越�
 | 資料 | 通常住在 | 為什麼 |
 |---|---|---|
 | 矩陣乘的 tile | 暫存器／共享記憶體 | 一個 kernel 內反覆使用 |
-| attention 分數塊（Flash Attention） | SRAM | 不寫回 HBM（`KV-Cache.md` §15） |
+| attention 分數塊（Flash Attention） | SRAM | 不寫回 HBM（[`KV-Cache.md` §15](KV-Cache.md#15-flash-attentionio-感知加速)） |
 | 權重 | HBM | 每步都要讀 |
 | KV cache | HBM（冷的可換出到 DRAM 或 SSD） | 每步都讀，頻寬是瓶頸 |
 | 啟動值（訓練） | HBM | 前向存、反向用 |
@@ -1236,7 +1236,7 @@ $$
 | 32,768 | 40 |
 | 131,072 | 10 |
 
-上下文拉長 32 倍，可並行請求就少約 32 倍。這就是長上下文服務昂貴的原因，也是 Paged Attention、前綴共享、KV 量化都有價值的原因（`KV-Cache.md` §5.1、§7.3、§12.7）。
+上下文拉長 32 倍，可並行請求就少約 32 倍。這就是長上下文服務昂貴的原因，也是 Paged Attention、前綴共享、KV 量化都有價值的原因（[`KV-Cache.md` §5.1](KV-Cache.md#51-實際算一遍kv-cache-到底多大)、§7.3、§12.7）。
 
 這個式子是理想值：沒有計入碎片、啟動值、通訊緩衝與負載波動。
 
@@ -1249,7 +1249,7 @@ $$
 | 「算力不夠才慢」 | decode 時常受 HBM 頻寬限制，不是算力（§3） |
 | 「GPU 有 80 GB 就能跑 70B」 | bf16 權重 140 GB，放不下一張；需量化或切分 |
 | 「訓練與推論吃的記憶體差不多」 | 訓練每參數約 16 B 的狀態，推論權重只要 2 B，差近一個數量級 |
-| 「Flash Attention 能縮小 KV cache」 | 不能；它省的是 attention 的中間矩陣（`KV-Cache.md` §15.3） |
+| 「Flash Attention 能縮小 KV cache」 | 不能；它省的是 attention 的中間矩陣（[`KV-Cache.md` §15.3](KV-Cache.md#153-kv-cache-與-flash-attention-的分工)） |
 | 「批次加大就能一直省頻寬」 | 只攤薄權重的讀取；各請求的 KV 無法共攤 |
 | 「放不進 HBM 就放 DRAM，只是慢一點」 | 慢一到三個數量級，且每步都付一次 |
 | 「MoE 模型只用部分專家，所以記憶體也小」 | 所有專家都要常駐，省的是計算；批次大時 decode 的讀取也接近全部專家（§5.1） |
@@ -1269,4 +1269,4 @@ $$
 - **記憶（未驗證）**：所有硬體規格（H100 的容量與頻寬）；混合精度 Adam 的 16 B/參數配置；每層啟動值的估算式；ZeRO、LoRA、QLoRA 的做法與細節；MoE 的真實路由偏斜、專家並行與 all-to-all 的實際成本、各模型的並行方式組合、DeepSeek-V3 的參數與專家數；各種路由方式（Expert Choice、雜湊路由、共享專家）、輔助損失的標準形式、Router 訓練不穩的嚴重程度；各系統具體的平衡策略與平衡對品質的實際影響；Expert Choice 的原始論文細節與各模型是否採用；DeepSeekMoE 的實際設定與共享專家、細粒度專家提升品質的說法；輔助損失的標準形式與係數、z-loss 的定義、偏置調整的效果；補零緩衝區與固定訊息大小的實作、推論時的容量設定；各系統的丟棄順序與 dropless 的實作、訓練與推論落差的影響；張量並行通常限於 NVLink 內；效率與利用率的說法。
 - **未計入**：暫存緩衝、碎片、通訊與換入換出的重疊、kernel 的實際頻寬利用率、不同加速器（TPU 等）的差異。
 
-**相關筆記**：`KV-Cache.md`（KV cache、Paged Attention、Flash Attention、HBM 的容量與頻寬、超長上下文）、`Backpropagation.md`（啟動值為何要存）、`Gradient-Descent.md`（優化器）。
+**相關筆記**：[`KV-Cache.md`](KV-Cache.md)（KV cache、Paged Attention、Flash Attention、HBM 的容量與頻寬、超長上下文）、[`Backpropagation.md`](Backpropagation.md)（啟動值為何要存）、[`Gradient-Descent.md`](Gradient-Descent.md)（優化器）。

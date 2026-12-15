@@ -1,6 +1,6 @@
 # 冰雹猜想（續）：第 3 章前半——基本概念與特殊數列（§3.0–§3.12）
 
-本檔是 [Collatz.md](Collatz.md) 第 3 章的前半：先定義 Syracuse 映射與等價陳述，再用 §3.0 總表對照 Collatz 與各種特殊數列（§3.3–§3.12：Mersenne、Fibonacci、Lucas、Catalan、Bernoulli、Euler 數與 e、Stirling、Pell、Motzkin、Fermat）。第 3 章的後半（§3.13–§3.26：函數、變換與算子）在 [Collatz-Functions.md](Collatz-Functions.md)。**小節編號不變**：`Collatz.md` 的第 1、2、4–11 章引用的「§3.x」，都在這兩個檔案。
+本檔是 [Collatz.md](Collatz.md) 第 3 章的前半：先定義 Syracuse 映射與等價陳述，再用 §3.0 總表對照 Collatz 與各種特殊數列（§3.3–§3.12：Mersenne、Fibonacci、Lucas、Catalan、Bernoulli、Euler 數與 e、Stirling、Pell、Motzkin、Fermat）。第 3 章的後半（§3.13–§3.26：函數、變換與算子）在 [Collatz-Functions.md](Collatz-Functions.md)。**小節編號不變**：[`Collatz.md`](Collatz.md) 的第 1、2、4–11 章引用的「§3.x」，都在這兩個檔案。
 
 拆檔的原因：我觀察到單頁公式超過約 1800 個時，GitHub 會有大量公式顯示 "Unable to render expression"（這是觀察，不是官方說明），所以把第 3 章分成兩個檔案，每個檔案約 1000 到 1200 個公式。
 

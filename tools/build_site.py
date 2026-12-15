@@ -185,17 +185,26 @@ class Site:
         md = make_md()
         tokens = md.parse(text)
         title, toc, out_tokens, n, i = None, [], [], 0, 0
+        used_ids = {}
         while i < len(tokens):
             t = tokens[i]
             if t.type == "heading_open":
                 level = int(t.tag[1])
                 inline = tokens[i + 1]
+                # GitHub 風格的標題錨點（與 GitHub、tools/build.js 一致），讓筆記間的 X.md#錨點 連結在網頁版也能跳到對應章節。
+                # h1 雖然不輸出，仍要參與重複計數，才會與 GitHub 的 -1、-2 後綴一致。
+                gh_text = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", inline.content)
+                gh_base = re.sub(r"[^\w\- ]", "", re.sub(r"[`*]", "", gh_text).strip().lower()).replace(" ", "-")
+                gh_k = used_ids.get(gh_base, 0)
+                used_ids[gh_base] = gh_k + 1
+                gh_id = gh_base if gh_k == 0 else f"{gh_base}-{gh_k}"
                 if level == 1 and title is None:
                     title = clean_heading(inline.content)
                     i += 3  # 略過 h1 的 open / inline / close，標題改由頁首顯示
                     continue
                 n += 1
-                sid = f"sec-{n}"
+                # 標題含數學式（MATHPH 佔位）時，無法算出與 GitHub 相同的錨點，退回流水號。
+                sid = gh_id if gh_base and "mathph" not in gh_base else f"sec-{n}"
                 t.attrSet("id", sid)
                 if level in (2, 3):
                     toc.append((level, sid, clean_heading(inline.content)))

@@ -177,7 +177,7 @@ $2\times n$ 的長條用 $1\times2$ 的骨牌鋪滿，有幾種鋪法？我不�
 |---|---|---|---|---|
 | 路線數 | 12 | 181,440 | 43,589,145,600 | 60,822,550,204,416,000 |
 
-$n=20$ 就有約 $6.08\times10^{16}$ 條路線，無法窮舉。這是許多 NP-hard 問題難的來源，見 `NP.md`。階乘增長得比指數還快（記憶）。
+$n=20$ 就有約 $6.08\times10^{16}$ 條路線，無法窮舉。這是許多 NP-hard 問題難的來源，見 [`NP.md`](NP.md)。階乘增長得比指數還快（記憶）。
 
 ---
 
@@ -210,4 +210,4 @@ $n=20$ 就有約 $6.08\times10^{16}$ 條路線，無法窮舉。這是許多 NP-
 - **記憶（未驗證）**：容斥原理與錯排公式、 $D_n/n!\to1/e$、錯排遞迴式、Stirling 公式、Catalan 數的其他組合解釋、Fibonacci 遞迴的推導、鴿籠原理的證明、更大的 Ramsey 數、組合優化與 NP-hard 的關係。
 - **未涵蓋**：圖論、生成函數、Burnside 引理與 Pólya 計數、極值組合學、組合設計、更一般的 Ramsey 理論。
 
-**相關筆記**：`NP.md`（組合爆炸與 NP-hard 問題）、`Group-Theory.md`（群論中的計數）、`Prime-Theory.md`、`Markov-Chain.md`（機率）。
+**相關筆記**：[`NP.md`](NP.md)（組合爆炸與 NP-hard 問題）、[`Group-Theory.md`](Group-Theory.md)（群論中的計數）、[`Prime-Theory.md`](Prime-Theory.md)、[`Markov-Chain.md`](Markov-Chain.md)（機率）。

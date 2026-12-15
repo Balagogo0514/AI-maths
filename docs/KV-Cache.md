@@ -646,7 +646,7 @@ decode 每一步只產生 1 個 token，卻要把整份模型權重讀一遍，�
 
 **一句話**：百萬 token 時，cache 要幾百 GB、prefill 要 n 的平方的計算；用 tensor 與 pipeline 把模型放下，再用序列 parallel 把 token 切到多張卡上平行算 attention，並盡量把 cache 縮小。
 
-**HBM 的容量與頻寬**：KV cache 住在 HBM，HBM 的容量決定放得下多少、頻寬決定 decode 多快，離開 HBM 後的代價，以及百萬 token 的情況，已移至 `LLM-Memory.md` §3.1。
+**HBM 的容量與頻寬**：KV cache 住在 HBM，HBM 的容量決定放得下多少、頻寬決定 decode 多快，離開 HBM 後的代價，以及百萬 token 的情況，已移至 [`LLM-Memory.md` §3.1](LLM-Memory.md#31-hbm-的容量與頻寬對-kv-cache-的影響)。
 
 ---
 

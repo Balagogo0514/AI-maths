@@ -46,13 +46,13 @@ $$
 \frac{\partial L}{\partial x_i}=\sum_{j=1}^{m}\frac{\partial L}{\partial u_j}\,\frac{\partial u_j}{\partial x_i}.
 $$
 
-向量形式：複合函數的雅可比矩陣是各層雅可比矩陣的乘積， $J_{g\circ f}=J_g\,J_f$。這部分的定義與例子見 `Matrix-Jacobian.md` §5，證明見 `Chain-Rule.md`。
+向量形式：複合函數的雅可比矩陣是各層雅可比矩陣的乘積， $J_{g\circ f}=J_g\,J_f$。這部分的定義與例子見 [`Matrix-Jacobian.md` §5](Matrix-Jacobian.md#5-鏈式法則與反向傳播)，證明見 [`Chain-Rule.md`](Chain-Rule.md)。
 
 ---
 
 ## 2. 前向傳播與計算圖
 
-沿用 `Backpropagation.md` §1 的記號。對第 $l$ 層：
+沿用 [`Backpropagation.md` §1](Backpropagation.md#1-前向傳播與問題設定) 的記號。對第 $l$ 層：
 
 $$
 z^{(l)}=W^{(l)}a^{(l-1)}+b^{(l)},\qquad a^{(l)}=\phi^{(l)}\big(z^{(l)}\big),\qquad a^{(0)}=x.
@@ -76,7 +76,7 @@ $$
 \delta^{(l)}=\Big(W^{(l+1)}\,\mathrm{diag}\big(\phi'(z^{(l)})\big)\Big)^{\!\top}\delta^{(l+1)}=\big(W^{(l+1)\top}\delta^{(l+1)}\big)\odot\phi'\big(z^{(l)}\big).
 $$
 
-最後一個等號用了：對角矩陣乘向量，等於逐元素相乘。這正是 `Backpropagation.md` §3 的遞迴式。參數梯度是鏈式法則的最後一步：因為 $z^{(l)}_i=\sum_k W^{(l)}_{ik}a^{(l-1)}_k+b^{(l)}_i$，所以 $\partial z^{(l)}_i/\partial W^{(l)}_{ik}=a^{(l-1)}_k$，得到
+最後一個等號用了：對角矩陣乘向量，等於逐元素相乘。這正是 [`Backpropagation.md` §3](Backpropagation.md#3-由輸出層開始的遞迴推導) 的遞迴式。參數梯度是鏈式法則的最後一步：因為 $z^{(l)}_i=\sum_k W^{(l)}_{ik}a^{(l-1)}_k+b^{(l)}_i$，所以 $\partial z^{(l)}_i/\partial W^{(l)}_{ik}=a^{(l-1)}_k$，得到
 
 $$
 \frac{\partial\mathcal{L}}{\partial W^{(l)}}=\delta^{(l)}\big(a^{(l-1)}\big)^{\top},\qquad
@@ -157,11 +157,11 @@ $$
 | 從輸出端往回乘（反向） | 列向量乘矩陣 | 2,010 |
 | 從輸入端往前乘（前向，40 個輸入方向） | 矩陣乘矩陣 | 80,400 |
 
-兩種順序的結果與整條鏈的乘積相同（已驗證）。比值 $40=$ 輸入個數 $\div$ 輸出個數。輸出是純量的損失、參數很多時，從輸出端往回乘每步只需要向量乘矩陣，這就是反向傳播（反向模式自動微分）的優勢，與 `Matrix-Jacobian.md` §5 的前向／反向模式一致。
+兩種順序的結果與整條鏈的乘積相同（已驗證）。比值 $40=$ 輸入個數 $\div$ 輸出個數。輸出是純量的損失、參數很多時，從輸出端往回乘每步只需要向量乘矩陣，這就是反向傳播（反向模式自動微分）的優勢，與 [`Matrix-Jacobian.md` §5](Matrix-Jacobian.md#5-鏈式法則與反向傳播) 的前向／反向模式一致。
 
-這只是稠密隨機矩陣的乘加次數，不是真實網路的 FLOPs；`Backpropagation.md` §4 所說「反向傳播的成本與前向同階」，我沒有核對。
+這只是稠密隨機矩陣的乘加次數，不是真實網路的 FLOPs；[`Backpropagation.md` §4](Backpropagation.md#4-矩陣化觀點與計算效率) 所說「反向傳播的成本與前向同階」，我沒有核對。
 
-**重用中間結果（記憶）**：反向傳播能每層只算一次，是因為前向傳播已經保存了 $z^{(l)}$ 與 $a^{(l)}$，遞迴時直接取用。這是以記憶體換計算，也是大模型需要 checkpointing 的原因（見 `Backpropagation.md` §7）。
+**重用中間結果（記憶）**：反向傳播能每層只算一次，是因為前向傳播已經保存了 $z^{(l)}$ 與 $a^{(l)}$，遞迴時直接取用。這是以記憶體換計算，也是大模型需要 checkpointing 的原因（見 [`Backpropagation.md` §7](Backpropagation.md#7-研究與工程上的意義)）。
 
 ---
 
@@ -176,7 +176,7 @@ $$
 | sigmoid，權重 $\mathcal{N}(0,1/n)$ | 約 $7.3\times10^{-13}$、 $6.0\times10^{-13}$、 $8.2\times10^{-13}$ |
 | ReLU，He 初始化，權重 $\mathcal{N}(0,2/n)$ | 約 4.33、0.15、1.54 |
 
-sigmoid 的導數 $\sigma'=\sigma(1-\sigma)\le\tfrac14$，每一層的局部導數因子都不超過四分之一（還要再乘上權重的作用），實際上 20 層之後 $\delta$ 小了約十二個數量級（這是上表的觀察，不是由上界推出的）；ReLU 加 He 初始化則維持在同一數量級。只試了這兩種激活函數與一種初始化，不代表一般情形；文件 `Backpropagation.md` §7 說激活函數選擇、初始化、殘差連接都在改善這件事，我沒有逐項驗證。
+sigmoid 的導數 $\sigma'=\sigma(1-\sigma)\le\tfrac14$，每一層的局部導數因子都不超過四分之一（還要再乘上權重的作用），實際上 20 層之後 $\delta$ 小了約十二個數量級（這是上表的觀察，不是由上界推出的）；ReLU 加 He 初始化則維持在同一數量級。只試了這兩種激活函數與一種初始化，不代表一般情形；文件 [`Backpropagation.md` §7](Backpropagation.md#7-研究與工程上的意義) 說激活函數選擇、初始化、殘差連接都在改善這件事，我沒有逐項驗證。
 
 ---
 
@@ -184,7 +184,7 @@ sigmoid 的導數 $\sigma'=\sigma(1-\sigma)\le\tfrac14$，每一層的局部導�
 
 - **要求每一步可微**。ReLU 在 0 點不可微：我驗證了右導數是 1、左導數是 0。框架會約定一個值（常取 0，記憶）；§4 的例子裡 $z^{(1)}$ 都不在 0，沒有碰到這個問題。
 - **離散運算**（如取最大值的位置、四捨五入）沒有有用的導數，鏈式法則在這裡不能直接用（記憶）。
-- **數值微分只是檢查工具**：每個參數都要做兩次前向傳播，成本隨參數數量線性增加（見 `Backpropagation.md` §6），所以不用來訓練。
+- **數值微分只是檢查工具**：每個參數都要做兩次前向傳播，成本隨參數數量線性增加（見 [`Backpropagation.md` §6](Backpropagation.md#6-數值微分與反向傳播的差異)），所以不用來訓練。
 
 ---
 
@@ -217,4 +217,4 @@ sigmoid 的導數 $\sigma'=\sigma(1-\sigma)\le\tfrac14$，每一層的局部導�
 - **記憶（未驗證）**：反向傳播屬於反向模式自動微分、殘差連接的梯度累加、各框架在 ReLU 的 0 點的約定、離散運算沒有有用導數、checkpointing 以計算換記憶體。
 - **未涵蓋**：卷積、循環、注意力與層正規化的反向傳播、批次與矩陣微積分的嚴格形式、混合精度與數值穩定性、高階導數。
 
-**相關筆記**：`Backpropagation.md`（反向傳播介紹）、`Chain-Rule.md`（鏈式法則的定義與證明）、`Matrix-Jacobian.md`（雅可比矩陣與前向／反向模式）、`Gradient-Descent.md`（用梯度更新參數）、`Activation-Function.md`（激活函數與導數）、`Loss-Function.md`（損失函數）。
+**相關筆記**：[`Backpropagation.md`](Backpropagation.md)（反向傳播介紹）、[`Chain-Rule.md`](Chain-Rule.md)（鏈式法則的定義與證明）、[`Matrix-Jacobian.md`](Matrix-Jacobian.md)（雅可比矩陣與前向／反向模式）、[`Gradient-Descent.md`](Gradient-Descent.md)（用梯度更新參數）、[`Activation-Function.md`](Activation-Function.md)（激活函數與導數）、[`Loss-Function.md`](Loss-Function.md)（損失函數）。

@@ -132,7 +132,7 @@ $$
 (1-x-x^2)\,A(x)=x\quad\Longrightarrow\quad A(x)=\frac{x}{1-x-x^2}
 $$
 
-我驗證了 $(1-x-x^2)A(x)=x$（係數為 $0,1,0,0,0,0$）。展開 $\frac{x}{1-x-x^2}$ 就是 Fibonacci 數，並且與 Binet 公式 $F_n=\frac{\varphi^n-\psi^n}{\sqrt5}$ 在 $n\le20$ 一致（ $\varphi,\psi=\frac{1\pm\sqrt5}{2}$）。骨牌鋪法 $n=1$ 到 $8$ 的 1, 2, 3, 5, 8, 13, 21, 34 就是 $F_2$ 到 $F_9$（見 `Combinatorics.md`）。
+我驗證了 $(1-x-x^2)A(x)=x$（係數為 $0,1,0,0,0,0$）。展開 $\frac{x}{1-x-x^2}$ 就是 Fibonacci 數，並且與 Binet 公式 $F_n=\frac{\varphi^n-\psi^n}{\sqrt5}$ 在 $n\le20$ 一致（ $\varphi,\psi=\frac{1\pm\sqrt5}{2}$）。骨牌鋪法 $n=1$ 到 $8$ 的 1, 2, 3, 5, 8, 13, 21, 34 就是 $F_2$ 到 $F_9$（見 [`Combinatorics.md`](Combinatorics.md)）。
 
 ### 4.2 Catalan（已驗證）
 
@@ -142,7 +142,7 @@ $$
 C(x)=1+xC(x)^2
 $$
 
-（記憶：標準推導）。我用這個遞迴算出 $1,1,2,5,14,42,132,429,1430,4862$，與封閉式 $\frac{1}{n+1}\binom{2n}{n}$ 逐項相同，也與 `Combinatorics.md` 窮舉括號配對得到的 1、2、5、14、42、132 一致。解這個二次方程得到 $C(x)=\dfrac{1-\sqrt{1-4x}}{2x}$（記憶）。
+（記憶：標準推導）。我用這個遞迴算出 $1,1,2,5,14,42,132,429,1430,4862$，與封閉式 $\frac{1}{n+1}\binom{2n}{n}$ 逐項相同，也與 [`Combinatorics.md`](Combinatorics.md) 窮舉括號配對得到的 1、2、5、14、42、132 一致。解這個二次方程得到 $C(x)=\dfrac{1-\sqrt{1-4x}}{2x}$（記憶）。
 
 ---
 
@@ -160,7 +160,7 @@ $$
 1,\ 0,\ 1,\ 2,\ 9,\ 44,\ 265,\ 1854,\ 14833
 $$
 
-與 `Combinatorics.md` 窮舉得到的錯排數完全相同。而且 $e^{-x}$ 的係數 $\frac{(-1)^k}{k!}$ 正好是容斥原理裡的交錯和，說明生成函數把容斥一次做完。
+與 [`Combinatorics.md`](Combinatorics.md) 窮舉得到的錯排數完全相同。而且 $e^{-x}$ 的係數 $\frac{(-1)^k}{k!}$ 正好是容斥原理裡的交錯和，說明生成函數把容斥一次做完。
 
 ---
 
@@ -229,7 +229,7 @@ Dirichlet 級數 $\sum n^{-s}$ 是另一種生成函數（以 $n^{-s}$ 為位置
 | $P(2\mid N,\ 3\mid N)$ | 0.02778 | $2^{-2}\cdot3^{-2}$ |
 | $N$ 無平方因子的機率 $P(N\ \mathrm{squarefree})$ | 0.923938 | $1/\zeta(4)=0.923938$ |
 
-這些吻合顯示：在 zeta 分佈下，不同質數的指數彼此獨立，而且質數 $p$ 的指數服從幾何分佈， $P(v_p\ge k)=p^{-ks}$（記憶）。我只驗證了質數 2 與 3 的幾個事件，獨立性的一般論證為記憶。這正是 Euler 乘積的機率解讀（見 `Zeta-Function.md` §3）：
+這些吻合顯示：在 zeta 分佈下，不同質數的指數彼此獨立，而且質數 $p$ 的指數服從幾何分佈， $P(v_p\ge k)=p^{-ks}$（記憶）。我只驗證了質數 2 與 3 的幾個事件，獨立性的一般論證為記憶。這正是 Euler 乘積的機率解讀（見 [`Zeta-Function.md` §3](Zeta-Function.md#3-euler-乘積整數與質數的橋)）：
 
 $$
 \zeta(s)=\prod_p\frac{1}{1-p^{-s}}
@@ -245,7 +245,7 @@ Erdős 的想法（記憶）：隨機染色後，如果「出現壞結構的期�
 |---|---|---|
 | 4 | $\binom{n}{4}\cdot2^{-5}<1$，我算出最大的 $n$ 是 6 | $R(4,4)>6$ |
 
-我記得實際 $R(4,4)=18$（記憶，沒有核對），所以這個機率方法給的下界很粗略，但它不用構造出具體的染法。另外，隨機 2 染色下 $K_5$ 的單色三角形期望數是 $\binom{5}{3}/4=2.5$， $K_6$ 是 5.0（已驗證：算術）；期望大於 0 並不保證每次都出現，而 `Combinatorics.md` 的窮舉確認了 $K_6$ 一定出現。
+我記得實際 $R(4,4)=18$（記憶，沒有核對），所以這個機率方法給的下界很粗略，但它不用構造出具體的染法。另外，隨機 2 染色下 $K_5$ 的單色三角形期望數是 $\binom{5}{3}/4=2.5$， $K_6$ 是 5.0（已驗證：算術）；期望大於 0 並不保證每次都出現，而 [`Combinatorics.md`](Combinatorics.md) 的窮舉確認了 $K_6$ 一定出現。
 
 未涵蓋：機率生成函數的更多性質（和的分佈、分支過程）、中央極限定理、大數定律、特徵函數與矩母函數、機率論的公理化（測度論）；zeta 分佈的驗證只到 $n\le10^6$，獨立性只檢查了質數 2 與 3 的幾個事件。
 
@@ -253,7 +253,7 @@ Erdős 的想法（記憶）：隨機染色後，如果「出現壞結構的期�
 
 ## 7. 讀出增長速度：奇點
 
-生成函數是解析函數，最近的奇點決定係數的增長速度（記憶：標準結果；與 `Analytic-Continuation.md` §6.4 「收斂半徑等於到最近奇點的距離」是同一件事）：
+生成函數是解析函數，最近的奇點決定係數的增長速度（記憶：標準結果；與 [`Analytic-Continuation.md` §6.4](Analytic-Continuation.md#64-延拓能走多遠) 「收斂半徑等於到最近奇點的距離」是同一件事）：
 
 | 生成函數 | 最近奇點 | 係數增長 | 驗證 |
 |---|---|---|---|
@@ -305,4 +305,4 @@ Erdős 的想法（記憶）：隨機染色後，如果「出現壞結構的期�
 - **記憶（未驗證）**：組合操作與代數運算的對應、Euler 的分拆乘積、Catalan 的函數方程式與解、指數生成函數的形式、Hardy–Ramanujan 公式、奇點分析與增長速度的對應、自然邊界；機率生成函數的性質（期望等於 $G'(1)$）、Poisson 極限、期望的線性、Dyck 路徑與隨機漫步的對應、zeta 分佈的獨立性、Erdős 機率方法與 $R(4,4)=18$。
 - **未涵蓋**：中央極限定理、大數定律、特徵函數與矩母函數；多變數生成函數、Lagrange 反演、轉移矩陣方法、符號方法（Flajolet–Sedgewick）、更精確的奇點分析（Darboux 方法）。
 
-**相關筆記**：`Combinatorics.md`（計數、Fibonacci、Catalan、錯排的窮舉）、`Analytic-Continuation.md`（收斂半徑與奇點）、`Taylor.md`（冪級數）、`Zeta-Function.md`（Dirichlet 級數，另一種生成函數；Euler 乘積）、`Markov-Chain.md`、`Gaussian-distribution.md`（機率與統計）。
+**相關筆記**：[`Combinatorics.md`](Combinatorics.md)（計數、Fibonacci、Catalan、錯排的窮舉）、[`Analytic-Continuation.md`](Analytic-Continuation.md)（收斂半徑與奇點）、[`Taylor.md`](Taylor.md)（冪級數）、[`Zeta-Function.md`](Zeta-Function.md)（Dirichlet 級數，另一種生成函數；Euler 乘積）、[`Markov-Chain.md`](Markov-Chain.md)、[`Gaussian-distribution.md`](Gaussian-distribution.md)（機率與統計）。

@@ -194,7 +194,7 @@ Euler 乘積只做了前兩步：它讓 ζ 與質數連結，但後面幾步（�
 
 **關鍵缺口： $\mathrm{Re}\,s=1$ 上沒有零點**
 
-PNT 等價於「 $\zeta(1+it)\neq0$ 對所有實數 $t$ 成立」（記憶：標準結果）。這需要兩件事：ζ 延拓到 $\mathrm{Re}\,s=1$（Euler 乘積在邊界上失效，要用延拓）；以及證明這條線上沒有零點（de la Vallée Poussin 的方法，記憶）。我在 $t\in[0.5,100]$ 取 4000 個點， $|\zeta(1+it)|$ 的最小值是 0.3261（在 $t\approx14.11$，見 `Analytic-Continuation.md` §5.8，已驗證）；離 0 很遠，與「這條線上無零點」一致，但這只是取樣，不是證明。
+PNT 等價於「 $\zeta(1+it)\neq0$ 對所有實數 $t$ 成立」（記憶：標準結果）。這需要兩件事：ζ 延拓到 $\mathrm{Re}\,s=1$（Euler 乘積在邊界上失效，要用延拓）；以及證明這條線上沒有零點（de la Vallée Poussin 的方法，記憶）。我在 $t\in[0.5,100]$ 取 4000 個點， $|\zeta(1+it)|$ 的最小值是 0.3261（在 $t\approx14.11$，見 [`Analytic-Continuation.md` §5.8](Analytic-Continuation.md#58-與黎曼猜想的關係)，已驗證）；離 0 很遠，與「這條線上無零點」一致，但這只是取樣，不是證明。
 
 **與黎曼猜想的關係**
 
@@ -257,7 +257,7 @@ $$
 | $\zeta(-3)$ | $0.0083333333$ | $=1/120$ |
 | $\zeta(-2)$ | $0$ | 平凡零點 |
 
-**一個常見誤解**： $\zeta(-1)=-1/12$ 是延拓後的值，不是 $1+2+3+\cdots$ 的和。後者是發散級數，沒有和。詳見 `Analytic-Continuation.md` §5。
+**一個常見誤解**： $\zeta(-1)=-1/12$ 是延拓後的值，不是 $1+2+3+\cdots$ 的和。後者是發散級數，沒有和。詳見 [`Analytic-Continuation.md` §5](Analytic-Continuation.md#5-例子三黎曼-zeta-函數)。
 
 ### 5.2 零點（已驗證）
 
@@ -276,7 +276,7 @@ $$
 
 ### 5.3 黎曼猜想
 
-**黎曼猜想**說：所有非平凡零點的實部都是 $\tfrac12$。這是開放問題，見 `Riemann-Hypothesis.md`；到 $T=300$ 的數值檢查見 `Analytic-Continuation.md` §5.8。
+**黎曼猜想**說：所有非平凡零點的實部都是 $\tfrac12$。這是開放問題，見 [`Riemann-Hypothesis.md`](Riemann-Hypothesis.md)；到 $T=300$ 的數值檢查見 [`Analytic-Continuation.md` §5.8](Analytic-Continuation.md#58-與黎曼猜想的關係)。
 
 ---
 
@@ -320,4 +320,4 @@ $$
 - **記憶（未驗證）**：收斂條件、 $s=1$ 是唯一極點、延拓到整個平面、Euler 乘積的證明、 $\zeta(3)$ 無理數、偶數點的 Bernoulli 數公式、互質機率的推導、零點與質數定理的關係、Casimir 效應；質數定理的邏輯鏈（Perron 公式、移動積分線）、PNT 與 $\mathrm{Re}\,s=1$ 無零點的等價、Chebyshev 的界、Mertens 常數、Euler 的無窮多質數論證。
 - **未涵蓋**：Hurwitz zeta、Dirichlet L 函數、多重 zeta 值，以及 zeta 函數在物理中的細節；質數定理的基本證明（Erdős–Selberg）、Tauberian 方法、算術級數中的質數。
 
-**相關筆記**：`Riemann-Hypothesis.md`（零點與黎曼猜想）、`Analytic-Continuation.md`（延拓、函數方程式、與黎曼猜想的關係）、`Prime-Theory.md`（質數的性質）、`Harmonic-Analysis.md`、`Taylor.md`。
+**相關筆記**：[`Riemann-Hypothesis.md`](Riemann-Hypothesis.md)（零點與黎曼猜想）、[`Analytic-Continuation.md`](Analytic-Continuation.md)（延拓、函數方程式、與黎曼猜想的關係）、[`Prime-Theory.md`](Prime-Theory.md)（質數的性質）、[`Harmonic-Analysis.md`](Harmonic-Analysis.md)、[`Taylor.md`](Taylor.md)。

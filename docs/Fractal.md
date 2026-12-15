@@ -386,7 +386,7 @@ $$
 
 **一個真正的連結**：整數分解的 Pollard rho 用偽隨機數列 $x_{i+1}=x_i^2+c\bmod n$，這與 §5 的 Mandelbrot 集合、Julia 集的複數映射 $z\mapsto z^2+c$ 是同一族二次映射，只是放在有限環 $\mathbb{Z}/n$ 上。在有限域 $\mathbb{F}_p$ 上，這個映射的軌道會繞圈，圈與尾巴的長度約 $\sqrt{p}$ 量級；分析時把它當成「隨機映射」（記憶）。
 
-**實測（已驗證，見 `Group-Theory-Cryptography.md` §6.9）**：七種 $n=p\times q$，rho 分解的平均輪數約是 $\sqrt{p}$（ $p$ 為較小因數）的 0.6 到 1.3 倍。
+**實測（已驗證，見 [`Group-Theory-Cryptography.md` §6.9](Group-Theory-Cryptography.md#69-lehman-分解法與-pollard-rho-分解法的關係)）**：七種 $n=p\times q$，rho 分解的平均輪數約是 $\sqrt{p}$（ $p$ 為較小因數）的 0.6 到 1.3 倍。
 
 **但這是動力系統的觀點，與碎形的幾何無關**：碎形的「自相似、非整數維度」在這裡沒有用到，共用的只是映射本身。這個連結也不能當作「碎形幫助了密碼學」的證據。
 

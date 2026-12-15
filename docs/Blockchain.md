@@ -784,7 +784,7 @@ DDoS 本身不給你任何一條鏈，但它能讓一個「不到 51%」的攻�
 - **時程爭議很大**：Lopp、Back 認為威脅還要數十年；Charles Edwards 主張 2028 年前沒遷移的幣應銷毀；BIP-360 共同作者 Heilman 說精確預測不可靠。
 - **強制遷移的治理爭議**：BIP-361 提案在有抗量子地址後，經過多年窗口，舊的 ECDSA 與 Schnorr 花費將失效；批評者說這像有期限的沒收，支持者說另一種選擇是一次量子盜竊影響約 670 萬 BTC。Galaxy Research 估計即使所有活躍用戶都遷移，仍至少有 260 萬 BTC 留在易受攻擊的狀態。Cointelegraph 報導 Taproot 占交易比例由 2024 年 42% 降到 20%（單一來源）。
 - 來源：[Decrypt](https://decrypt.co/358068/bitcoin-quantum-fix-experts-diverge-urgency-threat?amp=1&rand=52368)、[Galaxy Research](https://www.galaxy.com/insights/research/bitcoin-quantum-computing-risk)、[Cointelegraph 對 BIP-360 的說明](https://cointelegraph.com/features/bitcoin-s-quantum-upgrade-path-what-bip-360-changes-and-what-it-does-not)。各來源對 Core 開發者是否「忽視」量子提案說法不一，細節要查原始提案。
-- 技術面見 §13 與 `Group-Theory-Cryptography.md` §6.22 到 §6.26。
+- 技術面見 §13 與 [`Group-Theory-Cryptography.md` §6.22](Group-Theory-Cryptography.md#622-rsa-與-shor-演算法的關係) 到 §6.26。
 
 **3. 監管與穩定幣：規則出來了，執行才是難題（搜尋，資料多為 2025 年底到 2026 年初）**：
 

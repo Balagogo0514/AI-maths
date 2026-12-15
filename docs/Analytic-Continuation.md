@@ -249,7 +249,7 @@ $\xi(0)$ 與 $\xi(1)$ 都是 $0.5$： $s=1$ 的極點被 $(s-1)$ 因子抵消，
 | 平凡零點 | $-2,-4,-6,\dots$（驗證 $\zeta(-2)=\zeta(-4)=\zeta(-6)=0$） | 函數方程式中的 $\sin(\pi s/2)$ 因子 |
 | 非平凡零點 | 臨界帶內，關於直線 $\mathrm{Re}\,s=\tfrac12$ 對稱 | $\xi(s)=\xi(1-s)$ 加 $\overline{\zeta(s)}=\zeta(\bar s)$ |
 
-**黎曼猜想**說：所有非平凡零點的實部都是 $\frac12$（開放問題，見 `Riemann-Hypothesis.md`）。我驗證第一個零點確實在 $0.5+14.1347251417i$，但這當然不是證明。
+**黎曼猜想**說：所有非平凡零點的實部都是 $\frac12$（開放問題，見 [`Riemann-Hypothesis.md`](Riemann-Hypothesis.md)）。我驗證第一個零點確實在 $0.5+14.1347251417i$，但這當然不是證明。
 
 ### 5.7 零點在原級數看不到（已驗證）
 
@@ -498,12 +498,12 @@ $$
 
 ## 7. 為什麼重要
 
-- **zeta 函數與黎曼猜想**：黎曼猜想談的是延拓後的 $\zeta(s)$ 在臨界帶 $0<\mathrm{Re}\,s<1$ 的零點；原本的級數在那裡根本沒有定義。見 `Riemann-Hypothesis.md`。
+- **zeta 函數與黎曼猜想**：黎曼猜想談的是延拓後的 $\zeta(s)$ 在臨界帶 $0<\mathrm{Re}\,s<1$ 的零點；原本的級數在那裡根本沒有定義。見 [`Riemann-Hypothesis.md`](Riemann-Hypothesis.md)。
 - **函數方程式與對稱性**：延拓讓人能發現 $s \leftrightarrow 1-s$ 的對稱（見 §5.2）。
 - **發散級數的正則化**：物理中常用延拓得到有限值，例如 Casimir 效應用 ζ 正則化（記憶，這裡沒有驗證細節）。
-- **多值函數與黎曼面**：對數、根號的多值性要靠延拓與分支的概念才說得清楚（見 §6.2、`Logarithm.md`）。
-- **冪級數與泰勒展開**：重新展開正是以泰勒展開為工具，見 `Taylor.md`。
-- **與冰雹猜想筆記的連結**：動力 zeta、Dirichlet 級數等對象都涉及延拓，見 `Collatz-Connections.md`。
+- **多值函數與黎曼面**：對數、根號的多值性要靠延拓與分支的概念才說得清楚（見 §6.2、[`Logarithm.md`](Logarithm.md)）。
+- **冪級數與泰勒展開**：重新展開正是以泰勒展開為工具，見 [`Taylor.md`](Taylor.md)。
+- **與冰雹猜想筆記的連結**：動力 zeta、Dirichlet 級數等對象都涉及延拓，見 [`Collatz-Connections.md`](Collatz-Connections.md)。
 
 ---
 
@@ -539,4 +539,4 @@ $$
 - **記憶（未驗證）**：恆等定理；解析的等價定義；收斂半徑等於到最近奇點的距離；Γ 的極點位置；ζ 只有 $s=1$ 一個極點與函數方程式的一般形式；缺項級數的自然邊界；Euler–Maclaurin 與 Riemann 積分表示的一般公式、 $\xi$ 是整函數、零點對稱性、Euler 乘積與素數分布的連結、顯式公式的一般形式、與 RH 等價的陳述、四重零點的推論、Mertens 猜想被推翻的細節、更高高度的零點驗證；Bohr–Mollerup 定理、模形式與 L 函數家族的函數方程式、θ 函數的變換公式；黎曼面與分支的細節；Casimir 效應的正則化。
 - **未涵蓋**：多變數的延拓（Hartogs 現象）；黎曼面的細節；p 進或其他非複平面意義的延拓；對更多路徑與更多點的驗證；完整的 ζ 零點分布與黎曼猜想。
 
-**相關筆記**：`Riemann-Hypothesis.md`（zeta 函數與零點）、`Taylor.md`（冪級數與重新展開）、`Logarithm.md`（對數的多值性）、`Euler-Identity.md`（複指數與對數）、`Collatz-Connections.md`（Dirichlet 級數與動力 zeta）。
+**相關筆記**：[`Riemann-Hypothesis.md`](Riemann-Hypothesis.md)（zeta 函數與零點）、[`Taylor.md`](Taylor.md)（冪級數與重新展開）、[`Logarithm.md`](Logarithm.md)（對數的多值性）、[`Euler-Identity.md`](Euler-Identity.md)（複指數與對數）、[`Collatz-Connections.md`](Collatz-Connections.md)（Dirichlet 級數與動力 zeta）。

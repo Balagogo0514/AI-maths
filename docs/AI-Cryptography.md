@@ -81,8 +81,8 @@ AI 對密碼學有哪些挑戰？該怎麼因應？這篇把問題拆成五類�
 上面的 MT19937 與 Logistic Map，機器學習看不出任何規律（0.4997、0.4986），但**結構攻擊照樣成功**：
 
 - **Python `random`（MT19937）**：看到 624 個 32 位元輸出，把每個輸出「反回火」（invert the tempering）就能還原內部狀態，我用還原出的狀態預測接下來的 2000 個輸出，**全部正確**。
-- **Logistic Map $r=4$**：輸出位元恰好是種子 $\theta$ 的相鄰二進位位數的 XOR；60 個位元還原 $\theta$ 的前 61 位（見 `Fractal.md` §8.6，已驗證）。
-- **Logistic Map $r=3.9999$**：看前 40 個輸出位元，用映射的反函數反推，5 次試驗都還原出能重現 1000 位元的種子（`Fractal.md` §8.6，已驗證）。
+- **Logistic Map $r=4$**：輸出位元恰好是種子 $\theta$ 的相鄰二進位位數的 XOR；60 個位元還原 $\theta$ 的前 61 位（見 [`Fractal.md` §8.6](Fractal.md#86-實測logistic-map-的-keystream-為什麼不可靠)，已驗證）。
+- **Logistic Map $r=3.9999$**：看前 40 個輸出位元，用映射的反函數反推，5 次試驗都還原出能重現 1000 位元的種子（[`Fractal.md` §8.6](Fractal.md#86-實測logistic-map-的-keystream-為什麼不可靠)，已驗證）。
 
 所以「機器學習沒學到」不能當作安全證據；反過來，也不要因為「AI 能攻擊」就誤以為標準演算法有危險。判斷安全要靠密碼學分析與歸約證明，不是靠某個學習器的成績。
 
@@ -95,7 +95,7 @@ AI 對密碼學有哪些挑戰？該怎麼因應？這篇把問題拆成五類�
 
 ### 2.5 AI 與 RSA 的風險
 
-**一句話**：目前沒有證據顯示 AI 能直接分解 RSA 模數。RSA 實際的風險依我的整理（記憶與推論）依序是：**量子（長期）、實作缺陷（側信道、故障、弱亂數、沒有填充、金鑰太短）、AI 輔助的攻擊工程**；AI 的貢獻主要在後兩項，不是破解 RSA 本身。本筆記其他地方與 RSA 相關的內容：量子見 §6；側信道與故障見 §3.4 到 §3.7（RSA-CRT 故障攻擊、翻轉公開模數、Kocher 時間攻擊）；群結構與通用攻擊見 `Group-Theory-Cryptography.md`。
+**一句話**：目前沒有證據顯示 AI 能直接分解 RSA 模數。RSA 實際的風險依我的整理（記憶與推論）依序是：**量子（長期）、實作缺陷（側信道、故障、弱亂數、沒有填充、金鑰太短）、AI 輔助的攻擊工程**；AI 的貢獻主要在後兩項，不是破解 RSA 本身。本筆記其他地方與 RSA 相關的內容：量子見 §6；側信道與故障見 §3.4 到 §3.7（RSA-CRT 故障攻擊、翻轉公開模數、Kocher 時間攻擊）；群結構與通用攻擊見 [`Group-Theory-Cryptography.md`](Group-Theory-Cryptography.md)。
 
 **實驗 1：機器學習能不能從 $n$ 預測質因數的位元？（已驗證）**　 $n=pq$， $p<q$ 為隨機質數；以梯度提升樹，輸入 $n$ 的全部位元，預測 $p$ 的第 $k$ 位； $p$ 取 16 位元與 24 位元兩種大小，各 4 萬個 $n$，前 80% 訓練、後 20% 測試。下表以「由最高位往下數第 $j$ 位」表示（ $j=1$ 是不含固定為 1 的最高位之後的下一位），並與「永遠猜較常見的值」比較（24 位元）：
 
@@ -361,7 +361,7 @@ $$\gcd\!\left(s'^{\,e}-m,\ n\right)=p$$
 | 用正確與錯誤簽章， $\gcd(s-s',n)$ 恰為 $p$ | **300/300** |
 | 對策：輸出前驗證 $s^e=m$，偵測到錯誤簽章 | **300/300** |
 
-這是 Boneh–DeMillo–Lipton（1997，記憶）發現的經典攻擊。它用到 `Group-Theory-Cryptography.md` §3 的中國剩餘定理（群同構）：模 $p$ 與模 $q$ 各自獨立，錯在一邊，gcd 就把另一邊的因數抓出來。
+這是 Boneh–DeMillo–Lipton（1997，記憶）發現的經典攻擊。它用到 [`Group-Theory-Cryptography.md` §3](Group-Theory-Cryptography.md#3-中國剩餘定理就是群同構) 的中國剩餘定理（群同構）：模 $p$ 與模 $q$ 各自獨立，錯在一邊，gcd 就把另一邊的因數抓出來。
 
 **實驗 2：AES 最後一輪的差分故障分析，單位元錯誤模型（已驗證）**：在最後一輪 SubBytes 之前，某個位元組發生單一位元錯誤。對每個金鑰位元組的猜測 $g$，檢查 $\mathrm{SB}^{-1}(C\oplus g)\oplus\mathrm{SB}^{-1}(C'\oplus g)$ 的漢明重量是否為 1，不符的猜測就淘汰。3000 次，每次一個隨機金鑰位元組：
 
@@ -704,7 +704,7 @@ $$\gcd\!\left(s'^{\,e}-m,\ n\right)=p$$
 - FALCON 將成為 FIPS 206（制定中）。
 - 美國政府遷移期限的 2035 見於 NIST IR 8547 草案；該草案是否定稿與中間時程我沒有確認，搜尋結果中的日期也有互相矛盾之處。HQC 的標準草案時程我沒有搜到。
 
-**建議（記憶）**：盤點哪些系統用 RSA 與 ECC（見 `Group-Theory-Cryptography.md`、`Elliptic-Curve-Cryptography.md`、`Prime-Theory.md` §13）；對需要長期保密的資料，優先採**混合式金鑰交換**（古典加後量子），以防「先蒐集、日後解密」；規劃遷移並以密碼敏捷性為前提。時程以 NIST 與各國主管機關的最新文件為準。
+**建議（記憶）**：盤點哪些系統用 RSA 與 ECC（見 [`Group-Theory-Cryptography.md`](Group-Theory-Cryptography.md)、[`Elliptic-Curve-Cryptography.md`](Elliptic-Curve-Cryptography.md)、[`Prime-Theory.md` §13](Prime-Theory.md#13-密碼學與計算複雜度)）；對需要長期保密的資料，優先採**混合式金鑰交換**（古典加後量子），以防「先蒐集、日後解密」；規劃遷移並以密碼敏捷性為前提。時程以 NIST 與各國主管機關的最新文件為準。
 
 ---
 
@@ -726,11 +726,11 @@ $$\gcd\!\left(s'^{\,e}-m,\ n\right)=p$$
 
 | 筆記 | 關係 |
 |---|---|
-| `Fractal.md` §8 | 混沌密碼學；§8.6 的實測：自製的混沌 keystream 看 40 到 60 個位元就能還原種子 |
-| `Group-Theory-Cryptography.md` | RSA、DH、ECC 的群結構與通用攻擊；Shor 對它們都有效（記憶），所以要遷移後量子 |
-| `Elliptic-Curve-Cryptography.md`、`Prime-Theory.md` §13 | 需要盤點與遷移的公開金鑰演算法 |
-| `Information-Theory.md`、`Entropy.md` | 隨機性與熵的概念 |
-| `Blockchain.md` | 簽章與雜湊；後量子遷移對區塊鏈的影響（本筆記沒有討論） |
+| [`Fractal.md` §8](Fractal.md#8-混沌密碼學chaos-based-cryptography) | 混沌密碼學；§8.6 的實測：自製的混沌 keystream 看 40 到 60 個位元就能還原種子 |
+| [`Group-Theory-Cryptography.md`](Group-Theory-Cryptography.md) | RSA、DH、ECC 的群結構與通用攻擊；Shor 對它們都有效（記憶），所以要遷移後量子 |
+| [`Elliptic-Curve-Cryptography.md`](Elliptic-Curve-Cryptography.md)、[`Prime-Theory.md` §13](Prime-Theory.md#13-密碼學與計算複雜度) | 需要盤點與遷移的公開金鑰演算法 |
+| [`Information-Theory.md`](Information-Theory.md)、[`Entropy.md`](Entropy.md) | 隨機性與熵的概念 |
+| [`Blockchain.md`](Blockchain.md) | 簽章與雜湊；後量子遷移對區塊鏈的影響（本筆記沒有討論） |
 
 ---
 
@@ -759,7 +759,7 @@ $$\gcd\!\left(s'^{\,e}-m,\ n\right)=p$$
 
 **本文的驗證範圍**
 
-- **已驗證**：用梯度提升樹以前 32 個位元預測下一位元，七個來源的準確率；MT19937 看 624 個輸出後預測接下來 2000 個全對；Logistic Map 的結果引自 `Fractal.md` §8.6。
+- **已驗證**：用梯度提升樹以前 32 個位元預測下一位元，七個來源的準確率；MT19937 看 624 個輸出後預測接下來 2000 個全對；Logistic Map 的結果引自 [`Fractal.md` §8.6](Fractal.md#86-實測logistic-map-的-keystream-為什麼不可靠)。
 - **已驗證（§2.5）**：梯度提升樹由 $n$ 預測較小質因數 $p$ 的位元（16 與 24 位元的 $p$，各 4 萬個 $n$）：只有最高 3 到 4 位高於亂猜（ $j=1$ 為 0.926，永遠猜較常見值為 0.762），其餘約 0.5；1024 位元模數上， $e=3$ 無填充的立方根攻擊 100/100、填滿後 0/100，無填充確定性加密加四位數 PIN 字典 100/100；共用質數的鑰匙比例隨質數池 200、2000、20000、200000 為 1.000、0.647、0.091、0.012。都是玩具規模，沒有真實金鑰大小的分解。
 - **已驗證（§3.1）**：模擬 AES S-box 洩漏（漢明重量加高斯雜訊），比較 CPA、高斯模板、MLP 的成功率（無防護 40 次、一階遮罩 30 次重複）；一階 CPA 失效、二階 CPA 成功、我的 MLP 在遮罩下失敗。
 - **已驗證（§3.2）**：模擬各階 Boolean 遮罩（ $d=0,1,2$）下，用 $(d+1)$ 個中心化樣本相乘的 CPA 達到 90% 成功率所需的波形數，以及它隨雜訊 $\sigma$ 的變化。
