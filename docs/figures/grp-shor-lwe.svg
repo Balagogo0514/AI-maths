@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1576" width="820" height="1576" font-family="system-ui,sans-serif">
+<rect width="820" height="1576" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① Shor 需要精確的週期；LWE 在每筆樣本加誤差（記憶與推論）</text>
+<rect x="24" y="56" width="372" height="236" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<rect x="414" y="56" width="382" height="236" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="40" y="86" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">Shor：f(x) = a 的 x 次方 mod N</text>
+<text x="430" y="86" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">LWE：b = A s + e（mod q）</text>
+<text x="40" y="120" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• f 在整個陪集上取同一個值</text>
+<text x="40" y="154" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• 量測後狀態是整個陪集的疊加</text>
+<text x="40" y="188" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• 傅立葉變換得到尖銳的峰值</text>
+<text x="40" y="222" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• 連分數還原 r，再取 gcd</text>
+<text x="430" y="120" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• 每一筆樣本都帶各自的小誤差 e</text>
+<text x="430" y="154" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• 同一個值不再對應完整的陪集</text>
+<text x="430" y="188" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• 結構只是近似的，不是精確的週期</text>
+<text x="430" y="222" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• 安全性來自「近似結構難以還原」</text>
+<text x="410" y="278" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">這是推論，不是定理</text>
+<rect x="10" y="322" width="800" height="470" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="346" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 在週期函數加誤差後的找階成功率（已驗證）</text>
+<text x="410" y="368" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">每個 x 加獨立的均勻誤差（−B 到 B）；每格 300 次。紅色虛線：純亂猜 y 的對照（約 0.08）。</text>
+<text x="120" y="411" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">N=143　B=0</text>
+<rect x="130" y="396" width="358.4" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="496.40000000000003" y="411" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">192/300　支撐約 2662</text>
+<text x="120" y="455" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">N=143　B=1</text>
+<rect x="130" y="440" width="136.3" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="274.26666666666665" y="455" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">73/300　支撐約 840</text>
+<text x="120" y="499" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">N=143　B=2</text>
+<rect x="130" y="484" width="115.7" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="253.73333333333335" y="499" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">62/300　支撐約 465</text>
+<text x="120" y="543" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">N=143　B=4</text>
+<rect x="130" y="528" width="74.7" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="212.66666666666669" y="543" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">40/300　支撐約 292</text>
+<text x="120" y="601" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">N=221　B=0</text>
+<rect x="130" y="586" width="382.7" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="520.6666666666667" y="601" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">205/300　支撐約 5789</text>
+<text x="120" y="645" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">N=221　B=1</text>
+<rect x="130" y="630" width="160.5" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="298.5333333333333" y="645" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">86/300　支撐約 1668</text>
+<text x="120" y="689" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">N=221　B=2</text>
+<rect x="130" y="674" width="123.2" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="261.2" y="689" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">66/300　支撐約 1042</text>
+<text x="120" y="733" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">N=221　B=4</text>
+<rect x="130" y="718" width="74.7" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="212.66666666666669" y="733" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">40/300　支撐約 578</text>
+<line x1="174.8" y1="386.0" x2="174.8" y2="742.0" stroke="#d94040" stroke-width="1.6" stroke-dasharray="5,4"/>
+<text x="410" y="774" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">支撐：量測後狀態中不為零的 x 的平均個數；古典模擬理想量子態，不是量子硬體</text>
+<rect x="10" y="804" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="828" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 2024 年 Chen 的格問題量子演算法（搜尋）</text>
+<rect x="24" y="852" width="772" height="68" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="40" y="880" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">2024-04</text>
+<text x="170" y="880" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">預印本（ePrint 2024/555）宣稱有解格問題的量子演算法</text>
+<rect x="24" y="932" width="772" height="68" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="960" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">數天內</text>
+<text x="170" y="960" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">第 9 步被發現有錯；一份說法是波函數其實不是週期的</text>
+<rect x="24" y="1012" width="772" height="68" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="40" y="1040" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">4 月 19 日</text>
+<text x="170" y="1040" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Aaronson 的部落格記錄作者已撤回主張</text>
+<text x="170" y="1064" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">另有 Shmueli 的預印本（ePrint 2024/583）指出參數條件無法滿足</text>
+<text x="410" y="1120" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">各來源對錯誤的描述不完全一致；我沒有開論文全文，也沒有找到修復版</text>
+<rect x="10" y="1146" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1170" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 要點與限制</text>
+<rect x="30" y="1196" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1222" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">誤差破壞精確週期</text>
+<text x="48" y="1244" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">加誤差後成功率由 0.64 到 0.68 掉到接近 0.08 的亂猜下限（只是類比）</text>
+<rect x="30" y="1284" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1310" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">週期性容易出錯</text>
+<text x="48" y="1332" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Chen 事件的教訓：以為量子態是週期的，實際上不是（搜尋，說法不一）</text>
+<rect x="30" y="1372" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1398" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">量子也被用在證明</text>
+<text x="48" y="1420" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Regev 2005 以量子歸約把 LWE 與最壞情況格問題連起來（記憶）</text>
+<rect x="30" y="1460" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1486" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1508" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">二面體群、Kuperberg 篩法、理想格上的量子結果、</text>
+<text x="48" y="1526" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">真實 LWE 的分析、論文全文</text>
+</svg>
