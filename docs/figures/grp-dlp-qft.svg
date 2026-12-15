@@ -1,0 +1,185 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1931" width="820" height="1931" font-family="system-ui,sans-serif">
+<rect width="820" height="1931" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 隱藏的直線與二維 QFT 的峰值（r = 11，d = 3，精確 QFT；已驗證）</text>
+<text x="203.0" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">量測第三暫存器後：(x, y) 的支撐</text>
+<rect x="60" y="80" width="286" height="286" fill="white" stroke="#d0d0d0"/>
+<line x1="60.0" y1="80.0" x2="60.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="60.0" y1="80.0" x2="346.0" y2="80.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="86.0" y1="80.0" x2="86.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="60.0" y1="106.0" x2="346.0" y2="106.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="112.0" y1="80.0" x2="112.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="60.0" y1="132.0" x2="346.0" y2="132.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="138.0" y1="80.0" x2="138.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="60.0" y1="158.0" x2="346.0" y2="158.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="164.0" y1="80.0" x2="164.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="60.0" y1="184.0" x2="346.0" y2="184.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="190.0" y1="80.0" x2="190.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="60.0" y1="210.0" x2="346.0" y2="210.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="216.0" y1="80.0" x2="216.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="60.0" y1="236.0" x2="346.0" y2="236.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="242.0" y1="80.0" x2="242.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="60.0" y1="262.0" x2="346.0" y2="262.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="268.0" y1="80.0" x2="268.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="60.0" y1="288.0" x2="346.0" y2="288.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="294.0" y1="80.0" x2="294.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="60.0" y1="314.0" x2="346.0" y2="314.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="320.0" y1="80.0" x2="320.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="60.0" y1="340.0" x2="346.0" y2="340.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="346.0" y1="80.0" x2="346.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="60.0" y1="366.0" x2="346.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<circle cx="73.0" cy="223.0" r="9.0" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.9"/>
+<circle cx="99.0" cy="327.0" r="9.0" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.9"/>
+<circle cx="125.0" cy="145.0" r="9.0" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.9"/>
+<circle cx="151.0" cy="249.0" r="9.0" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.9"/>
+<circle cx="177.0" cy="353.0" r="9.0" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.9"/>
+<circle cx="203.0" cy="171.0" r="9.0" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.9"/>
+<circle cx="229.0" cy="275.0" r="9.0" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.9"/>
+<circle cx="255.0" cy="93.0" r="9.0" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.9"/>
+<circle cx="281.0" cy="197.0" r="9.0" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.9"/>
+<circle cx="307.0" cy="301.0" r="9.0" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.9"/>
+<circle cx="333.0" cy="119.0" r="9.0" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.9"/>
+<text x="203.0" y="386" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">x + d·y 同餘 k（mod r）：一條直線</text>
+<text x="583.0" y="68" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">QFT 後的量測：(u, v) 的峰值</text>
+<rect x="440" y="80" width="286" height="286" fill="white" stroke="#d0d0d0"/>
+<line x1="440.0" y1="80.0" x2="440.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="440.0" y1="80.0" x2="726.0" y2="80.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="466.0" y1="80.0" x2="466.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="440.0" y1="106.0" x2="726.0" y2="106.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="492.0" y1="80.0" x2="492.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="440.0" y1="132.0" x2="726.0" y2="132.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="518.0" y1="80.0" x2="518.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="440.0" y1="158.0" x2="726.0" y2="158.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="544.0" y1="80.0" x2="544.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="440.0" y1="184.0" x2="726.0" y2="184.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="570.0" y1="80.0" x2="570.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="440.0" y1="210.0" x2="726.0" y2="210.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="596.0" y1="80.0" x2="596.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="440.0" y1="236.0" x2="726.0" y2="236.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="622.0" y1="80.0" x2="622.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="440.0" y1="262.0" x2="726.0" y2="262.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="648.0" y1="80.0" x2="648.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="440.0" y1="288.0" x2="726.0" y2="288.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="674.0" y1="80.0" x2="674.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="440.0" y1="314.0" x2="726.0" y2="314.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="700.0" y1="80.0" x2="700.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="440.0" y1="340.0" x2="726.0" y2="340.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="726.0" y1="80.0" x2="726.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<line x1="440.0" y1="366.0" x2="726.0" y2="366.0" stroke="#e6e6e6" stroke-width="0.6"/>
+<circle cx="453.0" cy="353.0" r="9.000000000000002" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.9"/>
+<circle cx="479.0" cy="275.0" r="9.0" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.9"/>
+<circle cx="505.0" cy="197.0" r="9.000000000000002" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.9"/>
+<circle cx="531.0" cy="119.0" r="9.000000000000002" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.9"/>
+<circle cx="557.0" cy="327.0" r="9.0" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.9"/>
+<circle cx="583.0" cy="249.0" r="9.0" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.9"/>
+<circle cx="609.0" cy="171.0" r="9.0" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.9"/>
+<circle cx="635.0" cy="93.0" r="9.0" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.9"/>
+<circle cx="661.0" cy="301.0" r="9.000000000000002" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.9"/>
+<circle cx="687.0" cy="223.0" r="9.000000000000002" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.9"/>
+<circle cx="713.0" cy="145.0" r="9.0" fill="#d94040" stroke="#d94040" stroke-width="1" opacity="0.9"/>
+<text x="583.0" y="386" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">v 同餘 d·u（mod r）：另一條直線</text>
+<text x="410" y="414" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">驗證：峰值只出現在 v = 3u 的 11 個格子，各約 1/11（其餘為 0）；還原 d = v·u⁻¹ mod r（需要 u 不為 0）</text>
+<rect x="10" y="442" width="800" height="705" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="466" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 質數階子群：還原 d 的成功比例（隨 QFT 大小 Q = 2 的 m 次方；已驗證）</text>
+<text x="410" y="488" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">每條為成功次數除以試驗次數；最下面一條是精確的模 q QFT。</text>
+<text x="24" y="518" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">p = 107（q = 53）</text>
+<text x="202" y="543" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">m = 6（Q = 64）</text>
+<rect x="210" y="529" width="360.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="578.0" y="542" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">144/200</text>
+<text x="202" y="567" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">m = 7（Q = 128）</text>
+<rect x="210" y="553" width="415.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="633.0" y="566" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">166/200</text>
+<text x="202" y="591" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">m = 8（Q = 256）</text>
+<rect x="210" y="577" width="445.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="663.0" y="590" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">178/200</text>
+<text x="202" y="615" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">m = 9（Q = 512）</text>
+<rect x="210" y="601" width="467.5" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="685.5" y="614" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">187/200</text>
+<text x="202" y="639" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">精確 Q = q</text>
+<rect x="210" y="625" width="487.5" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="705.5" y="638" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">195/200</text>
+<text x="24" y="660" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">p = 227（q = 113）</text>
+<text x="202" y="685" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">m = 7（Q = 128）</text>
+<rect x="210" y="671" width="343.3" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="561.3333333333333" y="684" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">103/150</text>
+<text x="202" y="709" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">m = 8（Q = 256）</text>
+<rect x="210" y="695" width="400.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="618.0" y="708" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">120/150</text>
+<text x="202" y="733" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">m = 9（Q = 512）</text>
+<rect x="210" y="719" width="473.3" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="691.3333333333333" y="732" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">142/150</text>
+<text x="202" y="757" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">m = 10（Q = 1024）</text>
+<rect x="210" y="743" width="476.7" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="694.6666666666667" y="756" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">143/150</text>
+<text x="202" y="781" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">精確 Q = q</text>
+<rect x="210" y="767" width="493.3" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="711.3333333333334" y="780" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">148/150</text>
+<text x="24" y="802" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">p = 467（q = 233）</text>
+<text x="202" y="827" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">m = 8（Q = 256）</text>
+<rect x="210" y="813" width="343.8" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="561.75" y="826" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">55/80</text>
+<text x="202" y="851" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">m = 9（Q = 512）</text>
+<rect x="210" y="837" width="425.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="643.0" y="850" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">68/80</text>
+<text x="202" y="875" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">m = 10（Q = 1024）</text>
+<rect x="210" y="861" width="437.5" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="655.5" y="874" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">70/80</text>
+<text x="202" y="899" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">m = 11（Q = 2048）</text>
+<rect x="210" y="885" width="462.5" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="680.5" y="898" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">74/80</text>
+<text x="202" y="923" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">精確 Q = q</text>
+<rect x="210" y="909" width="500.0" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="718.0" y="922" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">80/80</text>
+<text x="24" y="944" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">p = 1019（q = 509）</text>
+<text x="202" y="969" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">m = 9（Q = 512）</text>
+<rect x="210" y="955" width="330.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="548.0" y="968" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">33/50</text>
+<text x="202" y="993" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">m = 10（Q = 1024）</text>
+<rect x="210" y="979" width="400.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="618.0" y="992" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">40/50</text>
+<text x="202" y="1017" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">m = 11（Q = 2048）</text>
+<rect x="210" y="1003" width="450.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="668.0" y="1016" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">45/50</text>
+<text x="202" y="1041" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">精確 Q = q</text>
+<rect x="210" y="1027" width="490.0" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="708.0" y="1040" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">49/50</text>
+<text x="410" y="1134" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">2^m 的 QFT 要靠捨入，m 越大越接近精確；精確 QFT 只在 c 為 0 時失敗（約 1/q）</text>
+<rect x="10" y="1159" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1183" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 合數階（整個乘法群，r = p − 1）：瓶頸是 c 與 r 是否互質（已驗證）</text>
+<text x="200" y="1233" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p = 101（r = 100）</text>
+<rect x="210" y="1215" width="192.0" height="16" fill="#6f6d68" opacity="0.88"/>
+<text x="410.0" y="1228" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">φ(r)/r = 0.400</text>
+<rect x="210" y="1235" width="195.2" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="413.2" y="1248" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">c 與 r 互質 61/150</text>
+<rect x="210" y="1255" width="195.2" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="413.2" y="1268" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">還原 d 成功 61/150（精確 QFT）</text>
+<text x="200" y="1319" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p = 211（r = 210）</text>
+<rect x="210" y="1301" width="109.7" height="16" fill="#6f6d68" opacity="0.88"/>
+<text x="327.7142857142857" y="1314" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">φ(r)/r = 0.229</text>
+<rect x="210" y="1321" width="136.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="354.0" y="1334" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">c 與 r 互質 34/120</text>
+<rect x="210" y="1341" width="136.0" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="354.0" y="1354" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">還原 d 成功 34/120（精確 QFT）</text>
+<text x="200" y="1405" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p = 401（r = 400）</text>
+<rect x="210" y="1387" width="192.0" height="16" fill="#6f6d68" opacity="0.88"/>
+<text x="410.0" y="1400" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">φ(r)/r = 0.400</text>
+<rect x="210" y="1407" width="184.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="402.0" y="1420" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">c 與 r 互質 23/60</text>
+<rect x="210" y="1427" width="184.0" height="16" fill="#1baf7a" opacity="0.88"/>
+<text x="402.0" y="1440" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">還原 d 成功 23/60（精確 QFT）</text>
+<rect x="10" y="1501" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1525" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 要點與限制</text>
+<rect x="30" y="1551" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1577" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">二維 QFT 讀出隱藏的直線</text>
+<text x="48" y="1599" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">與分解的一維 QFT 不同；ECDLP（§6.23）與模 p 都是同一個結構</text>
+<rect x="30" y="1639" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1665" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">階不是 2 的冪</text>
+<text x="48" y="1687" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">2^m 的 QFT 靠捨入，m 越大越好；精確的模 r QFT 則沒有捨入誤差</text>
+<rect x="30" y="1727" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1753" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">合數階有 gcd 瓶頸</text>
+<text x="48" y="1775" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">可先用 Pohlig–Hellman（§6.1）拆成質數階子群；</text>
+<text x="48" y="1793" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">這是我的推論，沒有測試</text>
+<rect x="30" y="1815" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1841" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1863" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">模冪電路的成本、雜訊、更大的 q、Shor 原始論文的光滑數做法、短指數版本</text>
+</svg>
