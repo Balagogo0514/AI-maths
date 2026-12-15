@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1848" width="820" height="1848" font-family="system-ui,sans-serif">
+<rect width="820" height="1848" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="360" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 橢圓曲線與 Pohlig–Hellman 相遇的三個地方（玩具曲線，p 約 2 的 20 次方；已驗證）</text>
+<rect x="24" y="56" width="772" height="86" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="86" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">1　光滑階曲線：PH 直接解 ECDLP</text>
+<text x="40" y="114" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">把點乘法換成群運算，拆成質數冪子群再 CRT 合併</text>
+<rect x="24" y="156" width="772" height="86" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="40" y="186" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">2　餘因子攻擊：小階點洩漏 x 對餘因子的餘數</text>
+<text x="40" y="214" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">曲線的階是 8·q：攻擊者送階 8 的點，受害者算 x·T，洩漏 x 的 3 位元</text>
+<rect x="24" y="256" width="772" height="86" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="40" y="286" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">3　無效曲線攻擊：同一個 p 與 a，換 b</text>
+<text x="40" y="314" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">點乘法的公式不含 b，受害者在另一條曲線上算；用小因數與 CRT 還原 x</text>
+<text x="410" y="360" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">三者都是「大群的問題被小子群的問題代替」；防禦：質數階曲線、檢查點在曲線上與在子群裡、清除餘因子</text>
+<rect x="10" y="382" width="800" height="340" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="406" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 光滑階曲線的 PH 與質數階曲線的直接 BSGS：步數（30 次平均，已驗證）</text>
+<text x="200" y="468" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">光滑階曲線，用 PH</text>
+<rect x="210" y="452" width="35.1" height="26" fill="#1baf7a" opacity="0.88"/>
+<text x="253.08627450980393" y="470" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">130 步</text>
+<text x="200" y="526" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">光滑階曲線，直接 BSGS</text>
+<rect x="210" y="510" width="273.7" height="26" fill="#eb6834" opacity="0.88"/>
+<text x="491.7180392156863" y="528" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1012 步</text>
+<text x="200" y="584" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">質數階曲線，直接 BSGS</text>
+<rect x="210" y="568" width="420.6" height="26" fill="#d94040" opacity="0.88"/>
+<text x="638.6113725490196" y="586" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1554 步</text>
+<text x="24" y="632" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">光滑階曲線 b = 165：n = 1,049,760 = 2 的 5 次方、3 的 8 次方、5；所選點的階 524880 = 2 的 4 次方、3 的 8 次方、5（群不是循環群）</text>
+<text x="24" y="654" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">PH 在 30 次中全部還原正確（30/30）；質數階曲線 n = 1,049,339</text>
+<text x="410" y="704" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">PH 只需質數階曲線直接 BSGS 的約十二分之一步數；這是 ECC 選質數階的原因之一</text>
+<rect x="10" y="734" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="758" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 餘因子 8 的曲線（n = 8·q，q = 131,101）：小階點攻擊與防禦（已驗證）</text>
+<text x="24" y="812" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">沒有防禦：送階 8 的點，還原 x mod 8</text>
+<rect x="24" y="822" width="470.0" height="18" fill="#d94040" opacity="0.88"/>
+<text x="502.0" y="836" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">100/100</text>
+<text x="24" y="884" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">位元清除（x 是 8 的倍數）：回傳無窮遠點，無資訊</text>
+<rect x="24" y="894" width="470.0" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="502.0" y="908" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">100/100</text>
+<text x="24" y="956" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">子群檢查 q·T 等於無窮遠點：階 8 的點被拒絕</text>
+<rect x="24" y="966" width="470.0" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="502.0" y="980" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">100/100</text>
+<text x="410" y="1046" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">洩漏 3 位元（log2 8）；Curve25519 的餘因子是 8，金鑰要清除低 3 位元（記憶）</text>
+<rect x="10" y="1076" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1100" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 無效曲線攻擊：6 次查詢、2 條另外的曲線，還原整個祕密（已驗證）</text>
+<text x="24" y="1132" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有效曲線 b = 42，階 n = 1,049,339（質數）；受害者的點乘法公式沒有用到 b</text>
+<text x="24" y="1162" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">攻擊者在另外 2 條曲線（同一個 p 與 a，不同的 b）上取階為小質數的點：</text>
+<text x="24" y="1190" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">小質數 = 2、3、7、13、43、131</text>
+<text x="180" y="1244" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">小質數乘積</text>
+<rect x="190" y="1226" width="480.0" height="22" fill="#d94040" opacity="0.88"/>
+<text x="676" y="1243" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">3,075,618</text>
+<text x="180" y="1282" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">有效曲線的階 n</text>
+<rect x="190" y="1264" width="163.8" height="22" fill="#2a78d6" opacity="0.88"/>
+<text x="361.7663454954419" y="1281" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">1,049,339（乘積大於 n，CRT 可唯一還原 x）</text>
+<text x="24" y="1336" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">100 次隨機祕密 x，全部還原正確（100/100）</text>
+<text x="410" y="1388" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">防禦：檢查收到的點確實在預期的曲線上（記憶）</text>
+<rect x="10" y="1418" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1442" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">⑤ 要點與限制</text>
+<rect x="30" y="1468" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1494" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">光滑階曲線很危險</text>
+<text x="48" y="1516" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">階的最大質因數決定難度；ECC 選質數階或小餘因子</text>
+<rect x="30" y="1556" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1582" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">PH 也能用來攻擊實作</text>
+<text x="48" y="1604" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">餘因子與無效曲線攻擊把別人的祕密拆成小子群的問題</text>
+<rect x="30" y="1644" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1670" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">要驗證輸入</text>
+<text x="48" y="1692" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">檢查點在曲線上、在子群裡、必要時清除餘因子</text>
+<rect x="30" y="1732" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1758" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1780" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">真實曲線的大小、x 座標與扭曲曲線、側信道、點壓縮、更多曲線族</text>
+</svg>
