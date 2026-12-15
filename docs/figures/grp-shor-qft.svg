@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1796" width="820" height="1796" font-family="system-ui,sans-serif">
+<rect width="820" height="1796" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① QFT 電路（m = 4）：Hadamard 加逐步縮小角度的受控相位，等於 DFT（已驗證）</text>
+<line x1="70.0" y1="80.0" x2="790.0" y2="80.0" stroke="#999" stroke-width="1.2"/>
+<text x="62" y="84" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q0</text>
+<line x1="70.0" y1="132.0" x2="790.0" y2="132.0" stroke="#999" stroke-width="1.2"/>
+<text x="62" y="136" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q1</text>
+<line x1="70.0" y1="184.0" x2="790.0" y2="184.0" stroke="#999" stroke-width="1.2"/>
+<text x="62" y="188" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q2</text>
+<line x1="70.0" y1="236.0" x2="790.0" y2="236.0" stroke="#999" stroke-width="1.2"/>
+<text x="62" y="240" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">q3</text>
+<rect x="86" y="66" width="28" height="28" rx="5" fill="#2a78d6" opacity="0.25" stroke="#2a78d6" stroke-width="1"/>
+<text x="100" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">H</text>
+<line x1="144.0" y1="80.0" x2="144.0" y2="132.0" stroke="#eb6834" stroke-width="1.8"/>
+<circle cx="144.0" cy="132.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<rect x="130" y="66" width="28" height="28" rx="5" fill="#eb6834" opacity="0.25" stroke="#eb6834" stroke-width="1"/>
+<text x="144" y="84" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">R2</text>
+<line x1="188.0" y1="80.0" x2="188.0" y2="184.0" stroke="#eb6834" stroke-width="1.8"/>
+<circle cx="188.0" cy="184.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<rect x="174" y="66" width="28" height="28" rx="5" fill="#eb6834" opacity="0.25" stroke="#eb6834" stroke-width="1"/>
+<text x="188" y="84" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">R3</text>
+<line x1="232.0" y1="80.0" x2="232.0" y2="236.0" stroke="#eb6834" stroke-width="1.8"/>
+<circle cx="232.0" cy="236.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<rect x="218" y="66" width="28" height="28" rx="5" fill="#eb6834" opacity="0.25" stroke="#eb6834" stroke-width="1"/>
+<text x="232" y="84" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">R4</text>
+<rect x="262" y="118" width="28" height="28" rx="5" fill="#2a78d6" opacity="0.25" stroke="#2a78d6" stroke-width="1"/>
+<text x="276" y="137" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">H</text>
+<line x1="320.0" y1="132.0" x2="320.0" y2="184.0" stroke="#eb6834" stroke-width="1.8"/>
+<circle cx="320.0" cy="184.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<rect x="306" y="118" width="28" height="28" rx="5" fill="#eb6834" opacity="0.25" stroke="#eb6834" stroke-width="1"/>
+<text x="320" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">R2</text>
+<line x1="364.0" y1="132.0" x2="364.0" y2="236.0" stroke="#eb6834" stroke-width="1.8"/>
+<circle cx="364.0" cy="236.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<rect x="350" y="118" width="28" height="28" rx="5" fill="#eb6834" opacity="0.25" stroke="#eb6834" stroke-width="1"/>
+<text x="364" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">R3</text>
+<rect x="394" y="170" width="28" height="28" rx="5" fill="#2a78d6" opacity="0.25" stroke="#2a78d6" stroke-width="1"/>
+<text x="408" y="189" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">H</text>
+<line x1="452.0" y1="184.0" x2="452.0" y2="236.0" stroke="#eb6834" stroke-width="1.8"/>
+<circle cx="452.0" cy="236.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<rect x="438" y="170" width="28" height="28" rx="5" fill="#eb6834" opacity="0.25" stroke="#eb6834" stroke-width="1"/>
+<text x="452" y="188" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">R2</text>
+<rect x="482" y="222" width="28" height="28" rx="5" fill="#2a78d6" opacity="0.25" stroke="#2a78d6" stroke-width="1"/>
+<text x="496" y="241" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">H</text>
+<text x="550" y="162.0" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">最後反轉量子位元順序</text>
+<text x="410" y="302" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">R_d 是角度 2π 除以 2 的 d 次方的相位閘；m = 8 時共 36 個閘，古典 FFT 約 2048 次運算（粗估 Q·m）</text>
+<text x="410" y="324" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">與 DFT 矩陣的最大誤差：m = 2 到 8 皆在 1e-14 以下</text>
+<rect x="10" y="352" width="800" height="560" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="376" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 為什麼能讀出週期：峰值落在 s·Q/r（Q = 1024，已驗證）</text>
+<text x="410" y="408" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">r = 8（整除 Q）：8 個峰各 0.125，其餘為 0</text>
+<rect x="70" y="420" width="700" height="170" fill="white" stroke="#d0d0d0"/>
+<line x1="70.0" y1="590.0" x2="770.0" y2="590.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="65" y="594.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="70.0" y1="529.3" x2="770.0" y2="529.3" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="65" y="533.2857142857143" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.05</text>
+<line x1="70.0" y1="468.6" x2="770.0" y2="468.6" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="65" y="472.57142857142856" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.1</text>
+<text x="70.0" y="604" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<text x="245.0" y="604" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">256</text>
+<text x="420.0" y="604" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">512</text>
+<text x="595.0" y="604" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">768</text>
+<text x="770.0" y="604" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1024</text>
+<line x1="70.0" y1="590.0" x2="70.0" y2="438.2" stroke="#1baf7a" stroke-width="1.6"/>
+<line x1="157.5" y1="590.0" x2="157.5" y2="438.2" stroke="#1baf7a" stroke-width="1.6"/>
+<line x1="245.0" y1="590.0" x2="245.0" y2="438.2" stroke="#1baf7a" stroke-width="1.6"/>
+<line x1="332.5" y1="590.0" x2="332.5" y2="438.2" stroke="#1baf7a" stroke-width="1.6"/>
+<line x1="420.0" y1="590.0" x2="420.0" y2="438.2" stroke="#1baf7a" stroke-width="1.6"/>
+<line x1="507.5" y1="590.0" x2="507.5" y2="438.2" stroke="#1baf7a" stroke-width="1.6"/>
+<line x1="595.0" y1="590.0" x2="595.0" y2="438.2" stroke="#1baf7a" stroke-width="1.6"/>
+<line x1="682.5" y1="590.0" x2="682.5" y2="438.2" stroke="#1baf7a" stroke-width="1.6"/>
+<text x="420.0" y="620" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">量測結果 y（機率）</text>
+<text x="410" y="658" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">r = 10（不整除 Q）：峰值前後一格內約 0.932，其餘散開</text>
+<rect x="70" y="670" width="700" height="170" fill="white" stroke="#d0d0d0"/>
+<line x1="70.0" y1="840.0" x2="770.0" y2="840.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="65" y="844.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="70.0" y1="780.9" x2="770.0" y2="780.9" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="65" y="784.8695652173913" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.04</text>
+<line x1="70.0" y1="721.7" x2="770.0" y2="721.7" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="65" y="725.7391304347826" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.08</text>
+<text x="70.0" y="854" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<text x="245.0" y="854" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">256</text>
+<text x="420.0" y="854" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">512</text>
+<text x="595.0" y="854" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">768</text>
+<text x="770.0" y="854" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1024</text>
+<line x1="70.0" y1="840.0" x2="70.0" y2="691.3" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="133.6" y1="840.0" x2="133.6" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="134.3" y1="840.0" x2="134.3" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="134.9" y1="840.0" x2="134.9" y2="839.7" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="135.6" y1="840.0" x2="135.6" y2="839.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="136.3" y1="840.0" x2="136.3" y2="839.5" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="137.0" y1="840.0" x2="137.0" y2="839.3" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="137.7" y1="840.0" x2="137.7" y2="838.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="138.4" y1="840.0" x2="138.4" y2="837.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="139.0" y1="840.0" x2="139.0" y2="833.0" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="139.7" y1="840.0" x2="139.7" y2="755.4" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="140.4" y1="840.0" x2="140.4" y2="802.9" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="141.1" y1="840.0" x2="141.1" y2="834.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="141.8" y1="840.0" x2="141.8" y2="838.1" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="142.5" y1="840.0" x2="142.5" y2="839.0" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="143.1" y1="840.0" x2="143.1" y2="839.4" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="143.8" y1="840.0" x2="143.8" y2="839.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="144.5" y1="840.0" x2="144.5" y2="839.7" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="145.2" y1="840.0" x2="145.2" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="145.9" y1="840.0" x2="145.9" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="206.7" y1="840.0" x2="206.7" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="207.4" y1="840.0" x2="207.4" y2="839.7" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="208.1" y1="840.0" x2="208.1" y2="839.4" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="208.8" y1="840.0" x2="208.8" y2="838.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="209.5" y1="840.0" x2="209.5" y2="832.3" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="210.1" y1="840.0" x2="210.1" y2="710.1" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="210.8" y1="840.0" x2="210.8" y2="836.2" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="211.5" y1="840.0" x2="211.5" y2="838.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="212.2" y1="840.0" x2="212.2" y2="839.4" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="212.9" y1="840.0" x2="212.9" y2="839.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="213.6" y1="840.0" x2="213.6" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="214.2" y1="840.0" x2="214.2" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="275.8" y1="840.0" x2="275.8" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="276.4" y1="840.0" x2="276.4" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="277.1" y1="840.0" x2="277.1" y2="839.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="277.8" y1="840.0" x2="277.8" y2="839.4" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="278.5" y1="840.0" x2="278.5" y2="838.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="279.2" y1="840.0" x2="279.2" y2="836.2" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="279.9" y1="840.0" x2="279.9" y2="710.1" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="280.5" y1="840.0" x2="280.5" y2="832.3" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="281.2" y1="840.0" x2="281.2" y2="838.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="281.9" y1="840.0" x2="281.9" y2="839.4" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="282.6" y1="840.0" x2="282.6" y2="839.7" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="283.3" y1="840.0" x2="283.3" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="344.1" y1="840.0" x2="344.1" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="344.8" y1="840.0" x2="344.8" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="345.5" y1="840.0" x2="345.5" y2="839.7" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="346.2" y1="840.0" x2="346.2" y2="839.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="346.9" y1="840.0" x2="346.9" y2="839.4" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="347.5" y1="840.0" x2="347.5" y2="839.0" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="348.2" y1="840.0" x2="348.2" y2="838.1" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="348.9" y1="840.0" x2="348.9" y2="834.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="349.6" y1="840.0" x2="349.6" y2="802.9" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="350.3" y1="840.0" x2="350.3" y2="755.4" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="351.0" y1="840.0" x2="351.0" y2="833.0" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="351.6" y1="840.0" x2="351.6" y2="837.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="352.3" y1="840.0" x2="352.3" y2="838.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="353.0" y1="840.0" x2="353.0" y2="839.3" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="353.7" y1="840.0" x2="353.7" y2="839.5" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="354.4" y1="840.0" x2="354.4" y2="839.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="355.1" y1="840.0" x2="355.1" y2="839.7" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="355.7" y1="840.0" x2="355.7" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="356.4" y1="840.0" x2="356.4" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="420.0" y1="840.0" x2="420.0" y2="691.3" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="483.6" y1="840.0" x2="483.6" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="484.3" y1="840.0" x2="484.3" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="484.9" y1="840.0" x2="484.9" y2="839.7" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="485.6" y1="840.0" x2="485.6" y2="839.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="486.3" y1="840.0" x2="486.3" y2="839.5" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="487.0" y1="840.0" x2="487.0" y2="839.3" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="487.7" y1="840.0" x2="487.7" y2="838.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="488.4" y1="840.0" x2="488.4" y2="837.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="489.0" y1="840.0" x2="489.0" y2="833.0" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="489.7" y1="840.0" x2="489.7" y2="755.4" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="490.4" y1="840.0" x2="490.4" y2="802.9" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="491.1" y1="840.0" x2="491.1" y2="834.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="491.8" y1="840.0" x2="491.8" y2="838.1" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="492.5" y1="840.0" x2="492.5" y2="839.0" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="493.1" y1="840.0" x2="493.1" y2="839.4" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="493.8" y1="840.0" x2="493.8" y2="839.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="494.5" y1="840.0" x2="494.5" y2="839.7" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="495.2" y1="840.0" x2="495.2" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="495.9" y1="840.0" x2="495.9" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="556.7" y1="840.0" x2="556.7" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="557.4" y1="840.0" x2="557.4" y2="839.7" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="558.1" y1="840.0" x2="558.1" y2="839.4" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="558.8" y1="840.0" x2="558.8" y2="838.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="559.5" y1="840.0" x2="559.5" y2="832.3" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="560.1" y1="840.0" x2="560.1" y2="710.1" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="560.8" y1="840.0" x2="560.8" y2="836.2" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="561.5" y1="840.0" x2="561.5" y2="838.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="562.2" y1="840.0" x2="562.2" y2="839.4" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="562.9" y1="840.0" x2="562.9" y2="839.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="563.6" y1="840.0" x2="563.6" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="564.2" y1="840.0" x2="564.2" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="625.8" y1="840.0" x2="625.8" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="626.4" y1="840.0" x2="626.4" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="627.1" y1="840.0" x2="627.1" y2="839.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="627.8" y1="840.0" x2="627.8" y2="839.4" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="628.5" y1="840.0" x2="628.5" y2="838.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="629.2" y1="840.0" x2="629.2" y2="836.2" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="629.9" y1="840.0" x2="629.9" y2="710.1" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="630.5" y1="840.0" x2="630.5" y2="832.3" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="631.2" y1="840.0" x2="631.2" y2="838.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="631.9" y1="840.0" x2="631.9" y2="839.4" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="632.6" y1="840.0" x2="632.6" y2="839.7" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="633.3" y1="840.0" x2="633.3" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="694.1" y1="840.0" x2="694.1" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="694.8" y1="840.0" x2="694.8" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="695.5" y1="840.0" x2="695.5" y2="839.7" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="696.2" y1="840.0" x2="696.2" y2="839.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="696.9" y1="840.0" x2="696.9" y2="839.4" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="697.5" y1="840.0" x2="697.5" y2="839.0" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="698.2" y1="840.0" x2="698.2" y2="838.1" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="698.9" y1="840.0" x2="698.9" y2="834.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="699.6" y1="840.0" x2="699.6" y2="802.9" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="700.3" y1="840.0" x2="700.3" y2="755.4" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="701.0" y1="840.0" x2="701.0" y2="833.0" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="701.6" y1="840.0" x2="701.6" y2="837.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="702.3" y1="840.0" x2="702.3" y2="838.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="703.0" y1="840.0" x2="703.0" y2="839.3" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="703.7" y1="840.0" x2="703.7" y2="839.5" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="704.4" y1="840.0" x2="704.4" y2="839.6" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="705.1" y1="840.0" x2="705.1" y2="839.7" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="705.7" y1="840.0" x2="705.7" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<line x1="706.4" y1="840.0" x2="706.4" y2="839.8" stroke="#eb6834" stroke-width="1.6"/>
+<text x="420.0" y="870" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">量測結果 y（機率）</text>
+<text x="410" y="900" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">循環位移後的分布最大差約 1e-16：量測第二暫存器後不需要知道偏移量</text>
+<rect x="10" y="924" width="800" height="430" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="948" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 近似 QFT：丟掉小角度的閘（m = 10，r = 10；已驗證，單一輸入）</text>
+<text x="410" y="970" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">橘：閘數（精確版 55）；藍：與精確版的總變差距離 TVD（長條長度為 TVD，最大 0.55）。</text>
+<text x="120" y="1014" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">保留到 d = 2</text>
+<rect x="130" y="996" width="145.1" height="14" fill="#eb6834" opacity="0.88"/>
+<text x="283.0909090909091" y="1008" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">19 個閘</text>
+<rect x="130" y="1014" width="415.0" height="14" fill="#2a78d6" opacity="0.88"/>
+<text x="553.0456132133653" y="1026" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">TVD 0.5435；峰值質量 0.415</text>
+<text x="120" y="1060" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">保留到 d = 3</text>
+<rect x="130" y="1042" width="206.2" height="14" fill="#eb6834" opacity="0.88"/>
+<text x="344.1818181818182" y="1054" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">27 個閘</text>
+<rect x="130" y="1060" width="134.6" height="14" fill="#2a78d6" opacity="0.88"/>
+<text x="272.6214833944899" y="1072" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">TVD 0.1763；峰值質量 0.768</text>
+<text x="120" y="1106" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">保留到 d = 4</text>
+<rect x="130" y="1088" width="259.6" height="14" fill="#eb6834" opacity="0.88"/>
+<text x="397.6363636363636" y="1100" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">34 個閘</text>
+<rect x="130" y="1106" width="32.2" height="14" fill="#2a78d6" opacity="0.88"/>
+<text x="170.17021835943802" y="1118" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">TVD 0.04213；峰值質量 0.895</text>
+<text x="120" y="1152" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">保留到 d = 5</text>
+<rect x="130" y="1134" width="305.5" height="14" fill="#eb6834" opacity="0.88"/>
+<text x="443.45454545454544" y="1146" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">40 個閘</text>
+<rect x="130" y="1152" width="7.1" height="14" fill="#2a78d6" opacity="0.88"/>
+<text x="145.06099201789672" y="1164" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">TVD 0.009247；峰值質量 0.925</text>
+<text x="120" y="1198" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">保留到 d = 6</text>
+<rect x="130" y="1180" width="343.6" height="14" fill="#eb6834" opacity="0.88"/>
+<text x="481.6363636363636" y="1192" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">45 個閘</text>
+<rect x="130" y="1198" width="2.0" height="14" fill="#2a78d6" opacity="0.88"/>
+<text x="140" y="1210" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">TVD 0.001862；峰值質量 0.931</text>
+<text x="120" y="1244" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">保留到 d = 8</text>
+<rect x="130" y="1226" width="397.1" height="14" fill="#eb6834" opacity="0.88"/>
+<text x="535.090909090909" y="1238" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">52 個閘</text>
+<rect x="130" y="1244" width="2.0" height="14" fill="#2a78d6" opacity="0.88"/>
+<text x="140" y="1256" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">TVD 1.876e-05；峰值質量 0.932</text>
+<text x="120" y="1290" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">保留到 d = 10</text>
+<rect x="130" y="1272" width="420.0" height="14" fill="#eb6834" opacity="0.88"/>
+<text x="558.0" y="1284" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">55 個閘</text>
+<rect x="130" y="1290" width="2.0" height="14" fill="#2a78d6" opacity="0.88"/>
+<text x="140" y="1302" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">TVD 0；峰值質量 0.932</text>
+<rect x="10" y="1366" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1390" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 要點與限制</text>
+<rect x="30" y="1416" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1442" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">QFT 把週期變成峰值</text>
+<text x="48" y="1464" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">循環位移不改變量測分布；峰值在 s·Q/r，再用連分數還原 r</text>
+<rect x="30" y="1504" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1530" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">電路很淺</text>
+<text x="48" y="1552" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">m 個量子位元只要約 m(m+1)/2 個閘；但振幅讀不出來，只能量測抽樣</text>
+<rect x="30" y="1592" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1618" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">近似 QFT 有取捨</text>
+<text x="48" y="1640" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">保留到 d = 5 時閘數少約 27%，TVD 約 0.009；</text>
+<text x="48" y="1658" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">d = 2 就壞掉（只一個輸入）</text>
+<rect x="30" y="1680" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1706" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1728" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">真實硬體與雜訊、半古典 QFT、Draper 加法器、</text>
+<text x="48" y="1746" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">近似 QFT 的一般誤差界、m 大於 10</text>
+</svg>
