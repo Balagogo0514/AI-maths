@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1856" width="820" height="1856" font-family="system-ui,sans-serif">
+<rect width="820" height="1856" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 同一個 Q 的兩種用法：放大成功機率，或量它的本徵相位（記憶）</text>
+<rect x="24" y="56" width="372" height="238" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<rect x="414" y="56" width="382" height="238" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="40" y="86" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">振幅放大：重複施加 Q</text>
+<text x="430" y="86" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">量子計數／振幅估計：對 Q 做相位估計</text>
+<text x="40" y="124" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• Q 的 k 次：成功機率 sin²((2k+1)θ)</text>
+<text x="40" y="164" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• 目的：讓成功機率接近 1</text>
+<text x="40" y="204" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• 需要知道 p 才知道該轉幾次</text>
+<text x="40" y="244" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• Grover 是 A = H 的特例</text>
+<text x="430" y="124" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• Q 的本徵值是 e 的 ±2iθ 次方</text>
+<text x="430" y="164" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• 目的：估計 θ，得到 p = sin²θ</text>
+<text x="430" y="204" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• Grover 的計數是 A = H、p = M/N</text>
+<text x="430" y="244" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">• 誤差約與呼叫次數成反比（下方驗證）</text>
+<rect x="10" y="322" width="800" height="520" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="346" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 誤差對 A 的呼叫次數（雙對數；已驗證）</text>
+<rect x="100" y="382" width="670" height="360" fill="white" stroke="#d0d0d0"/>
+<line x1="100.0" y1="674.5" x2="770.0" y2="674.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="678.5" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">1e-3</text>
+<line x1="100.0" y1="562.0" x2="770.0" y2="562.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="566.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">1e-2</text>
+<line x1="100.0" y1="449.5" x2="770.0" y2="449.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="453.5" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">1e-1</text>
+<line x1="229.7" y1="382.0" x2="229.7" y2="742.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="229.67741935483872" y="756" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1e2</text>
+<line x1="445.8" y1="382.0" x2="445.8" y2="742.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="445.80645161290323" y="756" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1e3</text>
+<line x1="661.9" y1="382.0" x2="661.9" y2="742.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="661.9354838709678" y="756" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1e4</text>
+<text x="435.0" y="774" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">A 的呼叫次數</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2" opacity="1" points="121.6,459.5 132.4,462.3 143.2,465.1 154.0,467.9 164.8,470.8 175.6,473.6 186.5,476.4 197.3,479.2 208.1,482.0 218.9,484.8 229.7,487.6 240.5,490.4 251.3,493.3 262.1,496.1 272.9,498.9 283.7,501.7 294.5,504.5 305.3,507.3 316.1,510.1 326.9,512.9 337.7,515.8 348.5,518.6 359.4,521.4 370.2,524.2 381.0,527.0 391.8,529.8 402.6,532.6 413.4,535.4 424.2,538.3 435.0,541.1 445.8,543.9 456.6,546.7 467.4,549.5 478.2,552.3 489.0,555.1 499.8,557.9 510.6,560.8 521.5,563.6 532.3,566.4 543.1,569.2 553.9,572.0 564.7,574.8 575.5,577.6 586.3,580.4 597.1,583.3 607.9,586.1 618.7,588.9 629.5,591.7 640.3,594.5 651.1,597.3 661.9,600.1 672.7,602.9 683.5,605.8 694.4,608.6 705.2,611.4 716.0,614.2 726.8,617.0 737.6,619.8 748.4,622.6 759.2,625.4 770.0,628.3"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.2" opacity="1" points="119.7,479.3 186.3,510.8 252.1,548.1 317.5,581.3 382.8,612.2 447.9,652.8 513.0,685.0"/>
+<circle cx="119.7" cy="479.3" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="186.3" cy="510.8" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="252.1" cy="548.1" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="317.5" cy="581.3" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="382.8" cy="612.2" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="447.9" cy="652.8" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="513.0" cy="685.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<polyline fill="none" stroke="#1baf7a" stroke-width="2.2" opacity="1" points="229.7,486.5 359.8,502.0 435.9,575.0 501.0,602.9 563.4,634.8 625.7,664.8 688.7,703.0 752.3,727.5"/>
+<circle cx="229.7" cy="486.5" r="4" fill="#1baf7a" stroke="#1baf7a" stroke-width="1" opacity="1"/>
+<circle cx="359.8" cy="502.0" r="4" fill="#1baf7a" stroke="#1baf7a" stroke-width="1" opacity="1"/>
+<circle cx="435.9" cy="575.0" r="4" fill="#1baf7a" stroke="#1baf7a" stroke-width="1" opacity="1"/>
+<circle cx="501.0" cy="602.9" r="4" fill="#1baf7a" stroke="#1baf7a" stroke-width="1" opacity="1"/>
+<circle cx="563.4" cy="634.8" r="4" fill="#1baf7a" stroke="#1baf7a" stroke-width="1" opacity="1"/>
+<circle cx="625.7" cy="664.8" r="4" fill="#1baf7a" stroke="#1baf7a" stroke-width="1" opacity="1"/>
+<circle cx="688.7" cy="703.0" r="4" fill="#1baf7a" stroke="#1baf7a" stroke-width="1" opacity="1"/>
+<circle cx="752.3" cy="727.5" r="4" fill="#1baf7a" stroke="#1baf7a" stroke-width="1" opacity="1"/>
+<line x1="116.0" y1="406.0" x2="144.0" y2="406.0" stroke="#2a78d6" stroke-width="2.5"/>
+<text x="154" y="410" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">古典抽樣：RMS（p = 0.3）</text>
+<line x1="116.0" y1="430.0" x2="144.0" y2="430.0" stroke="#eb6834" stroke-width="2.5"/>
+<text x="154" y="434" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">相位估計型：80% 分位誤差（對 p 平均）</text>
+<line x1="116.0" y1="454.0" x2="144.0" y2="454.0" stroke="#1baf7a" stroke-width="2.5"/>
+<text x="154" y="458" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">最大概似型（MLAE）：RMS（p = 0.3）</text>
+<text x="410" y="826" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">古典斜率 −1/2，量子兩條約 −1；誤差指標不同（RMS 與 80% 分位），只看斜率；MLAE 的 L=1 比古典差</text>
+<rect x="10" y="854" width="800" height="560" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="878" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 先估計 p（t = 8）再放大：成功機率（N = 1024，已驗證）</text>
+<text x="410" y="900" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">橘：已知 p 的最佳輪數；藍：先用 511 次 A 估計 p 再放大。</text>
+<text x="140" y="950" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p = 0.0018</text>
+<rect x="150" y="926" width="500.0" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="657.9724977004713" y="941" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">已知 p（k=18）0.9999</text>
+<rect x="150" y="950" width="431.1" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="589.0900796234262" y="965" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">先估計 0.8622</text>
+<text x="140" y="1006" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p = 0.0021</text>
+<rect x="150" y="982" width="499.9" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="657.8916309172953" y="997" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">已知 p（k=17）0.9998</text>
+<rect x="150" y="1006" width="452.1" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="610.1079071118456" y="1021" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">先估計 0.9042</text>
+<text x="140" y="1062" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p = 0.0026</text>
+<rect x="150" y="1038" width="499.9" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="657.8759377111963" y="1053" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">已知 p（k=15）0.9998</text>
+<rect x="150" y="1062" width="478.8" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="636.75484105437" y="1077" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">先估計 0.9575</text>
+<text x="140" y="1118" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p = 0.0033</text>
+<rect x="150" y="1094" width="499.6" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="657.6006068620479" y="1109" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">已知 p（k=13）0.9992</text>
+<rect x="150" y="1118" width="453.3" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="611.3068342131603" y="1133" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">先估計 0.9066</text>
+<text x="140" y="1174" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p = 0.0072</text>
+<rect x="150" y="1150" width="499.0" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="657.0170108751785" y="1165" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">已知 p（k=9）0.9980</text>
+<rect x="150" y="1174" width="497.4" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="655.3817192480628" y="1189" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">先估計 0.9948</text>
+<text x="140" y="1230" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p = 0.0272</text>
+<rect x="150" y="1206" width="496.9" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="654.9121085630343" y="1221" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">已知 p（k=4）0.9938</text>
+<rect x="150" y="1230" width="480.2" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="638.2384685315701" y="1245" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">先估計 0.9605</text>
+<text x="140" y="1286" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p = 0.0368</text>
+<rect x="150" y="1262" width="486.1" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="644.0883898514459" y="1277" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">已知 p（k=4）0.9722</text>
+<rect x="150" y="1286" width="475.6" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="633.6150899569361" y="1301" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">先估計 0.9512</text>
+<text x="140" y="1342" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">p = 0.0381</text>
+<rect x="150" y="1318" width="481.0" height="20" fill="#eb6834" opacity="0.88"/>
+<text x="639.0174841799035" y="1333" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">已知 p（k=3）0.9620</text>
+<rect x="150" y="1342" width="481.0" height="20" fill="#2a78d6" opacity="0.88"/>
+<text x="638.9621208278086" y="1357" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">先估計 0.9619</text>
+<text x="410" y="1398" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">8 組平均：已知 p 約 0.991，先估計再放大約 0.937；估計花 511 次 A，比放大的 37 次以內多很多</text>
+<rect x="10" y="1426" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1450" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 要點與限制</text>
+<rect x="30" y="1476" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1502" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">同一個 Q，兩個目的</text>
+<text x="48" y="1524" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">放大與估計用同一個算子；估計的結果決定該放大幾輪</text>
+<rect x="30" y="1564" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1590" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">誤差約與次數成反比</text>
+<text x="48" y="1612" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">相位估計型與最大概似型都是；古典是與次數的平方根成反比</text>
+<rect x="30" y="1652" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1678" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">估計不便宜</text>
+<text x="48" y="1700" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">先估計再放大時，估計的次數遠多於放大本身</text>
+<rect x="30" y="1740" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1766" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1788" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">雜訊、A 的逆的實作成本、最大概似的誤差界、其他變體、真實應用</text>
+</svg>
