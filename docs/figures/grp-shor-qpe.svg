@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1988" width="820" height="1988" font-family="system-ui,sans-serif">
+<rect width="820" height="1988" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="360" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 相位估計：計數暫存器 + 受控 U 的冪 + 逆 QFT（Shor 是 U = U_a 的特例）</text>
+<line x1="110.0" y1="76.0" x2="780.0" y2="76.0" stroke="#999" stroke-width="1.2"/>
+<text x="102" y="80" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">計數 q0</text>
+<line x1="110.0" y1="132.0" x2="780.0" y2="132.0" stroke="#999" stroke-width="1.2"/>
+<text x="102" y="136" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">計數 q1</text>
+<line x1="110.0" y1="188.0" x2="780.0" y2="188.0" stroke="#999" stroke-width="1.2"/>
+<text x="102" y="192" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">計數 q2</text>
+<line x1="110.0" y1="244.0" x2="780.0" y2="244.0" stroke="#999" stroke-width="1.2"/>
+<text x="102" y="248" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">目標</text>
+<rect x="130" y="62" width="28" height="28" rx="5" fill="#2a78d6" opacity="0.25" stroke="#2a78d6" stroke-width="1"/>
+<text x="144" y="81" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">H</text>
+<rect x="130" y="118" width="28" height="28" rx="5" fill="#2a78d6" opacity="0.25" stroke="#2a78d6" stroke-width="1"/>
+<text x="144" y="137" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">H</text>
+<rect x="130" y="174" width="28" height="28" rx="5" fill="#2a78d6" opacity="0.25" stroke="#2a78d6" stroke-width="1"/>
+<text x="144" y="193" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">H</text>
+<rect x="124" y="230" width="40" height="28" rx="5" fill="#1baf7a" opacity="0.25" stroke="#1baf7a" stroke-width="1"/>
+<text x="144" y="249" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">|u⟩</text>
+<line x1="250.0" y1="76.0" x2="250.0" y2="244.0" stroke="#eb6834" stroke-width="1.8"/>
+<circle cx="250.0" cy="76.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<rect x="224" y="230" width="52" height="28" rx="5" fill="#eb6834" opacity="0.25" stroke="#eb6834" stroke-width="1"/>
+<text x="250" y="249" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">U^1</text>
+<line x1="350.0" y1="132.0" x2="350.0" y2="244.0" stroke="#eb6834" stroke-width="1.8"/>
+<circle cx="350.0" cy="132.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<rect x="324" y="230" width="52" height="28" rx="5" fill="#eb6834" opacity="0.25" stroke="#eb6834" stroke-width="1"/>
+<text x="350" y="249" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">U^2</text>
+<line x1="450.0" y1="188.0" x2="450.0" y2="244.0" stroke="#eb6834" stroke-width="1.8"/>
+<circle cx="450.0" cy="188.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<rect x="424" y="230" width="52" height="28" rx="5" fill="#eb6834" opacity="0.25" stroke="#eb6834" stroke-width="1"/>
+<text x="450" y="249" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">U^4</text>
+<rect x="540" y="62" width="100" height="140" rx="5" fill="#7c56c8" opacity="0.15" stroke="#7c56c8" stroke-width="1"/>
+<text x="590" y="136" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">逆 QFT</text>
+<rect x="680" y="62" width="46" height="28" rx="5" fill="#d94040" opacity="0.2" stroke="#d94040" stroke-width="1"/>
+<text x="703" y="81" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">量測</text>
+<rect x="680" y="118" width="46" height="28" rx="5" fill="#d94040" opacity="0.2" stroke="#d94040" stroke-width="1"/>
+<text x="703" y="137" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">量測</text>
+<rect x="680" y="174" width="46" height="28" rx="5" fill="#d94040" opacity="0.2" stroke="#d94040" stroke-width="1"/>
+<text x="703" y="193" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">量測</text>
+<text x="24" y="310" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">對應 Shor：U = U_a（z 變成 a·z 取模 N）、目標起始為 |1⟩（所有本徵態的均勻疊加）、本徵相位為 s/r。</text>
+<text x="24" y="336" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">相位踢回使計數暫存器成為 e^(2πiφx) 的疊加，逆 QFT 把它變成峰值在 φQ。</text>
+<rect x="10" y="382" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="406" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 最壞情況的成功機率隨計數位元數 t 的變化（已驗證）</text>
+<rect x="90" y="442" width="680" height="270" fill="white" stroke="#d0d0d0"/>
+<line x1="90.0" y1="687.5" x2="770.0" y2="687.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="84" y="691.4545454545454" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.4</text>
+<line x1="90.0" y1="638.4" x2="770.0" y2="638.4" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="84" y="642.3636363636364" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.5</text>
+<line x1="90.0" y1="589.3" x2="770.0" y2="589.3" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="84" y="593.2727272727273" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.6</text>
+<line x1="90.0" y1="540.2" x2="770.0" y2="540.2" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="84" y="544.1818181818182" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.7</text>
+<line x1="90.0" y1="491.1" x2="770.0" y2="491.1" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="84" y="495.09090909090907" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.8</text>
+<line x1="90.0" y1="442.0" x2="770.0" y2="442.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="84" y="446.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.9</text>
+<line x1="90.0" y1="442.0" x2="90.0" y2="712.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="90.0" y="726" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">3</text>
+<line x1="203.3" y1="442.0" x2="203.3" y2="712.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="203.33333333333331" y="726" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">4</text>
+<line x1="316.7" y1="442.0" x2="316.7" y2="712.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="316.66666666666663" y="726" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">5</text>
+<line x1="430.0" y1="442.0" x2="430.0" y2="712.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="430.0" y="726" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">6</text>
+<line x1="543.3" y1="442.0" x2="543.3" y2="712.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="543.3333333333333" y="726" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">7</text>
+<line x1="656.7" y1="442.0" x2="656.7" y2="712.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="656.6666666666667" y="726" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">8</text>
+<line x1="770.0" y1="442.0" x2="770.0" y2="712.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="770.0" y="726" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">9</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2.2" opacity="1" points="90.0,682.3 203.3,681.0 316.7,681.5 430.0,681.6 543.3,681.7 656.7,681.7 770.0,681.7"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.2" opacity="1" points="90.0,480.7 203.3,484.6 316.7,485.6 430.0,485.8 543.3,485.9 656.7,485.9 770.0,485.9"/>
+<circle cx="90.0" cy="682.3" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="90.0" cy="480.7" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="203.3" cy="681.0" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="203.3" cy="484.6" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="316.7" cy="681.5" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="316.7" cy="485.6" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="430.0" cy="681.6" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="430.0" cy="485.8" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="543.3" cy="681.7" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="543.3" cy="485.9" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="656.7" cy="681.7" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="656.7" cy="485.9" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="770.0" cy="681.7" r="3.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="770.0" cy="485.9" r="3.5" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<line x1="90.0" y1="684.9" x2="770.0" y2="684.9" stroke="#2a78d6" stroke-width="1.2" stroke-dasharray="5,4"/>
+<line x1="90.0" y1="485.9" x2="770.0" y2="485.9" stroke="#eb6834" stroke-width="1.2" stroke-dasharray="5,4"/>
+<text x="764" y="700.8602212114095" text-anchor="end" font-size="11" font-weight="400" fill="#2a78d6">4/π² ≈ 0.405</text>
+<text x="764" y="479.90226060463715" text-anchor="end" font-size="11" font-weight="400" fill="#eb6834">8/π² ≈ 0.811</text>
+<text x="102" y="579.4545454545455" text-anchor="start" font-size="12" font-weight="400" fill="#2a78d6">藍：得到較近的近似的最小機率</text>
+<text x="102" y="451.8181818181818" text-anchor="start" font-size="12" font-weight="400" fill="#eb6834">橘：得到兩個相鄰近似之一的最小機率</text>
+<text x="410" y="786" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">橫軸 t：計數量子位元數；2000 個等距的 φ 取最壞值；虛線為我記得的理論下界</text>
+<rect x="10" y="814" width="800" height="390" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="838" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 多加量子位元：精度 n = 4，最壞成功機率（已驗證）</text>
+<text x="130" y="893" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">多加 0 個</text>
+<rect x="140" y="876" width="374.1" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="522.0747047331624" y="894" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">成功 0.8132；失敗 0.1868</text>
+<text x="130" y="943" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">多加 1 個</text>
+<rect x="140" y="926" width="414.9" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="562.8984240618372" y="944" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">成功 0.9020；失敗 0.0980</text>
+<text x="130" y="993" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">多加 2 個</text>
+<rect x="140" y="976" width="437.1" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="585.1187984852049" y="994" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">成功 0.9503；失敗 0.0497</text>
+<text x="130" y="1043" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">多加 3 個</text>
+<rect x="140" y="1026" width="448.5" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="596.5150889725597" y="1044" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">成功 0.9750；失敗 0.0250</text>
+<text x="130" y="1093" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">多加 4 個</text>
+<rect x="140" y="1076" width="454.3" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="602.2518960078266" y="1094" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">成功 0.9875；失敗 0.0125</text>
+<text x="130" y="1143" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">多加 5 個</text>
+<rect x="140" y="1126" width="457.1" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="605.1252383572532" y="1144" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">成功 0.9938；失敗 0.0062</text>
+<text x="410" y="1186" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">每多一個量子位元，失敗機率約減半（0.187、0.098、0.050、0.025、0.0125、0.0062）</text>
+<rect x="10" y="1216" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1240" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ Shor 的量測分布 = U_a 的相位估計（已驗證）</text>
+<text x="410" y="1262" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">比較 Shor 原形式（量測第二暫存器後 QFT）與逐閘模擬的相位估計，第一暫存器的分布。</text>
+<rect x="24" y="1292" width="772" height="62" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="40" y="1318" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">N = 15、a = 7（r = 4，t = 8）</text>
+<text x="40" y="1340" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">兩種分布的總變差距離約 1×10 的 -16；峰值質量 1.000</text>
+<rect x="24" y="1364" width="772" height="62" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="40" y="1390" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">N = 21、a = 2（r = 6，t = 9）</text>
+<text x="40" y="1412" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">兩種分布的總變差距離約 2×10 的 -16；峰值質量 0.932</text>
+<rect x="24" y="1436" width="772" height="62" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="40" y="1462" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">N = 35、a = 3（r = 12，t = 11）</text>
+<text x="40" y="1484" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">兩種分布的總變差距離約 2×10 的 -16；峰值質量 0.932</text>
+<text x="410" y="1532" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">古典電腦的狀態向量模擬；兩種做法的符號慣例相反，但分布對 y 與 −y 對稱</text>
+<rect x="10" y="1558" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1582" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">⑤ 要點與限制</text>
+<rect x="30" y="1608" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1634" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">QFT 是讀出工具</text>
+<text x="48" y="1656" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">相位估計把相位寫進計數暫存器，逆 QFT 讀出；Shor 是它的特例</text>
+<rect x="30" y="1696" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1722" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">只有約 41% 剛好最好</text>
+<text x="48" y="1744" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">要多加量子位元：每多一個，失敗機率約減半</text>
+<rect x="30" y="1784" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1810" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">成本在受控的 U 的冪</text>
+<text x="48" y="1832" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Shor 裡就是模冪（最貴的部分）；QFT 本身很淺</text>
+<rect x="30" y="1872" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1898" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1920" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">非本徵態輸入、雜訊與硬體、迭代式相位估計、誤差界的證明、HHL 與量子化學</text>
+</svg>
