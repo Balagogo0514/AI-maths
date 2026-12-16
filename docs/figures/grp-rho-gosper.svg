@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1224" width="820" height="1224" font-family="system-ui,sans-serif">
+<rect width="820" height="1224" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="400" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① f 的求值次數（以 √q 為單位）：Brent 對類 Gosper（質數階子群；已驗證）</text>
+<text x="290" y="92" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">q = 9.9e+05　三分支</text>
+<rect x="300" y="66" width="312.5" height="22" fill="#7c56c8" opacity="0.88"/>
+<text x="620.5259365503958" y="82" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Brent 2.47</text>
+<rect x="300" y="92" width="244.6" height="22" fill="#1baf7a" opacity="0.88"/>
+<text x="552.5651804468391" y="108" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">類 Gosper 1.93（為 Brent 的 0.78）</text>
+<text x="290" y="172" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">q = 9.9e+05　20 分支</text>
+<rect x="300" y="146" width="251.5" height="22" fill="#7c56c8" opacity="0.88"/>
+<text x="559.4752657698228" y="162" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Brent 1.99</text>
+<rect x="300" y="172" width="196.7" height="22" fill="#1baf7a" opacity="0.88"/>
+<text x="504.6524074234642" y="188" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">類 Gosper 1.55（為 Brent 的 0.78）</text>
+<text x="290" y="252" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">q = 1.6e+07　三分支</text>
+<rect x="300" y="226" width="328.9" height="22" fill="#7c56c8" opacity="0.88"/>
+<text x="636.9106495677725" y="242" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Brent 2.60</text>
+<rect x="300" y="252" width="248.9" height="22" fill="#1baf7a" opacity="0.88"/>
+<text x="556.932151792791" y="268" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">類 Gosper 1.97（為 Brent 的 0.76）</text>
+<text x="290" y="332" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">q = 1.6e+07　20 分支</text>
+<rect x="300" y="306" width="258.0" height="22" fill="#7c56c8" opacity="0.88"/>
+<text x="566.0051724336072" y="322" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Brent 2.04</text>
+<rect x="300" y="332" width="200.9" height="22" fill="#1baf7a" opacity="0.88"/>
+<text x="508.89266611751964" y="348" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">類 Gosper 1.59（為 Brent 的 0.78）</text>
+<text x="410" y="394" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">§6.17 的隨機映射比例為 0.766；兩種演算法、兩種走法全部解對（400/400、150/150）</text>
+<rect x="10" y="422" width="800" height="360" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="446" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 記憶體：Brent 的兩個點對類 Gosper 的表</text>
+<text x="290" y="498" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">q = 9.9e+05　三分支</text>
+<rect x="300" y="478" width="31.2" height="18" fill="#7c56c8" opacity="0.88"/>
+<text x="339.2" y="492" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Brent：2 個點＝6 個數</text>
+<rect x="300" y="502" width="190.1" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="498.125" y="516" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">類 Gosper：平均 12.2 項、最大 14 項</text>
+<text x="290" y="564" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">q = 9.9e+05　20 分支</text>
+<rect x="300" y="544" width="31.2" height="18" fill="#7c56c8" opacity="0.88"/>
+<text x="339.2" y="558" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Brent：2 個點＝6 個數</text>
+<rect x="300" y="568" width="185.6" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="493.601" y="582" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">類 Gosper：平均 11.9 項、最大 14 項</text>
+<text x="290" y="630" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">q = 1.6e+07　三分支</text>
+<rect x="300" y="610" width="31.2" height="18" fill="#7c56c8" opacity="0.88"/>
+<text x="339.2" y="624" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Brent：2 個點＝6 個數</text>
+<rect x="300" y="634" width="221.6" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="529.624" y="648" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">類 Gosper：平均 14.2 項、最大 16 項</text>
+<text x="290" y="696" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">q = 1.6e+07　20 分支</text>
+<rect x="300" y="676" width="31.2" height="18" fill="#7c56c8" opacity="0.88"/>
+<text x="339.2" y="690" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Brent：2 個點＝6 個數</text>
+<rect x="300" y="700" width="217.8" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="525.7760000000001" y="714" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">類 Gosper：平均 14.0 項、最大 16 項</text>
+<text x="410" y="766" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">長條為需要保存的數字個數（類 Gosper 每項存 x、a、b，故平均項數乘以 3）；沒有計入每步與整張表比較的成本</text>
+<rect x="10" y="794" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="818" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 要點與限制</text>
+<rect x="30" y="844" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="870" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">比例與隨機映射一致</text>
+<text x="48" y="892" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">類 Gosper 約為 Brent 的 0.76 到 0.78，</text>
+<text x="48" y="910" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">與 §6.17 的 0.766 相同</text>
+<rect x="30" y="932" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="958" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">代價是約 log2 q 項的表</text>
+<text x="48" y="980" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">每項要存 x、a、b；每步與整張表比較（約 12 到 16 次相等檢查）</text>
+<rect x="30" y="1020" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1046" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">是否划算要看每步成本</text>
+<text x="48" y="1068" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">rho 每步是群運算，可能划算；真實時間沒有量</text>
+<rect x="30" y="1108" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1134" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1156" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Gosper 原文、找 μ 的階段、合數階、橢圓曲線、特徵點與平行 rho、更多樣本</text>
+</svg>
