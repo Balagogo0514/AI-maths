@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1304" width="820" height="1304" font-family="system-ui,sans-serif">
+<rect width="820" height="1304" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 安全質數 p = 2q + 1：IC 與 PH 的實測時間（已驗證）</text>
+<rect x="100" y="70" width="670" height="300" fill="white" stroke="#d0d0d0"/>
+<line x1="100.0" y1="354.7" x2="770.0" y2="354.7" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="358.7457627118644" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.0001</text>
+<line x1="100.0" y1="303.9" x2="770.0" y2="303.9" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="307.89830508474574" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.001</text>
+<line x1="100.0" y1="253.1" x2="770.0" y2="253.1" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="257.0508474576271" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.01</text>
+<line x1="100.0" y1="202.2" x2="770.0" y2="202.2" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="206.20338983050848" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.1</text>
+<line x1="100.0" y1="151.4" x2="770.0" y2="151.4" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="155.35593220338984" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">1</text>
+<line x1="100.0" y1="100.5" x2="770.0" y2="100.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="104.50847457627123" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">10</text>
+<line x1="147.9" y1="70.0" x2="147.9" y2="370.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="147.85714285714286" y="384" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">24</text>
+<line x1="339.3" y1="70.0" x2="339.3" y2="370.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="339.2857142857143" y="384" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">32</text>
+<line x1="435.0" y1="70.0" x2="435.0" y2="370.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="435.0" y="384" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">36</text>
+<line x1="530.7" y1="70.0" x2="530.7" y2="370.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="530.7142857142858" y="384" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">40</text>
+<line x1="626.4" y1="70.0" x2="626.4" y2="370.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="626.4285714285714" y="384" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">44</text>
+<line x1="722.1" y1="70.0" x2="722.1" y2="370.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="722.1428571428571" y="384" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">48</text>
+<text x="435.0" y="402" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">p 的位元數；縱軸：秒（對數）；小於 0.0001 秒的點畫在 0.0001 處</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.2" opacity="1" points="147.9,253.4 339.3,184.1 435.0,166.2 530.7,146.8 626.4,134.5 722.1,111.7"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2.2" opacity="1" points="147.9,329.0 339.3,254.2 435.0,221.8 530.7,178.8 626.4,129.7 722.1,86.5"/>
+<circle cx="147.9" cy="253.4" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="339.3" cy="184.1" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="435.0" cy="166.2" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="530.7" cy="146.8" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="626.4" cy="134.5" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="722.1" cy="111.7" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="147.9" cy="329.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="339.3" cy="254.2" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="435.0" cy="221.8" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="530.7" cy="178.8" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="626.4" cy="129.7" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="722.1" cy="86.5" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<line x1="116.0" y1="92.0" x2="144.0" y2="92.0" stroke="#eb6834" stroke-width="2.5"/>
+<text x="154" y="96" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Index Calculus（IC）</text>
+<line x1="116.0" y1="116.0" x2="144.0" y2="116.0" stroke="#2a78d6" stroke-width="2.5"/>
+<text x="154" y="120" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Pohlig–Hellman（40 位元以下用 BSGS，44 以上用 rho）</text>
+<text x="410" y="420" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">到 40 位元 PH 較快；44 到 48 位元 IC 較快（44 位元以上的 PH 用 rho，常數較大；48 位元只有 1 次）</text>
+<rect x="10" y="442" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="466" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② p − 1 = 2·q1·q2（兩個中等質因數）：IC 與 PH（已驗證）</text>
+<rect x="100" y="502" width="670" height="300" fill="white" stroke="#d0d0d0"/>
+<line x1="100.0" y1="786.7" x2="770.0" y2="786.7" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="790.7457627118645" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.0001</text>
+<line x1="100.0" y1="735.9" x2="770.0" y2="735.9" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="739.8983050847457" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.001</text>
+<line x1="100.0" y1="685.1" x2="770.0" y2="685.1" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="689.0508474576271" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.01</text>
+<line x1="100.0" y1="634.2" x2="770.0" y2="634.2" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="638.2033898305085" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.1</text>
+<line x1="100.0" y1="583.4" x2="770.0" y2="583.4" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="587.3559322033898" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">1</text>
+<line x1="100.0" y1="532.5" x2="770.0" y2="532.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="536.5084745762713" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">10</text>
+<line x1="147.9" y1="502.0" x2="147.9" y2="802.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="147.85714285714286" y="816" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">24</text>
+<line x1="339.3" y1="502.0" x2="339.3" y2="802.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="339.2857142857143" y="816" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">32</text>
+<line x1="435.0" y1="502.0" x2="435.0" y2="802.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="435.0" y="816" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">36</text>
+<line x1="530.7" y1="502.0" x2="530.7" y2="802.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="530.7142857142858" y="816" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">40</text>
+<line x1="626.4" y1="502.0" x2="626.4" y2="802.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="626.4285714285714" y="816" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">44</text>
+<line x1="722.1" y1="502.0" x2="722.1" y2="802.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="722.1428571428571" y="816" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">48</text>
+<text x="435.0" y="834" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">p 的位元數；縱軸：秒（對數）；小於 0.0001 秒的點畫在 0.0001 處</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.2" opacity="1" points="147.9,696.2 339.3,637.5 435.0,614.5 530.7,593.0 626.4,574.2 722.1,554.9"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2.2" opacity="1" points="147.9,786.7 339.3,786.7 435.0,776.3 530.7,765.9 626.4,722.6 722.1,704.5"/>
+<circle cx="147.9" cy="696.2" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="339.3" cy="637.5" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="435.0" cy="614.5" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="530.7" cy="593.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="626.4" cy="574.2" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="722.1" cy="554.9" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="147.9" cy="786.7" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="339.3" cy="786.7" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="435.0" cy="776.3" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="530.7" cy="765.9" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="626.4" cy="722.6" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="722.1" cy="704.5" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<line x1="116.0" y1="524.0" x2="144.0" y2="524.0" stroke="#eb6834" stroke-width="2.5"/>
+<text x="154" y="528" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Index Calculus（IC）</text>
+<line x1="116.0" y1="548.0" x2="144.0" y2="548.0" stroke="#2a78d6" stroke-width="2.5"/>
+<text x="154" y="552" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Pohlig–Hellman（40 位元以下用 BSGS，44 以上用 rho）</text>
+<text x="410" y="852" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">PH 只需約 √q_i 步（時間都小於 0.005 秒）；IC 隨位元數成長（每格 3 次平均，48 位元 1 次）</text>
+<rect x="10" y="874" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="898" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 要點與限制</text>
+<rect x="30" y="924" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="950" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">PH 看階的分解，IC 看 p 的大小</text>
+<text x="48" y="972" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">PH 的成本取決於 p − 1 的最大質因數；IC 幾乎與 p − 1 的結構無關</text>
+<rect x="30" y="1012" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1038" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">要用安全質數或質數階子群</text>
+<text x="48" y="1060" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">沒有中等質因數，PH 才沒有捷徑；然後才輪到 IC 與數域篩（§6.5）</text>
+<rect x="30" y="1100" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1126" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">交叉點只是粗略的</text>
+<text x="48" y="1148" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">44 位元以上改用 rho；沒有在 44 位元用 BSGS 實跑；樣本只有 3 次</text>
+<rect x="30" y="1188" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1214" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1236" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">48 位元以上、最佳化的因子基與篩法、質數冪階、數域篩與函數域篩</text>
+</svg>
