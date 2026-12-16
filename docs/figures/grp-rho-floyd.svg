@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1244" width="820" height="1244" font-family="system-ui,sans-serif">
+<rect width="820" height="1244" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="360" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① Floyd 到碰撞的輪數（以 √q 為單位；質數階子群；已驗證）</text>
+<text x="280" y="86" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">q = 8.1e+05　三分支（乘 g、乘 h、平方）</text>
+<rect x="290" y="70" width="352.0" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="649.997093162062" y="88" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">1.34（標準差 0.73）</text>
+<text x="280" y="148" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">q = 8.1e+05　20 分支（加法走法）</text>
+<rect x="290" y="132" width="284.0" height="24" fill="#2a78d6" opacity="0.88"/>
+<text x="582.015693480239" y="150" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">1.08（標準差 0.63）</text>
+<text x="280" y="210" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">q = 1.2e+07　三分支（乘 g、乘 h、平方）</text>
+<rect x="290" y="194" width="343.0" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="641.0445995930178" y="212" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">1.31（標準差 0.74）</text>
+<text x="280" y="272" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">q = 1.2e+07　20 分支（加法走法）</text>
+<rect x="290" y="256" width="269.7" height="24" fill="#2a78d6" opacity="0.88"/>
+<text x="567.7211367603752" y="274" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">1.03（標準差 0.54）</text>
+<line x1="560.4" y1="60.0" x2="560.4" y2="320.0" stroke="#d94040" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text x="564.375" y="332" text-anchor="start" font-size="11" font-weight="400" fill="#d94040">1.03（§6.15 的隨機映射）</text>
+<text x="410" y="355" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">每個 400 次（q 約 8e5）或 150 次（q 約 1.2e7）；全部解對</text>
+<rect x="10" y="382" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="406" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② f 的求值次數：Floyd 對 Brent（以 √q 為單位）</text>
+<text x="280" y="464" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">q = 8.1e+05　三分支（乘 g、乘 h、平方）</text>
+<rect x="290" y="438" width="365.7" height="22" fill="#12805a" opacity="0.88"/>
+<text x="663.7112656229215" y="454" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Floyd 4.02</text>
+<rect x="290" y="464" width="239.9" height="22" fill="#7c56c8" opacity="0.88"/>
+<text x="537.8553888616252" y="480" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Brent 2.64（為 Floyd 的 0.66）</text>
+<text x="280" y="544" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">q = 8.1e+05　20 分支（加法走法）</text>
+<rect x="290" y="518" width="295.1" height="22" fill="#12805a" opacity="0.88"/>
+<text x="593.081239979469" y="534" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Floyd 3.25</text>
+<rect x="290" y="544" width="188.8" height="22" fill="#7c56c8" opacity="0.88"/>
+<text x="486.76415409971065" y="560" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Brent 2.08（為 Floyd 的 0.64）</text>
+<text x="280" y="624" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">q = 1.2e+07　三分支（乘 g、乘 h、平方）</text>
+<rect x="290" y="598" width="356.4" height="22" fill="#12805a" opacity="0.88"/>
+<text x="654.4099736031353" y="614" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Floyd 3.92</text>
+<rect x="290" y="624" width="238.5" height="22" fill="#7c56c8" opacity="0.88"/>
+<text x="536.5222136861124" y="640" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Brent 2.62（為 Floyd 的 0.67）</text>
+<text x="280" y="704" text-anchor="end" font-size="11" font-weight="400" fill="#0b0b0b">q = 1.2e+07　20 分支（加法走法）</text>
+<rect x="290" y="678" width="280.2" height="22" fill="#12805a" opacity="0.88"/>
+<text x="578.2297524783119" y="694" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Floyd 3.08</text>
+<rect x="290" y="704" width="187.5" height="22" fill="#7c56c8" opacity="0.88"/>
+<text x="485.52188008210845" y="720" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">Brent 2.06（為 Floyd 的 0.67）</text>
+<text x="410" y="786" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">Brent 對 Floyd 約 0.64 到 0.67，與走法無關；只算 f 的求值，不含更新 (a, b) 的成本</text>
+<rect x="10" y="814" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="838" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 要點與限制</text>
+<rect x="30" y="864" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="890" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">20 分支走法接近隨機映射</text>
+<text x="48" y="912" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Floyd 約 1.03 到 1.08 輪、</text>
+<text x="48" y="930" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">3.1 到 3.2 次求值（以 √q 為單位）</text>
+<rect x="30" y="952" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="978" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">三分支加平方多走約 30%</text>
+<text x="48" y="1000" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1.31 到 1.34 輪；質數階子群裡每次解得出來，</text>
+<text x="48" y="1018" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">合數階才有 §6.2 補充的問題</text>
+<rect x="30" y="1040" width="740" height="78" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="48" y="1066" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">Brent 的比例不受走法影響</text>
+<text x="48" y="1088" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">約 0.64 到 0.67，與 §6.15 的隨機映射一致</text>
+<rect x="30" y="1128" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1154" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1176" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">分支數的掃描、合數階、橢圓曲線、特徵點與平行 rho、</text>
+<text x="48" y="1194" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">更多樣本（標準差約為均值的一半）</text>
+</svg>
