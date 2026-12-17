@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1344" width="820" height="1344" font-family="system-ui,sans-serif">
+<rect width="820" height="1344" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="430" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 所有機器的總步數（以 √q 為單位，對數軸）對特徵點門檻 θ（60 次平均；全部解對；已驗證）</text>
+<rect x="100" y="70" width="670" height="290" fill="white" stroke="#d0d0d0"/>
+<line x1="100.0" y1="360.0" x2="770.0" y2="360.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="364.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">1</text>
+<line x1="100.0" y1="269.4" x2="770.0" y2="269.4" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="273.375" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">3.2</text>
+<line x1="100.0" y1="178.8" x2="770.0" y2="178.8" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="182.75" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">10</text>
+<line x1="100.0" y1="88.1" x2="770.0" y2="88.1" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="92.125" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">32</text>
+<line x1="139.4" y1="70.0" x2="139.4" y2="360.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="139.41176470588235" y="374" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1/16</text>
+<line x1="237.9" y1="70.0" x2="237.9" y2="360.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="237.9411764705882" y="374" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1/32</text>
+<line x1="336.5" y1="70.0" x2="336.5" y2="360.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="336.4705882352941" y="374" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1/64</text>
+<line x1="435.0" y1="70.0" x2="435.0" y2="360.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="434.99999999999994" y="374" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1/128</text>
+<line x1="533.5" y1="70.0" x2="533.5" y2="360.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="533.5294117647059" y="374" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1/256</text>
+<line x1="632.1" y1="70.0" x2="632.1" y2="360.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="632.0588235294117" y="374" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1/512</text>
+<line x1="730.6" y1="70.0" x2="730.6" y2="360.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="730.5882352941177" y="374" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1/1024</text>
+<text x="435.0" y="392" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">θ（越往右，特徵點越稀少）</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2.2" opacity="1" points="139.4,340.5 237.9,341.1 336.5,333.4 435.0,319.6 533.5,312.9 632.1,276.7 730.6,111.5"/>
+<circle cx="139.4" cy="340.5" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="237.9" cy="341.1" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="336.5" cy="333.4" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="435.0" cy="319.6" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="533.5" cy="312.9" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="632.1" cy="276.7" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="730.6" cy="111.5" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<text x="738.5882352941177" y="105.52091226797651" text-anchor="start" font-size="10" font-weight="400" fill="#2a78d6">23.49</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.2" opacity="1" points="139.4,336.2 237.9,325.8 336.5,320.1 435.0,301.6 533.5,280.8 632.1,274.3 730.6,246.0"/>
+<circle cx="139.4" cy="336.2" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="237.9" cy="325.8" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="336.5" cy="320.1" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="435.0" cy="301.6" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="533.5" cy="280.8" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="632.1" cy="274.3" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="730.6" cy="246.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<text x="738.5882352941177" y="239.9851942083866" text-anchor="start" font-size="10" font-weight="400" fill="#eb6834">4.26</text>
+<line x1="116.0" y1="92.0" x2="144.0" y2="92.0" stroke="#2a78d6" stroke-width="2.5"/>
+<text x="154" y="96" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">m = 4 台機器</text>
+<line x1="116.0" y1="114.0" x2="144.0" y2="114.0" stroke="#eb6834" stroke-width="2.5"/>
+<text x="154" y="118" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">m = 16 台機器</text>
+<text x="410" y="426" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">m = 4、θ = 1/1024：平均 23.5、標準差 43.4（長尾）；其餘標準差約為均值的一半</text>
+<rect x="10" y="452" width="800" height="450" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="476" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 中央存的特徵點（平均個數）對 θ</text>
+<text x="180" y="524" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">θ = 1/16</text>
+<rect x="190" y="502" width="317.2" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="513.1600000000001" y="514" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">m=4：132 個</text>
+<rect x="190" y="522" width="337.3" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="533.28" y="534" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">m=16：141 個</text>
+<text x="180" y="576" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">θ = 1/32</text>
+<rect x="190" y="554" width="153.8" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="349.76" y="566" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">m=4：64 個</text>
+<rect x="190" y="574" width="187.4" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="383.36" y="586" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">m=16：78 個</text>
+<text x="180" y="628" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">θ = 1/64</text>
+<rect x="190" y="606" width="81.2" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="277.16" y="618" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">m=4：34 個</text>
+<rect x="190" y="626" width="101.4" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="297.44" y="638" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">m=16：42 個</text>
+<text x="180" y="680" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">θ = 1/128</text>
+<rect x="190" y="658" width="46.4" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="242.36" y="670" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">m=4：19 個</text>
+<rect x="190" y="678" width="63.8" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="259.84000000000003" y="690" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">m=16：27 個</text>
+<text x="180" y="732" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">θ = 1/256</text>
+<rect x="190" y="710" width="26.0" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="222.0" y="722" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">m=4：11 個</text>
+<rect x="190" y="730" width="42.1" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="238.12" y="742" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">m=16：18 個</text>
+<text x="180" y="784" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">θ = 1/512</text>
+<rect x="190" y="762" width="14.7" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="210.72" y="774" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">m=4：6 個</text>
+<rect x="190" y="782" width="21.9" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="217.92000000000002" y="794" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">m=16：9 個</text>
+<text x="180" y="836" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">θ = 1/1024</text>
+<rect x="190" y="814" width="9.8" height="16" fill="#2a78d6" opacity="0.88"/>
+<text x="205.76" y="826" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">m=4：4 個</text>
+<rect x="190" y="834" width="13.6" height="16" fill="#eb6834" opacity="0.88"/>
+<text x="209.64" y="846" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">m=16：6 個</text>
+<text x="410" y="888" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">θ 減半，中央存的點約減半；θ 從 1/16 降到 1/1024，點數由 141 降到 6（m = 16）</text>
+<rect x="10" y="914" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="938" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 要點與限制</text>
+<rect x="30" y="964" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="990" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">存得少，就要多走</text>
+<text x="48" y="1012" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">m = 16：點數約 1/24，但總步數約 3.2 倍（1.35 到 4.26）</text>
+<rect x="30" y="1052" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1078" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">θ 太小會有長尾</text>
+<text x="48" y="1100" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">走進沒有特徵點的圈要走滿 20/θ 步才丟掉；可能原因，沒有單獨驗證</text>
+<rect x="30" y="1140" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1166" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">Nivasch 沒有這個旋鈕</text>
+<text x="48" y="1188" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">不用選 θ，但不能平行；特徵點能平行，但要選 θ（§6.20）</text>
+<rect x="30" y="1228" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1254" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1276" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">上限 20/θ 以外的取值、其他大小與機器數、通訊延遲、橢圓曲線與分解</text>
+</svg>
