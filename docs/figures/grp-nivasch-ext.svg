@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1506" width="820" height="1506" font-family="system-ui,sans-serif">
+<rect width="820" height="1506" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 表與堆疊的大小：任一時刻的平均，對每次執行的峰值（x²+c，3000 組；已驗證）</text>
+<text x="250" y="85" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">類 Gosper：任一時刻平均</text>
+<rect x="260" y="68" width="178.0" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="446.00136249361594" y="86" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">10.6 項</text>
+<text x="250" y="137" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">類 Gosper：每次的最大（平均）</text>
+<rect x="260" y="120" width="203.6" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="471.6216" y="138" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">12.1 項</text>
+<text x="250" y="189" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">Nivasch：任一時刻平均</text>
+<rect x="260" y="172" width="117.2" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="385.1787095220106" y="190" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">7.0 項</text>
+<text x="250" y="241" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">Nivasch：每次的最大（平均）</text>
+<rect x="260" y="224" width="250.3" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="518.348" y="242" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">14.9 項</text>
+<text x="24" y="290" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">全部 3000 組中最大：類 Gosper 14 項、Nivasch 24 項；Brent 固定 2 個點</text>
+<text x="410" y="324" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">Nivasch 平均約 7.0 項（記憶的期望約 ln(μ+λ) ≈ 7.4）；峰值較高</text>
+<rect x="10" y="352" width="800" height="400" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="376" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 偵測的 f 求值（以 √p 為單位）與找 μ 的階段（已驗證）</text>
+<text x="230" y="427" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">Brent 偵測</text>
+<rect x="240" y="410" width="198.5" height="24" fill="#7c56c8" opacity="0.88"/>
+<text x="446.491696876899" y="428" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1.98</text>
+<text x="230" y="479" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">類 Gosper 偵測</text>
+<rect x="240" y="462" width="153.6" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="401.62483887137057" y="480" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1.54</text>
+<text x="230" y="531" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">Nivasch 偵測</text>
+<rect x="240" y="514" width="158.0" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="405.96325628607633" y="532" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1.58</text>
+<text x="230" y="583" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">找 μ 的階段（λ + 2μ）</text>
+<rect x="240" y="566" width="187.8" height="24" fill="#12805a" opacity="0.88"/>
+<text x="435.79383526371" y="584" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1.88</text>
+<text x="24" y="632" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">μ + λ 平均 1.26√p；三種演算法回報的週期全對（3000/3000）；找 μ 全對（類 Gosper、Nivasch 各 3000/3000）</text>
+<text x="24" y="658" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">總成本約為偵測（1.54 到 1.58）加上找 μ 的階段（1.88），與用哪種偵測演算法無關</text>
+<text x="410" y="736" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">p = 1337663；μ 階段：兔子先走 λ 步，再讓兩個指標一起走到相遇</text>
+<rect x="10" y="764" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="788" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 偵測的耗時（我的 Python，每次，毫秒；f 只是 x²+c）</text>
+<text x="230" y="839" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">Brent</text>
+<rect x="240" y="822" width="85.8" height="24" fill="#7c56c8" opacity="0.88"/>
+<text x="333.8164609999943" y="840" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.17 毫秒（為 Brent 的 1.0 倍）</text>
+<text x="230" y="895" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">類 Gosper</text>
+<rect x="240" y="878" width="327.0" height="24" fill="#1baf7a" opacity="0.88"/>
+<text x="575.0117303333155" y="896" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.65 毫秒（為 Brent 的 3.8 倍）</text>
+<text x="230" y="951" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">Nivasch</text>
+<rect x="240" y="934" width="183.1" height="24" fill="#eb6834" opacity="0.88"/>
+<text x="431.1465395000258" y="952" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">0.37 毫秒（為 Brent 的 2.1 倍）</text>
+<text x="410" y="1048" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">f 極便宜，耗時主要是檢查點的管理；rho 裡每步是群運算，比例會不同</text>
+<rect x="10" y="1076" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1100" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 要點與限制</text>
+<rect x="30" y="1126" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1152" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">平均與峰值要分開看</text>
+<text x="48" y="1174" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Nivasch 平均較小（7.0 對 10.6）、峰值較大（14.9 對 12.1）</text>
+<rect x="30" y="1214" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1240" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">偵測速度差不多</text>
+<text x="48" y="1262" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">1.54 對 1.58；找 μ 的階段與偵測演算法無關（1.88）</text>
+<rect x="30" y="1302" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1328" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">耗時只對便宜的函數有意義</text>
+<text x="48" y="1350" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">類 Gosper 每步掃整張表，約為 Brent 的 3.8 倍；</text>
+<text x="48" y="1368" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Nivasch 約 2.1 倍</text>
+<rect x="30" y="1390" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1416" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1438" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">離散對數走法（§6.19）、上界與期望的證明、多堆疊、Gosper 原文、更多質數</text>
+</svg>
