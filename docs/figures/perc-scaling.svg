@@ -30,7 +30,7 @@
 <text x="137" y="250" text-anchor="middle" font-size="10" fill="#898781">基本再生數 R₀</text>
 <text x="4" y="134" text-anchor="middle" font-size="10" fill="#898781" transform="rotate(-90,4,134)">最終感染比例 r∞</text>
 <text x="38" y="216" font-size="9.5" fill="#898781" font-style="italic">r∞ = 1−e^(−R₀r∞)</text>
-<text x="38" y="58" font-size="9" fill="#898781">R₀<1：消滅</text>
+<text x="38" y="58" font-size="9" fill="#898781">R₀&lt;1：消滅</text>
 <text x="172" y="74" font-size="9" fill="#d94040">R₀>1：大流行</text>
 <rect x="278" y="10" width="255" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
 <text x="405" y="27" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">ER 隨機圖：巨分量湧現</text>

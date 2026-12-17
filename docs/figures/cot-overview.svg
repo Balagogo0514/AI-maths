@@ -34,7 +34,7 @@
 <text x="139" y="190" text-anchor="middle" font-size="9.5" fill="#0b0b0b">≡ (L × T) 層的計算能力</text>
 <text x="139" y="204" text-anchor="middle" font-size="9" fill="#898781">中間 token = 外置工作記憶</text>
 <rect x="285" y="10" width="260" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="415" y="27" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">Zero-shot & Self-Consistency</text>
+<text x="415" y="27" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">Zero-shot &amp; Self-Consistency</text>
 <rect x="295" y="36" width="240" height="52" rx="6" fill="#eda100" opacity="0.09" stroke="#eda100" stroke-width="1"/>
 <text x="415" y="52" text-anchor="middle" font-size="10" font-weight="700" fill="#eda100">Zero-shot CoT（Kojima 2022）</text>
 <text x="415" y="66" text-anchor="middle" font-size="10" fill="#0b0b0b" font-style="italic">"Let's think step by step."</text>

@@ -104,7 +104,7 @@
 <rect x="275" y="246" width="236" height="22" rx="4" fill="#eda100" opacity="0.08" stroke="#eda100" stroke-width="0.8"/>
 <text x="393" y="261" text-anchor="middle" font-size="8" fill="#eda100">adaLN-Zero: y = γ(c,t)·LN(x) + β(c,t)   （最優條件注入方式）</text>
 <rect x="535" y="10" width="275" height="290" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="672" y="26" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">骨幹演進 & Scaling Law</text>
+<text x="672" y="26" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">骨幹演進 &amp; Scaling Law</text>
 <line x1="560" y1="36" x2="560" y2="192" stroke="#898781" stroke-width="1.5"/>
 <circle cx="560" cy="44" r="4" fill="#d94040"/>
 <text x="568" y="41" font-size="9" font-weight="700" fill="#d94040">2020  DDPM</text>

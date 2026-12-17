@@ -39,7 +39,7 @@ bash tools/check/run.sh        # 第一次會自動 npm install（mathjax-full�
 | `check/shot.js` | 把 SVG 截成 PNG 目視檢查（需全域 playwright：`NODE_PATH=$(npm root -g) node tools/check/shot.js <絕對路徑.svg> out.png 840 <高>`） |
 | `figlib.py` | 圖示函式庫（寬 820 的垂直堆疊 SVG：`F`、`Plot`、色彩常數）；在產生腳本裡 `from figlib import *`（需 numpy），輸出到 `docs/figures/` |
 
-`run.sh` 的結果：MathJax 與連結任何一項失敗就以非 0 結束；`lint.py` 在全庫模式只列統計，因為**既有的舊筆記**還有一些尚未處理的項目（截至 2026-12：`\text` 內含中文約 148 處、獨立公式行首為 `=`/`+`/`-` 約 135 處、6 張 SVG 不是合法 XML：`cot-overview`、`cot-reflexion`、`diffusion-transformer`、`dl-bert`、`pde-types`、`perc-scaling`）。這些是檢查工具新發現、不是這次改動造成的，尚未修正。
+`run.sh` 的結果：MathJax 與連結任何一項失敗就以非 0 結束；`lint.py` 在全庫模式只列統計，因為**既有的舊筆記**還有一些尚未處理的項目（截至 2026-12：`\text` 內含中文約 148 處、獨立公式行首為 `=`/`+`/`-` 約 135 處）。這些是檢查工具新發現的舊問題，尚未修正。原本有 6 張 SVG 不是合法 XML（文字裡的裸 `&`、`<`，與重複的 `font-family` 屬性），已修好，現在全部合法。
 
 `node_modules/` 不提交（已在 `.gitignore`）。
 

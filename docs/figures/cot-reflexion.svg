@@ -85,7 +85,7 @@
 <text x="310" y="254" font-size="9" font-weight="600" fill="#2a78d6">長期記憶（Persistent Store）</text>
 <text x="310" y="266" font-size="8.5" fill="#898781">歷次反思文字累積，跨回合持久化，插入下次 prompt 開頭</text>
 <rect x="565" y="10" width="245" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="687" y="27" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">效能提升 & 方法演進</text>
+<text x="687" y="27" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">效能提升 &amp; 方法演進</text>
 <text x="573" y="45" font-size="9" font-weight="600" fill="#898781">HotpotQA</text>
 <rect x="573" y="49" width="41.4" height="11" rx="2" fill="#d94040" opacity="0.7"/>
 <text x="617.4" y="58" font-size="9" fill="#d94040" font-weight="600">28%</text>
