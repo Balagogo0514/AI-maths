@@ -49,6 +49,22 @@ bash tools/check/run.sh        # 第一次會自動 npm install（mathjax-full�
 `node_modules/` 不提交（已在 `.gitignore`）。
 
 
+### 雲端環境的 setup script
+
+雲端環境 `AI-maths`（個人，只綁這個 repo）存有一段 setup script，新開的工作階段啟動時自動執行，內容如下，目的是讓 `bash tools/check/run.sh` 一開始就能跑：
+
+```bash
+for d in */; do
+  if [ -f "${d}tools/check/package.json" ]; then
+    (cd "${d}tools/check" && npm ci --no-audit --no-fund --silent) || echo "setup: npm ci failed, skipped"
+    (cd "$d" && python3 -m pip install -q -r tools/requirements.txt cmarkgfm numpy) || echo "setup: pip install failed, skipped"
+  fi
+done
+```
+
+script 本身存在環境設定裡，不在 repo；改了這裡要同步改環境。它只在容器全新建立時執行，一般的恢復工作階段不會重跑；失敗不會擋住啟動。
+
+
 ## 新增文件
 
 把 `.md` 放進 `docs/`，重跑腳本即可。沒有列在 `build_site.py` 的 `CATS` 裡的文件，會自動放進首頁的「其他」分類，說明取自檔案開頭的第一段文字。想放進特定分類或自訂一句話說明，編輯 `CATS`；分類與 `README.md` 的分類相同。
