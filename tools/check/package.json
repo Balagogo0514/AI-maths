@@ -1,0 +1,9 @@
+{
+  "name": "ai-maths-check",
+  "private": true,
+  "description": "筆記發佈前的檢查工具（數學式、站內連結）。用法見 ../README.md",
+  "dependencies": {
+    "github-slugger": "^2.0.0",
+    "mathjax-full": "^3.2.1"
+  }
+}

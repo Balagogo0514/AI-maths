@@ -1,0 +1,24 @@
+// 用 MathJax 逐條渲染 Markdown 裡的 $…$ 與 $$…$$，印出渲染失敗的公式。
+// 用法：node tools/check/math.js docs/X.md [docs/Y.md …]；不給檔名則檢查 docs/*.md 全部。
+const {mathjax}=require('mathjax-full/js/mathjax.js');const {TeX}=require('mathjax-full/js/input/tex.js');
+const {liteAdaptor}=require('mathjax-full/js/adaptors/liteAdaptor.js');const {RegisterHTMLHandler}=require('mathjax-full/js/handlers/html.js');
+const {AllPackages}=require('mathjax-full/js/input/tex/AllPackages.js');const {SVG}=require('mathjax-full/js/output/svg.js');
+const fs=require('fs'),path=require('path');
+const adaptor=liteAdaptor();RegisterHTMLHandler(adaptor);
+const html=mathjax.document('',{InputJax:new TeX({packages:AllPackages.filter(p=>p!=='bussproofs')}),OutputJax:new SVG({fontCache:'none'})});
+const docs=path.join(__dirname,'..','..','docs');
+let files=process.argv.slice(2);
+if(!files.length)files=fs.readdirSync(docs).filter(f=>f.endsWith('.md')).map(f=>path.join(docs,f));
+let totalF=0,totalBad=0;
+for(const file of files){
+  const s=fs.readFileSync(file,'utf8');const items=[];let m;
+  const rest=s.replace(/\$\$([\s\S]+?)\$\$/g,(a,b)=>{items.push(['display',b]);return ' '});
+  const inl=/\$([^$\n]+?)\$/g;while((m=inl.exec(rest)))items.push(['inline',m[1]]);
+  let bad=0;
+  for(const [k,t] of items){const out=adaptor.outerHTML(html.convert(t,{display:k==='display'}));
+    if(/merror|data-mjx-error/.test(out)){bad++;console.log('ERROR',path.basename(file),k,t.slice(0,80));}}
+  totalF+=items.length;totalBad+=bad;
+  if(files.length===1)console.log('formulas',items.length,'errors',bad);
+}
+if(files.length>1)console.log('files',files.length,'formulas',totalF,'errors',totalBad);
+process.exitCode=totalBad?1:0;

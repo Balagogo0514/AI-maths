@@ -5,3 +5,6 @@ media/
 
 # 網頁建置輸出（見 tools/README.md）
 _site/
+
+# 檢查工具的 npm 依賴（見 tools/README.md）
+tools/check/node_modules/

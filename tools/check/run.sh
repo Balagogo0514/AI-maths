@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# 發佈前一次跑完所有檢查。用法：bash tools/check/run.sh        （任何一項失敗就以非 0 結束）
+set -u
+cd "$(dirname "$0")"
+[ -d node_modules ] || npm install --silent --no-audit --no-fund
+rc=0
+echo "== MathJax 公式 ==";           node math.js    || rc=1
+echo "== 站內連結（錨點）==";         node links.mjs  || rc=1
+echo "== 文字參考是否都已轉成連結（乾跑）=="; python3 linkify.py | head -3
+echo "== GitHub 渲染陷阱與 SVG 合法性（既有筆記的舊問題只列統計，不算失敗；新筆記請單獨跑 lint.py docs/X.md，應為 0）=="
+python3 lint.py --summary
+exit $rc

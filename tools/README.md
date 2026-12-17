@@ -22,6 +22,28 @@ python3 -m venv .venv
 | `site/style.css` | 共用樣式，色彩全用 token，淺色／深色各一組 |
 | `build.js` | 另一個舊腳本（Node），把單一篇筆記轉成自成一體的單頁 HTML，用於發佈成 Artifact；與 `build_site.py` 互不相干 |
 
+## 發佈前檢查（tools/check/）
+
+新增或修改筆記後，先跑一次：
+
+```bash
+bash tools/check/run.sh        # 第一次會自動 npm install（mathjax-full、github-slugger）
+```
+
+| 檔案 | 作用 |
+|---|---|
+| `check/math.js` | 用 MathJax 逐條渲染所有 `$…$`、`$$…$$`，印出失敗的公式；`node tools/check/math.js docs/X.md` 只查單一檔案 |
+| `check/links.mjs` | 檢查所有站內連結 `](X.md#錨點)`：目標檔存在、錨點用 `github-slugger` 重算後也存在 |
+| `check/linkify.py` | 把文字參考 `` `X.md` §N.M `` 轉成可點連結；不加參數是乾跑（理想結果為「改動檔案 {}」），加 `apply` 才寫回；內建「移除連結後文字必須完全相同」的安全檢查 |
+| `check/lint.py` | 檢查 GitHub 上容易渲染失敗的寫法：`\operatorname`、`\text{}` 內有中文、非 ASCII 字元後緊接 `$`、獨立公式行首為 `=`/`+`/`-`，以及 SVG 是否為合法 XML；`python3 tools/check/lint.py docs/X.md` 只查該筆記與它引用的圖，新筆記應為 0 |
+| `check/shot.js` | 把 SVG 截成 PNG 目視檢查（需全域 playwright：`NODE_PATH=$(npm root -g) node tools/check/shot.js <絕對路徑.svg> out.png 840 <高>`） |
+| `figlib.py` | 圖示函式庫（寬 820 的垂直堆疊 SVG：`F`、`Plot`、色彩常數）；在產生腳本裡 `from figlib import *`（需 numpy），輸出到 `docs/figures/` |
+
+`run.sh` 的結果：MathJax 與連結任何一項失敗就以非 0 結束；`lint.py` 在全庫模式只列統計，因為**既有的舊筆記**還有一些尚未處理的項目（截至 2026-12：`\text` 內含中文約 148 處、獨立公式行首為 `=`/`+`/`-` 約 135 處、6 張 SVG 不是合法 XML：`cot-overview`、`cot-reflexion`、`diffusion-transformer`、`dl-bert`、`pde-types`、`perc-scaling`）。這些是檢查工具新發現、不是這次改動造成的，尚未修正。
+
+`node_modules/` 不提交（已在 `.gitignore`）。
+
+
 ## 新增文件
 
 把 `.md` 放進 `docs/`，重跑腳本即可。沒有列在 `build_site.py` 的 `CATS` 裡的文件，會自動放進首頁的「其他」分類，說明取自檔案開頭的第一段文字。想放進特定分類或自訂一句話說明，編輯 `CATS`；分類與 `README.md` 的分類相同。

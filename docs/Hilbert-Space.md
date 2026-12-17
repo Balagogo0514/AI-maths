@@ -32,11 +32,16 @@ $$
 
 內積空間只要再加上完備，就是希爾伯特空間。這個定義是教科書的標準說法（記憶）。
 
-兩條由定義推出的基本不等式，我在 $\mathbb{C}^5$ 隨機取了 20000 組向量檢查（已驗證）：
+兩條由定義推出的基本不等式，我在 $\mathbb{C}^5$ 隨機取了 20000 組向量檢查（已驗證）。第一條是 Cauchy–Schwarz 不等式：
 
 $$
-\lvert\langle x,y\rangle\rvert\le\lVert x\rVert\,\lVert y\rVert\quad\text{（Cauchy–Schwarz）},\qquad
-\lVert x+y\rVert\le\lVert x\rVert+\lVert y\rVert\quad\text{（三角不等式）}.
+\lvert\langle x,y\rangle\rvert\le\lVert x\rVert\,\lVert y\rVert ,
+$$
+
+第二條是三角不等式：
+
+$$
+\lVert x+y\rVert\le\lVert x\rVert+\lVert y\rVert .
 $$
 
 兩者的最小餘裕分別是 0.267 與 0.162，沒有任何一組違反；共軛對稱的誤差為 0。這只是抽樣檢查，不是證明。
