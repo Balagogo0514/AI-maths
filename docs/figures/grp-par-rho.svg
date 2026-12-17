@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1314" width="820" height="1314" font-family="system-ui,sans-serif">
+<rect width="820" height="1314" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="470" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 平行 rho 的加速（對 m = 1 的總步數；60 次；全部解對；已驗證）</text>
+<rect x="100" y="70" width="670" height="320" fill="white" stroke="#d0d0d0"/>
+<line x1="100.0" y1="390.0" x2="770.0" y2="390.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="394.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="100.0" y1="70.0" x2="100.0" y2="390.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="100.0" y="404" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="100.0" y1="316.9" x2="770.0" y2="316.9" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="320.8571428571429" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">16</text>
+<line x1="253.1" y1="70.0" x2="253.1" y2="390.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="253.14285714285714" y="404" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">16</text>
+<line x1="100.0" y1="243.7" x2="770.0" y2="243.7" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="247.71428571428572" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">32</text>
+<line x1="406.3" y1="70.0" x2="406.3" y2="390.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="406.2857142857143" y="404" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">32</text>
+<line x1="100.0" y1="170.6" x2="770.0" y2="170.6" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="174.57142857142856" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">48</text>
+<line x1="559.4" y1="70.0" x2="559.4" y2="390.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="559.4285714285714" y="404" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">48</text>
+<line x1="100.0" y1="97.4" x2="770.0" y2="97.4" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="94" y="101.42857142857144" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">64</text>
+<line x1="712.6" y1="70.0" x2="712.6" y2="390.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="712.5714285714286" y="404" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">64</text>
+<text x="435.0" y="422" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">機器數 m；縱軸：加速</text>
+<line x1="100.0" y1="390.0" x2="770.0" y2="70.0" stroke="#999" stroke-width="1.4" stroke-dasharray="5,4"/>
+<text x="540.2857142857142" y="134.0" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">理想：加速 = m</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2.2" opacity="1" points="109.6,385.4 138.3,374.7 253.1,333.1 712.6,244.7"/>
+<circle cx="109.6" cy="385.4" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<circle cx="138.3" cy="374.7" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<text x="146.28571428571428" y="366.69248628015714" text-anchor="start" font-size="10" font-weight="400" fill="#2a78d6">3.3</text>
+<circle cx="253.1" cy="333.1" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<text x="261.1428571428571" y="325.1468530869139" text-anchor="start" font-size="10" font-weight="400" fill="#2a78d6">12.4</text>
+<circle cx="712.6" cy="244.7" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="1"/>
+<text x="720.5714285714286" y="236.6884507511259" text-anchor="start" font-size="10" font-weight="400" fill="#2a78d6">31.8</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.2" opacity="1" points="109.6,385.4 138.3,372.1 253.1,334.0 712.6,238.1"/>
+<circle cx="109.6" cy="385.4" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<circle cx="138.3" cy="372.1" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<text x="146.28571428571428" y="388.053058906952" text-anchor="start" font-size="10" font-weight="400" fill="#eb6834">3.9</text>
+<circle cx="253.1" cy="334.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<text x="261.1428571428571" y="349.97700743378664" text-anchor="start" font-size="10" font-weight="400" fill="#eb6834">12.3</text>
+<circle cx="712.6" cy="238.1" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1" opacity="1"/>
+<text x="720.5714285714286" y="254.07620339686963" text-anchor="start" font-size="10" font-weight="400" fill="#eb6834">33.2</text>
+<line x1="116.0" y1="92.0" x2="144.0" y2="92.0" stroke="#2a78d6" stroke-width="2.5"/>
+<text x="154" y="96" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">θ = 1/64</text>
+<line x1="116.0" y1="114.0" x2="144.0" y2="114.0" stroke="#eb6834" stroke-width="2.5"/>
+<text x="154" y="118" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">θ = 1/256</text>
+<text x="410" y="466" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">效率（加速除以 m）：84%、78%、50%（θ = 1/64）與 98%、77%、52%（θ = 1/256），m = 4、16、64</text>
+<rect x="10" y="492" width="800" height="380" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="516" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 中央存的特徵點（平均個數）與所有機器的總步數（以 √q 為單位）</text>
+<text x="180" y="558" text-anchor="end" font-size="11" font-weight="700" fill="#0b0b0b">θ = 1/64，m = 1</text>
+<rect x="190" y="544" width="136.2" height="12" fill="#1baf7a" opacity="0.88"/>
+<text x="332.2142857142857" y="554" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">31.8 個</text>
+<rect x="530" y="544" width="52.1" height="12" fill="#eb6834" opacity="0.88"/>
+<text x="588.1292208002542" y="554" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">總步數 1.30</text>
+<text x="180" y="596" text-anchor="end" font-size="11" font-weight="700" fill="#0b0b0b">θ = 1/64，m = 4</text>
+<rect x="190" y="582" width="164.8" height="12" fill="#1baf7a" opacity="0.88"/>
+<text x="360.7857142857143" y="592" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">38.5 個</text>
+<rect x="530" y="582" width="62.3" height="12" fill="#eb6834" opacity="0.88"/>
+<text x="598.2713822072045" y="592" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">總步數 1.56</text>
+<text x="180" y="634" text-anchor="end" font-size="11" font-weight="700" fill="#0b0b0b">θ = 1/64，m = 16</text>
+<rect x="190" y="620" width="189.0" height="12" fill="#1baf7a" opacity="0.88"/>
+<text x="385.0" y="630" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">44.1 個</text>
+<rect x="530" y="620" width="67.1" height="12" fill="#eb6834" opacity="0.88"/>
+<text x="603.0654195411623" y="630" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">總步數 1.68</text>
+<text x="180" y="672" text-anchor="end" font-size="11" font-weight="700" fill="#0b0b0b">θ = 1/64，m = 64</text>
+<rect x="190" y="658" width="281.3" height="12" fill="#1baf7a" opacity="0.88"/>
+<text x="477.28571428571433" y="668" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">65.6 個</text>
+<rect x="530" y="658" width="105.0" height="12" fill="#eb6834" opacity="0.88"/>
+<text x="640.9573876177221" y="668" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">總步數 2.62</text>
+<text x="180" y="710" text-anchor="end" font-size="11" font-weight="700" fill="#0b0b0b">θ = 1/256，m = 1</text>
+<rect x="190" y="696" width="40.6" height="12" fill="#1baf7a" opacity="0.88"/>
+<text x="236.57142857142856" y="706" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">9.5 個</text>
+<rect x="530" y="696" width="86.2" height="12" fill="#eb6834" opacity="0.88"/>
+<text x="622.2484094540184" y="706" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">總步數 2.16</text>
+<text x="180" y="748" text-anchor="end" font-size="11" font-weight="700" fill="#0b0b0b">θ = 1/256，m = 4</text>
+<rect x="190" y="734" width="50.3" height="12" fill="#1baf7a" opacity="0.88"/>
+<text x="246.28571428571428" y="744" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">11.7 個</text>
+<rect x="530" y="734" width="87.9" height="12" fill="#eb6834" opacity="0.88"/>
+<text x="623.8764667859971" y="744" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">總步數 2.20</text>
+<text x="180" y="786" text-anchor="end" font-size="11" font-weight="700" fill="#0b0b0b">θ = 1/256，m = 16</text>
+<rect x="190" y="772" width="69.3" height="12" fill="#1baf7a" opacity="0.88"/>
+<text x="265.2857142857143" y="782" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">16.2 個</text>
+<rect x="530" y="772" width="112.6" height="12" fill="#eb6834" opacity="0.88"/>
+<text x="648.6047503449228" y="782" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">總步數 2.82</text>
+<text x="180" y="824" text-anchor="end" font-size="11" font-weight="700" fill="#0b0b0b">θ = 1/256，m = 64</text>
+<rect x="190" y="810" width="104.9" height="12" fill="#1baf7a" opacity="0.88"/>
+<text x="300.85714285714283" y="820" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">24.5 個</text>
+<rect x="530" y="810" width="166.1" height="12" fill="#eb6834" opacity="0.88"/>
+<text x="702.0952459731759" y="820" text-anchor="start" font-size="10" font-weight="400" fill="#0b0b0b">總步數 4.15</text>
+<text x="410" y="856" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">左：特徵點個數；右：所有機器總步數。θ 小時存得少、單機總步數較多</text>
+<rect x="10" y="884" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="908" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 要點與限制</text>
+<rect x="30" y="934" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="960" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">平行 rho 一定要用特徵點</text>
+<text x="48" y="982" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Nivasch 的命中條件只在同一條路上；不同路合流時不會觸發</text>
+<rect x="30" y="1022" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1048" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">加速接近線性但遞減</text>
+<text x="48" y="1070" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">m = 16 約 12 倍、m = 64 約 32 倍；每條路要走到特徵點，總共多走</text>
+<text x="48" y="1088" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">約 m/θ 步</text>
+<rect x="30" y="1110" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1136" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">θ 的取捨</text>
+<text x="48" y="1158" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">θ 小：中央存得少、單機步數較多</text>
+<rect x="30" y="1198" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1224" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1246" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">通訊延遲與機器不同步、橢圓曲線與分解的平行 rho、單一大小與 60 次平均</text>
+</svg>
