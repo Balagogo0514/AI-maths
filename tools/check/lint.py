@@ -4,7 +4,8 @@
   1. \\operatorname（GitHub 不支援）
   2. \\text{…} 內含中日韓文字
   3. 非 ASCII 字元後面緊接 $（行內數學式前缺空格）
-  4. 獨立公式（$$ 區塊）內有一行以 =、+、- 開頭
+  4. 獨立公式（$$ 區塊）內有一行會中斷段落：整行只有 = 或 -（變成標題）、以「- 」「+ 」「* 」或「1. 」開頭（變成清單）、以 # 或 > 開頭
+     （僅行首 =、+、- 後面緊接算式，例如「=\\sin x」「+b」，經 cmark-gfm 驗證不會中斷，不算問題）
   5. SVG 圖檔不是合法 XML（docs/figures/*.svg）
 """
 import re,sys,glob,os
@@ -29,7 +30,7 @@ for f in files:
             if re.search(CJK,m.group(1)):rep(f,i,'\\text 內含中文',m.group(0));break
         if line.strip()=='$$':
             disp=not disp;continue
-        if disp and re.match(r'\s*[=+\-]',line):rep(f,i,'獨立公式行首為 = + -',line)
+        if disp and re.match(r'\s{0,3}((=+|-+)\s*$|[-+*]\s|\d{1,9}[.)]\s|#{1,6}\s|>)',line):rep(f,i,'獨立公式內有一行會被 Markdown 當成標題/清單/引用',line)
         if not disp and re.search(r'[^\x00-\x7f\u3000]\$(?!\$)',line) and not line.lstrip().startswith('|') :
             rep(f,i,'非 ASCII 後緊接 $（需加空格）',line)
 if args:  # 指定了筆記時，只檢查它們引用的圖

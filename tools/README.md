@@ -36,10 +36,11 @@ bash tools/check/run.sh        # 第一次會自動 npm install（mathjax-full�
 | `check/links.mjs` | 檢查所有站內連結 `](X.md#錨點)`：目標檔存在、錨點用 `github-slugger` 重算後也存在 |
 | `check/linkify.py` | 把文字參考 `` `X.md` §N.M `` 轉成可點連結；不加參數是乾跑（理想結果為「改動檔案 {}」），加 `apply` 才寫回；內建「移除連結後文字必須完全相同」的安全檢查 |
 | `check/lint.py` | 檢查 GitHub 上容易渲染失敗的寫法：`\operatorname`、`\text{}` 內有中文、非 ASCII 字元後緊接 `$`、獨立公式行首為 `=`/`+`/`-`，以及 SVG 是否為合法 XML；`python3 tools/check/lint.py docs/X.md` 只查該筆記與它引用的圖，新筆記應為 0 |
+| `check/blocks.py` | 用 GitHub 的 Markdown 解析器 cmark-gfm（`pip install cmarkgfm`）檢查每個 `$$` 獨立公式是否整段留在同一個段落或清單項目裡，沒有被切成標題、清單、引用；只驗證區塊結構，不含之後的數學式渲染 |
 | `check/shot.js` | 把 SVG 截成 PNG 目視檢查（需全域 playwright：`NODE_PATH=$(npm root -g) node tools/check/shot.js <絕對路徑.svg> out.png 840 <高>`） |
 | `figlib.py` | 圖示函式庫（寬 820 的垂直堆疊 SVG：`F`、`Plot`、色彩常數）；在產生腳本裡 `from figlib import *`（需 numpy），輸出到 `docs/figures/` |
 
-`run.sh` 的結果：MathJax 與連結任何一項失敗就以非 0 結束；`lint.py` 在全庫模式只列統計，因為**既有的舊筆記**還有一些尚未處理的項目（截至 2026-12：`\text` 內含中文約 148 處、獨立公式行首為 `=`/`+`/`-` 約 135 處）。這些是檢查工具新發現的舊問題，尚未修正。原本有 6 張 SVG 不是合法 XML（文字裡的裸 `&`、`<`，與重複的 `font-family` 屬性），已修好，現在全部合法。
+`run.sh` 的結果：MathJax 與連結任何一項失敗就以非 0 結束；`lint.py` 在全庫模式只列統計，因為**既有的舊筆記**還有一些尚未處理的項目（截至 2026-12：`\text` 內含中文約 148 處）。這些是檢查工具新發現的舊問題，尚未修正。另外，「獨立公式行首為 `=`/`+`/`-`」原本被當成疑似問題，已用 cmark-gfm 驗證：1222 個 `$$` 區塊沒有任何一個被切開，所以 `lint.py` 只檢查真正會中斷段落的寫法（整行只有 `=` 或 `-`、以「- 」「+ 」開頭等），目前全庫 0 處。原本有 6 張 SVG 不是合法 XML（文字裡的裸 `&`、`<`，與重複的 `font-family` 屬性），已修好，現在全部合法。
 
 `node_modules/` 不提交（已在 `.gitignore`）。
 
