@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1476" width="820" height="1476" font-family="system-ui,sans-serif">
+<rect width="820" height="1476" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="380" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 分解 rho：f 求值與 gcd 次數（以 √p 為單位；200 次，全部成功；已驗證）</text>
+<text x="290" y="90" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">Brent，每步 1 次 gcd</text>
+<rect x="300" y="66" width="127.8" height="18" fill="#7c56c8" opacity="0.88"/>
+<text x="435.7532819604794" y="80" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">f 求值 2.13</text>
+<rect x="300" y="92" width="16.5" height="18" fill="#d94040" opacity="0.88"/>
+<text x="324.5103421397257" y="106" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">gcd 0.83</text>
+<text x="290" y="190" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">Brent，批次 gcd（每 64 步）</text>
+<rect x="300" y="166" width="128.4" height="18" fill="#1baf7a" opacity="0.88"/>
+<text x="436.4259133385483" y="180" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">f 求值 2.14</text>
+<rect x="300" y="192" width="2.0" height="18" fill="#d94040" opacity="0.88"/>
+<text x="310" y="206" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">gcd 0.01；額外模乘 0.85</text>
+<text x="290" y="290" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">Nivasch，和整個堆疊做 gcd</text>
+<rect x="300" y="266" width="101.5" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="409.48587239701544" y="280" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">f 求值 1.69</text>
+<rect x="300" y="292" width="282.6" height="18" fill="#d94040" opacity="0.88"/>
+<text x="590.6443646856254" y="306" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">gcd 14.13</text>
+<text x="410" y="376" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">f 求值的長條放大 3 倍；紅色為 gcd 次數（Nivasch 每步和整個堆疊比，約 14 次）</text>
+<rect x="10" y="402" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="426" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 耗時（我的 Python，每次，毫秒；平均）</text>
+<text x="290" y="478" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">Brent，每步 1 次 gcd</text>
+<rect x="300" y="460" width="26.9" height="26" fill="#7c56c8" opacity="0.88"/>
+<text x="334.91356091428725" y="478" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">1.57 毫秒（中位 1.34；1.0 倍）</text>
+<text x="290" y="544" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">Brent，批次 gcd（每 64 步）</text>
+<rect x="300" y="526" width="20.9" height="26" fill="#1baf7a" opacity="0.88"/>
+<text x="328.8560210857091" y="544" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">1.22 毫秒（中位 1.04；0.8 倍）</text>
+<text x="290" y="610" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">Nivasch，和整個堆疊做 gcd</text>
+<rect x="300" y="592" width="217.9" height="26" fill="#eb6834" opacity="0.88"/>
+<text x="525.8688948285578" y="610" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">12.71 毫秒（中位 10.95；8.1 倍）</text>
+<text x="410" y="716" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">倍數相對於每步 gcd 的 Brent；Nivasch 求值少約 21%、gcd 多約 17 倍，整體約 8 倍慢；批次 gcd 快約 22%</text>
+<rect x="10" y="744" width="800" height="290" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="768" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 單次運算成本（我的 Python，53 位元整數，奈秒）</text>
+<text x="190" y="820" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">gcd</text>
+<rect x="200" y="802" width="371.4" height="26" fill="#d94040" opacity="0.88"/>
+<text x="579.4408494999617" y="820" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">177</text>
+<text x="190" y="876" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">模乘</text>
+<rect x="200" y="858" width="173.4" height="26" fill="#2a78d6" opacity="0.88"/>
+<text x="381.37624150004416" y="876" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">83</text>
+<text x="190" y="932" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">一次 f（x²+c）</text>
+<rect x="200" y="914" width="198.0" height="26" fill="#12805a" opacity="0.88"/>
+<text x="405.98082850003595" y="932" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">94</text>
+<text x="410" y="1018" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">這個大小 gcd 只約模乘的 2 倍；真實大小差距更大（記憶，沒有量）</text>
+<rect x="10" y="1046" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1070" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 要點與限制</text>
+<rect x="30" y="1096" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1122" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">求值少不等於快</text>
+<text x="48" y="1144" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Nivasch 少 21% 的求值，被每步約 14 次 gcd 抵銷而更慢</text>
+<rect x="30" y="1184" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1210" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">批次 gcd 最實際</text>
+<text x="48" y="1232" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">gcd 次數降到約 1/56，只多每步一次模乘；耗時最低</text>
+<rect x="30" y="1272" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1298" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">離散對數 rho 沒有 gcd</text>
+<text x="48" y="1320" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">成本是群乘法，Nivasch 最省（§6.19 已驗證）</text>
+<rect x="30" y="1360" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1386" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1408" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">更大的 n、批次大小的掃描、C 或大數函式庫、橢圓曲線、特徵點與平行 rho</text>
+</svg>
