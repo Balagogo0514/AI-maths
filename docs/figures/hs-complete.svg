@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1376" width="820" height="1376" font-family="system-ui,sans-serif">
+<rect width="820" height="1376" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="430" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 多項式空間不完備：e^x 的泰勒部分和是柯西序列，極限不是多項式（數值跡象）</text>
+<text x="24" y="66" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">柯西序列：‖S_n − S_m‖（L²[0,1]）</text>
+<text x="240" y="97" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">n = 3，m = 6</text>
+<rect x="250" y="82" width="29.6" height="22" fill="#2a78d6" opacity="0.88"/>
+<text x="287.60799489988176" y="99" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">1.7e-02</text>
+<text x="240" y="139" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">n = 5，m = 10</text>
+<rect x="250" y="124" width="89.9" height="22" fill="#2a78d6" opacity="0.88"/>
+<text x="347.86561981873615" y="141" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">4.4e-04</text>
+<text x="240" y="181" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">n = 8，m = 16</text>
+<rect x="250" y="166" width="196.9" height="22" fill="#2a78d6" opacity="0.88"/>
+<text x="454.8727938228104" y="183" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">7.0e-07</text>
+<text x="240" y="223" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">n = 12，m = 24</text>
+<rect x="250" y="208" width="361.9" height="22" fill="#2a78d6" opacity="0.88"/>
+<text x="619.9300596953676" y="225" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">3.3e-11</text>
+<text x="24" y="270" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">次數不超過 d 的最佳多項式到 e^x 的距離（都大於 0）</text>
+<text x="240" y="299" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">d = 2</text>
+<rect x="250" y="286" width="48.8" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="306.78494419512435" y="300" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">5.3e-03</text>
+<text x="240" y="333" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">d = 4</text>
+<rect x="250" y="320" width="144.3" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="402.3111920643645" y="334" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">1.7e-05</text>
+<text x="240" y="367" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">d = 6</text>
+<rect x="250" y="354" width="252.2" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="510.20891078986415" y="368" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">2.5e-08</text>
+<text x="240" y="401" text-anchor="end" font-size="12" font-weight="700" fill="#0b0b0b">d = 8</text>
+<rect x="250" y="388" width="369.1" height="18" fill="#eb6834" opacity="0.88"/>
+<text x="627.0687836997893" y="402" text-anchor="start" font-size="11" font-weight="400" fill="#0b0b0b">2.2e-11</text>
+<text x="410" y="430" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">長條越長表示距離越小（長度 = −log10 距離）；e^x 不是多項式是數學上已知的事實；數值只顯示「越來越近但不為 0」</text>
+<rect x="10" y="452" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="476" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② ℓ² 裡的單位基底向量：彼此距離恆為 √2，不收斂（已驗證）</text>
+<text x="24" y="512" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">取 e_1、…、e_10 兩兩的距離：最小 1.4142、最大 1.4142，√2 = 1.4142</text>
+<text x="24" y="548" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">所以這個序列不是柯西序列，沒有收斂的子序列：無窮維的單位球不是緊緻的（有限維則是）</text>
+<text x="24" y="582" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">這也是無窮維與有限維最大的差別之一（緊緻性的敘述：記憶）</text>
+<circle cx="120.0" cy="667.0" r="26" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.15"/>
+<text x="120" y="672" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">e_1</text>
+<line x1="148.0" y1="667.0" x2="202.0" y2="667.0" stroke="#6f6d68" stroke-width="1.2"/>
+<text x="175" y="657" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">√2</text>
+<circle cx="230.0" cy="667.0" r="26" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.15"/>
+<text x="230" y="672" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">e_2</text>
+<line x1="258.0" y1="667.0" x2="312.0" y2="667.0" stroke="#6f6d68" stroke-width="1.2"/>
+<text x="285" y="657" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">√2</text>
+<circle cx="340.0" cy="667.0" r="26" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.15"/>
+<text x="340" y="672" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">e_3</text>
+<line x1="368.0" y1="667.0" x2="422.0" y2="667.0" stroke="#6f6d68" stroke-width="1.2"/>
+<text x="395" y="657" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">√2</text>
+<circle cx="450.0" cy="667.0" r="26" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.15"/>
+<text x="450" y="672" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">e_4</text>
+<line x1="478.0" y1="667.0" x2="532.0" y2="667.0" stroke="#6f6d68" stroke-width="1.2"/>
+<text x="505" y="657" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">√2</text>
+<circle cx="560.0" cy="667.0" r="26" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.15"/>
+<text x="560" y="672" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">e_5</text>
+<line x1="588.0" y1="667.0" x2="642.0" y2="667.0" stroke="#6f6d68" stroke-width="1.2"/>
+<text x="615" y="657" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">√2</text>
+<circle cx="670.0" cy="667.0" r="26" fill="#2a78d6" stroke="#2a78d6" stroke-width="1" opacity="0.15"/>
+<text x="670" y="672" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">e_6</text>
+<rect x="10" y="764" width="800" height="170" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="788" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 酉算子保內積：64 點 DFT（已驗證）</text>
+<text x="24" y="824" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">F† F 與單位矩陣的最大誤差 5.0e-15</text>
+<text x="24" y="856" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">隨機複向量 u、v：⟨Fu, Fv⟩ 與 ⟨u, v⟩ 的差 1.6e-13；長度差 0e+00</text>
+<text x="24" y="888" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">DFT 是旋轉（保長度與夾角）；QFT 是它的量子版（見 Group-Theory-Cryptography.md §6.27）</text>
+<rect x="10" y="946" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="970" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 要點與限制</text>
+<rect x="30" y="996" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1022" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">完備是「沒有洞」</text>
+<text x="48" y="1044" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">多項式空間有洞；加上極限點得到 L²</text>
+<rect x="30" y="1084" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1110" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">無窮維不是有限維的簡單推廣</text>
+<text x="48" y="1132" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">單位球不緊緻、不是所有序列都有收斂子序列</text>
+<rect x="30" y="1172" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1198" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">酉算子是希爾伯特空間的對稱</text>
+<text x="48" y="1220" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">保內積；傅立葉變換與量子演化都是</text>
+<rect x="30" y="1260" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1286" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1308" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">L² 為何完備的證明、算子的譜、再生核希爾伯特空間</text>
+</svg>

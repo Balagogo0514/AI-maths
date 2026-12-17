@@ -58,6 +58,7 @@ CATS = [
         ('Euler-Identity', ''),
         ('Trigonometric-Functions', '定義、單位圓與在 AI 的作用'),
         ('Harmonic-Analysis', '傅立葉變換、FFT'),
+        ('Hilbert-Space', '正交投影、Parseval、完備性'),
         ('PDE', '熱方程、波方程、拉普拉斯、Navier-Stokes'),
         ('Matrix-Jacobian', '多變數函數的導數：局部線性近似（誤差為二階小量）、極座標例子、梯度／一維／線性函數的特例、鏈式法則與前向／反向模式（反向傳播）、行列式與換元積分、機率密…'),
         ('Analytic-Continuation', '把解析函數唯一地擴張到更大區域：冪級數逐步重新展開（80 位精度驗證）、Γ 與 ζ 的延拓（ζ(−1)=−1/12 的真正意思）、ζ 的三種延拓（η、E…'),
