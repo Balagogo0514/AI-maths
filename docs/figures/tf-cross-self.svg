@@ -1,0 +1,305 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1566" width="820" height="1566" font-family="system-ui,sans-serif">
+<rect width="820" height="1566" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="340" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 同一個運算、兩種來源：差別只在 K、V 從哪裡來（公式為記憶）</text>
+<text x="210" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">Self-Attention</text>
+<text x="610" y="66" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">Cross-Attention</text>
+<rect x="160" y="88" width="100" height="36" rx="5" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="1"/>
+<text x="210.0" y="111" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">序列 X</text>
+<rect x="110" y="170" width="60" height="36" rx="5" fill="#1baf7a" opacity="0.14" stroke="#1baf7a" stroke-width="1"/>
+<text x="140.0" y="193" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">Q</text>
+<line x1="210.0" y1="124.0" x2="140.0" y2="168.0" stroke="#2a78d6" stroke-width="1.8"/>
+<polygon points="140.0,168.0 145.2,160.6 148.9,166.6" fill="#2a78d6"/>
+<rect x="190" y="170" width="60" height="36" rx="5" fill="#1baf7a" opacity="0.14" stroke="#1baf7a" stroke-width="1"/>
+<text x="220.0" y="193" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">K</text>
+<line x1="210.0" y1="124.0" x2="220.0" y2="168.0" stroke="#2a78d6" stroke-width="1.8"/>
+<polygon points="220.0,168.0 214.7,160.7 221.6,159.1" fill="#2a78d6"/>
+<rect x="270" y="170" width="60" height="36" rx="5" fill="#1baf7a" opacity="0.14" stroke="#1baf7a" stroke-width="1"/>
+<text x="300.0" y="193" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">V</text>
+<line x1="210.0" y1="124.0" x2="300.0" y2="168.0" stroke="#2a78d6" stroke-width="1.8"/>
+<polygon points="300.0,168.0 291.0,167.5 294.1,161.2" fill="#2a78d6"/>
+<text x="210" y="242" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">Q、K、V 都來自 X</text>
+<rect x="500" y="88" width="100" height="36" rx="5" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="1"/>
+<text x="550.0" y="111" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">序列 X</text>
+<rect x="680" y="88" width="100" height="36" rx="5" fill="#eb6834" opacity="0.14" stroke="#eb6834" stroke-width="1"/>
+<text x="730.0" y="111" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">序列 Y</text>
+<rect x="480" y="170" width="60" height="36" rx="5" fill="#1baf7a" opacity="0.14" stroke="#1baf7a" stroke-width="1"/>
+<text x="510.0" y="193" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">Q</text>
+<line x1="550.0" y1="124.0" x2="510.0" y2="168.0" stroke="#2a78d6" stroke-width="1.8"/>
+<polygon points="510.0,168.0 513.0,159.5 518.2,164.2" fill="#2a78d6"/>
+<rect x="600" y="170" width="60" height="36" rx="5" fill="#1baf7a" opacity="0.14" stroke="#1baf7a" stroke-width="1"/>
+<text x="630.0" y="193" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">K</text>
+<line x1="730.0" y1="124.0" x2="630.0" y2="168.0" stroke="#eb6834" stroke-width="1.8"/>
+<polygon points="630.0,168.0 636.2,161.5 639.0,167.9" fill="#eb6834"/>
+<rect x="680" y="170" width="60" height="36" rx="5" fill="#1baf7a" opacity="0.14" stroke="#1baf7a" stroke-width="1"/>
+<text x="710.0" y="193" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">V</text>
+<line x1="730.0" y1="124.0" x2="710.0" y2="168.0" stroke="#eb6834" stroke-width="1.8"/>
+<polygon points="710.0,168.0 710.2,159.0 716.6,161.9" fill="#eb6834"/>
+<text x="610" y="242" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">Q 來自 X；K、V 來自另一個序列 Y</text>
+<rect x="30" y="266" width="740" height="64" rx="5" fill="#6f6d68" opacity="0.07" stroke="#6f6d68" stroke-width="1"/>
+<text x="410" y="292" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">softmax( Q Kᵀ / √d_h ) V　；　Y = X 時就是 Self-Attention</text>
+<text x="410" y="314" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">兩者都有 W_Q、W_K、W_V、W_O 四組權重：4d²（已驗證）</text>
+<rect x="10" y="362" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="386" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 注意力矩陣的形狀：Cross 是「拼接後加區塊遮罩的 Self」（已驗證）</text>
+<rect x="40" y="432" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="58" y="432" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="76" y="432" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="94" y="432" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="112" y="432" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="130" y="432" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="148" y="432" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="166" y="432" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="40" y="450" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="58" y="450" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="76" y="450" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="94" y="450" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="112" y="450" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="130" y="450" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="148" y="450" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="166" y="450" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="40" y="468" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="58" y="468" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="76" y="468" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="94" y="468" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="112" y="468" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="130" y="468" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="148" y="468" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="166" y="468" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="40" y="486" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="58" y="486" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="76" y="486" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="94" y="486" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="112" y="486" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="130" y="486" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="148" y="486" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="166" y="486" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="40" y="504" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="58" y="504" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="76" y="504" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="94" y="504" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="112" y="504" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="130" y="504" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="148" y="504" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="166" y="504" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="40" y="522" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="58" y="522" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="76" y="522" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="94" y="522" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="112" y="522" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="130" y="522" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="148" y="522" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="166" y="522" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="40" y="540" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="58" y="540" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="76" y="540" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="94" y="540" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="112" y="540" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="130" y="540" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="148" y="540" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="166" y="540" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="40" y="558" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="58" y="558" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="76" y="558" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="94" y="558" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="112" y="558" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="130" y="558" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="148" y="558" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<rect x="166" y="558" width="16" height="16" fill="#2a78d6" opacity="0.85"/>
+<text x="112.0" y="420" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">Self（8×8）</text>
+<text x="112.0" y="592" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">每個位置看全部</text>
+<rect x="280" y="432" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="298" y="432" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="316" y="432" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="280" y="450" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="298" y="450" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="316" y="450" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="280" y="468" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="298" y="468" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="316" y="468" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="280" y="486" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="298" y="486" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="316" y="486" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="280" y="504" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="298" y="504" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="316" y="504" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="280" y="522" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="298" y="522" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="316" y="522" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="280" y="540" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="298" y="540" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="316" y="540" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="280" y="558" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="298" y="558" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<rect x="316" y="558" width="16" height="16" fill="#1baf7a" opacity="0.85"/>
+<text x="307.0" y="420" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">Cross（8×3）</text>
+<text x="307.0" y="592" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">目標 8 個 × 來源 3 個</text>
+<rect x="470" y="432" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="486" y="432" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="502" y="432" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="518" y="432" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="534" y="432" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="550" y="432" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="566" y="432" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="582" y="432" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="598" y="432" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="614" y="432" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="630" y="432" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="470" y="448" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="486" y="448" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="502" y="448" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="518" y="448" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="534" y="448" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="550" y="448" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="566" y="448" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="582" y="448" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="598" y="448" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="614" y="448" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="630" y="448" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="470" y="464" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="486" y="464" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="502" y="464" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="518" y="464" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="534" y="464" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="550" y="464" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="566" y="464" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="582" y="464" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="598" y="464" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="614" y="464" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="630" y="464" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="470" y="480" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="486" y="480" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="502" y="480" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="518" y="480" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="534" y="480" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="550" y="480" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="566" y="480" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="582" y="480" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="598" y="480" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="614" y="480" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="630" y="480" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="470" y="496" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="486" y="496" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="502" y="496" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="518" y="496" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="534" y="496" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="550" y="496" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="566" y="496" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="582" y="496" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="598" y="496" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="614" y="496" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="630" y="496" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="470" y="512" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="486" y="512" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="502" y="512" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="518" y="512" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="534" y="512" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="550" y="512" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="566" y="512" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="582" y="512" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="598" y="512" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="614" y="512" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="630" y="512" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="470" y="528" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="486" y="528" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="502" y="528" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="518" y="528" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="534" y="528" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="550" y="528" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="566" y="528" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="582" y="528" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="598" y="528" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="614" y="528" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="630" y="528" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="470" y="544" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="486" y="544" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="502" y="544" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="518" y="544" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="534" y="544" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="550" y="544" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="566" y="544" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="582" y="544" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="598" y="544" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="614" y="544" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="630" y="544" width="14" height="14" fill="#1baf7a" opacity="0.85"/>
+<rect x="470" y="560" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="486" y="560" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="502" y="560" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="518" y="560" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="534" y="560" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="550" y="560" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="566" y="560" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="582" y="560" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="598" y="560" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="614" y="560" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="630" y="560" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="470" y="576" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="486" y="576" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="502" y="576" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="518" y="576" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="534" y="576" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="550" y="576" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="566" y="576" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="582" y="576" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="598" y="576" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="614" y="576" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="630" y="576" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="470" y="592" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="486" y="592" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="502" y="592" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="518" y="592" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="534" y="592" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="550" y="592" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="566" y="592" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="582" y="592" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="598" y="592" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="614" y="592" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<rect x="630" y="592" width="14" height="14" fill="#eeeeee" opacity="1"/>
+<text x="558.0" y="420" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">X、Y 拼接（11×11）+ 遮罩</text>
+<text x="558.0" y="624" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">綠色 = 允許看；只取前 8 列</text>
+<text x="410" y="654" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">取前 8 列後與 Cross-Attention 的輸出完全一致（最大差 0）；不加遮罩則差 1.98</text>
+<text x="410" y="676" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">不加遮罩的拼接就是「聯合注意力」，它不是 Cross-Attention（MMDiT 的做法，倉庫既有說法）</text>
+<rect x="10" y="704" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="728" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ Cross 與 Self 的性質差別（n = 8 個目標、m = 3 個來源；已驗證）</text>
+<text x="44" y="760" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">性質</text>
+<text x="260" y="760" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">Cross-Attention</text>
+<text x="560" y="760" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">Self-Attention</text>
+<rect x="24" y="770" width="772" height="46" rx="5" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="1"/>
+<text x="44" y="798" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">每個頭的輸出秩</text>
+<text x="260" y="798" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">≤ m = 3（實測 3、3、3、3）</text>
+<text x="560" y="798" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">8、8、8、8</text>
+<rect x="24" y="824" width="772" height="46" rx="5" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="1"/>
+<text x="44" y="852" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">換來源 Y 的順序</text>
+<text x="260" y="852" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">輸出不變（差 6.7e-16）</text>
+<text x="560" y="852" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">—（Self 沒有『另一個序列』）</text>
+<rect x="24" y="878" width="772" height="46" rx="5" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="1"/>
+<text x="44" y="906" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">換目標 X 的順序</text>
+<text x="260" y="906" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">等變：輸出跟著換（差 0）</text>
+<text x="560" y="906" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">等變（差 4.4e-16）</text>
+<rect x="24" y="932" width="772" height="46" rx="5" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="1"/>
+<text x="44" y="960" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">只改 X 的第 0 列，其他列</text>
+<text x="260" y="960" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">完全不變（差 0）</text>
+<text x="560" y="960" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">全部改變（差 0.35）</text>
+<rect x="24" y="986" width="772" height="46" rx="5" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="1"/>
+<text x="44" y="1014" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">只改 Y 的第 0 列</text>
+<text x="260" y="1014" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">每一列都改變（最小 0.60）</text>
+<text x="560" y="1014" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">—</text>
+<rect x="24" y="1040" width="772" height="46" rx="5" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="1"/>
+<text x="44" y="1068" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">打分格數（n=512、m=77）</text>
+<text x="260" y="1068" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">n·m = 39,424</text>
+<text x="560" y="1068" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">n² = 262,144</text>
+<text x="410" y="1112" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">排列性質是在沒有位置編碼時的結果；格數不是時間或記憶體</text>
+<rect x="10" y="1136" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1160" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 要點與限制</text>
+<rect x="30" y="1186" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1212" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">同一個運算</text>
+<text x="48" y="1234" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">Y = X 就是 Self；兩者的權重數量一樣，都是 4d²</text>
+<rect x="30" y="1274" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1300" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">Cross = 拼接後加區塊遮罩的 Self</text>
+<text x="48" y="1322" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">取 X 的那幾列，結果完全一致；不加遮罩是聯合注意力，不是 Cross</text>
+<rect x="30" y="1362" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1388" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">Cross 把另一個序列的資訊讀進來</text>
+<text x="48" y="1410" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">輸出是 Y 的 V 向量的加權平均，所以每頭的秩 ≤ m；對 Y 的順序不變（沒有位置編碼時）</text>
+<rect x="30" y="1450" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1476" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1498" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">多頭的分工、真實模型的注意力圖、Cross 與聯合注意力的效能比較；這是單層隨機權重玩具</text>
+</svg>

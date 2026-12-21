@@ -50,6 +50,32 @@ Transformer（Vaswani et al. 2017，*Attention Is All You Need*）是現代大�
 
 **沒有涵蓋**：多層堆疊後的行為、Encoder-Decoder 與 Decoder-only 的實際效能比較、相對位置編碼對遮罩的影響、推測式解碼與非自回歸解碼。玩具模型沒有嵌入、偏置與位置編碼，參數量只算注意力與 FFN，不含 LayerNorm，所以這些數字說明的是結構，不代表真實模型的效能。
 
+### 1.2 Cross-Attention 與 Self-Attention 的關係
+
+一句話：**Cross-Attention 與 Self-Attention 是同一個運算，差別只在 K、V 從哪裡來。** Self 的 Q、K、V 都來自同一個序列 $X$；Cross 的 Q 來自 $X$，K、V 來自另一個序列 $Y$（公式與定義為記憶）：
+
+$$
+\mathrm{softmax}\!\left(\frac{QK^\top}{\sqrt{d_h}}\right)V,\qquad Q=XW_Q,\ K=YW_K,\ V=YW_V .
+$$
+
+$Y=X$ 時就是 Self-Attention。下面的數字是我用單層玩具模型檢查的結果（已驗證）：
+
+![Cross-Attention 與 Self-Attention：同一個運算、拼接加遮罩、性質差別](figures/tf-cross-self.svg)
+
+**玩具模型**： $d=32$、4 個頭、隨機權重； $X$ 有 $n=8$ 個 token（當 Query）， $Y$ 有 $m=3$ 個 token（當來源）。
+
+- **同一個函數**：把 $Y$ 換成 $X$ 的副本，輸出與 Self-Attention 完全一致（差 0）。兩者的權重數量一樣，都是 $4d^2$。
+- **Cross 是「拼接後加區塊遮罩的 Self」**：把 $X$ 與 $Y$ 拼成 11 個 token 做 Self-Attention，加一個遮罩讓 $X$ 的列只能看 $Y$ 的欄，取 $X$ 那 8 列，與 Cross-Attention 的輸出完全一致（最大差 0）。不加遮罩則不一樣（差 1.98）；不加遮罩的拼接就是聯合注意力（本節末尾連到 MMDiT），它不是 Cross-Attention。
+- **矩陣形狀**：Cross 的注意力矩陣是 $8\times3$，Self 是 $8\times8$；每列加總都是 1。
+- **每個頭的輸出秩**：Cross 是 3（ $\le m$），Self 是 8，因為每個輸出都是 $Y$ 那 3 個 $V$ 向量的加權平均。4 個頭拼起來的總秩是 8，不受 3 限制。
+- **排列性質（沒有位置編碼時）**：Cross 對 $X$ 的順序是等變的（差 0），對 $Y$ 的順序是**不變**的（差 $6.7\times10^{-16}$）；Self 是等變的（差 $4.4\times10^{-16}$）。
+- **誰影響誰**：只改 $X$ 的第 0 列，Cross 其他列完全不變（差 0），Self 其他列都改變（差 0.35）；只改 $Y$ 的第 0 列，Cross 的每一列都改變（最小也有 0.60）。
+- **格數**：打分矩陣格數 Self 是 $n^2$、Cross 是 $nm$； $n=512$、 $m=77$ 時是 262144 對 39424。這是格數，不是時間或記憶體。
+
+**與本庫其他段落的關係**：Decoder 裡的 Cross-Attention 與它多出的 $4d^2$ 參數見 §1.1；文生圖的文字條件見 §12.2 與 [`Diffusion-Model.md` §7.3](Diffusion-Model.md#73-cross-attention-文字條件注入)；Cross-Attention 的 K、V 只算一次的快取見 [`KV-Cache.md` §6.3](KV-Cache.md#63-cross-attention)；MMDiT 的聯合注意力見 §12.5 與 [`Diffusion-Model.md` §7.3](Diffusion-Model.md#73-cross-attention-文字條件注入)（倉庫既有說法，我只驗證了「聯合注意力不等於 Cross」這個數學事實，沒有查 MMDiT 論文）。
+
+**沒有涵蓋**：多頭的分工、真實模型裡 Cross-Attention 的注意力圖、Cross 與聯合注意力的效能比較。玩具模型沒有位置編碼；有位置編碼時，「對來源順序不變」這一條就不成立。
+
 ---
 
 ## 2. 殘差連接與正規化
