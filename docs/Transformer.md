@@ -23,6 +23,33 @@ Transformer（Vaswani et al. 2017，*Attention Is All You Need*）是現代大�
 - Few-shot/Zero-shot 直接 prompt 即可
 - 架構更簡單（無 Encoder + Cross-Attention）
 
+### 1.1 Encoder 與 Decoder 的差異
+
+一句話：**Encoder 負責「讀懂整段輸入」，Decoder 負責「一個字一個字往後寫」。** 差別有三個：能看到哪些位置、每層多了什麼、怎麼運作。結構對照為記憶；下面的數字是我用單層玩具模型（隨機權重）檢查的結果：
+
+![Encoder 與 Decoder 的差異：對照、注意力矩陣、因果、Cross-Attention、平行與逐步](figures/tf-enc-dec.svg)
+
+| | Encoder | Decoder |
+|---|---|---|
+| Self-Attention 可見範圍 | 雙向：每個位置看整段 | 因果：位置 $t$ 只看 $1\dots t$（遮罩上三角） |
+| 每層的子層 | Self-Attn + FFN（2 個） | Masked Self-Attn + **Cross-Attn** + FFN（3 個） |
+| 每層參數（約） | $12d^2$ | $16d^2$（有 Cross-Attn）；Decoder-only 沒有 Cross-Attn，約 $12d^2$ |
+| Cross-Attention | 沒有 | Q 來自 Decoder，K、V 來自 Encoder 輸出 |
+| 處理方式 | 一次平行算完 | 訓練時平行（teacher forcing）；生成時逐 token |
+
+**已驗證（玩具模型： $d=32$、4 個頭、Pre-LN、 $n=8$、隨機權重、一層）**：
+
+- **可見範圍**：Encoder 的注意力矩陣 100% 非零；Decoder 的 self-attention 只有 56.25% 非零，正好是 $n(n+1)/2n^2=36/64$，上三角最大值為 0。
+- **未來對過去的影響**：把位置 5 到 7 的輸入加雜訊，Encoder 位置 0 到 4 的輸出全部改變（最大差 0.65 到 1.30），Decoder 位置 0 到 4 的輸出完全不變（差 0.0），位置 5 到 7 才改變（2.18、2.82、2.54）。這就是「因果」的具體意思。
+- **Cross-Attention**：矩陣形狀 $8\times6$（8 個目標位置看 6 個來源位置），100% 非零；只改來源第 0 個 token，Decoder 的 8 個位置輸出全都改變（差 0.12 到 2.54）。
+- **參數量**：Encoder 層 $12.0\,d^2$，有 Cross-Attn 的 Decoder 層 $16.0\,d^2$，沒有 Cross-Attn 的 Decoder 層 $12.0\,d^2$。多出的 $4d^2$ 就是 Cross-Attention 的 $W_Q,W_K,W_V,W_O$。
+- **平行與逐步等價**：用 KV Cache 一個 token 一個 token 生成，與一次平行算完的結果最大差 $2.0\times10^{-15}$；Cross-Attention 的 K、V 只在 Encoder 輸出後算一次，之後每步重用。KV Cache 的細節見 [`KV-Cache.md` §6.3](KV-Cache.md#63-cross-attention)。
+- **打分矩陣格數**（序列長 $T=512$、來源長 100）：Encoder self 262144 格，Decoder 因果實際用到 131328 格，Cross 51200 格。這是格數，不是時間或記憶體。
+
+**記憶**：「Decoder-only 成為主流」的原因（見本節上方）是既有說法，我沒有重新驗證。三種架構分別對應 BERT（§8）、GPT（§9）與文生圖的 Cross-Attention（§12.2）。
+
+**沒有涵蓋**：多層堆疊後的行為、Encoder-Decoder 與 Decoder-only 的實際效能比較、相對位置編碼對遮罩的影響、推測式解碼與非自回歸解碼。玩具模型沒有嵌入、偏置與位置編碼，參數量只算注意力與 FFN，不含 LayerNorm，所以這些數字說明的是結構，不代表真實模型的效能。
+
 ---
 
 ## 2. 殘差連接與正規化
