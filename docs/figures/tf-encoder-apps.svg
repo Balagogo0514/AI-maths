@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1606" width="820" height="1606" font-family="system-ui,sans-serif">
+<rect width="820" height="1606" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① Encoder 的應用地圖：同一個 Encoder，接不同的頭（定義與用途為記憶）</text>
+<text x="44" y="62" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">類別</text>
+<text x="240" y="62" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">典型任務</text>
+<text x="510" y="62" text-anchor="start" font-size="12" font-weight="700" fill="#6f6d68">怎麼接</text>
+<rect x="24" y="72" width="772" height="42" rx="5" fill="#2a78d6" opacity="0.08" stroke="#2a78d6" stroke-width="1"/>
+<text x="44" y="98" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">文字理解</text>
+<text x="240" y="98" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">情感、主題、NER、抽取式問答</text>
+<text x="510" y="98" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">[CLS] 或逐 token 的分類頭</text>
+<rect x="24" y="122" width="772" height="42" rx="5" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="1"/>
+<text x="44" y="148" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">檢索嵌入（雙塔）</text>
+<text x="240" y="148" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">語意搜尋、RAG 的向量檢索</text>
+<text x="510" y="148" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">每段文字各自編碼成一個向量</text>
+<rect x="24" y="172" width="772" height="42" rx="5" fill="#eb6834" opacity="0.08" stroke="#eb6834" stroke-width="1"/>
+<text x="44" y="198" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">重排（交叉編碼）</text>
+<text x="240" y="198" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">對候選精排</text>
+<text x="510" y="198" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">查詢與文件拼成一條輸入</text>
+<rect x="24" y="222" width="772" height="42" rx="5" fill="#7c56c8" opacity="0.08" stroke="#7c56c8" stroke-width="1"/>
+<text x="44" y="248" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">多模態對齊</text>
+<text x="240" y="248" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">圖文互搜、零樣本分類</text>
+<text x="510" y="248" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">文字與影像各一個 Encoder（CLIP）</text>
+<rect x="24" y="272" width="772" height="42" rx="5" fill="#2a78d6" opacity="0.08" stroke="#2a78d6" stroke-width="1"/>
+<text x="44" y="298" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">視覺</text>
+<text x="240" y="298" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">影像分類、特徵抽取</text>
+<text x="510" y="298" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">切成 patch 的 Encoder（ViT）</text>
+<rect x="24" y="322" width="772" height="42" rx="5" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="1"/>
+<text x="44" y="348" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">語音</text>
+<text x="240" y="348" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">語音辨識的聲學編碼</text>
+<text x="510" y="348" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">音訊 Encoder（wav2vec 2.0、Whisper）</text>
+<rect x="24" y="372" width="772" height="42" rx="5" fill="#eb6834" opacity="0.08" stroke="#eb6834" stroke-width="1"/>
+<text x="44" y="398" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">生成的條件</text>
+<text x="240" y="398" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">文生圖的文字條件</text>
+<text x="510" y="398" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">文字 Encoder 輸出當 K、V（CLIP／T5）</text>
+<rect x="10" y="442" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="466" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 為什麼理解任務要雙向：答案取決於左右兩邊（玩具實驗，已驗證）</text>
+<text x="44" y="494" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">序列 (a, x, b)，x = (a + b) mod 10；預測被遮住的 x；查表法，訓練 15000、測試 5000</text>
+<text x="170" y="540" text-anchor="end" font-size="13" font-weight="400" fill="#0b0b0b">只看左邊 a</text>
+<rect x="180" y="518" width="52.4" height="30" fill="#2a78d6" opacity="0.88"/>
+<text x="240.38" y="539" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">9.7%</text>
+<text x="170" y="588" text-anchor="end" font-size="13" font-weight="400" fill="#0b0b0b">只看右邊 b</text>
+<rect x="180" y="566" width="50.8" height="30" fill="#2a78d6" opacity="0.88"/>
+<text x="238.76" y="587" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">9.4%</text>
+<text x="170" y="636" text-anchor="end" font-size="13" font-weight="400" fill="#0b0b0b">隨機猜</text>
+<rect x="180" y="614" width="54.0" height="30" fill="#6f6d68" opacity="0.88"/>
+<text x="242.0" y="635" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">10.0%</text>
+<text x="170" y="684" text-anchor="end" font-size="13" font-weight="400" fill="#0b0b0b">左右都看</text>
+<rect x="180" y="662" width="540.0" height="30" fill="#1baf7a" opacity="0.88"/>
+<text x="728.0" y="683" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">100.0%</text>
+<text x="410" y="742" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">這是查表法，不是 Transformer；它只說明：答案取決於兩邊時，單向看不到。</text>
+<rect x="10" y="784" width="800" height="380" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="808" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 雙塔與交叉編碼的成本：100 個查詢 × 100 萬個文件（編碼次數；已驗證的算式）</text>
+<text x="44" y="836" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">條長 = log₁₀(次數)，只是為了把 100、百萬、一億排在同一張圖</text>
+<text x="44" y="882" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">雙塔（文件向量已預存）</text>
+<rect x="44" y="894" width="160.0" height="28" fill="#1baf7a" opacity="0.88"/>
+<text x="212.0" y="914" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">100 次</text>
+<text x="44" y="966" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">雙塔（文件向量沒有預存）</text>
+<rect x="44" y="978" width="480.0" height="28" fill="#2a78d6" opacity="0.88"/>
+<text x="532.003474182149" y="998" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">1,000,100 次</text>
+<text x="44" y="1050" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">交叉編碼（每組查詢×文件跑一次）</text>
+<rect x="44" y="1062" width="640.0" height="28" fill="#eb6834" opacity="0.88"/>
+<text x="692.0" y="1082" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">100,000,000 次</text>
+<text x="410" y="1144" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">實務上常見做法是雙塔先粗篩、交叉編碼再對少數候選精排（記憶）</text>
+<rect x="10" y="1176" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1200" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 要點與限制</text>
+<rect x="30" y="1226" width="740" height="78" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
+<text x="48" y="1252" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">Encoder = 理解</text>
+<text x="48" y="1274" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">每個位置都帶完整上下文；接小頭就能做分類、標註、比對</text>
+<rect x="30" y="1314" width="740" height="78" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="48" y="1340" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">雙塔快、交叉編碼準</text>
+<text x="48" y="1362" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">雙塔可預存向量，適合大規模；交叉編碼要拼在一起，成本與組數成正比</text>
+<text x="48" y="1380" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">（交叉編碼通常更準，屬記憶，我沒有量測）</text>
+<rect x="30" y="1402" width="740" height="78" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
+<text x="48" y="1428" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">LLM 也能做嵌入與重排</text>
+<text x="48" y="1450" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">「只有 Encoder 能做」並不成立；我沒有查證效能數據</text>
+<rect x="30" y="1490" width="740" height="78" rx="5" fill="#d94040" opacity="0.1" stroke="#d94040" stroke-width="1"/>
+<text x="48" y="1516" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
+<text x="48" y="1538" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">各任務的實際效能、對比學習細節、嵌入維度與相似度、長文件技巧</text>
+</svg>
