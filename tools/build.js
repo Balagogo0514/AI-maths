@@ -96,6 +96,8 @@ mjx-container{color:var(--fg)}
 mjx-container[display="true"]{overflow-x:auto;overflow-y:hidden;max-width:100%;padding:.2em 0}
 #doc hr{border:none;border-top:1px solid var(--border);margin:2em 0}
 #doc img{max-width:100%;height:auto;display:block;margin:1.2em auto;border-radius:8px}
+#doc figure>svg{max-width:100%;height:auto}
+@media (max-width:700px){#doc figure>svg{max-width:none}}
 .render-note{max-width:780px;margin:0 auto;color:var(--muted);font-size:.8rem;
   padding:0 max(20px,env(safe-area-inset-right,0px)) 2rem max(20px,env(safe-area-inset-left,0px))}
 @media (max-width:480px){body{font-size:16px}#doc h1{font-size:1.7rem}#doc h2{font-size:1.3rem}}
