@@ -29,7 +29,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [高斯分布](docs/Gaussian-distribution.md) | 常態分布的定義、性質與證明；§7.4 用傅立葉變換看中心極限定理（特徵函數、高斯是不動點、收斂速度、Cauchy 反例；含一組圖示） |
 | [熵](docs/Entropy.md) | 資訊量、交叉熵與 KL 散度的基礎 |
 | [資訊論](docs/Information-Theory.md) | Shannon 熵、互資訊、KL 散度、無損壓縮定理、Shannon-Hartley 通道容量；深度學習影響（交叉熵損失、困惑度、IB 假說、SimCLR） |
-| [馬可夫鏈與 HMM](docs/Markov-Chain.md) | 狀態轉移與隱馬可夫模型；§13 粒子濾波（預測、加權、重抽樣，與精確解對照；含一組圖示） |
+| [馬可夫鏈與 HMM](docs/Markov-Chain.md) | 狀態轉移與隱馬可夫模型；§13 卡爾曼濾波（合併預測與觀測、雜訊設錯的後果）與粒子濾波（預測、加權、重抽樣，與精確解對照；含兩組圖示） |
 | [布朗運動](docs/Brownian-Motion.md) | 定義、從隨機漫步來、路徑的自相似與二次變差、與熱方程的對應、用亂走解拉普拉斯方程、Itô 積分、反射原理與反正弦定律、OU 過程與幾何布朗運動、§8.1 Black–Scholes 選擇權定價、§8.2 Feynman–Kac 公式（含五組圖示） |
 | [波茲曼方程](docs/Boltzmann-Equation.md) | 統計力學分布，連結能量與機率 |
 
