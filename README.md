@@ -30,7 +30,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [熵](docs/Entropy.md) | 資訊量、交叉熵與 KL 散度的基礎 |
 | [資訊論](docs/Information-Theory.md) | Shannon 熵、互資訊、KL 散度、無損壓縮定理、Shannon-Hartley 通道容量；深度學習影響（交叉熵損失、困惑度、IB 假說、SimCLR） |
 | [馬可夫鏈與 HMM](docs/Markov-Chain.md) | 狀態轉移與隱馬可夫模型 |
-| [布朗運動](docs/Brownian-Motion.md) | 定義、從隨機漫步來、路徑的自相似與二次變差、與熱方程的對應、用亂走解拉普拉斯方程、Itô 積分、反射原理與反正弦定律、OU 過程與幾何布朗運動、§8.1 Black–Scholes 選擇權定價（含四組圖示） |
+| [布朗運動](docs/Brownian-Motion.md) | 定義、從隨機漫步來、路徑的自相似與二次變差、與熱方程的對應、用亂走解拉普拉斯方程、Itô 積分、反射原理與反正弦定律、OU 過程與幾何布朗運動、§8.1 Black–Scholes 選擇權定價、§8.2 Feynman–Kac 公式（含五組圖示） |
 | [波茲曼方程](docs/Boltzmann-Equation.md) | 統計力學分布，連結能量與機率 |
 
 ## 微積分與分析
