@@ -226,7 +226,7 @@ $$
 P(\text{狀態} \mid \text{觀測})
 $$
 
-卡爾曼濾波（Kalman filter）、粒子濾波（particle filter）等方法，本質上都帶有強烈的貝式更新思想：先有預測，再根據新觀測修正。
+卡爾曼濾波（Kalman filter）、粒子濾波（particle filter）等方法，本質上都帶有強烈的貝式更新思想：先有預測，再根據新觀測修正。兩者的步驟、數值例子與常見失敗，見馬可夫鏈筆記的 [卡爾曼濾波](Markov-Chain.md#kalman-filter卡爾曼濾波) 與 [粒子濾波](Markov-Chain.md#particle-filter粒子濾波)。
 
 ### 5.6 現代 AI 中的不確定性估計
 
