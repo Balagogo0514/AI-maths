@@ -165,7 +165,7 @@ t 小（低噪聲）→ 幾乎清晰的圖去噪 → 學精細細節（毛髮紋
 
 $$dx = \underbrace{f(x,t)}_{\text{漂移項}} dt + \underbrace{g(t)}_{\text{擴散係數}} dW$$
 
-DDPM 對應 $f(x,t) = -\frac{\beta(t)}{2}x$（Ornstein-Uhlenbeck 過程），這個 SDE 能將**任意分布**逐漸推向 $\mathcal{N}(0,I)$。
+DDPM 對應 $f(x,t) = -\frac{\beta(t)}{2}x$（Ornstein-Uhlenbeck 過程），這個 SDE 能將**任意分布**逐漸推向 $\mathcal{N}(0,I)$。其中 $dW$ 是布朗運動的增量；為什麼加上往原點的拉力後變異數不會無限變寬，見 [布朗運動 §8](Brownian-Motion.md#8-加上漂移隨機微分方程)。
 
 **Anderson（1982）逆向 SDE 定理**：
 
