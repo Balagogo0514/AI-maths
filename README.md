@@ -45,7 +45,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [三角函數](docs/Trigonometric-Functions.md) | 定義、單位圓與在 AI 的作用 |
 | [調和分析](docs/Harmonic-Analysis.md) | 傅立葉變換、FFT $O(N\log N)$、卷積定理、STFT/小波、圖傅立葉/GCN、RoPE 位置編碼；掛谷猜想與 Fourier 限制猜想（Hong Wang & Zahl 2024 ℝ³ 突破） |
 | [希爾伯特空間](docs/Hilbert-Space.md) | 向量空間＋內積＋完備；正交投影、標準正交基與 Parseval、多項式空間不完備、$\ell^2$ 的單位基底距離 $\sqrt2$、DFT 的酉性（已驗證的數值例子，含五組圖示；§4.1 傅立葉級數是座標分解、部分和是投影、L² 與 Gibbs、係數衰減；§7.1 傅立葉變換是 L²(ℝ) 上的酉算子、Plancherel、Hermite 特徵基底） |
-| [偏微分方程](docs/PDE.md) | 熱方程、波方程、拉普拉斯、Navier-Stokes；三類分類；Fokker-Planck；擴散模型逆向 SDE、PINN、GNN 圖熱擴散 |
+| [偏微分方程](docs/PDE.md) | 熱方程、波方程、拉普拉斯、Navier-Stokes；三類分類；Fokker-Planck；擴散模型逆向 SDE、PINN、GNN 圖熱擴散；§4.5 為什麼熱方程的解是高斯（時間就是變異數、隨機漫步、趨近高斯、不能倒轉；含一組圖示） |
 | [雅可比矩陣](docs/Matrix-Jacobian.md) | 多變數函數的導數：局部線性近似（誤差為二階小量）、極座標例子、梯度／一維／線性函數的特例、鏈式法則與前向／反向模式（反向傳播）、行列式與換元積分、機率密度的變數變換與流模型、動力系統的穩定性（Hénon 映射、Collatz 循環的乘數）、反函數定理；含六張圖（排列與形狀、局部線性、反向傳播、行列式與面積、密度變換、動力系統）與數值驗證 |
 | [解析延拓](docs/Analytic-Continuation.md) | 把解析函數唯一地擴張到更大區域：冪級數逐步重新展開（80 位精度驗證）、Γ 與 ζ 的延拓（ζ(−1)=−1/12 的真正意思）、ζ 的三種延拓（η、Euler–Maclaurin、Riemann 積分表示）與函數方程式、零點在原級數看不到、與黎曼猜想的關係（零點計數、顯式公式、Mertens 警示）、與函數方程式的關係（三種類型、局限、非唯一性）、log 與根號的多值性、極點／分支點／自然邊界（含示意圖）|
 | [實變函數](docs/Real-Analysis.md) | 測度（有理數、Cantor 集與胖 Cantor 集）、可測函數與幾乎處處、Lebesgue 積分與 Riemann 積分的關係、單調／Fatou／控制收斂定理、收斂方式的差別（尖刺、打字機函數列）、Fubini 的反例、$L^p$ 與完備性、Cantor 函數、§10.1 與機率論的關係（擲硬幣就是長度、尾端機率、Borel–Cantelli、條件期望是投影）（已驗證的數值例子，含四組圖示） |
