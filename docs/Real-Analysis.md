@@ -194,6 +194,7 @@ $1\le p<\infty$ 時，令 $\lVert f\rVert_p=\bigl(\int\lvert f\rvert^p\,dm\bigr)
 | [柯西方程 §5](Cauchy-Equation.md#5-病態解的直觀說明) | $f(x+y)=f(x)+f(y)$ 只要加上可測，就只剩 $f(x)=cx$ |
 | [冰雹猜想（續）§3.1](Collatz-Connections.md#31-2-進位觀點) | 「幾乎所有」與「所有」的差別，正是零測集 |
 | [複變函數 §2](Complex-Analysis.md#2-複可微與-cauchyriemann-方程) | 方向幾乎相反：複變研究非常規則的函數，實變研究可以多不規則仍能處理 |
+| [布朗運動 §3](Brownian-Motion.md#3-路徑長什麼樣) | 路徑幾乎必然處處連續、卻處處沒有切線；「幾乎必然」就是除去一個機率 0 的集合 |
 
 **機率論**是總測度為 1 的測度論：事件是可測集，隨機變數是可測函數，期望值是 Lebesgue 積分，「幾乎必然」就是幾乎處處（記憶）。
 
