@@ -79,6 +79,7 @@ CATS = [
         ('Zeta-Function', '定義與收斂、特殊值（ζ(2)=π²/6）、Euler 乘積（整數與質數的橋）與質數定理的關係、互質機率 6/π²、延拓與零點概觀、常見誤解（含示意圖）'),
         ('Riemann-Hypothesis', 'zeta 函數、零點與素數分布'),
         ('NP', 'P/NP、NP-complete 與 AI 的關係，含逐步範例'),
+        ('Lean', '寫證明的程式語言：命題即型別、歸納法、保證的範圍'),
         ('Combinatorics', '排列組合與隔板法、Pascal 三角與二項式定理、Stirling 近似、容斥與錯排（→1/e）、Fibonacci 與 Catalan、鴿籠原理與 R…'),
         ('Generating-Functions', '把計數序列打包成冪級數：組合操作對應乘法／加法／1/(1−xᵏ)'),
         ('Graph-Theory', '圖與組合數學：圖的計數（同構類）、Cayley 公式與矩陣樹定理、握手引理與歐拉迴路、Hall 定理、著色、鄰接矩陣數步行、Turán／Ramsey、平…'),

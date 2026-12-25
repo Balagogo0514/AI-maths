@@ -1,0 +1,238 @@
+# Lean：寫證明的程式語言
+
+Lean 可以用一句話說完：**它既是程式語言，也是證明檢查器；你把數學證明寫成程式，電腦逐步檢查，只要有一步不成立就不會通過。** 它近年受到重視，一方面因為數學家用它共建大型數學庫，另一方面因為它能檢查 AI 寫出來的證明。
+
+本筆記的做法是：先看能執行的小例子，再說明程式為什麼能當證明，最後談它保證什麼、不保證什麼。所有標為 `lean` 的程式碼都用官方 Lean 4.37.1 執行過，只用內建功能，沒有使用 Mathlib。數字的來源與可信度，在 §10 逐項標註。
+
+## 0. 超白話版本
+
+1. **命題是題目，證明是答案**：Lean 像一位不會累、也不通融的閱卷老師。
+2. **你可以用任何方法找答案**：自己想、用自動工具、請 AI 猜都行。
+3. **只看答案對不對**：最後由一個很小的核心程式檢查，不管答案是誰寫的。
+4. **但它不管題目出得對不對**：題目寫錯，答對了也沒有意義。
+
+![Lean：檢查流程、命題與型別的對應、歸納法的證明狀態、保證的範圍](figures/lean-overview.svg)
+
+## 1. 先當一般程式語言
+
+```lean
+def total : Nat → Nat
+  | 0 => 0
+  | n + 1 => total n + (n + 1)
+
+#eval total 100
+```
+
+`total n` 是 $1+2+\cdots+n$，最後一行印出 5050（已驗證）。測試幾個例子只能說「這幾個對」；Lean 可以進一步**證明它對所有 $n$ 都對**。
+
+## 2. 第一個證明：高斯求和
+
+$$
+2\,(1+2+\cdots+n)=n(n+1)
+$$
+
+```lean
+theorem gauss (n : Nat) : 2 * total n = n * (n + 1) := by
+  induction n with
+  | zero => rfl
+  | succ k ih =>
+    simp only [total, Nat.mul_add, ih, Nat.add_mul]
+    omega
+```
+
+這就是數學歸納法，通過檢查（已驗證）：
+
+- `theorem gauss (n : Nat) : …` 是命題，`by` 之後是證明。
+- `zero` 是起始情形，`rfl` 表示「兩邊算出來一樣」。
+- `succ` 是從 $k$ 推到 $k+1$，`ih` 是歸納假設。
+- `simp only` 用列出的等式改寫；`omega` 自動處理整數的線性算術。
+
+寫證明時，Lean 隨時顯示**目前還要證什麼**。在 `succ` 那一步，它印出（已驗證）：
+
+```text
+k : Nat
+ih : 2 * total k = k * (k + 1)
+⊢ 2 * total (k + 1) = (k + 1) * (k + 1 + 1)
+```
+
+`⊢` 上面幾行是已知，`⊢` 後面是目標。寫證明就像玩遊戲：每下一個指令，目標變簡單一點，直到沒有目標為止。這些指令叫**策略**（tactic）。
+
+## 3. 為什麼程式能當證明
+
+核心想法叫 **Curry–Howard 對應**（記憶）：
+
+| 數學 | 程式 |
+|---|---|
+| 命題 | 型別 |
+| 證明 | 屬於該型別的一個值 |
+| 若 P 則 Q | 把 P 的證明變成 Q 的證明的函數 |
+| P 且 Q | 一對證明 |
+| 對所有 $n$， $P(n)$ | 輸入 $n$、輸出 $P(n)$ 的證明的函數 |
+| 歸納法 | 遞迴函數 |
+
+所以證明「P 且 Q」推得「Q 且 P」，只是寫一個把兩個元素對調的函數（已驗證）：
+
+```lean
+theorem and_swap' (p q : Prop) : p ∧ q → q ∧ p :=
+  fun h => ⟨h.2, h.1⟩
+```
+
+**檢查證明，就是檢查型別。** 策略只是幫你產生這種函數的工具；產生出來的函數才是真正被檢查的證明。
+
+表格最後兩列需要「型別可以隨數值改變」，例如 `2 * total n = n * (n + 1)` 這個型別就含有 $n$。這叫**依值型別**（dependent type），一般程式語言大多沒有。
+
+最後一列也說明了為什麼 Lean 要求能用在證明裡的函數一定會停：如果允許永不停止的遞迴，就能寫出「無窮循環的證明」，什麼都證得出來。
+
+## 4. 從零開始：連加法都自己造
+
+不用內建的自然數，自己定義一套，並證明 $a+b=b+a$（已驗證）：
+
+```lean
+inductive N where
+  | zero : N
+  | succ : N → N
+
+def N.add : N → N → N
+  | a, .zero => a
+  | a, .succ b => .succ (N.add a b)
+
+theorem N.zero_add (a : N) : N.add .zero a = a := by
+  induction a with
+  | zero => rfl
+  | succ k ih => simp only [N.add, ih]
+
+theorem N.succ_add (a b : N) :
+    N.add (.succ a) b = .succ (N.add a b) := by
+  induction b with
+  | zero => rfl
+  | succ k ih => simp only [N.add, ih]
+
+theorem N.add_comm (a b : N) : N.add a b = N.add b a := by
+  induction b with
+  | zero => simp only [N.add, N.zero_add]
+  | succ k ih => simp only [N.add, N.succ_add, ih]
+```
+
+第一段說「自然數不是 0，就是某數的下一個」，第二段用遞迴定義加法。交換律並不是一步就有，要先證兩個小引理。整個數學庫就是這樣一層一層疊起來的。
+
+## 5. 稍難的例子：根號 2 是無理數
+
+若 $\sqrt2=a/b$，則 $a^2=2b^2$。下面證明自然數中這只在 $b=0$ 時成立，所以沒有這種分數（已驗證）：
+
+```lean
+theorem sqrt2 (b : Nat) : ∀ a, a * a = 2 * (b * b) → b = 0 := by
+  induction b using Nat.strongRecOn with
+  | ind b ih =>
+    intro a h
+    cases Nat.eq_zero_or_pos b with
+    | inl h0 => exact h0
+    | inr hb =>
+      -- a 一定是偶數
+      have ha : a % 2 = 0 := by
+        cases Nat.mod_two_eq_zero_or_one a with
+        | inl h1 => exact h1
+        | inr h1 =>
+          have h2 : (a * a) % 2 = 1 := by rw [Nat.mul_mod, h1]
+          omega
+      -- 寫成 a = 2c，得到 b² = 2c²
+      obtain ⟨c, hc⟩ : ∃ c, a = 2 * c := ⟨a / 2, by omega⟩
+      subst hc
+      have h3 : b * b = 2 * (c * c) := by
+        have : 2 * c * (2 * c) = 4 * (c * c) := by
+          rw [Nat.mul_mul_mul_comm]
+        omega
+      -- c 比 b 小，所以能用歸納假設
+      have hlt : c < b := by
+        apply Nat.lt_of_not_le
+        intro hle
+        have h4 := Nat.mul_le_mul hle hle
+        have h5 := Nat.mul_pos hb hb
+        omega
+      have hc0 := ih c hlt b h3
+      subst hc0
+      have h5 := Nat.mul_pos hb hb
+      omega
+```
+
+紙上證明約三句話，這裡要三十多行。原因是「顯然」二字不能用：例如「 $c$ 比 $b$ 小」也得交代理由。使用 Mathlib 時會短很多，因為這些小事實已經有人證過。
+
+## 6. 寫錯時會怎樣
+
+我故意寫錯幾個例子（已驗證）：
+
+| 寫法 | Lean 的反應 |
+|---|---|
+| 用 `omega` 證明 `n + 1 = n` | 錯誤，並描述可能的反例 |
+| 用 `sorry` 跳過證明 | 放行但警告 |
+| 定義永不停止的函數 | 錯誤：無法證明會終止 |
+| 數字加文字 | 型別錯誤 |
+
+`sorry` 讓人先搭骨架、之後再補。`#print axioms` 可列出一個定理最後依賴哪些公理，藉此查出沒補的洞（已驗證）：
+
+| 定理 | 依賴的公理 |
+|---|---|
+| `and_swap'` | 沒有 |
+| `N.add_comm` | `propext` |
+| `gauss`、`sqrt2` | `propext`、`Classical.choice`、`Quot.sound` |
+| 用 `sorry` 的假證明 | `sorryAx` |
+
+中間三個是 Lean 的標準公理。看到 `sorryAx`，就表示證明還有洞。
+
+## 7. 它保證什麼，不保證什麼
+
+**保證**：證明確實推得出「寫下來的那個命題」。策略、數學庫、寫證明的人或 AI 都不必信任，只需信任核心檢查器與公理（命題用到的定義則屬於命題的一部分，要自己看懂）。搜尋摘要說核心約 5000 行 C++，但我沒有確認出處；也有人用 Lean 另寫了一個獨立的檢查器來互相核對（搜尋，[Lean4Lean](https://arxiv.org/abs/2403.14064)）。
+
+**不保證**：那個命題就是你想說的意思。以下都能通過，或算出令人意外的結果（已驗證）：
+
+| 寫法 | 結果 | 原因 |
+|---|---|---|
+| `2 - 3`（自然數） | 0 | 自然數減法不會變負 |
+| `1 / 0`（自然數） | 0 | 約定除以 0 得 0 |
+| 若自然數 `n < 0`，則 `n = 42` | 通過 | 前提不可能成立，等於什麼都沒說 |
+
+所以看到「已用 Lean 證明」時，要檢查三件事：**命題寫得對不對、前提有沒有互相矛盾、有沒有 `sorryAx` 或自己加的公理。**
+
+## 8. 生態與現況（搜尋，讀的是搜尋摘要，不是全文）
+
+- **版本**：[Wikipedia](https://en.wikipedia.org/wiki/Lean_(proof_assistant)) 列出的穩定版是 4.37.1（2026 年 12 月）。
+- **Mathlib**：社群共建的數學庫。同一頁說 2025 年 5 月時有超過 21 萬個定理、10 萬個定義，沒有查到更新的數字。
+- **費馬最後定理**：[Kevin Buzzard 主持的形式化計畫](https://lean-lang.org/use-cases/flt)，經費到 2029 年 9 月，尚未查到 2026 年的進度。
+- **球體堆積**：Math, Inc. 的 AI「Gauss」在 2026 年用約兩週完成 24 維情形的形式化。行數的說法不一：[該公司的說明](https://gwern.net/doc/math/2026-03-mathinc-completingtheformalproofofhigherdimensionalspherepacking.html) 指整個計畫由 7 萬行增加到約 20 萬行，[Scientific American](https://www.scientificamerican.com/article/what-happens-when-ai-starts-checking-mathematicians-work) 引述的是系統產生約 12 萬行。
+
+同類工具還有 Coq（現名 Rocq）與 Isabelle；四色定理的形式化驗證就是用 Coq 完成的（記憶）。
+
+## 9. 與 AI 及其他篇章的關係
+
+語言模型會寫出看起來對、其實錯的證明，Lean 正好補上這一塊：**AI 負責猜，Lean 負責判。**
+
+- [NP 問題 §7.3](NP.md#73-驗證容易與強化學習)：找證明很難，檢查證明很快。檢查結果只有通過或不通過，適合當強化學習的獎勵。
+- [NP 問題 §8.3](NP.md#83-搜尋與驗證結合)：讓模型提出很多候選，由檢查器過濾，是搜尋與驗證結合的例子。
+- [Chain-of-Thought 推理](Chain-of-Thought.md)：自然語言的推理步驟沒有人逐步檢查，Lean 的每一步都有。
+- [圖論 §8.12](Graph-Theory.md#812-證明的歷史記憶)：四色定理的證明要靠電腦檢查大量情形，正是需要形式化驗證的典型。
+
+弱點在於把自然語言翻譯成 Lean 命題的那一步：翻錯了，檢查得再嚴格也沒用。這一步目前仍需要人來確認。
+
+**想試試看**：可以在瀏覽器開 [live.lean-lang.org](https://live.lean-lang.org) 貼上本篇的程式碼；入門可玩 Natural Number Game，內容和 §4 很像（記憶）。
+
+## 10. 小結與標註
+
+> 命題是型別，證明是程式，檢查證明就是檢查型別。Lean 保證證明沒有漏洞，但命題寫得對不對，仍要由人負責。
+
+**已驗證（用官方 Lean 4.37.1 在 Linux 執行）：**
+
+- §1 到 §5 的全部程式碼、印出的結果與證明狀態。
+- §6 的錯誤與警告、公理清單，以及 §7 表格的三個例子。
+
+**搜尋（有連結，只讀摘要）：**
+
+- §7 的核心大小與 Lean4Lean，§8 的版本、Mathlib 規模、費馬最後定理與球體堆積。
+
+**記憶（沒有查證）：**
+
+- Curry–Howard 對應的敘述、其他證明助手、線上編輯器與 Natural Number Game。
+
+**沒有涵蓋：**
+
+- Mathlib 的使用、專案管理工具 Lake，以及自訂策略。
+- 依值型別論的細節、宇宙層級、公理的意義。
+- 與 Rocq、Isabelle 的深入比較，AI 證明系統的內部做法。
