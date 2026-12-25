@@ -577,6 +577,73 @@ rev = "v4.37.1"
 - **不要隨手 `lake update`**：依賴寫的是分支時，會一次換成最新版，可能帶來一批定理改名的錯誤。
 - **兩種設定檔**：`lakefile.toml` 較簡單，`lakefile.lean` 能寫程式；Mathlib 用後者（已驗證），新專案用前者就夠。
 
+### 8.5 Lean 與 Coq（Rocq）的關係
+
+一句話：兩者像同一家族的表兄弟。底層理論幾乎相同，都把命題當型別、把證明當程式；差別在預設的取捨，以及各自聚集的社群。Coq 在 2025 年 3 月的 9.0 版正式改名為 Rocq（搜尋：[發行說明](https://rocq-prover.org/releases/9.0.0)）。以下對照用改名前的 Coq 8.18 與 Lean 4.37.1，新版 Rocq 沒有測。
+
+**有多像。** 同樣是高斯求和，兩邊都通過（已驗證）：
+
+```coq
+Require Import Arith Lia.
+
+Fixpoint total (n:nat) : nat :=
+  match n with 0 => 0 | S k => S k + total k end.
+
+Theorem gauss : forall n, 2 * total n = n * (n + 1).
+Proof.
+  induction n as [|k ih].
+  - reflexivity.
+  - simpl total. lia.
+Qed.
+```
+
+```lean
+def total' : Nat → Nat
+  | 0 => 0
+  | k+1 => (k+1) + total' k
+
+theorem gauss' (n : Nat) : 2 * total' n = n * (n + 1) := by
+  induction n with
+  | zero => rfl
+  | succ k ih => simp only [total', Nat.mul_add, ih]; grind
+```
+
+結構一樣：遞迴定義、歸納法、策略，最後由小核心檢查。兩者的理論都屬於歸納構造演算；Coq 始於 1980 年代，Lean 始於 2013 年（記憶）。
+
+![Lean 與 Coq：共同的骨架、同一批例子的不同反應、用到的公理、各自的強項](figures/lean-coq.svg)
+
+**同一個例子，不同的反應**（已驗證）：
+
+| 測試 | Coq 8.18 | Lean 4 |
+|---|---|---|
+| $0+n=n$ 直接算就成立 | 是 | 否 |
+| $n+0=n$ 直接算就成立 | 否 | 是 |
+| 同一命題的兩個證明自動相等 | 否，要改用 `SProp` | 是 |
+| 小宇宙的型別直接當大宇宙的用 | 是 | 否，要另外包裝 |
+| 由「非非 P」推得 P | 要匯入古典邏輯公理 | 直接可用 |
+| 處處相等的函數就相等 | 要匯入公理 | 內建定理 |
+| 自然數 $1/0$ 與 $2-3$ | 都是 0 | 都是 0 |
+
+前兩列剛好相反：Coq 的加法對第一個數遞迴，Lean 對第二個數遞迴（§3.1）。
+
+**對公理的態度。** 列出上面高斯求和用到的公理（已驗證）：Coq 印出 `Closed under the global context`，一條都沒用；Lean 用了 `propext`、`Classical.choice`、`Quot.sound` 三條。這不表示 Lean 的證明不可靠，三條都是標準公理。差別在風格：Coq 預設能不用就不用，Lean 接受一般數學家習慣的邏輯，自動工具會隨手用上。我把最後一步改成手動代入，不用 `simp` 與 `grind`，就只剩 `propext` 一條（已驗證）。
+
+**各自的強項：**
+
+| | Coq／Rocq | Lean |
+|---|---|---|
+| 代表成果 | 四色定理、Feit–Thompson 定理、CompCert（經過證明的 C 編譯器）（[搜尋](https://en.wikipedia.org/wiki/Coq_%28software%29)） | Mathlib、費馬最後定理計畫（§8） |
+| 主要社群 | 程式語言與軟體驗證（記憶） | 純數學、AI 證明（記憶） |
+| 數學庫 | 分成數個，如 MathComp（記憶） | 集中在 Mathlib |
+| 自訂策略 | Ltac 等專用語言（記憶） | 用 Lean 自己寫（§8.3） |
+| 產生可執行程式 | 轉成 OCaml（已驗證） | 本身就是程式語言 |
+
+四色定理的背景見 [圖論 §8.12](Graph-Theory.md#812-證明的歷史記憶)。
+
+**能互通嗎。** 不能直接互用，但有橋樑（搜尋，只讀摘要）： [rocq-lean-import](https://rocq-prover.org/p/rocq-lean-import) 讓 Rocq 讀入 Lean 匯出的檔案；也有人用語言模型把 miniF2F 的 488 題翻成 Rocq，[成功 478 題](https://export.arxiv.org/abs/2503.04763)，只翻命題，不翻證明。
+
+**該學哪個。** 想做純數學或 AI 證明，選 Lean；想做軟體驗證或程式語言理論，選 Rocq。核心觀念相同，學會一個再學另一個會快很多。這是我的建議，不是查來的。
+
 ## 9. 與 AI 及其他篇章的關係
 
 語言模型會寫出看起來對、其實錯的證明，Lean 正好補上這一塊：**AI 負責猜，Lean 負責判。**
@@ -662,10 +729,12 @@ theorem filled (a b : Nat) (h : a ≤ b) : a * a ≤ b * b := by
 - §8.3 的程式碼、兩個作弊策略的結果與遞迴上限的錯誤； `linarith` 的步驟是讀原始碼註解，沒有追蹤實際執行。
 - §8.4 的建立、編譯、錯誤、鎖定版本與 `lake check`（關閉隔離）；例外是 Mathlib 的依賴設定沒有跑通。
 - §9.1 亂試策略的實驗與骨架的程式碼。加上強策略後的三步組合有 3,375 種，只抽試 1,500 種。
+- §8.5 的兩邊程式碼、七項對照、公理清單與轉成 OCaml（Coq 用 8.18）。
 
 **搜尋（有連結，只讀摘要）：**
 
 - §7 的核心大小與 Lean4Lean，§8 的版本、Mathlib 規模、費馬最後定理與球體堆積。
+- §8.5 的 Coq 改名、代表成果與互通工具。
 - §9.1 的各系統、訓練方式、成績與題目翻錯的比例。
 
 **記憶（沒有查證）：**
@@ -676,4 +745,5 @@ theorem filled (a b : Nat) (h : a ≤ b) : a * a ≤ b * b := by
 
 - 型別類別的查找演算法、優先順序與自動推導，Mathlib 的貢獻流程、Lake 的自訂編譯目標與套件發布，以及策略的內部機制（ `Expr` 、各層 monad、效能調校）。
 - 依值型別論的正式規則、宇宙層級的運算、相等型別的理論、公理的意義。
-- 與 Rocq、Isabelle 的深入比較，AI 證明系統的模型架構與花費比較、怎麼從 Mathlib 挑選相關定理。
+- Rocq 新版的行為、兩者核心的安全性紀錄與速度，以及 Isabelle、Agda。
+- AI 證明系統的模型架構與花費比較、怎麼從 Mathlib 挑選相關定理。

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1010" width="820" height="1010" font-family="system-ui,sans-serif">
+<rect width="820" height="1010" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="206" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 共同的骨架，不同的選擇</text>
+<rect x="230" y="58" width="360" height="132" rx="5" fill="#7c56c8" opacity="0.12" stroke="#7c56c8" stroke-width="1"/>
+<rect x="40" y="58" width="176" height="132" rx="5" fill="#eb6834" opacity="0.13" stroke="#eb6834" stroke-width="1"/>
+<rect x="604" y="58" width="176" height="132" rx="5" fill="#2a78d6" opacity="0.13" stroke="#2a78d6" stroke-width="1"/>
+<text x="410" y="86" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">兩者都有</text>
+<text x="410" y="116" text-anchor="middle" font-size="13.5" font-weight="400" fill="#0b0b0b">命題是型別，證明是程式</text>
+<text x="410" y="146" text-anchor="middle" font-size="13.5" font-weight="400" fill="#0b0b0b">歸納法與依值型別</text>
+<text x="410" y="176" text-anchor="middle" font-size="13.5" font-weight="400" fill="#0b0b0b">策略寫證明，小核心檢查</text>
+<text x="128" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">Coq（現名 Rocq）</text>
+<text x="128" y="130" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">公理盡量少用</text>
+<text x="128" y="164" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">軟體驗證社群</text>
+<text x="692" y="96" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">Lean</text>
+<text x="692" y="130" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">古典數學的邏輯</text>
+<text x="692" y="164" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">純數學社群</text>
+<rect x="10" y="228" width="800" height="318" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="252" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 同一個例子，兩邊的反應（已驗證）</text>
+<text x="470" y="284" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">Coq 8.18</text>
+<text x="680" y="284" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">Lean 4</text>
+<text x="350" y="316" text-anchor="end" font-size="12.5" font-weight="400" fill="#0b0b0b">0 + n = n 直接算就成立</text>
+<rect x="370" y="296" width="200" height="28" rx="5" fill="#1baf7a" opacity="0.2" stroke="#1baf7a" stroke-width="1"/>
+<text x="470" y="315" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">是</text>
+<rect x="580" y="296" width="200" height="28" rx="5" fill="#e6e6e6" opacity="0.5" stroke="#e6e6e6" stroke-width="1"/>
+<text x="680" y="315" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">否</text>
+<text x="350" y="350" text-anchor="end" font-size="12.5" font-weight="400" fill="#0b0b0b">n + 0 = n 直接算就成立</text>
+<rect x="370" y="330" width="200" height="28" rx="5" fill="#e6e6e6" opacity="0.5" stroke="#e6e6e6" stroke-width="1"/>
+<text x="470" y="349" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">否</text>
+<rect x="580" y="330" width="200" height="28" rx="5" fill="#1baf7a" opacity="0.2" stroke="#1baf7a" stroke-width="1"/>
+<text x="680" y="349" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">是</text>
+<text x="350" y="384" text-anchor="end" font-size="12.5" font-weight="400" fill="#0b0b0b">兩個證明自動相等</text>
+<rect x="370" y="364" width="200" height="28" rx="5" fill="#e6e6e6" opacity="0.5" stroke="#e6e6e6" stroke-width="1"/>
+<text x="470" y="383" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">否</text>
+<rect x="580" y="364" width="200" height="28" rx="5" fill="#1baf7a" opacity="0.2" stroke="#1baf7a" stroke-width="1"/>
+<text x="680" y="383" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">是</text>
+<text x="350" y="418" text-anchor="end" font-size="12.5" font-weight="400" fill="#0b0b0b">小宇宙直接當大宇宙用</text>
+<rect x="370" y="398" width="200" height="28" rx="5" fill="#1baf7a" opacity="0.2" stroke="#1baf7a" stroke-width="1"/>
+<text x="470" y="417" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">是</text>
+<rect x="580" y="398" width="200" height="28" rx="5" fill="#e6e6e6" opacity="0.5" stroke="#e6e6e6" stroke-width="1"/>
+<text x="680" y="417" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">否</text>
+<text x="350" y="452" text-anchor="end" font-size="12.5" font-weight="400" fill="#0b0b0b">非非 P 推得 P</text>
+<rect x="370" y="432" width="200" height="28" rx="5" fill="#e6e6e6" opacity="0.5" stroke="#e6e6e6" stroke-width="1"/>
+<text x="470" y="451" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">要匯入公理</text>
+<rect x="580" y="432" width="200" height="28" rx="5" fill="#1baf7a" opacity="0.2" stroke="#1baf7a" stroke-width="1"/>
+<text x="680" y="451" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">直接可用</text>
+<text x="350" y="486" text-anchor="end" font-size="12.5" font-weight="400" fill="#0b0b0b">處處相等的函數就相等</text>
+<rect x="370" y="466" width="200" height="28" rx="5" fill="#e6e6e6" opacity="0.5" stroke="#e6e6e6" stroke-width="1"/>
+<text x="470" y="485" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">要匯入公理</text>
+<rect x="580" y="466" width="200" height="28" rx="5" fill="#1baf7a" opacity="0.2" stroke="#1baf7a" stroke-width="1"/>
+<text x="680" y="485" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">內建定理</text>
+<text x="350" y="520" text-anchor="end" font-size="12.5" font-weight="400" fill="#0b0b0b">1 / 0 與 2 − 3（自然數）</text>
+<rect x="370" y="500" width="200" height="28" rx="5" fill="#2a78d6" opacity="0.2" stroke="#2a78d6" stroke-width="1"/>
+<text x="470" y="519" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">都是 0</text>
+<rect x="580" y="500" width="200" height="28" rx="5" fill="#2a78d6" opacity="0.2" stroke="#2a78d6" stroke-width="1"/>
+<text x="680" y="519" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">都是 0</text>
+<rect x="10" y="558" width="800" height="216" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="582" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 高斯求和的證明用到幾條公理（已驗證）</text>
+<text x="100" y="632" text-anchor="end" font-size="14" font-weight="700" fill="#0b0b0b">Coq</text>
+<text x="120" y="632" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">0 條</text>
+<text x="100" y="682" text-anchor="end" font-size="14" font-weight="700" fill="#0b0b0b">Lean</text>
+<rect x="120" y="658" width="170" height="36" rx="5" fill="#2a78d6" opacity="0.18" stroke="#2a78d6" stroke-width="1"/>
+<text x="205" y="681" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">propext</text>
+<rect x="300" y="658" width="170" height="36" rx="5" fill="#2a78d6" opacity="0.18" stroke="#2a78d6" stroke-width="1"/>
+<text x="385" y="681" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">Classical.choice</text>
+<rect x="480" y="658" width="170" height="36" rx="5" fill="#2a78d6" opacity="0.18" stroke="#2a78d6" stroke-width="1"/>
+<text x="565" y="681" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">Quot.sound</text>
+<text x="670" y="682" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">3 條</text>
+<text x="410" y="726" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">三條都是標準公理；差別是風格，不是可靠與否</text>
+<text x="410" y="752" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">Lean 的自動策略會隨手用上，不代表這個定理非用不可</text>
+<rect x="10" y="786" width="800" height="214" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="810" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 該學哪個（我的建議）</text>
+<rect x="40" y="836" width="360" height="108" rx="5" fill="#eb6834" opacity="0.13" stroke="#eb6834" stroke-width="1"/>
+<text x="220" y="866" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">Rocq</text>
+<text x="220" y="896" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">軟體驗證、程式語言理論</text>
+<text x="220" y="926" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">代表：CompCert、四色定理</text>
+<rect x="420" y="836" width="360" height="108" rx="5" fill="#2a78d6" opacity="0.13" stroke="#2a78d6" stroke-width="1"/>
+<text x="600" y="866" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">Lean</text>
+<text x="600" y="896" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">純數學、AI 證明</text>
+<text x="600" y="926" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">代表：Mathlib</text>
+<text x="410" y="976" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">核心觀念相同，學會一個再學另一個會快很多</text>
+</svg>
