@@ -83,6 +83,78 @@ theorem and_swap' (p q : Prop) : p ∧ q → q ∧ p :=
 
 最後一列也說明了為什麼 Lean 要求能用在證明裡的函數一定會停：如果允許永不停止的遞迴，就能寫出「無窮循環的證明」，什麼都證得出來。
 
+### 3.1 依值型別：型別裡可以放數值
+
+一句話：一般語言只能說「這是一個串列」，Lean 可以說「這是一個長度剛好是 3 的串列」。像標籤從「螺絲」變成「螺絲，直徑 5 mm」，尺寸不合的零件在組裝前就會被退回。
+
+**經典例子：把長度寫進型別**（已驗證）：
+
+```lean
+inductive Vec (α : Type) : Nat → Type where
+  | nil : Vec α 0                               -- 空的，長度 0
+  | cons {n : Nat} : α → Vec α n → Vec α (n+1)  -- 多放一個，長度加 1
+
+namespace Vec
+
+def head {α : Type} {n : Nat} : Vec α (n+1) → α
+  | cons x _ => x
+
+def zipAdd {n : Nat} : Vec Nat n → Vec Nat n → Vec Nat n
+  | nil, nil => nil
+  | cons x a, cons y b => cons (x + y) (zipAdd a b)
+
+def append {α : Type} {m n : Nat} :
+    Vec α m → Vec α n → Vec α (n + m)
+  | nil, w => w
+  | cons x v, w => cons x (append v w)
+
+end Vec
+
+def v3 : Vec Nat 3 := .cons 1 (.cons 2 (.cons 3 .nil))
+def v2 : Vec Nat 2 := .cons 10 (.cons 20 .nil)
+
+#eval v3.head           -- 1
+#check Vec.append v3 v2 -- Vec Nat (2 + 3)
+```
+
+`head` 的輸入長度是 `n+1`，也就是至少有一個元素。所以對空串列取 `head` ，或把長度 3 與長度 2 的串列交給 `zipAdd` 逐項相加，都在編譯時被擋下（已驗證）。多數語言要到執行時才會出錯。
+
+![依值型別：長度寫進型別、兩種基本形式、n+0 與 0+n 的差別、型別的層級](figures/lean-dependent.svg)
+
+**兩種基本形式：**
+
+| 形式 | 白話 | 對應的數學 |
+|---|---|---|
+| `(n : Nat) → P n` | 輸入 $n$，輸出的型別隨 $n$ 改變 | 對所有 $n$， $P(n)$ |
+| `{ n : Nat // P n }` | 一個值，附上它滿足 $P$ 的證明 | 滿足 $P$ 的那些 $n$ |
+
+這就是命題能寫成型別的原因：「對所有 $n$， $n+0=n$」裡面有 $n$，型別若不能含有數值，連這句話都寫不出來。第二種形式的例子是「平方等於 49 的自然數」，寫 7 通過，寫 6 會因為證不出 $6\times6=49$ 而被擋下（已驗證）：
+
+```lean
+def sq : { n : Nat // n * n = 49 } := ⟨7, rfl⟩
+
+def get (a : Array Nat) (i : Nat) (h : i < a.size) : Nat := a[i]
+```
+
+`get` 是實用的例子：取陣列元素要附上「索引在範圍內」的證明。拿掉 `h` 就編譯失敗，訊息要求證明 `i < a.size`（已驗證）。不想證明時可以寫 `a[i]?`，它回傳「可能沒有」的結果。
+
+**最惱人的地方： $n+0$ 與 $0+n$ 待遇不同。** 數學上都等於 $n$，Lean 的反應卻不一樣（已驗證）：
+
+```lean
+example (n : Nat) : n + 0 = n := rfl            -- 直接算就相等
+example (n : Nat) : 0 + n = n := Nat.zero_add n -- 寫 rfl 會失敗
+
+example (n : Nat) (v : Vec Nat (n + 0)) : Vec Nat n := v
+example (n : Nat) (v : Vec Nat (0 + n)) : Vec Nat n :=
+  Nat.zero_add n ▸ v                            -- 要先轉換
+```
+
+加法是對第二個數遞迴定義的（§4 會自己做一次），第二個數是未知的 $n$ 時就算不下去，只能靠歸納法證明。上面的 `append` 把長度寫成 `n + m` 也是這個原因，寫成 `m + n` 會編譯失敗（已驗證）。所以實務上常少用依值型別：先寫普通的串列，再另外證明長度的定理（記憶）。
+
+**型別也有型別。** `3` 的型別是 `Nat`， `Nat` 的型別是 `Type`， `Type` 的型別是 `Type 1`，一直往上。寫 `Type : Type` 會被拒絕（已驗證）；允許它會引出類似「所有集合的集合」的矛盾，稱為 Girard 悖論（記憶）。
+
+**和 AI 的關係。** 神經網路常見的錯誤是矩陣形狀不合。把形狀寫進型別， $m\times n$ 就只能乘 $n\times p$，接錯會在編譯時被擋下（已驗證，小例子）；PyTorch 則在執行時才檢查（記憶）。
+
 ## 4. 從零開始：連加法都自己造
 
 不用內建的自然數，自己定義一套，並證明 $a+b=b+a$（已驗證）：
@@ -364,7 +436,7 @@ example : ¬ ∃ inv : Nat → Nat, ∀ a, inv a + a = 0 := by
 
 **已驗證（用官方 Lean 4.37.1 在 Linux 執行）：**
 
-- §1 到 §5 的全部程式碼、印出的結果與證明狀態。
+- §1 到 §5 的全部程式碼、印出的結果與證明狀態，以及 §3.1 文中提到的編譯失敗與矩陣形狀的小例子。
 - §6 的錯誤與警告、公理清單，以及 §7 表格的三個例子。
 - §8.1 的程式碼、`exact?` 的回答、 `ring` 的失敗訊息、原始碼統計與編譯花費。
 - §8.2 的程式碼與印出的結果、三個錯誤（ `String` 沒登記、 `Group ℤ` 、 `Ring` 下的 `ring` ）、重複登記的結果，以及類別與登記的粗略數量。
@@ -375,10 +447,10 @@ example : ¬ ∃ inv : Nat → Nat, ∀ a, inv a + a = 0 := by
 
 **記憶（沒有查證）：**
 
-- Curry–Howard 對應的敘述、其他證明助手、線上編輯器與 Natural Number Game、§8.1 的搜尋網站與快取指令、§8.2 的菱形問題、包新型別的慣例與其他語言的比較。
+- Curry–Howard 對應的敘述、§3.1 的 Girard 悖論、實務慣例與 PyTorch 的比較、其他證明助手、線上編輯器與 Natural Number Game、§8.1 的搜尋網站與快取指令、§8.2 的菱形問題、包新型別的慣例與其他語言的比較。
 
 **沒有涵蓋：**
 
 - 型別類別的查找演算法、優先順序與自動推導，Mathlib 的貢獻流程、專案管理工具 Lake，以及自訂策略。
-- 依值型別論的細節、宇宙層級、公理的意義。
+- 依值型別論的正式規則、宇宙層級的運算、相等型別的理論、公理的意義。
 - 與 Rocq、Isabelle 的深入比較，AI 證明系統的內部做法。

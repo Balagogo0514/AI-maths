@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 964" width="820" height="964" font-family="system-ui,sans-serif">
+<rect width="820" height="964" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="270" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 長度寫進型別：不合的組合在編譯時擋下（已驗證）</text>
+<text x="50" y="80" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">取第一個</text>
+<rect x="150" y="60" width="34" height="30" rx="5" fill="#2a78d6" opacity="0.2" stroke="#2a78d6" stroke-width="1"/>
+<text x="167" y="80" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">1</text>
+<rect x="188" y="60" width="34" height="30" rx="5" fill="#2a78d6" opacity="0.2" stroke="#2a78d6" stroke-width="1"/>
+<text x="205" y="80" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">2</text>
+<rect x="226" y="60" width="34" height="30" rx="5" fill="#2a78d6" opacity="0.2" stroke="#2a78d6" stroke-width="1"/>
+<text x="243" y="80" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">3</text>
+<line x1="410" y1="75" x2="470" y2="75" stroke="#1baf7a" stroke-width="2"/>
+<polygon points="470.0,75.0 461.9,71.1 461.9,78.9" fill="#1baf7a"/>
+<text x="486" y="80" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">1</text>
+<text x="50" y="130" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">取第一個</text>
+<text x="150" y="130" text-anchor="start" font-size="12.5" font-weight="400" fill="#6f6d68">（空的）</text>
+<line x1="410" y1="125" x2="470" y2="125" stroke="#d94040" stroke-width="2"/>
+<polygon points="470.0,125.0 461.9,121.1 461.9,128.9" fill="#d94040"/>
+<text x="486" y="130" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">擋下：長度 0，不是 n+1</text>
+<text x="50" y="180" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">逐項相加</text>
+<rect x="150" y="160" width="34" height="30" rx="5" fill="#2a78d6" opacity="0.2" stroke="#2a78d6" stroke-width="1"/>
+<text x="167" y="180" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">1</text>
+<rect x="188" y="160" width="34" height="30" rx="5" fill="#2a78d6" opacity="0.2" stroke="#2a78d6" stroke-width="1"/>
+<text x="205" y="180" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">2</text>
+<rect x="226" y="160" width="34" height="30" rx="5" fill="#2a78d6" opacity="0.2" stroke="#2a78d6" stroke-width="1"/>
+<text x="243" y="180" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">3</text>
+<rect x="300" y="160" width="34" height="30" rx="5" fill="#eb6834" opacity="0.2" stroke="#eb6834" stroke-width="1"/>
+<text x="317" y="180" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">10</text>
+<rect x="338" y="160" width="34" height="30" rx="5" fill="#eb6834" opacity="0.2" stroke="#eb6834" stroke-width="1"/>
+<text x="355" y="180" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">20</text>
+<line x1="410" y1="175" x2="470" y2="175" stroke="#d94040" stroke-width="2"/>
+<polygon points="470.0,175.0 461.9,171.1 461.9,178.9" fill="#d94040"/>
+<text x="486" y="180" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">擋下：長度 3 與 2 不同</text>
+<text x="50" y="230" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">接起來</text>
+<rect x="150" y="210" width="34" height="30" rx="5" fill="#2a78d6" opacity="0.2" stroke="#2a78d6" stroke-width="1"/>
+<text x="167" y="230" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">1</text>
+<rect x="188" y="210" width="34" height="30" rx="5" fill="#2a78d6" opacity="0.2" stroke="#2a78d6" stroke-width="1"/>
+<text x="205" y="230" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">2</text>
+<rect x="226" y="210" width="34" height="30" rx="5" fill="#2a78d6" opacity="0.2" stroke="#2a78d6" stroke-width="1"/>
+<text x="243" y="230" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">3</text>
+<rect x="300" y="210" width="34" height="30" rx="5" fill="#eb6834" opacity="0.2" stroke="#eb6834" stroke-width="1"/>
+<text x="317" y="230" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">10</text>
+<rect x="338" y="210" width="34" height="30" rx="5" fill="#eb6834" opacity="0.2" stroke="#eb6834" stroke-width="1"/>
+<text x="355" y="230" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">20</text>
+<line x1="410" y1="225" x2="470" y2="225" stroke="#1baf7a" stroke-width="2"/>
+<polygon points="470.0,225.0 461.9,221.1 461.9,228.9" fill="#1baf7a"/>
+<text x="486" y="230" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">型別算出長度 2 + 3</text>
+<text x="410" y="264" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">多數語言要到執行時才會發現第二、三種錯誤</text>
+<rect x="10" y="292" width="800" height="212" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="316" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 兩種基本形式</text>
+<rect x="40" y="340" width="360" height="140" rx="5" fill="#7c56c8" opacity="0.12" stroke="#7c56c8" stroke-width="1"/>
+<rect x="420" y="340" width="360" height="140" rx="5" fill="#1baf7a" opacity="0.13" stroke="#1baf7a" stroke-width="1"/>
+<text x="220" y="368" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">(n : Nat) → P n</text>
+<text x="220" y="398" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">輸出的型別隨輸入改變</text>
+<text x="220" y="426" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">數學：對所有 n，P(n)</text>
+<text x="220" y="454" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">例：n + m = m + n 的證明</text>
+<text x="600" y="368" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">{ n : Nat // P n }</text>
+<text x="600" y="398" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">一個值，附上它合格的證明</text>
+<text x="600" y="426" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">數學：滿足 P 的那些 n</text>
+<text x="600" y="454" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">例：平方是 49 的數，7 可以，6 不行</text>
+<rect x="10" y="516" width="800" height="250" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="540" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 數學上都等於 n，Lean 的反應卻不同（已驗證）</text>
+<rect x="40" y="564" width="360" height="146" rx="5" fill="#1baf7a" opacity="0.13" stroke="#1baf7a" stroke-width="1"/>
+<rect x="420" y="564" width="360" height="146" rx="5" fill="#eb6834" opacity="0.13" stroke="#eb6834" stroke-width="1"/>
+<text x="220" y="594" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">n + 0</text>
+<text x="220" y="624" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">第二個數是 0</text>
+<text x="220" y="650" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">套用定義，直接變成 n</text>
+<text x="220" y="688" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">自動通過</text>
+<text x="600" y="594" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">0 + n</text>
+<text x="600" y="624" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">第二個數是未知的 n</text>
+<text x="600" y="650" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">定義套不上去，停在原地</text>
+<text x="600" y="688" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">要用歸納法證明</text>
+<text x="410" y="742" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">原因：加法是對第二個數遞迴定義的</text>
+<rect x="10" y="778" width="800" height="176" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="802" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 型別也有型別，一層一層往上（已驗證）</text>
+<rect x="50" y="832" width="110" height="44" rx="5" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="1"/>
+<text x="105" y="860" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">3</text>
+<line x1="164" y1="854" x2="196" y2="854" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="196.0,854.0 187.9,850.1 187.9,857.9" fill="#6f6d68"/>
+<rect x="200" y="832" width="110" height="44" rx="5" fill="#2a78d6" opacity="0.15000000000000002" stroke="#2a78d6" stroke-width="1"/>
+<text x="255" y="860" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">Nat</text>
+<line x1="314" y1="854" x2="346" y2="854" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="346.0,854.0 337.9,850.1 337.9,857.9" fill="#6f6d68"/>
+<rect x="350" y="832" width="110" height="44" rx="5" fill="#2a78d6" opacity="0.2" stroke="#2a78d6" stroke-width="1"/>
+<text x="405" y="860" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">Type</text>
+<line x1="464" y1="854" x2="496" y2="854" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="496.0,854.0 487.9,850.1 487.9,857.9" fill="#6f6d68"/>
+<rect x="500" y="832" width="110" height="44" rx="5" fill="#2a78d6" opacity="0.25" stroke="#2a78d6" stroke-width="1"/>
+<text x="555" y="860" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">Type 1</text>
+<line x1="614" y1="854" x2="646" y2="854" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="646.0,854.0 637.9,850.1 637.9,857.9" fill="#6f6d68"/>
+<rect x="650" y="832" width="110" height="44" rx="5" fill="#2a78d6" opacity="0.30000000000000004" stroke="#2a78d6" stroke-width="1"/>
+<text x="705" y="860" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">Type 2</text>
+<text x="410" y="904" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">箭頭：「它的型別是」</text>
+<text x="410" y="932" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">Type 的型別不能是自己，否則會產生矛盾</text>
+</svg>
