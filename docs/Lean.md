@@ -644,6 +644,82 @@ theorem gauss' (n : Nat) : 2 * total' n = n * (n + 1) := by
 
 **該學哪個。** 想做純數學或 AI 證明，選 Lean；想做軟體驗證或程式語言理論，選 Rocq。核心觀念相同，學會一個再學另一個會快很多。這是我的建議，不是查來的。
 
+### 8.6 Lean 與 Isabelle 的關係
+
+一句話：兩者做同一件事，但走不同的路。Lean 選擇更有表達力的型別，Isabelle 選擇比較簡單的型別，換來很強的自動化。Isabelle 始於 1986 年，比 Lean 早近三十年（記憶）。以下用 Isabelle2026 與 Lean 4.37.1 實際執行。
+
+**同一個定理：高斯求和。** 第一種寫法只有一行；第二種叫 Isar，接近課本的風格，每一步都寫出要證的式子。兩種都通過（已驗證）：
+
+```isabelle
+theory Gauss imports Main begin
+
+fun total :: "nat ⇒ nat" where
+  "total 0 = 0"
+| "total (Suc k) = Suc k + total k"
+
+theorem gauss: "2 * total n = n * (n + 1)"
+  by (induction n) auto
+
+theorem gauss_isar: "2 * total n = n * (n + 1)"
+proof (induction n)
+  case 0
+  show ?case by simp
+next
+  case (Suc k)
+  have "2 * total (Suc k) = 2 * (k + 1) + 2 * total k" by simp
+  also have "… = 2 * (k + 1) + k * (k + 1)" using Suc.IH by simp
+  also have "… = Suc k * (Suc k + 1)" by simp
+  finally show ?case .
+qed
+
+end
+```
+
+![Lean 與 Isabelle：型別的取捨、大鎚的流程、先找反例、同一批測試](figures/lean-isabelle.svg)
+
+**最根本的差別：型別。**
+
+| | Isabelle/HOL | Lean |
+|---|---|---|
+| 基礎 | 簡單型別（高階邏輯） | 依值型別（§3.1） |
+| 「長度為 $n$ 的串列」當型別 | 不能直接寫 | 可以 |
+| 證明是什麼 | 核心的抽象型別 `thm`，只能用推理規則產生（記憶） | 一段程式，可以拿出來重驗 |
+| 古典邏輯 | 內建 | 靠公理，預設可用 |
+
+在 Isabelle 的型別裡放數字 3，會直接出現語法錯誤（已驗證）。代價是「 $n$ 維空間」這類概念要繞路；好處是沒有宇宙層級，也少了 §3.1 那些轉換的麻煩。
+
+**大鎚（Sledgehammer）。** 這是 Isabelle 最出名的功能：把目標丟給多個外部證明器，找到後再翻回正式證明。問它「若 $a\le b$，則 $a^2\le b^2$」，它回答（已驗證，節錄）：
+
+```text
+metis: Try this: by (metis mult_le_mono) (3 ms)
+cvc5: Try this: by (simp add: mult_le_mono) (0.8 ms)
+```
+
+外部證明器不必被信任，因為最後仍由核心檢查，和 `linarith`（§8.3）及 [NP 問題 §7.3](NP.md#73-驗證容易與強化學習) 是同一個想法。
+
+**先找反例，再花時間證明。** 故意寫錯「反轉 xs 接 ys，等於反轉 xs 接反轉 ys」，Quickcheck 給出反例（已驗證）：xs 是 $[a_2]$、ys 是 $[a_1]$ 時，左邊是 $[a_1,a_2]$，右邊是 $[a_2,a_1]$。Lean 也有找定理的 `exact?`、自動證明的 `grind`、找反例的 `plausible`，但 Isabelle 這套整合得更早（記憶）。
+
+**同一批測試**（已驗證）：
+
+| 測試 | Isabelle2026 | Lean 4 |
+|---|---|---|
+| $0+n=n$ 與 $n+0=n$ | 兩個都不能只靠定義，但 `simp` 都能證 | 只有 $n+0=n$ 直接成立 |
+| 自然數 $1/0$、 $2-3$ | 都是 0 | 都是 0 |
+| 用 `sorry` 跳過 | 批次編譯預設失敗 | 只有警告 |
+| 查得出用了 `sorry` 嗎 | 能，顯示 `skip_proof` | 能，顯示 `sorryAx` |
+
+**各自的強項：**
+
+| | Isabelle | Lean |
+|---|---|---|
+| 代表成果 | seL4 作業系統核心的驗證（[搜尋](https://github.com/seL4/l4v/)） | Mathlib、費馬最後定理計畫（§8） |
+| 函式庫 | Archive of Formal Proofs，像期刊一樣各篇獨立（記憶） | 單一整合的 Mathlib |
+| 規模 | 2025 年約 530 萬行（[搜尋](https://europroofnet.github.io/_pages/WG4/Orsay25/eberl.pdf)） | 約 241 萬行（§8.1） |
+
+行數不能直接比較，兩邊的內容與寫法不同，統計時間也不同。
+
+**該學哪個。** 想要強自動化、可讀的證明或驗證軟體，可選 Isabelle；想做現代抽象數學或 AI 證明，可選 Lean。這是我的建議。Isabelle 的開發者 Paulson 寫過 [〈Why not just use Lean?〉](https://lawrencecpaulson.github.io/2026/04/23/Why_not_Lean.html)，立場鮮明，可以當另一方的看法（只讀了摘要）。
+
 ## 9. 與 AI 及其他篇章的關係
 
 語言模型會寫出看起來對、其實錯的證明，Lean 正好補上這一塊：**AI 負責猜，Lean 負責判。**
@@ -730,11 +806,12 @@ theorem filled (a b : Nat) (h : a ≤ b) : a * a ≤ b * b := by
 - §8.4 的建立、編譯、錯誤、鎖定版本與 `lake check`（關閉隔離）；例外是 Mathlib 的依賴設定沒有跑通。
 - §9.1 亂試策略的實驗與骨架的程式碼。加上強策略後的三步組合有 3,375 種，只抽試 1,500 種。
 - §8.5 的兩邊程式碼、七項對照、公理清單與轉成 OCaml（Coq 用 8.18）。
+- §8.6 的 Isabelle 程式碼、大鎚與反例的輸出、型別的語法錯誤與四項對照（Isabelle2026）。
 
 **搜尋（有連結，只讀摘要）：**
 
 - §7 的核心大小與 Lean4Lean，§8 的版本、Mathlib 規模、費馬最後定理與球體堆積。
-- §8.5 的 Coq 改名、代表成果與互通工具。
+- §8.5 的 Coq 改名、代表成果與互通工具，§8.6 的 seL4、函式庫規模與 Paulson 的文章。
 - §9.1 的各系統、訓練方式、成績與題目翻錯的比例。
 
 **記憶（沒有查證）：**
@@ -745,5 +822,6 @@ theorem filled (a b : Nat) (h : a ≤ b) : a * a ≤ b * b := by
 
 - 型別類別的查找演算法、優先順序與自動推導，Mathlib 的貢獻流程、Lake 的自訂編譯目標與套件發布，以及策略的內部機制（ `Expr` 、各層 monad、效能調校）。
 - 依值型別論的正式規則、宇宙層級的運算、相等型別的理論、公理的意義。
-- Rocq 新版的行為、兩者核心的安全性紀錄與速度，以及 Isabelle、Agda。
+- Rocq 新版的行為、兩者核心的安全性紀錄與速度，以及 HOL Light、Agda。
+- Isabelle 的模組系統（locale）與程式碼產生，各家自動化的正式評比。
 - AI 證明系統的模型架構與花費比較、怎麼從 Mathlib 挑選相關定理。
