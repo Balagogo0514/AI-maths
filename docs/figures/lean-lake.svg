@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1006" width="820" height="1006" font-family="system-ui,sans-serif">
+<rect width="820" height="1006" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="250" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 專案裡有什麼</text>
+<rect x="40" y="58" width="220" height="32" rx="5" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="1"/>
+<text x="150" y="79" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">lakefile.toml</text>
+<text x="290" y="79" text-anchor="start" font-size="12.5" font-weight="400" fill="#0b0b0b">設定：要哪些套件</text>
+<text x="770" y="79" text-anchor="end" font-size="12.5" font-weight="400" fill="#6f6d68">由你維護</text>
+<rect x="40" y="96" width="220" height="32" rx="5" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="1"/>
+<text x="150" y="117" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">lean-toolchain</text>
+<text x="290" y="117" text-anchor="start" font-size="12.5" font-weight="400" fill="#0b0b0b">指定 Lean 的版本</text>
+<text x="770" y="117" text-anchor="end" font-size="12.5" font-weight="400" fill="#6f6d68">由你維護</text>
+<rect x="40" y="134" width="220" height="32" rx="5" fill="#2a78d6" opacity="0.14" stroke="#2a78d6" stroke-width="1"/>
+<text x="150" y="155" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">*.lean</text>
+<text x="290" y="155" text-anchor="start" font-size="12.5" font-weight="400" fill="#0b0b0b">程式與證明</text>
+<text x="770" y="155" text-anchor="end" font-size="12.5" font-weight="400" fill="#6f6d68">由你維護</text>
+<rect x="40" y="172" width="220" height="32" rx="5" fill="#eb6834" opacity="0.14" stroke="#eb6834" stroke-width="1"/>
+<text x="150" y="193" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">lake-manifest.json</text>
+<text x="290" y="193" text-anchor="start" font-size="12.5" font-weight="400" fill="#0b0b0b">每個套件的確切版本</text>
+<text x="770" y="193" text-anchor="end" font-size="12.5" font-weight="400" fill="#0b0b0b">自動產生，要提交</text>
+<rect x="40" y="210" width="220" height="32" rx="5" fill="#6f6d68" opacity="0.14" stroke="#6f6d68" stroke-width="1"/>
+<text x="150" y="231" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">.lake/</text>
+<text x="290" y="231" text-anchor="start" font-size="12.5" font-weight="400" fill="#0b0b0b">編譯結果</text>
+<text x="770" y="231" text-anchor="end" font-size="12.5" font-weight="400" fill="#0b0b0b">自動產生，不提交</text>
+<rect x="10" y="272" width="800" height="206" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="296" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 改一個檔案，只重編它和用到它的（已驗證）</text>
+<rect x="60" y="322" width="150" height="56" rx="5" fill="#eb6834" opacity="0.16" stroke="#eb6834" stroke-width="1"/>
+<text x="135" y="346" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">Demo.Basic</text>
+<text x="135" y="368" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">改了</text>
+<line x1="214" y1="350" x2="256" y2="350" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="256.0,350.0 247.9,346.1 247.9,353.9" fill="#6f6d68"/>
+<rect x="260" y="322" width="150" height="56" rx="5" fill="#eb6834" opacity="0.16" stroke="#eb6834" stroke-width="1"/>
+<text x="335" y="346" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">Demo</text>
+<text x="335" y="368" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">用到 Basic</text>
+<line x1="414" y1="350" x2="456" y2="350" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="456.0,350.0 447.9,346.1 447.9,353.9" fill="#6f6d68"/>
+<rect x="460" y="322" width="150" height="56" rx="5" fill="#eb6834" opacity="0.16" stroke="#eb6834" stroke-width="1"/>
+<text x="535" y="346" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">Main</text>
+<text x="535" y="368" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">用到 Demo</text>
+<rect x="630" y="322" width="150" height="56" rx="5" fill="#1baf7a" opacity="0.14" stroke="#1baf7a" stroke-width="1"/>
+<text x="705" y="346" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">其他模組</text>
+<text x="705" y="368" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">沿用舊結果</text>
+<text x="410" y="414" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">橘色重編，綠色沿用</text>
+<text x="410" y="444" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">Mathlib 的部分模組：第一次約 15 分鐘，再確認一次約 1 秒</text>
+<rect x="10" y="490" width="800" height="262" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="514" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 鎖定版本：別人改了，你的專案不會突然壞掉（已驗證）</text>
+<rect x="40" y="538" width="260" height="46" rx="5" fill="#2a78d6" opacity="0.11" stroke="#2a78d6" stroke-width="1"/>
+<text x="170" y="567" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">加入套件</text>
+<line x1="304" y1="561" x2="336" y2="561" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="336.0,561.0 327.9,557.1 327.9,564.9" fill="#6f6d68"/>
+<rect x="340" y="538" width="270" height="46" rx="5" fill="#7c56c8" opacity="0.11" stroke="#7c56c8" stroke-width="1"/>
+<text x="475" y="567" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">套件：乘 3</text>
+<line x1="614" y1="561" x2="646" y2="561" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="646.0,561.0 637.9,557.1 637.9,564.9" fill="#6f6d68"/>
+<rect x="650" y="538" width="130" height="46" rx="5" fill="#1baf7a" opacity="0.16" stroke="#1baf7a" stroke-width="1"/>
+<text x="715" y="568" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">42</text>
+<rect x="40" y="596" width="260" height="46" rx="5" fill="#2a78d6" opacity="0.11" stroke="#2a78d6" stroke-width="1"/>
+<text x="170" y="625" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">作者改了套件，重新編譯</text>
+<line x1="304" y1="619" x2="336" y2="619" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="336.0,619.0 327.9,615.1 327.9,622.9" fill="#6f6d68"/>
+<rect x="340" y="596" width="270" height="46" rx="5" fill="#7c56c8" opacity="0.11" stroke="#7c56c8" stroke-width="1"/>
+<text x="475" y="625" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">清單仍指向舊版</text>
+<line x1="614" y1="619" x2="646" y2="619" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="646.0,619.0 637.9,615.1 637.9,622.9" fill="#6f6d68"/>
+<rect x="650" y="596" width="130" height="46" rx="5" fill="#1baf7a" opacity="0.16" stroke="#1baf7a" stroke-width="1"/>
+<text x="715" y="626" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">42</text>
+<rect x="40" y="654" width="260" height="46" rx="5" fill="#2a78d6" opacity="0.11" stroke="#2a78d6" stroke-width="1"/>
+<text x="170" y="683" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">執行 lake update</text>
+<line x1="304" y1="677" x2="336" y2="677" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="336.0,677.0 327.9,673.1 327.9,680.9" fill="#6f6d68"/>
+<rect x="340" y="654" width="270" height="46" rx="5" fill="#7c56c8" opacity="0.11" stroke="#7c56c8" stroke-width="1"/>
+<text x="475" y="683" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">清單改指向新版：加 1000</text>
+<line x1="614" y1="677" x2="646" y2="677" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="646.0,677.0 637.9,673.1 637.9,680.9" fill="#6f6d68"/>
+<rect x="650" y="654" width="130" height="46" rx="5" fill="#eb6834" opacity="0.16" stroke="#eb6834" stroke-width="1"/>
+<text x="715" y="684" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">1014</text>
+<text x="410" y="732" text-anchor="middle" font-size="11.5" font-weight="400" fill="#6f6d68">主程式印出函數作用在 14 的結果</text>
+<rect x="10" y="764" width="800" height="232" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="788" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 三道檢查，越往下越嚴格（已驗證）</text>
+<text x="430" y="822" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">證明有錯</text>
+<text x="660" y="822" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">用 sorry 跳過</text>
+<text x="50" y="861" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">lake build</text>
+<rect x="330" y="836" width="200" height="38" rx="5" fill="#1baf7a" opacity="0.15" stroke="#1baf7a" stroke-width="1"/>
+<text x="430" y="860" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">擋下</text>
+<rect x="550" y="836" width="220" height="38" rx="5" fill="#eb6834" opacity="0.17" stroke="#eb6834" stroke-width="1"/>
+<text x="660" y="860" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">只警告</text>
+<text x="50" y="907" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">lake build --wfail</text>
+<rect x="330" y="882" width="200" height="38" rx="5" fill="#1baf7a" opacity="0.15" stroke="#1baf7a" stroke-width="1"/>
+<text x="430" y="906" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">擋下</text>
+<rect x="550" y="882" width="220" height="38" rx="5" fill="#1baf7a" opacity="0.17" stroke="#1baf7a" stroke-width="1"/>
+<text x="660" y="906" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">擋下</text>
+<text x="50" y="953" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">lake check</text>
+<rect x="330" y="928" width="200" height="38" rx="5" fill="#1baf7a" opacity="0.15" stroke="#1baf7a" stroke-width="1"/>
+<text x="430" y="952" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">擋下</text>
+<rect x="550" y="928" width="220" height="38" rx="5" fill="#1baf7a" opacity="0.17" stroke="#1baf7a" stroke-width="1"/>
+<text x="660" y="952" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">擋下，指出是哪個定理</text>
+</svg>
