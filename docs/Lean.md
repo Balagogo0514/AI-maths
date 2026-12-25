@@ -261,6 +261,90 @@ example (x : ℝ) : 0 < x^2 + 1 := by positivity
 - 實數的 $1/0$ 在 Mathlib 也等於 0（已驗證），讀定理時要留意有沒有「分母不為 0」的前提。
 - AI 常寫出不存在的定理名稱，但 Lean 會立刻報錯。
 
+### 8.2 型別類別：讓 Lean 自動查「有沒有資格」
+
+一句話：型別類別（type class）是一張資格登記表。登記某個型別具備哪些運算與規則，之後要用時，Lean 會自動查表。定理只問「有沒有登記」，不問是什麼型別。
+
+**三個動作：定義、登記、使用。** 這一節的兩段程式碼只用內建功能，已驗證：
+
+```lean
+class Shape (α : Type) where          -- 定義：有面積才算
+  area : α → Nat
+
+structure Sq where
+  s : Nat
+structure Rect where
+  w : Nat
+  h : Nat
+
+instance : Shape Sq := ⟨fun x => x.s * x.s⟩      -- 登記
+instance : Shape Rect := ⟨fun x => x.w * x.h⟩
+
+def twice {α : Type} [Shape α] (x : α) : Nat :=  -- 使用
+  2 * Shape.area x
+
+#eval twice (Sq.mk 3)       -- 18
+#eval twice (Rect.mk 2 5)   -- 20
+
+instance {α β : Type} [Shape α] [Shape β] : Shape (α × β) :=
+  ⟨fun p => Shape.area p.1 + Shape.area p.2⟩
+
+#eval Shape.area ((Sq.mk 3, Rect.mk 2 5), Sq.mk 1)   -- 20
+```
+
+方括號 `[Shape α]` 的意思是「這一項請 Lean 自己去找」。最後一個登記是組合規則：兩個都有面積，配成一對也有面積，所以巢狀的組合不必另外登記。沒登記的型別會被擋下， `twice "abc"` 的錯誤是 `failed to synthesize instance of type class Shape String`（已驗證）。
+
+![型別類別：登記與使用、自動組合、證明一次處處適用、條件寫多少適用多廣](figures/lean-typeclass.svg)
+
+**規則也能登記。** 類別裡不只放運算，還能放必須附上證明的規則。下面自己定義一個小的「群」，把「可以消去」證明一次：
+
+```lean
+class MyGroup (G : Type) where
+  mul : G → G → G
+  one : G
+  inv : G → G
+  assoc : ∀ a b c, mul (mul a b) c = mul a (mul b c)
+  one_mul : ∀ a, mul one a = a
+  inv_mul : ∀ a, mul (inv a) a = one
+
+open MyGroup
+
+theorem cancel {G : Type} [MyGroup G] (a b c : G)
+    (h : mul a b = mul a c) : b = c := by
+  have h2 : mul (inv a) (mul a b) = mul (inv a) (mul a c) := by
+    rw [h]
+  rw [← assoc, ← assoc, inv_mul, one_mul, one_mul] at h2
+  exact h2
+
+instance : MyGroup Int :=
+  ⟨(· + ·), 0, (- ·), Int.add_assoc, Int.zero_add, Int.add_left_neg⟩
+instance : MyGroup Bool :=
+  ⟨xor, false, id, by decide, by decide, by decide⟩
+
+example (b c : Int) (h : 5 + b = 5 + c) : b = c :=
+  cancel (5 : Int) b c h
+example (a b c : Bool) (h : xor a b = xor a c) : b = c :=
+  cancel a b c h
+
+-- 自然數的加法配不出反元素
+example : ¬ ∃ inv : Nat → Nat, ∀ a, inv a + a = 0 := by
+  intro ⟨inv, h⟩
+  have := h 1
+  omega
+```
+
+同一個 `cancel` 立刻用在整數加法與真假值的 XOR 上，兩者除了「都是群」之外毫無關係。自然數的加法登記不了，最後一段證明了反元素不存在。（自然數的加法其實也能消去，只是理由不同，不能套用這個定理。）把共同性質抽象成群、只證明一次的想法見 [群、環、域、模](Group-Theory.md)；這裡由電腦確實執行。
+
+**Mathlib 的階層。** 代數結構在 Mathlib 排成階層：群包含幺半群，幺半群包含半群，登記了上層就自動擁有下層。粗略數關鍵字，約有 2,000 個類別、28,000 個登記（已驗證）。所以條件寫多少，定理就適用多廣：寫交換環 `CommRing` 時， `ring` 能證明 $(a+b)^2=a^2+2ab+b^2$；只寫環 `Ring` 時失敗（已驗證）。失敗才對，因為矩陣的 $ab$ 不一定等於 $ba$。
+
+**常見的坑：**
+
+- **加法與乘法分開**：查詢 `Group ℤ` 會失敗，因為 `Group` 用的是乘法符號；整數的加法要用 `AddCommGroup`（已驗證）。
+- **重複登記沒有警告**：替自然數登記預設值 1，再登記 2，查到的是後來的 2（已驗證）。若兩條路徑得到不同的結構，定理會接不起來，俗稱菱形問題（記憶）。
+- **換運算要換型別**：想把自然數的「取最大值」當成加法，慣例是包一層新型別，避免與原本的登記衝突（記憶）。
+
+**和其他語言比較（記憶）**：想法來自 Haskell 的 type class，Rust 的 trait 也很相近。主要差別是，在那些語言裡「要滿足結合律」通常只寫在文件上，Lean 則要求附上證明。
+
 ## 9. 與 AI 及其他篇章的關係
 
 語言模型會寫出看起來對、其實錯的證明，Lean 正好補上這一塊：**AI 負責猜，Lean 負責判。**
@@ -283,6 +367,7 @@ example (x : ℝ) : 0 < x^2 + 1 := by positivity
 - §1 到 §5 的全部程式碼、印出的結果與證明狀態。
 - §6 的錯誤與警告、公理清單，以及 §7 表格的三個例子。
 - §8.1 的程式碼、`exact?` 的回答、 `ring` 的失敗訊息、原始碼統計與編譯花費。
+- §8.2 的程式碼與印出的結果、三個錯誤（ `String` 沒登記、 `Group ℤ` 、 `Ring` 下的 `ring` ）、重複登記的結果，以及類別與登記的粗略數量。
 
 **搜尋（有連結，只讀摘要）：**
 
@@ -290,10 +375,10 @@ example (x : ℝ) : 0 < x^2 + 1 := by positivity
 
 **記憶（沒有查證）：**
 
-- Curry–Howard 對應的敘述、其他證明助手、線上編輯器與 Natural Number Game、§8.1 的搜尋網站與快取指令。
+- Curry–Howard 對應的敘述、其他證明助手、線上編輯器與 Natural Number Game、§8.1 的搜尋網站與快取指令、§8.2 的菱形問題、包新型別的慣例與其他語言的比較。
 
 **沒有涵蓋：**
 
-- Mathlib 的設計（例如型別類別）與貢獻流程、專案管理工具 Lake，以及自訂策略。
+- 型別類別的查找演算法、優先順序與自動推導，Mathlib 的貢獻流程、專案管理工具 Lake，以及自訂策略。
 - 依值型別論的細節、宇宙層級、公理的意義。
 - 與 Rocq、Isabelle 的深入比較，AI 證明系統的內部做法。

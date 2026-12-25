@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1120" width="820" height="1120" font-family="system-ui,sans-serif">
+<rect width="820" height="1120" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="262" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 登記表：函數只問「有沒有登記」（已驗證）</text>
+<rect x="290" y="60" width="240" height="150" rx="5" fill="#2a78d6" opacity="0.12" stroke="#2a78d6" stroke-width="1"/>
+<text x="410" y="86" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">Shape 登記表：面積怎麼算</text>
+<text x="410" y="118" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">Sq：邊長 × 邊長</text>
+<text x="410" y="150" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">Rect：寬 × 高</text>
+<text x="410" y="182" text-anchor="middle" font-size="12.5" font-weight="400" fill="#d94040">String：（沒有）</text>
+<text x="110" y="118" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">twice (Sq 3)</text>
+<line x1="190" y1="114" x2="282" y2="114" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="282.0,114.0 273.9,110.1 273.9,117.9" fill="#6f6d68"/>
+<line x1="538" y1="114" x2="600" y2="114" stroke="#1baf7a" stroke-width="2"/>
+<polygon points="600.0,114.0 591.9,110.1 591.9,117.9" fill="#1baf7a"/>
+<text x="612" y="118" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">18</text>
+<text x="110" y="150" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">twice (Rect 2 5)</text>
+<line x1="190" y1="146" x2="282" y2="146" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="282.0,146.0 273.9,142.1 273.9,149.9" fill="#6f6d68"/>
+<line x1="538" y1="146" x2="600" y2="146" stroke="#1baf7a" stroke-width="2"/>
+<polygon points="600.0,146.0 591.9,142.1 591.9,149.9" fill="#1baf7a"/>
+<text x="612" y="150" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">20</text>
+<text x="110" y="182" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">twice "abc"</text>
+<line x1="190" y1="178" x2="282" y2="178" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="282.0,178.0 273.9,174.1 273.9,181.9" fill="#6f6d68"/>
+<line x1="538" y1="178" x2="600" y2="178" stroke="#d94040" stroke-width="2"/>
+<polygon points="600.0,178.0 591.9,174.1 591.9,181.9" fill="#d94040"/>
+<text x="612" y="182" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">編譯時擋下</text>
+<text x="410" y="246" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">函數寫 [Shape α]，由 Lean 自己查表，不必手動傳入</text>
+<rect x="10" y="284" width="800" height="262" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="308" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 自動組合：ℝ × ℤ 能不能相加？（實際的查找過程；已驗證）</text>
+<rect x="290" y="332" width="240" height="44" rx="5" fill="#7c56c8" opacity="0.14" stroke="#7c56c8" stroke-width="1"/>
+<text x="410" y="359" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">要找：ℝ × ℤ 的加法</text>
+<text x="410" y="406" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">用「成對」的規則拆成兩個問題</text>
+<line x1="350" y1="378" x2="220" y2="424" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="220.0,424.0 228.9,425.0 226.3,417.6" fill="#6f6d68"/>
+<line x1="470" y1="378" x2="600" y2="424" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="600.0,424.0 593.7,417.6 591.1,425.0" fill="#6f6d68"/>
+<rect x="90" y="428" width="240" height="44" rx="5" fill="#1baf7a" opacity="0.14" stroke="#1baf7a" stroke-width="1"/>
+<text x="210" y="455" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">ℝ 的加法：找到</text>
+<rect x="490" y="428" width="240" height="44" rx="5" fill="#1baf7a" opacity="0.14" stroke="#1baf7a" stroke-width="1"/>
+<text x="610" y="455" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">ℤ 的加法：找到</text>
+<text x="410" y="506" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">兩個都找到，組合完成；巢狀更多層也一樣</text>
+<rect x="10" y="558" width="800" height="282" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="582" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 規則也要登記：證明一次，處處適用（已驗證）</text>
+<rect x="200" y="606" width="420" height="48" rx="5" fill="#7c56c8" opacity="0.14" stroke="#7c56c8" stroke-width="1"/>
+<text x="410" y="636" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">群的消去律：若 a·b = a·c，則 b = c</text>
+<line x1="269.75" y1="656" x2="155" y2="696" stroke="#1baf7a" stroke-width="2"/>
+<polygon points="155.0,696.0 163.9,697.0 161.4,689.6" fill="#1baf7a"/>
+<rect x="40" y="700" width="230" height="92" rx="5" fill="#1baf7a" opacity="0.12" stroke="#1baf7a" stroke-width="1"/>
+<text x="155" y="726" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">整數，加法</text>
+<text x="155" y="750" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">反元素：變號</text>
+<text x="155" y="776" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">可用</text>
+<line x1="410.0" y1="656" x2="410" y2="696" stroke="#1baf7a" stroke-width="2"/>
+<polygon points="410.0,696.0 413.9,687.9 406.1,687.9" fill="#1baf7a"/>
+<rect x="295" y="700" width="230" height="92" rx="5" fill="#1baf7a" opacity="0.12" stroke="#1baf7a" stroke-width="1"/>
+<text x="410" y="726" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">真假值，XOR</text>
+<text x="410" y="750" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">反元素：自己</text>
+<text x="410" y="776" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">可用</text>
+<line x1="550.25" y1="656" x2="665" y2="696" stroke="#d94040" stroke-width="2"/>
+<polygon points="665.0,696.0 658.6,689.6 656.1,697.0" fill="#d94040"/>
+<rect x="550" y="700" width="230" height="92" rx="5" fill="#d94040" opacity="0.12" stroke="#d94040" stroke-width="1"/>
+<text x="665" y="726" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">自然數，加法</text>
+<text x="665" y="750" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">反元素：不存在</text>
+<text x="665" y="776" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">登記不了</text>
+<text x="410" y="820" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">登記時必須附上結合律、單位元、反元素三個證明</text>
+<rect x="10" y="852" width="800" height="258" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="876" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 條件寫多少，定理就適用多廣（已驗證）</text>
+<text x="410" y="910" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">用 ring 證明 (a + b)² = a² + 2ab + b²</text>
+<rect x="60" y="928" width="330" height="118" rx="5" fill="#1baf7a" opacity="0.13" stroke="#1baf7a" stroke-width="1"/>
+<rect x="430" y="928" width="330" height="118" rx="5" fill="#d94040" opacity="0.11" stroke="#d94040" stroke-width="1"/>
+<text x="225" y="956" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">交換環 CommRing</text>
+<text x="225" y="986" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">保證 a·b = b·a</text>
+<text x="225" y="1020" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">通過</text>
+<text x="595" y="956" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">環 Ring</text>
+<text x="595" y="986" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">沒有保證 a·b = b·a</text>
+<text x="595" y="1020" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">失敗</text>
+<text x="410" y="1078" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">失敗才對：矩陣是環，但乘法順序不能任意交換</text>
+</svg>
