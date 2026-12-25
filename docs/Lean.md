@@ -417,6 +417,100 @@ example : ¬ ∃ inv : Nat → Nat, ∀ a, inv a + a = 0 := by
 
 **和其他語言比較（記憶）**：想法來自 Haskell 的 type class，Rust 的 trait 也很相近。主要差別是，在那些語言裡「要滿足結合律」通常只寫在文件上，Lean 則要求附上證明。
 
+### 8.3 自訂策略：自己寫「幫忙寫證明的程式」
+
+一句話：策略是幫你寫證明的小程式，而 Lean 讓你用 Lean 自己來寫。策略像代筆，核心像審稿人：代筆可以隨便換，審稿標準不會變。這一節的程式碼只用內建功能，已驗證。
+
+**最簡單：替常用步驟取名字。** 「一直拆到不能拆，每一塊都從已知條件裡找」：
+
+```lean
+macro "split_all" : tactic =>
+  `(tactic| (repeat' constructor) <;> assumption)
+
+example (p q r : Prop) (a : p) (b : q) (c : r) :
+    (p ∧ q) ∧ (r ∧ p) := by split_all
+```
+
+少給 `q` 的證明就會失敗，並顯示卡在 `⊢ q`（已驗證）。
+
+**可以擴充：一個名字，多種做法。** 用 `macro_rules` 替同一個策略登記好幾種做法，某一種失敗就換下一種：
+
+```lean
+syntax "easy" : tactic
+macro_rules | `(tactic| easy) => `(tactic| assumption)
+macro_rules | `(tactic| easy) => `(tactic| omega)
+
+example (p : Prop) (h : p) : p := by easy
+example (x y : Nat) (h : x < y) : x + 1 ≤ y := by easy
+```
+
+策略也能呼叫自己，成為小型的搜尋程式。下面這個會自動證明簡單的邏輯命題：
+
+```lean
+syntax "tauto_mini" : tactic
+macro_rules | `(tactic| tauto_mini) => `(tactic| first
+  | assumption
+  | (intro h; tauto_mini)
+  | (constructor <;> tauto_mini)
+  | (apply Or.inl; tauto_mini)
+  | (apply Or.inr; tauto_mini)
+  | (cases ‹_ ∧ _›; tauto_mini)
+  | (cases ‹_ ∨ _› <;> tauto_mini))
+
+theorem and_flip (p q : Prop) : p ∧ q → q ∧ p := by tauto_mini
+```
+
+![自訂策略：三種寫法、策略與核心的分工、作弊的下場、先猜答案再驗算](figures/lean-tactic.svg)
+
+**最有彈性：直接操作目標。** 這是內建 `assumption` 的簡化版，連錯誤訊息都能自己寫。檔案開頭要有前兩行：
+
+```lean
+import Lean
+open Lean Elab Tactic Meta
+
+elab "my_assumption" : tactic => withMainContext do
+  let g ← getMainGoal                 -- 目前的目標
+  let t ← g.getType
+  for d in ← getLCtx do               -- 逐一看已知條件
+    unless d.isImplementationDetail do
+      if ← isDefEq d.type t then      -- 型別對得上？
+        g.assign d.toExpr             -- 填進去，完成
+        return
+  throwError "找不到符合目標的已知條件：{t}"
+
+example (p q : Prop) (_ : p) (hq : q) : q := by my_assumption
+```
+
+| 寫法 | 能做什麼 | 適合 |
+|---|---|---|
+| `macro` | 展開成既有的策略 | 重複的固定步驟 |
+| `macro_rules` | 多種做法輪流試、可遞迴 | 小型搜尋 |
+| `elab` | 讀目標、做計算、自己組證明 | 真正的演算法 |
+
+**策略作弊也沒用。** 我寫了兩個作弊策略，拿來證明 $1+1=3$（已驗證）：
+
+| 作弊方式 | 結果 |
+|---|---|
+| 不管目標是什麼，都交出「真」的證明 | 核心拒絕，錯誤是 `declaration type mismatch` |
+| 直接宣告「先跳過」 | 可以編譯，但有警告，公理清單出現 `sorryAx` |
+
+所以策略不必被信任，要信任的只有核心（§7）。這也是大家能放心使用別人寫的策略的原因。
+
+**真實例子：`linarith`。** 依 Mathlib 原始碼的註解（讀過），它分三步：
+
+1. 把要證的不等式反過來，當成已知。
+2. 用一個「不受信任」的搜尋程式找出一組係數，使所有不等式乘上係數、相加後得到矛盾。
+3. 用 `ring` 這類工具驗算，產生正式證明。
+
+找答案難、驗答案容易，和 [NP 問題 §7.3](NP.md#73-驗證容易與強化學習) 是同一個想法。用 AI 寫證明也是這個架構，只是把「找」的部分換成神經網路。
+
+**要注意的地方：**
+
+- **先找現成的**：`simp`、`omega`、`grind` 往往就夠用。
+- **遞迴可能停不下來**：寫一個只會呼叫自己的策略，Lean 會以超過遞迴深度上限的錯誤中止（已驗證）。
+- **防寫錯，不等於防惡意**：`elab` 能執行任意程式，刻意的惡意程式碼可能動到 Lean 的環境。來源不可信時，應另外用獨立的檢查器重驗編譯結果（記憶）。
+- **產生的證明可能很醜**： `tauto_mini` 證 `and_flip` 產生的證明，比手寫的 `⟨h.2, h.1⟩` 長很多（已驗證）。結果正確，只是難讀。
+
 ## 9. 與 AI 及其他篇章的關係
 
 語言模型會寫出看起來對、其實錯的證明，Lean 正好補上這一塊：**AI 負責猜，Lean 負責判。**
@@ -440,6 +534,7 @@ example : ¬ ∃ inv : Nat → Nat, ∀ a, inv a + a = 0 := by
 - §6 的錯誤與警告、公理清單，以及 §7 表格的三個例子。
 - §8.1 的程式碼、`exact?` 的回答、 `ring` 的失敗訊息、原始碼統計與編譯花費。
 - §8.2 的程式碼與印出的結果、三個錯誤（ `String` 沒登記、 `Group ℤ` 、 `Ring` 下的 `ring` ）、重複登記的結果，以及類別與登記的粗略數量。
+- §8.3 的程式碼、兩個作弊策略的結果與遞迴上限的錯誤； `linarith` 的步驟是讀原始碼註解，沒有追蹤實際執行。
 
 **搜尋（有連結，只讀摘要）：**
 
@@ -447,10 +542,10 @@ example : ¬ ∃ inv : Nat → Nat, ∀ a, inv a + a = 0 := by
 
 **記憶（沒有查證）：**
 
-- Curry–Howard 對應的敘述、§3.1 的 Girard 悖論、實務慣例與 PyTorch 的比較、其他證明助手、線上編輯器與 Natural Number Game、§8.1 的搜尋網站與快取指令、§8.2 的菱形問題、包新型別的慣例與其他語言的比較。
+- Curry–Howard 對應的敘述、§3.1 的 Girard 悖論、實務慣例與 PyTorch 的比較、其他證明助手、線上編輯器與 Natural Number Game、§8.1 的搜尋網站與快取指令、§8.2 的菱形問題、包新型別的慣例與其他語言的比較、§8.3 的惡意程式碼與現成策略的建議。
 
 **沒有涵蓋：**
 
-- 型別類別的查找演算法、優先順序與自動推導，Mathlib 的貢獻流程、專案管理工具 Lake，以及自訂策略。
+- 型別類別的查找演算法、優先順序與自動推導，Mathlib 的貢獻流程、專案管理工具 Lake，以及策略的內部機制（ `Expr` 、各層 monad、效能調校）。
 - 依值型別論的正式規則、宇宙層級的運算、相等型別的理論、公理的意義。
 - 與 Rocq、Isabelle 的深入比較，AI 證明系統的內部做法。

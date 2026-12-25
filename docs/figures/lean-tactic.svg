@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 926" width="820" height="926" font-family="system-ui,sans-serif">
+<rect width="820" height="926" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="206" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 三種寫法：越往右越有彈性，也越費工</text>
+<rect x="40" y="60" width="230" height="104" rx="5" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="1"/>
+<text x="155" y="90" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">macro</text>
+<text x="155" y="118" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">替固定步驟取名字</text>
+<text x="155" y="144" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">例：split_all</text>
+<line x1="272" y1="112" x2="292" y2="112" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="292.0,112.0 283.9,108.1 283.9,115.9" fill="#6f6d68"/>
+<rect x="295" y="60" width="230" height="104" rx="5" fill="#7c56c8" opacity="0.15000000000000002" stroke="#7c56c8" stroke-width="1"/>
+<text x="410" y="90" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">macro_rules</text>
+<text x="410" y="118" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">多種做法輪流試、可遞迴</text>
+<text x="410" y="144" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">例：easy、tauto_mini</text>
+<line x1="527" y1="112" x2="547" y2="112" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="547.0,112.0 538.9,108.1 538.9,115.9" fill="#6f6d68"/>
+<rect x="550" y="60" width="230" height="104" rx="5" fill="#7c56c8" opacity="0.2" stroke="#7c56c8" stroke-width="1"/>
+<text x="665" y="90" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">elab</text>
+<text x="665" y="118" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">讀目標、自己組證明</text>
+<text x="665" y="144" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">例：my_assumption</text>
+<text x="410" y="194" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">先找現成的策略，不夠用再自己寫</text>
+<rect x="10" y="228" width="800" height="190" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="252" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 分工：策略負責寫，核心負責審</text>
+<rect x="40" y="280" width="152" height="66" rx="5" fill="#2a78d6" opacity="0.15" stroke="#2a78d6" stroke-width="1"/>
+<text x="116" y="308" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">目標</text>
+<text x="116" y="332" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">要證什麼</text>
+<line x1="196" y1="313" x2="232" y2="313" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="232.0,313.0 223.9,309.1 223.9,316.9" fill="#6f6d68"/>
+<rect x="236" y="280" width="152" height="66" rx="5" fill="#eb6834" opacity="0.15" stroke="#eb6834" stroke-width="1"/>
+<text x="312" y="308" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">策略</text>
+<text x="312" y="332" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">任何人寫的都行</text>
+<line x1="392" y1="313" x2="428" y2="313" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="428.0,313.0 419.9,309.1 419.9,316.9" fill="#6f6d68"/>
+<rect x="432" y="280" width="152" height="66" rx="5" fill="#7c56c8" opacity="0.15" stroke="#7c56c8" stroke-width="1"/>
+<text x="508" y="308" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">證明</text>
+<text x="508" y="332" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">一段程式</text>
+<line x1="588" y1="313" x2="624" y2="313" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="624.0,313.0 615.9,309.1 615.9,316.9" fill="#6f6d68"/>
+<rect x="628" y="280" width="152" height="66" rx="5" fill="#1baf7a" opacity="0.15" stroke="#1baf7a" stroke-width="1"/>
+<text x="704" y="308" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">核心</text>
+<text x="704" y="332" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">唯一要信任的</text>
+<text x="410" y="386" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">策略寫錯，最壞的結果是證不出來，不會讓錯的命題通過</text>
+<rect x="10" y="430" width="800" height="212" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="454" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 用作弊的策略證明 1 + 1 = 3（已驗證）</text>
+<rect x="40" y="482" width="250" height="46" rx="5" fill="#7c56c8" opacity="0.12" stroke="#7c56c8" stroke-width="1"/>
+<text x="165" y="511" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">交出不相干的證明</text>
+<line x1="296" y1="505" x2="352" y2="505" stroke="#d94040" stroke-width="2"/>
+<polygon points="352.0,505.0 343.9,501.1 343.9,508.9" fill="#d94040"/>
+<rect x="360" y="482" width="420" height="46" rx="5" fill="#d94040" opacity="0.13" stroke="#d94040" stroke-width="1"/>
+<text x="570" y="511" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">核心拒絕：型別不符</text>
+<rect x="40" y="544" width="250" height="46" rx="5" fill="#7c56c8" opacity="0.12" stroke="#7c56c8" stroke-width="1"/>
+<text x="165" y="573" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">宣告「先跳過」</text>
+<line x1="296" y1="567" x2="352" y2="567" stroke="#eb6834" stroke-width="2"/>
+<polygon points="352.0,567.0 343.9,563.1 343.9,570.9" fill="#eb6834"/>
+<rect x="360" y="544" width="420" height="46" rx="5" fill="#eb6834" opacity="0.13" stroke="#eb6834" stroke-width="1"/>
+<text x="570" y="573" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">通過編譯，但公理清單出現 sorryAx</text>
+<text x="410" y="624" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">所以檢查別人的證明時，要看有沒有錯誤，也要看公理清單</text>
+<rect x="10" y="654" width="800" height="262" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="678" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 先猜答案，再驗算：linarith 的做法</text>
+<rect x="40" y="704" width="220" height="120" rx="5" fill="#2a78d6" opacity="0.12" stroke="#2a78d6" stroke-width="1"/>
+<text x="150" y="730" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">已知（目標已反過來）</text>
+<text x="150" y="756" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">2x + y ≤ 4</text>
+<text x="150" y="780" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">x − y ≤ 2</text>
+<text x="150" y="804" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">x 大於 2</text>
+<line x1="264" y1="764" x2="298" y2="764" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="298.0,764.0 289.9,760.1 289.9,767.9" fill="#6f6d68"/>
+<rect x="302" y="704" width="216" height="120" rx="5" fill="#eb6834" opacity="0.13" stroke="#eb6834" stroke-width="1"/>
+<text x="410" y="730" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">搜尋係數（不必信任）</text>
+<text x="410" y="762" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">1、1、3</text>
+<text x="410" y="794" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">怎麼找到的都沒關係</text>
+<line x1="522" y1="764" x2="556" y2="764" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="556.0,764.0 547.9,760.1 547.9,767.9" fill="#6f6d68"/>
+<rect x="560" y="704" width="220" height="120" rx="5" fill="#1baf7a" opacity="0.14" stroke="#1baf7a" stroke-width="1"/>
+<text x="670" y="730" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">驗算（要嚴格）</text>
+<text x="670" y="758" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">前兩式相加：3x ≤ 6</text>
+<text x="670" y="782" text-anchor="middle" font-size="13" font-weight="400" fill="#0b0b0b">第三式乘 3：3x 大於 6</text>
+<text x="670" y="808" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">矛盾，得證</text>
+<text x="410" y="860" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">找答案難，驗答案容易；AI 寫證明也是同樣的分工</text>
+<text x="410" y="888" text-anchor="middle" font-size="11" font-weight="400" fill="#6f6d68">係數是手算的示意，不是 linarith 的實際輸出</text>
+</svg>
