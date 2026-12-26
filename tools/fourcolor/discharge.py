@@ -5,6 +5,7 @@
 隨機圖由球面網格反覆翻轉邊得到，不是均勻抽樣；這是佐證，不是證明。
 """
 import re,random,sys,collections
+from tri import geo, rot, shuffle
 seed=int(sys.argv[1]);count=int(sys.argv[2]);random.seed(seed)
 def parse(t):
     tok=re.findall(r'[A-Za-z]\w*|[()]',t);p=0
@@ -35,45 +36,6 @@ qz=[]
 for t in split('quizzes.out'):
     t=t.strip();a=t.index(',');qz.append(parse(t[a+1:t.rindex(')')]))
 assert len(rules)==71 and len(qz)==633
-# triangulation as rotation system
-def geo(f):
-    ph=(1+5**.5)/2;V=[(0,s,t*ph) for s in(1,-1) for t in(1,-1)];V+=[(a,b,0) for (_,a,b) in V[:4]]+[(b,0,a) for (_,a,b) in V[:4]]
-    d=lambda a,b:sum((x-y)**2 for x,y in zip(a,b))
-    F=[(i,j,k) for i in range(12) for j in range(i) for k in range(j) if all(abs(d(V[a],V[b])-4)<1e-6 for a,b in((i,j),(j,k),(i,k)))]
-    P={};Fs=[]
-    def g(p):
-        q=tuple(round(x,6)+0.0 for x in p);return P.setdefault(q,len(P))
-    det=lambda a,b,c:a[0]*(b[1]*c[2]-b[2]*c[1])-a[1]*(b[0]*c[2]-b[2]*c[0])+a[2]*(b[0]*c[1]-b[1]*c[0])
-    for a,b,c in F:
-        A,B,C=V[a],V[b],V[c]
-        if det(A,B,C)<0:B,C=C,B
-        pt=lambda i,j:g(tuple((A[k]*(f-i-j)+B[k]*i+C[k]*j)/f for k in range(3)))
-        for i in range(f):
-            for j in range(f-i):
-                Fs.append((pt(i,j),pt(i+1,j),pt(i,j+1)))
-                if i+j<f-1:Fs.append((pt(i+1,j),pt(i+1,j+1),pt(i,j+1)))
-    N=[{} for _ in P]
-    for a,b,c in Fs:N[a][b]=c;N[b][c]=a;N[c][a]=b   # nxt around vertex
-    return N
-def rot(N):
-    R=[]
-    for d in N:
-        s=next(iter(d));L=[s];x=d[s]
-        while x!=s:L.append(x);x=d[x]
-        assert len(L)==len(d);R.append(L)
-    return R
-def shuffle(N,k):
-    n=len(N)
-    for _ in range(k):
-        a=random.randrange(n)
-        if len(N[a])<6:continue
-        b=random.choice(list(N[a]))
-        if len(N[b])<6:continue
-        c=N[a][b];d=N[b][a]
-        if d in N[c]:continue
-        # triangles a b c , b a d -> c d
-        N[a][d]=c;N[b][c]=d;del N[a][b];del N[b][a]
-        N[c][a]=d;N[c][d]=b;N[d][b]=c;N[d][c]=a
 def charge(R,rs):
     deg=[len(r) for r in R];pos=[{v:i for i,v in enumerate(r)} for r in R]
     ch=[60-10*d for d in deg];by=collections.defaultdict(list)

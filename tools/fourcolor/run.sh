@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 重現圖論 §8.12 的數字：可約構形的獨立核對與放電規則的實測。
+# 重現圖論 §8.12、§8.13 的數字：可約構形的獨立核對、放電規則與五色定理的實測。
 # 需要 Coq 8.18、MathComp 2.1、g++、python3、git
 #   Ubuntu 24.04：apt-get install coq libcoq-mathcomp-ssreflect libcoq-mathcomp
 # 中間檔放在 $WORK（預設在系統暫存目錄），不寫進 repo。
@@ -9,8 +9,9 @@ WORK=${WORK:-${TMPDIR:-/tmp}/ai-maths-fourcolor}
 SHA=43719c0fb5fb6cb0c8fc1c2db09efc632c23df90   # math-comp/fourcolor v1.3.1（CeCILL-B）
 mkdir -p "$WORK"; cd "$WORK"
 
-echo "[1/5] 三個小構形"
+echo "[1/5] 三個小構形、五色定理（不需要 Coq）"
 python3 "$HERE/small.py"
+python3 "$HERE/five.py"
 
 echo "[2/5] 取得並編譯需要的 Coq 檔（不是整份證明）"
 [ -d src ] || git -c advice.detachedHead=false clone -q --depth 1 -b v1.3.1 https://github.com/math-comp/fourcolor src

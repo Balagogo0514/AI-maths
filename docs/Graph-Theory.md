@@ -657,7 +657,7 @@ Proof. exists col. apply ok_sound. reflexivity. Qed.
 
 **延伸**：這個證明本身就是演算法，直接做大約是平方時間，也有線性時間的版本（記憶）。更強的版本是每個頂點各有自己的 5 色清單，也一定塗得出來，由 Thomassen 在 1994 年證明；換成 4 色清單就不一定行（[搜尋](https://arxiv.org/pdf/1105.2723)，只讀摘要）。
 
-**沒有涵蓋**：「圈把平面分成內外」這個定理本身、Thomassen 的證明。實測只是佐證：隨機圖不是均勻抽樣，也只測了三角剖分。
+**沒有涵蓋**：「圈把平面分成內外」這個定理本身、Thomassen 的證明。實測只是佐證：隨機圖不是均勻抽樣，也只測了三角剖分。程式是 [`tools/fourcolor/five.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/fourcolor/five.py)，不需要 Coq。
 
 ### 8.14 複雜度（記憶）
 
