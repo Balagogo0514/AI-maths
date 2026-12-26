@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 882" width="820" height="882" font-family="system-ui,sans-serif">
+<rect width="820" height="882" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="398" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 五個鄰居剛好五種顏色時，兩對裡一定有一對能對調</text>
+<text x="215" y="68" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">第一對沒連通：對調 1 和 3</text>
+<text x="605" y="68" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">第一對連通：圍成圈，改對調 2 和 4</text>
+<polyline points="215.0,242.0 156.0,222.8" fill="none" stroke="#6f6d68" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="215.0,242.0 215.0,180.0" fill="none" stroke="#6f6d68" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="215.0,242.0 274.0,222.8" fill="none" stroke="#6f6d68" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="215.0,242.0 251.4,292.2" fill="none" stroke="#6f6d68" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="215.0,242.0 178.6,292.2" fill="none" stroke="#6f6d68" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="156.0,222.8 108.0,184.8 126.0,138.8" fill="none" stroke="#d94040" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="274.0,222.8 324.0,188.8 318.0,140.8" fill="none" stroke="#eb6834" stroke-width="2" stroke-linejoin="round" stroke-dasharray="5 4"/>
+<circle cx="108.0" cy="184.8" r="14" fill="white"/><circle cx="108.0" cy="184.8" r="14" fill="#eb6834" fill-opacity=".3" stroke="#eb6834" stroke-width="1.8"/>
+<text x="108.03449598970047" y="189.84094634875325" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">3</text>
+<circle cx="126.0" cy="138.8" r="14" fill="white"/><circle cx="126.0" cy="138.8" r="14" fill="#d94040" fill-opacity=".3" stroke="#d94040" stroke-width="1.8"/>
+<text x="126.03449598970047" y="143.84094634875325" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">1</text>
+<circle cx="324.0" cy="188.8" r="14" fill="white"/><circle cx="324.0" cy="188.8" r="14" fill="#d94040" fill-opacity=".3" stroke="#d94040" stroke-width="1.8"/>
+<text x="323.9655040102995" y="193.84094634875325" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">1</text>
+<circle cx="318.0" cy="140.8" r="14" fill="white"/><circle cx="318.0" cy="140.8" r="14" fill="#eb6834" fill-opacity=".3" stroke="#eb6834" stroke-width="1.8"/>
+<text x="317.9655040102995" y="145.84094634875325" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">3</text>
+<circle cx="156.0" cy="222.8" r="17" fill="white"/><circle cx="156.0" cy="222.8" r="17" fill="#d94040" fill-opacity=".3" stroke="#d94040" stroke-width="1.8"/>
+<text x="156.03449598970047" y="227.84094634875325" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">1</text>
+<circle cx="215.0" cy="180.0" r="17" fill="white"/><circle cx="215.0" cy="180.0" r="17" fill="#2a78d6" fill-opacity=".3" stroke="#2a78d6" stroke-width="1.8"/>
+<text x="215.0" y="185.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">2</text>
+<circle cx="274.0" cy="222.8" r="17" fill="white"/><circle cx="274.0" cy="222.8" r="17" fill="#eb6834" fill-opacity=".3" stroke="#eb6834" stroke-width="1.8"/>
+<text x="273.9655040102995" y="227.84094634875325" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">3</text>
+<circle cx="251.4" cy="292.2" r="17" fill="white"/><circle cx="251.4" cy="292.2" r="17" fill="#7c56c8" fill-opacity=".3" stroke="#7c56c8" stroke-width="1.8"/>
+<text x="251.44268564213334" y="297.1590536512467" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">4</text>
+<circle cx="178.6" cy="292.2" r="17" fill="white"/><circle cx="178.6" cy="292.2" r="17" fill="#1baf7a" fill-opacity=".3" stroke="#1baf7a" stroke-width="1.8"/>
+<text x="178.5573143578667" y="297.1590536512467" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">5</text>
+<circle cx="215.0" cy="242.0" r="17" fill="white"/><circle cx="215.0" cy="242.0" r="17" fill="#6f6d68" fill-opacity=".3" stroke="#6f6d68" stroke-width="1.8"/>
+<text x="215" y="247" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">v</text>
+<text x="215" y="354" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">左上這一塊對調後，顏色 1 空出來給 v</text>
+<polyline points="605.0,242.0 546.0,222.8" fill="none" stroke="#6f6d68" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="605.0,242.0 605.0,180.0" fill="none" stroke="#6f6d68" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="605.0,242.0 664.0,222.8" fill="none" stroke="#6f6d68" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="605.0,242.0 641.4,292.2" fill="none" stroke="#6f6d68" stroke-width="1.5" stroke-linejoin="round"/>
+<polyline points="605.0,242.0 568.6,292.2" fill="none" stroke="#6f6d68" stroke-width="1.5" stroke-linejoin="round"/>
+<polygon points="546.0,222.8 512.0,160.8 575.0,94.0 649.0,96.0 694.0,162.8 664.0,222.8 605.0,242.0" fill="#d94040" fill-opacity=".10"/>
+<polyline points="546.0,222.8 512.0,160.8 575.0,94.0 649.0,96.0 694.0,162.8 664.0,222.8" fill="none" stroke="#d94040" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="664.0,222.8 605.0,242.0 546.0,222.8" fill="none" stroke="#d94040" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="512.0" cy="160.8" r="14" fill="white"/><circle cx="512.0" cy="160.8" r="14" fill="#eb6834" fill-opacity=".3" stroke="#eb6834" stroke-width="1.8"/>
+<text x="512.0344959897005" y="165.84094634875325" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">3</text>
+<circle cx="575.0" cy="94.0" r="14" fill="white"/><circle cx="575.0" cy="94.0" r="14" fill="#d94040" fill-opacity=".3" stroke="#d94040" stroke-width="1.8"/>
+<text x="575" y="99" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">1</text>
+<circle cx="649.0" cy="96.0" r="14" fill="white"/><circle cx="649.0" cy="96.0" r="14" fill="#eb6834" fill-opacity=".3" stroke="#eb6834" stroke-width="1.8"/>
+<text x="649" y="101" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">3</text>
+<circle cx="694.0" cy="162.8" r="14" fill="white"/><circle cx="694.0" cy="162.8" r="14" fill="#d94040" fill-opacity=".3" stroke="#d94040" stroke-width="1.8"/>
+<text x="693.9655040102995" y="167.84094634875325" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">1</text>
+<polyline points="605.0,180.0 605.0,144.0" fill="none" stroke="#2a78d6" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="605.0" cy="144.0" r="14" fill="white"/><circle cx="605.0" cy="144.0" r="14" fill="#7c56c8" fill-opacity=".3" stroke="#7c56c8" stroke-width="1.8"/>
+<text x="605.0" y="149.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">4</text>
+<circle cx="546.0" cy="222.8" r="17" fill="white"/><circle cx="546.0" cy="222.8" r="17" fill="#d94040" fill-opacity=".3" stroke="#d94040" stroke-width="1.8"/>
+<text x="546.0344959897005" y="227.84094634875325" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">1</text>
+<circle cx="605.0" cy="180.0" r="17" fill="white"/><circle cx="605.0" cy="180.0" r="17" fill="#2a78d6" fill-opacity=".3" stroke="#2a78d6" stroke-width="1.8"/>
+<text x="605.0" y="185.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">2</text>
+<circle cx="664.0" cy="222.8" r="17" fill="white"/><circle cx="664.0" cy="222.8" r="17" fill="#eb6834" fill-opacity=".3" stroke="#eb6834" stroke-width="1.8"/>
+<text x="663.9655040102995" y="227.84094634875325" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">3</text>
+<circle cx="641.4" cy="292.2" r="17" fill="white"/><circle cx="641.4" cy="292.2" r="17" fill="#7c56c8" fill-opacity=".3" stroke="#7c56c8" stroke-width="1.8"/>
+<text x="641.4426856421334" y="297.1590536512467" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">4</text>
+<circle cx="568.6" cy="292.2" r="17" fill="white"/><circle cx="568.6" cy="292.2" r="17" fill="#1baf7a" fill-opacity=".3" stroke="#1baf7a" stroke-width="1.8"/>
+<text x="568.5573143578666" y="297.1590536512467" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">5</text>
+<circle cx="605.0" cy="242.0" r="17" fill="white"/><circle cx="605.0" cy="242.0" r="17" fill="#6f6d68" fill-opacity=".3" stroke="#6f6d68" stroke-width="1.8"/>
+<text x="605" y="247" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">v</text>
+<text x="605" y="354" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">2 被圈住，走不到 4；對調後顏色 2 空出來</text>
+<text x="410" y="388" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">平面上兩條鏈不能交叉，所以不會兩對同時被擋</text>
+<rect x="10" y="420" width="800" height="226" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="444" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 實測：4,500 張隨機三角剖分，約 118 萬個頂點（已驗證）</text>
+<text x="40" y="486" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">遇到「五個鄰居、五種顏色」共 568 次</text>
+<rect x="40" y="500" width="705.4295774647887" height="42" rx="5" fill="#1baf7a" opacity="0.45" stroke="#1baf7a" stroke-width="1"/>
+<rect x="747.4295774647887" y="500" width="32.570422535211264" height="42" rx="5" fill="#eb6834" opacity="0.8" stroke="#eb6834" stroke-width="1"/>
+<text x="56" y="527" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">第一對就成功：543 次</text>
+<text x="780" y="562" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">改用第二對：25 次</text>
+<text x="410" y="598" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">兩對同時被擋：0 次。每張圖都用 5 色塗完</text>
+<text x="410" y="624" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">不要求平面的隨機圖上，兩對同時連通的約有 11%</text>
+<rect x="10" y="658" width="800" height="214" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="682" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 少一種顏色，難度差很多</text>
+<rect x="40" y="708" width="220" height="112" rx="5" fill="#1baf7a" opacity="0.13" stroke="#1baf7a" stroke-width="1"/>
+<text x="150" y="742" text-anchor="middle" font-size="19" font-weight="700" fill="#0b0b0b">6 色</text>
+<text x="150" y="772" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">數度數就夠</text>
+<text x="150" y="800" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">一定有頂點至多 5 個鄰居</text>
+<rect x="300" y="708" width="220" height="112" rx="5" fill="#2a78d6" opacity="0.13" stroke="#2a78d6" stroke-width="1"/>
+<text x="410" y="742" text-anchor="middle" font-size="19" font-weight="700" fill="#0b0b0b">5 色</text>
+<text x="410" y="772" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">再加一次對調</text>
+<text x="410" y="800" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">兩條鏈不能交叉</text>
+<rect x="560" y="708" width="220" height="112" rx="5" fill="#d94040" opacity="0.13" stroke="#d94040" stroke-width="1"/>
+<text x="670" y="742" text-anchor="middle" font-size="19" font-weight="700" fill="#0b0b0b">4 色</text>
+<text x="670" y="772" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">633 種構形 + 電腦</text>
+<text x="670" y="800" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">要連做兩次對調，會互相干擾</text>
+<text x="410" y="850" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">6 色和 5 色拿掉一個頂點就夠；4 色要拿掉一整塊構形</text>
+</svg>
