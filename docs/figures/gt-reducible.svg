@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 972" width="820" height="972" font-family="system-ui,sans-serif">
+<rect width="820" height="972" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="226" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 檢查的步驟</text>
+<rect x="40" y="60" width="220" height="76" rx="5" fill="#2a78d6" opacity="0.15" stroke="#2a78d6" stroke-width="1"/>
+<text x="150" y="92" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">列出好的著色</text>
+<text x="150" y="118" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">直接填得回去</text>
+<rect x="300" y="60" width="220" height="76" rx="5" fill="#1baf7a" opacity="0.15" stroke="#1baf7a" stroke-width="1"/>
+<text x="410" y="92" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">找對調能救的</text>
+<text x="410" y="118" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">每種連法都要能救</text>
+<rect x="560" y="60" width="220" height="76" rx="5" fill="#7c56c8" opacity="0.15" stroke="#7c56c8" stroke-width="1"/>
+<text x="670" y="92" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">還有剩的嗎？</text>
+<text x="670" y="118" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">沒有新增就停</text>
+<line x1="264.0" y1="98.0" x2="290.0" y2="98.0" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="296.0,98.0 287.9,94.1 287.9,101.9" fill="#6f6d68"/>
+<line x1="524.0" y1="98.0" x2="550.0" y2="98.0" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="556.0,98.0 547.9,94.1 547.9,101.9" fill="#6f6d68"/>
+<line x1="670.0" y1="140.0" x2="670.0" y2="160.0" stroke="#6f6d68" stroke-width="2"/>
+<line x1="670.0" y1="160.0" x2="410.0" y2="160.0" stroke="#6f6d68" stroke-width="2"/>
+<line x1="410.0" y1="160.0" x2="410.0" y2="148.0" stroke="#6f6d68" stroke-width="2"/>
+<polygon points="410.0,140.0 406.1,148.1 413.9,148.1" fill="#6f6d68"/>
+<text x="540" y="178" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">救回的也算好的，再找一輪</text>
+<text x="410" y="212" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">剩 0 種：D 可約。還有剩：改用收縮，看能不能避開它們（C 可約）</text>
+<rect x="10" y="248" width="800" height="372" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="272" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 第 4 號構形：超過一半救不回來，但不會發生（已驗證）</text>
+<line x1="162.7" y1="398.7" x2="217.3" y2="453.3" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="162.7" y1="398.7" x2="228.2" y2="387.8" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="162.7" y1="398.7" x2="151.8" y2="464.2" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="162.7" y1="398.7" x2="190.0" y2="314.0" stroke="#d94040" stroke-width="5"/>
+<line x1="162.7" y1="398.7" x2="78.0" y2="426.0" stroke="#d94040" stroke-width="5"/>
+<line x1="162.7" y1="398.7" x2="110.8" y2="346.8" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="217.3" y1="453.3" x2="228.2" y2="387.8" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="217.3" y1="453.3" x2="151.8" y2="464.2" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="217.3" y1="453.3" x2="190.0" y2="538.0" stroke="#d94040" stroke-width="5"/>
+<line x1="217.3" y1="453.3" x2="302.0" y2="426.0" stroke="#d94040" stroke-width="5"/>
+<line x1="217.3" y1="453.3" x2="269.2" y2="505.2" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="228.2" y1="387.8" x2="190.0" y2="314.0" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="228.2" y1="387.8" x2="302.0" y2="426.0" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="228.2" y1="387.8" x2="269.2" y2="346.8" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="151.8" y1="464.2" x2="78.0" y2="426.0" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="151.8" y1="464.2" x2="190.0" y2="538.0" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="151.8" y1="464.2" x2="110.8" y2="505.2" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="190.0" y1="314.0" x2="110.8" y2="346.8" stroke="#0b0b0b" stroke-width="2"/>
+<line x1="190.0" y1="314.0" x2="269.2" y2="346.8" stroke="#0b0b0b" stroke-width="2"/>
+<line x1="78.0" y1="426.0" x2="110.8" y2="346.8" stroke="#0b0b0b" stroke-width="2"/>
+<line x1="78.0" y1="426.0" x2="110.8" y2="505.2" stroke="#0b0b0b" stroke-width="2"/>
+<line x1="190.0" y1="538.0" x2="110.8" y2="505.2" stroke="#0b0b0b" stroke-width="2"/>
+<line x1="190.0" y1="538.0" x2="269.2" y2="505.2" stroke="#0b0b0b" stroke-width="2"/>
+<line x1="302.0" y1="426.0" x2="269.2" y2="346.8" stroke="#0b0b0b" stroke-width="2"/>
+<line x1="302.0" y1="426.0" x2="269.2" y2="505.2" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="302.0" cy="426.0" r="5" fill="#0b0b0b" stroke="white" stroke-width="1.5"/>
+<circle cx="269.2" cy="505.2" r="5" fill="#0b0b0b" stroke="white" stroke-width="1.5"/>
+<circle cx="190.0" cy="538.0" r="5" fill="#0b0b0b" stroke="white" stroke-width="1.5"/>
+<circle cx="110.8" cy="505.2" r="5" fill="#0b0b0b" stroke="white" stroke-width="1.5"/>
+<circle cx="78.0" cy="426.0" r="5" fill="#0b0b0b" stroke="white" stroke-width="1.5"/>
+<circle cx="110.8" cy="346.8" r="5" fill="#0b0b0b" stroke="white" stroke-width="1.5"/>
+<circle cx="190.0" cy="314.0" r="5" fill="#0b0b0b" stroke="white" stroke-width="1.5"/>
+<circle cx="269.2" cy="346.8" r="5" fill="#0b0b0b" stroke="white" stroke-width="1.5"/>
+<circle cx="162.7" cy="398.7" r="7" fill="#eb6834" stroke="white" stroke-width="1.5"/>
+<circle cx="217.3" cy="453.3" r="7" fill="#eb6834" stroke="white" stroke-width="1.5"/>
+<circle cx="228.2" cy="387.8" r="7" fill="#eb6834" stroke="white" stroke-width="1.5"/>
+<circle cx="151.8" cy="464.2" r="7" fill="#eb6834" stroke="white" stroke-width="1.5"/>
+<text x="190" y="566" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">黑圈是外圈，橘點是構形內部</text>
+<text x="190" y="590" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">紅色粗線是要收縮的 4 條邊</text>
+<text x="370" y="320" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">外圈著色共 273 種</text>
+<rect x="370" y="334" width="116.68131868131867" height="40" rx="5" fill="#2a78d6" opacity="0.55" stroke="#2a78d6" stroke-width="1"/>
+<text x="428.34065934065933" y="359" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">81</text>
+<text x="428.34065934065933" y="394" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">直接好</text>
+<rect x="488.68131868131866" y="334" width="55.14285714285714" height="40" rx="5" fill="#1baf7a" opacity="0.45" stroke="#1baf7a" stroke-width="1"/>
+<text x="516.2527472527472" y="359" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">39</text>
+<text x="516.2527472527472" y="394" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">對調救回</text>
+<rect x="545.8241758241758" y="334" width="222.17582417582415" height="40" rx="5" fill="#e6e6e6" opacity="0.9" stroke="#e6e6e6" stroke-width="1"/>
+<text x="656.9120879120878" y="359" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">153</text>
+<text x="656.9120879120878" y="394" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">救不回來</text>
+<text x="370" y="452" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">收縮之後，外圈只可能出現 18 種</text>
+<rect x="370" y="466" width="173.82417582417582" height="40" rx="5" fill="#e6e6e6" opacity="0.35" stroke="#e6e6e6" stroke-width="1"/>
+<rect x="370" y="466" width="26.373626373626372" height="40" rx="5" fill="#1baf7a" opacity="0.9" stroke="#1baf7a" stroke-width="1"/>
+<text x="383.1868131868132" y="491" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">18</text>
+<text x="553.8241758241759" y="491" text-anchor="start" font-size="12.5" font-weight="400" fill="#0b0b0b">← 全部落在前兩段</text>
+<text x="370" y="538" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">救不回來的 153 種，一種都不會出現</text>
+<rect x="10" y="632" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="656" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 633 種全部獨立核對：249 種只靠對調，384 種還要收縮</text>
+<line x1="70.0" y1="858.0" x2="750.0" y2="858.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="82" y="857" width="56" height="1" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<text x="110" y="847.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">1</text>
+<text x="110" y="877" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">6</text>
+<rect x="156" y="857" width="56" height="1" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<text x="184" y="847.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">1</text>
+<text x="184" y="877" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">7</text>
+<rect x="230" y="855.319587628866" width="56" height="2.6804123711340204" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<rect x="230" y="852.6494845360825" width="56" height="1" rx="5" fill="#eb6834" opacity="0.6" stroke="#eb6834" stroke-width="1"/>
+<text x="258" y="844.6494845360825" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">5</text>
+<text x="258" y="877" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">8</text>
+<rect x="304" y="853.3092783505155" width="56" height="4.690721649484535" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<rect x="304" y="850.639175257732" width="56" height="1" rx="5" fill="#eb6834" opacity="0.6" stroke="#eb6834" stroke-width="1"/>
+<text x="332" y="842.639175257732" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">8</text>
+<text x="332" y="877" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">9</text>
+<rect x="378" y="843.9278350515464" width="56" height="14.072164948453608" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<rect x="378" y="835.2268041237113" width="56" height="6.701030927835051" rx="5" fill="#eb6834" opacity="0.6" stroke="#eb6834" stroke-width="1"/>
+<text x="406" y="827.2268041237113" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">31</text>
+<text x="406" y="877" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">10</text>
+<rect x="452" y="828.5154639175257" width="56" height="29.484536082474225" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<rect x="452" y="801.721649484536" width="56" height="24.793814432989688" rx="5" fill="#eb6834" opacity="0.6" stroke="#eb6834" stroke-width="1"/>
+<text x="480" y="848.2577319587629" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">44</text>
+<text x="480" y="819.1185567010309" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">37</text>
+<text x="480" y="793.721649484536" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">81</text>
+<text x="480" y="877" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">11</text>
+<rect x="526" y="795.680412371134" width="56" height="62.319587628865975" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<rect x="526" y="738.7319587628866" width="56" height="54.94845360824742" rx="5" fill="#eb6834" opacity="0.6" stroke="#eb6834" stroke-width="1"/>
+<text x="554" y="831.840206185567" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">93</text>
+<text x="554" y="771.2061855670103" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">82</text>
+<text x="554" y="730.7319587628866" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">175</text>
+<text x="554" y="877" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">12</text>
+<rect x="600" y="823.1546391752578" width="56" height="34.845360824742265" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<rect x="600" y="726.0" width="56" height="95.15463917525773" rx="5" fill="#eb6834" opacity="0.6" stroke="#eb6834" stroke-width="1"/>
+<text x="628" y="845.5773195876288" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">52</text>
+<text x="628" y="778.577319587629" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">142</text>
+<text x="628" y="718.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">194</text>
+<text x="628" y="877" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">13</text>
+<rect x="674" y="840.5773195876288" width="56" height="17.422680412371133" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<rect x="674" y="764.1958762886597" width="56" height="74.38144329896906" rx="5" fill="#eb6834" opacity="0.6" stroke="#eb6834" stroke-width="1"/>
+<text x="702" y="854.2886597938144" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">26</text>
+<text x="702" y="806.3865979381443" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">111</text>
+<text x="702" y="756.1958762886597" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">137</text>
+<text x="702" y="877" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">14</text>
+<text x="410" y="898" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">外圈的頂點數</text>
+<rect x="120" y="684" width="16" height="14" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<text x="142" y="696" text-anchor="start" font-size="12.5" font-weight="400" fill="#0b0b0b">D 可約（只靠對調）</text>
+<rect x="300" y="684" width="16" height="14" rx="5" fill="#eb6834" opacity="0.6" stroke="#eb6834" stroke-width="1"/>
+<text x="322" y="696" text-anchor="start" font-size="12.5" font-weight="400" fill="#0b0b0b">C 可約（還要收縮）</text>
+<text x="410" y="936" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">檢查失敗：0 種，與 Coq 的結論一致</text>
+</svg>
