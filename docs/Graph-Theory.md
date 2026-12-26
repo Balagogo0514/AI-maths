@@ -754,7 +754,7 @@ $5-2=3$，數字剛好對上，這就是 5 的由來。
 
 **五、相關結果（搜尋，只讀摘要）**：即使每個頂點最多只有 4 個鄰居，平面圖的 3 著色仍是 NP-complete（[來源](https://arxiv.org/pdf/1506.06564)）。Steinberg 在 1976 年猜想沒有 4 圈和 5 圈的平面圖都能 3 著色，2016 年被反例推翻（[來源](https://arxiv.org/abs/1604.05108v1)）。
 
-**沒有涵蓋**：Grötzsch 定理的證明、「偶數度數就夠」的完整證明、一般圖 3 著色是 NP-complete 的證明。記憶中 Garey、Johnson、Stockmeyer 在 1976 年的論文也用 13 個頂點的零件，但沒有查到原文，不確定和這裡的是不是同一個。隨機圖的測試只是佐證。NP-complete 的意思見 [`NP.md`](NP.md)。
+**沒有涵蓋**：Grötzsch 定理的證明、「偶數度數就夠」的完整證明、一般圖 3 著色是 NP-complete 的證明。記憶中 Garey、Johnson、Stockmeyer 在 1976 年的論文也用 13 個頂點的零件，但沒有查到原文，不確定和這裡的是不是同一個。隨機圖的測試只是佐證。程式是 [`tools/fourcolor/threecolor.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/fourcolor/threecolor.py)，只用 Python 標準庫。NP-complete 的意思見 [`NP.md`](NP.md)。
 
 **未涵蓋**：四色定理證明的完整細節（§8.12 只講架構）、Kuratowski 定理的證明、平面嵌入的演算法、環面等其他曲面上的圖（色數更大）。
 
