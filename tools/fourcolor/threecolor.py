@@ -76,13 +76,13 @@ def quick(adj):
     return col
 
 
-def cdcl(adj):
-    """小型 SAT 求解器（衝突子句學習）；回傳塗色，或 None 表示確定不能塗。"""
+def cdcl(adj, k=3):
+    """小型 SAT 求解器（衝突子句學習）；回傳 k 著色，或 None 表示確定不能塗。"""
     ix = {v: i for i, v in enumerate(adj)}
-    clauses = [[6 * i, 6 * i + 2, 6 * i + 4] for i in ix.values()]      # 文字 2x 為真、2x+1 為假
-    clauses += [[6 * ix[a] + 2 * c + 1, 6 * ix[b] + 2 * c + 1]
-                for a in adj for b in adj[a] if ix[a] < ix[b] for c in range(3)]
-    n = 3 * len(ix)
+    clauses = [[2 * (k * i + c) for c in range(k)] for i in ix.values()]    # 文字 2x 為真、2x+1 為假
+    clauses += [[2 * (k * ix[a] + c) + 1, 2 * (k * ix[b] + c) + 1]
+                for a in adj for b in adj[a] if ix[a] < ix[b] for c in range(k)]
+    n = k * len(ix)
     watch = [[] for _ in range(2 * n)]
     for c in clauses:
         watch[c[0]].append(c)
@@ -97,7 +97,7 @@ def cdcl(adj):
 
     tri = next(((a, b, c) for a in adj for b in adj[a] for c in adj[a] & adj[b]), ())
     for c, v in enumerate(tri):                         # 顏色可以互換，所以先固定一個三角形
-        put(6 * ix[v] + 2 * c, None)
+        put(2 * (k * ix[v] + c), None)
 
     while True:
         bad = None
@@ -105,7 +105,7 @@ def cdcl(adj):
             f = trail[head] ^ 1
             head += 1
             keep, ws = [], watch[f]
-            for k, c in enumerate(ws):
+            for h, c in enumerate(ws):
                 if c[0] == f:
                     c[0], c[1] = c[1], c[0]
                 if val[c[0]]:
@@ -120,7 +120,7 @@ def cdcl(adj):
                     keep.append(c)
                     if val[c[0]] is False:
                         bad = c
-                        keep += ws[k + 1:]
+                        keep += ws[h + 1:]
                         break
                     put(c[0], c)
             watch[f] = keep
@@ -132,7 +132,7 @@ def cdcl(adj):
                 head, since, pause = len(trail), 0, pause * 1.2
             free = [x for x in range(n) if val[2 * x] is None]
             if not free:
-                return {v: next(c for c in range(3) if val[6 * i + 2 * c]) for v, i in ix.items()}
+                return {v: next(c for c in range(k) if val[2 * (k * i + c)]) for v, i in ix.items()}
             x = max(free, key=act.__getitem__)
             starts.append(len(trail))
             put(2 * x, None)
