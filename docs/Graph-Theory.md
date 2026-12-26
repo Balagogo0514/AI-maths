@@ -169,7 +169,7 @@ $\Delta=2$ 時圖是一條路或一個圈，直接檢查即可； $\Delta\le 1$ 
 - **臨界圖（§8.14）**：4-臨界圖每點至少 3 個鄰居；若每點剛好 3 個，就只能是 $K_4$。所以其他 4-臨界圖的邊數一定超過 $1.5n$，Kostochka–Yancey 定理把這一點推得更遠。
 - **清單著色（§8.13）**：把共用顏色換成每點各有 $\Delta$ 色清單，結論也成立（搜尋摘要）。
 
-**沒有涵蓋**：清單版本與 Borodin–Kostochka 部分結果的證明。隨機圖不是均勻抽樣， $\Delta\ge 7$ 的一般圖沒有測。
+**沒有涵蓋**：清單版本與 Borodin–Kostochka 部分結果的證明。隨機圖不是均勻抽樣， $\Delta\ge 7$ 的一般圖沒有測。程式是 [`tools/fourcolor/brooks.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/fourcolor/brooks.py)，只用 Python 標準庫。
 
 ---
 

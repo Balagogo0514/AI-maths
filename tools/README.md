@@ -51,14 +51,14 @@ bash tools/check/run.sh        # 第一次會自動 npm install（mathjax-full�
 
 ### 四色定理的檢查程式（tools/fourcolor/）
 
-重現圖論 [§8.8](../docs/Graph-Theory.md#88-曲面上的嵌入)、[§8.12](../docs/Graph-Theory.md#812-證明的歷史記憶)、[§8.13](../docs/Graph-Theory.md#813-六色與五色部分已驗證) 與 [§8.14](../docs/Graph-Theory.md#814-複雜度部分已驗證) 的數字：633 種可約構形的獨立核對、放電規則的實測、五色定理、5 色清單定理、平面圖 3 著色、Grötzsch 定理、Kostochka–Yancey 定理與曲面著色的實測。
+重現圖論 [§5.1](../docs/Graph-Theory.md#51-brooks-定理部分已驗證)、[§8.8](../docs/Graph-Theory.md#88-曲面上的嵌入)、[§8.12](../docs/Graph-Theory.md#812-證明的歷史記憶)、[§8.13](../docs/Graph-Theory.md#813-六色與五色部分已驗證) 與 [§8.14](../docs/Graph-Theory.md#814-複雜度部分已驗證) 的數字：633 種可約構形的獨立核對、放電規則的實測、五色定理、5 色清單定理、平面圖 3 著色、Grötzsch 定理、Kostochka–Yancey 定理、曲面著色與 Brooks 定理的實測。
 
 ```bash
 apt-get install coq libcoq-mathcomp-ssreflect libcoq-mathcomp   # Ubuntu 24.04：Coq 8.18、MathComp 2.1
 bash tools/fourcolor/run.sh                                     # 4 核心約 4–5 分鐘
 ```
 
-最後逐項和筆記的數字比對，全部相符才以 0 結束。中間檔放在系統暫存目錄（可用環境變數 `WORK` 指定），不寫進 repo。`small.py`、`five.py`、`listcolor.py`、`threecolor.py`、`grotzsch.py`、`potential.py` 與 `surface.py` 不需要 Coq，可以單獨執行。
+最後逐項和筆記的數字比對，全部相符才以 0 結束。中間檔放在系統暫存目錄（可用環境變數 `WORK` 指定），不寫進 repo。`small.py`、`five.py`、`listcolor.py`、`threecolor.py`、`grotzsch.py`、`potential.py`、`surface.py` 與 `brooks.py` 不需要 Coq，可以單獨執行。
 
 | 檔案 | 作用 |
 |---|---|
@@ -70,6 +70,7 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 | `grotzsch.py` | Grötzsch 定理短證明的逐步實測：4-臨界圖的邊數下界、合併 4 邊形面的對角兩點、Grötzsch 圖的對照；用到 `threecolor.py` 的求解器；數字不符就回報失敗 |
 | `potential.py` | Kostochka–Yancey 定理的抽查：Ore 合成、達到下界的圖、位能差距、推導的每一步；用到 `threecolor.py` 的求解器；數字不符就回報失敗 |
 | `surface.py` | 曲面著色：Heawood 公式的算術檢查、 $K_6$ 與 $K_7$ 的所有三角形畫法、40,000 張環面三角剖分的色數；用到 `threecolor.py` 的求解器；數字不符就回報失敗 |
+| `brooks.py` | Brooks 定理：7 個頂點以下的連通圖全部檢查、證明寫成的演算法、照論證找兩個同色鄰居、 $\Delta=8$ 的例子；用到 `threecolor.py` 的求解器；數字不符就回報失敗 |
 | `tri.py` | 產生隨機三角剖分（`discharge.py` 與 `five.py`、`listcolor.py`、`threecolor.py`、`grotzsch.py` 共用），以及翻邊（`surface.py` 也用） |
 | `extract.v` | 從 Coq 印出 71 個放電規則、633 種構形與收縮邊 |
 | `decode.py` | 把建構指令還原成圖，並核對邊數、外圈與內部度數 |
@@ -78,7 +79,7 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 | `report.py` | 產生對照組、彙整並比對 |
 
 - 構形與規則的資料來自 [math-comp/fourcolor](https://github.com/math-comp/fourcolor) v1.3.1（CeCILL-B 授權），執行時才下載並核對 commit，**不收錄在這個 repo**。
-- 這些程式是佐證，不是證明：放電、五色、5 色清單、3 著色、Grötzsch 定理、位能法與曲面著色只在抽樣的圖上測；可約性沒有檢查收縮的幾何條件。完整的證明要編譯整份 Coq 原始碼（`make`，3 個核心約 10.5 分鐘）。
+- 這些程式是佐證，不是證明：放電、五色、5 色清單、3 著色、Grötzsch 定理、位能法、曲面著色與 Brooks 定理只在小圖或抽樣的圖上測；可約性沒有檢查收縮的幾何條件。完整的證明要編譯整份 Coq 原始碼（`make`，3 個核心約 10.5 分鐘）。
 
 ### 雲端環境的 setup script
 
