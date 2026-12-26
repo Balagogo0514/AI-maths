@@ -49,6 +49,30 @@ bash tools/check/run.sh        # 第一次會自動 npm install（mathjax-full�
 `node_modules/` 不提交（已在 `.gitignore`）。
 
 
+### 四色定理的檢查程式（tools/fourcolor/）
+
+重現 [`Graph-Theory.md` §8.12](../docs/Graph-Theory.md#812-證明的歷史記憶) 的數字：633 種可約構形的獨立核對，以及放電規則的實測。
+
+```bash
+apt-get install coq libcoq-mathcomp-ssreflect libcoq-mathcomp   # Ubuntu 24.04：Coq 8.18、MathComp 2.1
+bash tools/fourcolor/run.sh                                     # 4 核心約 3.5 分鐘
+```
+
+最後逐項和筆記的數字比對，全部相符才以 0 結束。中間檔放在系統暫存目錄（可用環境變數 `WORK` 指定），不寫進 repo。只需要三個小構形時，直接跑 `python3 tools/fourcolor/small.py`，不需要 Coq。
+
+| 檔案 | 作用 |
+|---|---|
+| `run.sh` | 依序執行全部步驟 |
+| `small.py` | 4 度頂點、5 度頂點、Birkhoff 鑽石的可約性 |
+| `extract.v` | 從 Coq 印出 71 個放電規則、633 種構形與收縮邊 |
+| `decode.py` | 把建構指令還原成圖，並核對邊數、外圈與內部度數 |
+| `reduce.cpp` | 可約性檢查器（D 可約、C 可約的顏色條件） |
+| `discharge.py` | 在隨機三角剖分上搬電荷，找附近的構形；種子與張數固定，數字可重現 |
+| `report.py` | 產生對照組、彙整並比對 |
+
+- 構形與規則的資料來自 [math-comp/fourcolor](https://github.com/math-comp/fourcolor) v1.3.1（CeCILL-B 授權），執行時才下載並核對 commit，**不收錄在這個 repo**。
+- 這些程式是佐證，不是證明：放電只在抽樣的圖上測；可約性沒有檢查收縮的幾何條件。完整的證明要編譯整份 Coq 原始碼（`make`，3 個核心約 10.5 分鐘）。
+
 ### 雲端環境的 setup script
 
 雲端環境 `AI-maths`（個人，只綁這個 repo）存有一段 setup script，新開的工作階段啟動時自動執行，內容如下，目的是讓 `bash tools/check/run.sh` 一開始就能跑：
