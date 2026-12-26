@@ -87,7 +87,7 @@
 <text x="410" y="922" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 實測：4 邊形的面，有幾條對角線可以合併（已驗證）</text>
 <rect x="40" y="948" width="360" height="112" rx="5" fill="#1baf7a" opacity="0.15" stroke="#1baf7a" stroke-width="1"/>
 <text x="220" y="978" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">平面、沒有三角形</text>
-<text x="220" y="1008" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">21,909 個面</text>
+<text x="220" y="1008" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">219,064 個面</text>
 <text x="220" y="1038" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">每個都至少有一條</text>
 <rect x="420" y="948" width="360" height="112" rx="5" fill="#d94040" opacity="0.15" stroke="#d94040" stroke-width="1"/>
 <text x="600" y="978" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">Grötzsch 圖（不是平面圖）</text>
