@@ -55,7 +55,7 @@ bash tools/check/run.sh        # 第一次會自動 npm install（mathjax-full�
 
 ```bash
 apt-get install coq libcoq-mathcomp-ssreflect libcoq-mathcomp   # Ubuntu 24.04：Coq 8.18、MathComp 2.1
-bash tools/fourcolor/run.sh                                     # 4 核心約 3.5 分鐘
+bash tools/fourcolor/run.sh                                     # 4 核心約 4–5 分鐘
 ```
 
 最後逐項和筆記的數字比對，全部相符才以 0 結束。中間檔放在系統暫存目錄（可用環境變數 `WORK` 指定），不寫進 repo。`small.py`、`five.py`、`listcolor.py` 與 `threecolor.py` 不需要 Coq，可以單獨執行。
