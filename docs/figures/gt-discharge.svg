@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1104" width="820" height="1104" font-family="system-ui,sans-serif">
+<rect width="820" height="1104" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="250" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 起始電荷：10 ×（6 − 度數）</text>
+<line x1="110.0" y1="102.0" x2="710.0" y2="102.0" stroke="#0b0b0b" stroke-width="1.5"/>
+<rect x="140" y="68.0" width="76" height="34.0" rx="5" fill="#eb6834" opacity="0.6" stroke="#eb6834" stroke-width="1"/>
+<text x="178" y="60.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">+10</text>
+<text x="178" y="120" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">5 度</text>
+<text x="293" y="94.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">0</text>
+<text x="293" y="120" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">6 度</text>
+<rect x="370" y="102" width="76" height="34.0" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<text x="408" y="154.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">−10</text>
+<text x="408" y="93" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">7 度</text>
+<rect x="485" y="102" width="76" height="68.0" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<text x="523" y="188.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">−20</text>
+<text x="523" y="93" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">8 度</text>
+<rect x="600" y="102" width="76" height="102.0" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<text x="638" y="222.0" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0b0b0b">−30</text>
+<text x="638" y="93" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">9 度</text>
+<text x="410" y="246" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">一開始只有 5 度頂點是正的；全部加起來固定是 120</text>
+<rect x="10" y="272" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="296" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 前三條規則：周圍長這樣，就把電荷給出去</text>
+<text x="145" y="330" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">規則 1</text>
+<line x1="111.0" y1="457.0" x2="183.0" y2="457.0" stroke="#d94040" stroke-width="3"/>
+<polygon points="189.0,457.0 177.3,451.3 177.3,462.7" fill="#d94040"/>
+<text x="150" y="484" text-anchor="middle" font-size="13.5" font-weight="700" fill="#d94040">給 2</text>
+<circle cx="90" cy="457" r="21" fill="white"/><circle cx="90" cy="457" r="21" fill="#eb6834" fill-opacity=".28" stroke="#eb6834" stroke-width="1.5"/>
+<text x="90" y="462" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">5</text>
+<circle cx="210" cy="457" r="21" fill="white"/><circle cx="210" cy="457" r="21" fill="#2a78d6" fill-opacity=".28" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="210" y="462" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">6+</text>
+<text x="145" y="518" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">沒有其他條件</text>
+<text x="410" y="330" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">規則 2</text>
+<line x1="355.0" y1="457.0" x2="415.0" y2="372.0" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="415.0" y1="372.0" x2="475.0" y2="457.0" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="376.0" y1="457.0" x2="448.0" y2="457.0" stroke="#d94040" stroke-width="3"/>
+<polygon points="454.0,457.0 442.3,451.3 442.3,462.7" fill="#d94040"/>
+<text x="415" y="484" text-anchor="middle" font-size="13.5" font-weight="700" fill="#d94040">給 1</text>
+<circle cx="355" cy="457" r="21" fill="white"/><circle cx="355" cy="457" r="21" fill="#eb6834" fill-opacity=".28" stroke="#eb6834" stroke-width="1.5"/>
+<text x="355" y="462" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">5、6</text>
+<circle cx="475" cy="457" r="21" fill="white"/><circle cx="475" cy="457" r="21" fill="#2a78d6" fill-opacity=".28" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="475" y="462" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">7+</text>
+<circle cx="415" cy="372" r="21" fill="white"/><circle cx="415" cy="372" r="21" fill="#7c56c8" fill-opacity=".28" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="415" y="377" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">5</text>
+<text x="410" y="518" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">共同鄰居是 5 度</text>
+<text x="675" y="330" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">規則 3</text>
+<line x1="620.0" y1="457.0" x2="680.0" y2="372.0" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="680.0" y1="372.0" x2="740.0" y2="457.0" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="620.0" y1="457.0" x2="575.0" y2="377.0" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="575.0" y1="377.0" x2="680.0" y2="372.0" stroke="#6f6d68" stroke-width="1.5"/>
+<line x1="641.0" y1="457.0" x2="713.0" y2="457.0" stroke="#d94040" stroke-width="3"/>
+<polygon points="719.0,457.0 707.3,451.3 707.3,462.7" fill="#d94040"/>
+<text x="680" y="484" text-anchor="middle" font-size="13.5" font-weight="700" fill="#d94040">給 1</text>
+<circle cx="620" cy="457" r="21" fill="white"/><circle cx="620" cy="457" r="21" fill="#eb6834" fill-opacity=".28" stroke="#eb6834" stroke-width="1.5"/>
+<text x="620" y="462" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">5、6</text>
+<circle cx="740" cy="457" r="21" fill="white"/><circle cx="740" cy="457" r="21" fill="#2a78d6" fill-opacity=".28" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="740" y="462" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">6+</text>
+<circle cx="680" cy="372" r="21" fill="white"/><circle cx="680" cy="372" r="21" fill="#7c56c8" fill-opacity=".28" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="680" y="377" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">5、6</text>
+<circle cx="575" cy="377" r="21" fill="white"/><circle cx="575" cy="377" r="21" fill="#7c56c8" fill-opacity=".28" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="575" y="382" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">5</text>
+<text x="675" y="518" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">再過去一個是 5 度</text>
+<text x="410" y="552" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">圈內是度數；橘色給、藍色收。其餘 29 條是更細的情形</text>
+<rect x="10" y="584" width="800" height="236" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="608" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 搬完還是正的頂點，附近有沒有 633 種構形？（863 張隨機圖）</text>
+<text x="170" y="666" text-anchor="end" font-size="13.5" font-weight="700" fill="#0b0b0b">只用規則 1</text>
+<rect x="185" y="640" width="510.6102239630411" height="40" rx="5" fill="#1baf7a" opacity="0.4" stroke="#1baf7a" stroke-width="1"/>
+<rect x="697.6102239630411" y="640" width="7.389776036958923" height="40" rx="5" fill="#d94040" opacity="0.9" stroke="#d94040" stroke-width="1"/>
+<text x="200" y="666" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">79,656 個正電荷頂點</text>
+<text x="705.0" y="698" text-anchor="end" font-size="13" font-weight="700" fill="#d94040">找不到：1,132 個</text>
+<text x="170" y="732" text-anchor="end" font-size="13.5" font-weight="700" fill="#0b0b0b">全部規則</text>
+<rect x="185" y="706" width="327.7156774128754" height="40" rx="5" fill="#1baf7a" opacity="0.4" stroke="#1baf7a" stroke-width="1"/>
+<text x="200" y="732" text-anchor="start" font-size="13" font-weight="400" fill="#0b0b0b">50,201 個正電荷頂點</text>
+<text x="524.7156774128754" y="732" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">找不到：0 個</text>
+<text x="410" y="790" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">多出來的規則，就是把漏網的電荷繼續搬走</text>
+<rect x="10" y="832" width="800" height="262" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="856" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">④ 用全部規則後，正電荷頂點的度數（同一批圖）</text>
+<line x1="70.0" y1="1028.0" x2="750.0" y2="1028.0" stroke="#6f6d68" stroke-width="1"/>
+<rect x="84" y="959.3262005473998" width="64" height="68.67379945260015" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<text x="116" y="952.3262005473998" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">13,248</text>
+<text x="116" y="1047" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">5</text>
+<rect x="167" y="903.0" width="64" height="125.0" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<text x="199" y="896.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">24,114</text>
+<text x="199" y="1047" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">6</text>
+<rect x="250" y="973.1148710292775" width="64" height="54.885128970722405" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<text x="282" y="966.1148710292775" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">10,588</text>
+<text x="282" y="1047" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">7</text>
+<rect x="333" y="1017.585925188687" width="64" height="10.414074811312931" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<text x="365" y="1010.585925188687" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">2,009</text>
+<text x="365" y="1047" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">8</text>
+<rect x="416" y="1026.849216222941" width="64" height="1.15078377705897" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<text x="448" y="1019.8492162229411" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">222</text>
+<text x="448" y="1047" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">9</text>
+<rect x="499" y="1027.901509496558" width="64" height="1" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<text x="531" y="1020.901509496558" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">19</text>
+<text x="531" y="1047" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">10</text>
+<rect x="582" y="1027.9948162892924" width="64" height="1" rx="5" fill="#2a78d6" opacity="0.6" stroke="#2a78d6" stroke-width="1"/>
+<text x="614" y="1020.9948162892924" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">1</text>
+<text x="614" y="1047" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">11</text>
+<text x="697" y="1021.0" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">0</text>
+<text x="697" y="1047" text-anchor="middle" font-size="12.5" font-weight="400" fill="#0b0b0b">12 以上</text>
+<text x="410" y="1076" text-anchor="middle" font-size="12.5" font-weight="700" fill="#0b0b0b">只出現 5 到 11，正是 Coq 需要窮舉的範圍</text>
+</svg>
