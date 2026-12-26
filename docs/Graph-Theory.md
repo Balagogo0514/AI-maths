@@ -394,7 +394,7 @@ $$k-1\le 6-\frac{6c}{k}\ \Longrightarrow\ k^2-7k+6c\le 0\ \Longrightarrow\ k\le 
 
 需要 7 色的 61 張全部含有 $K_7$，和第五點的前兩步一致。圖越大，局部越像平面，需要的顏色也越少。Thomassen 證明過類似的結果：在每個曲面上，只要沒有太短的「繞洞圈」，5 色就夠（記憶）。
 
-**沒有涵蓋**： $K_n$ 在一般曲面上的畫法（Ringel–Youngs 證明的主體）、Brooks 定理的證明。Thomassen 的結果沒有查證；隨機抽樣不均勻，也只測了環面。
+**沒有涵蓋**： $K_n$ 在一般曲面上的畫法（Ringel–Youngs 證明的主體）、Brooks 定理的證明。Thomassen 的結果沒有查證；隨機抽樣不均勻，也只測了環面。程式是 [`tools/fourcolor/surface.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/fourcolor/surface.py)，只用 Python 標準庫。
 
 ### 8.9 證明的骨架（部分已驗證）
 
