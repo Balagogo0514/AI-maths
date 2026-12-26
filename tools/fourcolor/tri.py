@@ -1,4 +1,4 @@
-"""隨機三角剖分（discharge.py 與 five.py 共用）。
+"""隨機三角剖分（discharge.py、five.py 與 listcolor.py 共用）。
 
 N[a] 是字典 {鄰居: 依方向轉一格的下一個鄰居}；rot(N) 轉成每個頂點依序排好的鄰居清單。
 """
