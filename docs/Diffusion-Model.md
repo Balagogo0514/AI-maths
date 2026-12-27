@@ -328,6 +328,7 @@ $$\epsilon_{\text{guided}} = \epsilon_\theta(x_t, \emptyset) + w \cdot \bigl[\ep
 - $w$：引導強度（guidance scale），通常 7–15
 - $w$ 越大：越符合條件，多樣性降低
 - 一個模型同時學有條件/無條件，無需外部分類器
+- 多樣性為什麼降低、該在什麼時候引導，見 [流匹配 §6.1](Flow-Matching.md#61-引導生成cfg放大條件的影響)
 
 ![CFG 引導強度與品質/多樣性權衡](figures/cfg-guidance.svg)
 
