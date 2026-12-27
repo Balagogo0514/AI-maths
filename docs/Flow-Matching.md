@@ -133,7 +133,7 @@ $$u=v+(s-t)\,\frac{du}{dt}$$
 | 128 | 0.008 | 0.148 | 0.007 |
 | 256 | 0.005 | 0.102 | 0.003 |
 
-有老師時，一步的品質和走 $K$ 步幾乎相同。沒有老師時也會變好，但慢很多：每一段都用隨機直線代替真正的路，雜訊會累積。
+有老師時，一步的品質和走 $K$ 步幾乎相同。沒有老師時也會變好，但慢很多：每一段都用隨機直線代替真正的路，把不同方向的答案平均在一起，造成的模糊會一段一段累積。這裡算的是所有直線的精確平均，沒有抽樣誤差；實際訓練還會再加上抽樣的雜訊。
 
 **一步為什麼難學。** 正確的對應在 0 附近幾乎是一刀切開：起點 $-0.001$ 要去 $-1.05$， $+0.001$ 要去 $+1.05$，0 那一點的斜率約 $10^9$。如果限制斜率的上限，就會有點掉在兩團中間（已驗證）：
 
@@ -200,7 +200,7 @@ $$v(x,t)=\frac{x+(1-t)\,\nabla\log p_t(x)}{t}$$
 - 平均速度的公式、步數與誤差的表、一維等於依序配對、二維五組的成本比較。
 - 每批數量與速度分歧的表、reflow 的分歧、速度與 score 的換算。
 - 一步生成（§5.1）：兩個等式、切段數與誤差的表、斜率上限的表。
-- 除了 §5.1 以外，程式在 [`tools/transport/flow.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/flow.py)（需要 numpy 與 scipy），約 7 秒跑完，數字不符會回報失敗。
+- 程式在 [`flow.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/flow.py) 與 [`onestep.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/onestep.py)（§5.1），需要 numpy 與 scipy，約 7 秒與 3 秒跑完，數字不符會回報失敗。
 
 **搜尋（只讀摘要）：**
 
