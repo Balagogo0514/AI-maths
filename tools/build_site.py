@@ -85,6 +85,7 @@ CATS = [
         ('Combinatorics', '排列組合與隔板法、Pascal 三角與二項式定理、Stirling 近似、容斥與錯排（→1/e）、Fibonacci 與 Catalan、鴿籠原理與 R…'),
         ('Generating-Functions', '把計數序列打包成冪級數：組合操作對應乘法／加法／1/(1−xᵏ)'),
         ('Graph-Theory', '圖與組合數學：圖的計數（同構類）、Cayley 公式與矩陣樹定理、握手引理與歐拉迴路、Hall 定理、著色、鄰接矩陣數步行、Turán／Ramsey、平…'),
+        ('Shortest-Path', '最佳路徑怎麼算：Dijkstra、Bellman–Ford、A*、對偶、Viterbi，以及和旅行推銷員的差別'),
         ('Blockchain', 'SHA-256、ECDSA、Merkle Tree'),
         ('Collatz', '3n+1 問題（考拉茲／角谷／敘拉古猜想）：定義與別名、軌道與紀錄保持者、反向樹、隨機漂移模型（步數≈10.43 ln n）、為什麼這麼難、已知結果（C…'),
         ('Collatz-Connections', 'Collatz 第 3 章前半（§3.0–§3.12）：Syracuse 映射與等價陳述、2-進位／3-進位觀點、§3.0 特殊數列對照總表'),

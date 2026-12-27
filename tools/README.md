@@ -112,7 +112,7 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 ### 流程圖（tools/mermaid/）
 
-`tools/mermaid/*.mmd` 是 [梯度下降](../docs/Gradient-Descent.md)、[群、環、域、模](../docs/Group-Theory.md)、[KV Cache](../docs/KV-Cache.md) 流程圖的原始碼。修改後重新產生 SVG：`npm i mermaid@11`，再執行 `MERMAID=<mermaid.min.js 的路徑> node tools/mermaid/render.js [名稱]`（需要 playwright）。
+`tools/mermaid/*.mmd` 是 [梯度下降](../docs/Gradient-Descent.md)、[群、環、域、模](../docs/Group-Theory.md)、[KV Cache](../docs/KV-Cache.md)、[最短路徑](../docs/Shortest-Path.md) 流程圖的原始碼。修改後重新產生 SVG：`npm i mermaid@11`，再執行 `MERMAID=<mermaid.min.js 的路徑> node tools/mermaid/render.js [名稱]`（需要 playwright）。
 
 ### 雲端環境的 setup script
 

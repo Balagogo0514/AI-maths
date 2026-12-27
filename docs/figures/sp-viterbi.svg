@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 360" width="820" height="360" font-family="system-ui,sans-serif">
+<rect width="820" height="360" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="340" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">最可能的天氣序列 = 格狀圖上的最短路徑</text>
+<line x1="171.0" y1="130.0" x2="269.0" y2="130.0" stroke="#d94040" stroke-width="3.4"/>
+<polygon points="269.0,130.0 258.0,135.0 258.0,125.0" fill="#d94040"/>
+<rect x="205" y="106" width="30" height="16" fill="white"/>
+<text x="220" y="119" text-anchor="middle" font-size="12" font-weight="700" fill="#d94040">0.46</text>
+<line x1="166.8" y1="142.6" x2="273.2" y2="222.4" stroke="#b9b9b9" stroke-width="1.2"/>
+<polygon points="273.2,222.4 261.4,219.8 267.4,211.8" fill="#b9b9b9"/>
+<rect x="173" y="149" width="30" height="16" fill="white"/>
+<text x="188" y="162" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">2.81</text>
+<line x1="166.8" y1="222.4" x2="273.2" y2="142.6" stroke="#b9b9b9" stroke-width="1.2"/>
+<polygon points="273.2,142.6 267.4,153.2 261.4,145.2" fill="#b9b9b9"/>
+<rect x="173" y="198" width="30" height="16" fill="white"/>
+<text x="188" y="211" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">1.02</text>
+<line x1="171.0" y1="235.0" x2="269.0" y2="235.0" stroke="#b9b9b9" stroke-width="1.2"/>
+<polygon points="269.0,235.0 258.0,240.0 258.0,230.0" fill="#b9b9b9"/>
+<rect x="205" y="243" width="30" height="16" fill="white"/>
+<text x="220" y="256" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">2.12</text>
+<line x1="311.0" y1="130.0" x2="409.0" y2="130.0" stroke="#b9b9b9" stroke-width="1.2"/>
+<polygon points="409.0,130.0 398.0,135.0 398.0,125.0" fill="#b9b9b9"/>
+<rect x="345" y="106" width="30" height="16" fill="white"/>
+<text x="360" y="119" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">2.66</text>
+<line x1="306.8" y1="142.6" x2="413.2" y2="222.4" stroke="#d94040" stroke-width="3.4"/>
+<polygon points="413.2,222.4 401.4,219.8 407.4,211.8" fill="#d94040"/>
+<rect x="313" y="149" width="30" height="16" fill="white"/>
+<text x="328" y="162" text-anchor="middle" font-size="12" font-weight="700" fill="#d94040">1.43</text>
+<line x1="306.8" y1="222.4" x2="413.2" y2="142.6" stroke="#b9b9b9" stroke-width="1.2"/>
+<polygon points="413.2,142.6 407.4,153.2 401.4,145.2" fill="#b9b9b9"/>
+<rect x="313" y="198" width="30" height="16" fill="white"/>
+<text x="328" y="211" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">3.22</text>
+<line x1="311.0" y1="235.0" x2="409.0" y2="235.0" stroke="#b9b9b9" stroke-width="1.2"/>
+<polygon points="409.0,235.0 398.0,240.0 398.0,230.0" fill="#b9b9b9"/>
+<rect x="345" y="243" width="30" height="16" fill="white"/>
+<text x="360" y="256" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">0.73</text>
+<line x1="451.0" y1="130.0" x2="549.0" y2="130.0" stroke="#b9b9b9" stroke-width="1.2"/>
+<polygon points="549.0,130.0 538.0,135.0 538.0,125.0" fill="#b9b9b9"/>
+<rect x="485" y="106" width="30" height="16" fill="white"/>
+<text x="500" y="119" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">2.66</text>
+<line x1="446.8" y1="142.6" x2="553.2" y2="222.4" stroke="#b9b9b9" stroke-width="1.2"/>
+<polygon points="553.2,222.4 541.4,219.8 547.4,211.8" fill="#b9b9b9"/>
+<rect x="453" y="149" width="30" height="16" fill="white"/>
+<text x="468" y="162" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">1.43</text>
+<line x1="446.8" y1="222.4" x2="553.2" y2="142.6" stroke="#b9b9b9" stroke-width="1.2"/>
+<polygon points="553.2,142.6 547.4,153.2 541.4,145.2" fill="#b9b9b9"/>
+<rect x="453" y="198" width="30" height="16" fill="white"/>
+<text x="468" y="211" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">3.22</text>
+<line x1="451.0" y1="235.0" x2="549.0" y2="235.0" stroke="#d94040" stroke-width="3.4"/>
+<polygon points="549.0,235.0 538.0,240.0 538.0,230.0" fill="#d94040"/>
+<rect x="485" y="243" width="30" height="16" fill="white"/>
+<text x="500" y="256" text-anchor="middle" font-size="12" font-weight="700" fill="#d94040">0.73</text>
+<line x1="591.0" y1="130.0" x2="689.0" y2="130.0" stroke="#b9b9b9" stroke-width="1.2"/>
+<polygon points="689.0,130.0 678.0,135.0 678.0,125.0" fill="#b9b9b9"/>
+<rect x="625" y="106" width="30" height="16" fill="white"/>
+<text x="640" y="119" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">0.46</text>
+<line x1="586.8" y1="142.6" x2="693.2" y2="222.4" stroke="#b9b9b9" stroke-width="1.2"/>
+<polygon points="693.2,222.4 681.4,219.8 687.4,211.8" fill="#b9b9b9"/>
+<rect x="593" y="149" width="30" height="16" fill="white"/>
+<text x="608" y="162" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">2.81</text>
+<line x1="586.8" y1="222.4" x2="693.2" y2="142.6" stroke="#d94040" stroke-width="3.4"/>
+<polygon points="693.2,142.6 687.4,153.2 681.4,145.2" fill="#d94040"/>
+<rect x="593" y="198" width="30" height="16" fill="white"/>
+<text x="608" y="211" text-anchor="middle" font-size="12" font-weight="700" fill="#d94040">1.02</text>
+<line x1="591.0" y1="235.0" x2="689.0" y2="235.0" stroke="#b9b9b9" stroke-width="1.2"/>
+<polygon points="689.0,235.0 678.0,240.0 678.0,230.0" fill="#b9b9b9"/>
+<rect x="625" y="243" width="30" height="16" fill="white"/>
+<text x="640" y="256" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">2.12</text>
+<circle cx="150.0" cy="130.0" r="19" fill="#fbe3e3" stroke="#d94040" stroke-width="2.4" opacity="1"/>
+<text x="150" y="135" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">晴</text>
+<circle cx="150.0" cy="235.0" r="19" fill="white" stroke="#6f6d68" stroke-width="2.4" opacity="1"/>
+<text x="150" y="240" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">雨</text>
+<text x="150" y="70" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">第 1 天</text>
+<text x="150" y="290" text-anchor="middle" font-size="14" font-weight="700" fill="#2a78d6">沒帶傘</text>
+<circle cx="290.0" cy="130.0" r="19" fill="#fbe3e3" stroke="#d94040" stroke-width="2.4" opacity="1"/>
+<text x="290" y="135" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">晴</text>
+<circle cx="290.0" cy="235.0" r="19" fill="white" stroke="#6f6d68" stroke-width="2.4" opacity="1"/>
+<text x="290" y="240" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">雨</text>
+<text x="290" y="70" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">第 2 天</text>
+<text x="290" y="290" text-anchor="middle" font-size="14" font-weight="700" fill="#2a78d6">沒帶傘</text>
+<circle cx="430.0" cy="130.0" r="19" fill="white" stroke="#6f6d68" stroke-width="2.4" opacity="1"/>
+<text x="430" y="135" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">晴</text>
+<circle cx="430.0" cy="235.0" r="19" fill="#fbe3e3" stroke="#d94040" stroke-width="2.4" opacity="1"/>
+<text x="430" y="240" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">雨</text>
+<text x="430" y="70" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">第 3 天</text>
+<text x="430" y="290" text-anchor="middle" font-size="14" font-weight="700" fill="#2a78d6">帶傘</text>
+<circle cx="570.0" cy="130.0" r="19" fill="white" stroke="#6f6d68" stroke-width="2.4" opacity="1"/>
+<text x="570" y="135" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">晴</text>
+<circle cx="570.0" cy="235.0" r="19" fill="#fbe3e3" stroke="#d94040" stroke-width="2.4" opacity="1"/>
+<text x="570" y="240" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">雨</text>
+<text x="570" y="70" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">第 4 天</text>
+<text x="570" y="290" text-anchor="middle" font-size="14" font-weight="700" fill="#2a78d6">帶傘</text>
+<circle cx="710.0" cy="130.0" r="19" fill="#fbe3e3" stroke="#d94040" stroke-width="2.4" opacity="1"/>
+<text x="710" y="135" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">晴</text>
+<circle cx="710.0" cy="235.0" r="19" fill="white" stroke="#6f6d68" stroke-width="2.4" opacity="1"/>
+<text x="710" y="240" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">雨</text>
+<text x="710" y="70" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">第 5 天</text>
+<text x="710" y="290" text-anchor="middle" font-size="14" font-weight="700" fill="#2a78d6">沒帶傘</text>
+<text x="60" y="102" text-anchor="start" font-size="12" font-weight="700" fill="#d94040">0.62</text>
+<text x="60" y="207" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">2.53</text>
+<line x1="60.0" y1="130.0" x2="129.0" y2="130.0" stroke="#d94040" stroke-width="3.4"/>
+<polygon points="129.0,130.0 118.0,135.0 118.0,125.0" fill="#d94040"/>
+<line x1="60.0" y1="235.0" x2="129.0" y2="235.0" stroke="#b9b9b9" stroke-width="1.2"/>
+<polygon points="129.0,235.0 118.0,240.0 118.0,230.0" fill="#b9b9b9"/>
+<text x="60" y="294" text-anchor="start" font-size="13" font-weight="400" fill="#6f6d68">觀測</text>
+<text x="410" y="328" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">箭頭上的數字是 −log(機率)；紅線總和最小，也就是機率乘積最大</text>
+</svg>

@@ -289,7 +289,7 @@ $$
 
 ### Viterbi Algorithm
 
-用來找出最可能的單一路徑，也就是最可能的隱藏狀態序列。
+用來找出最可能的單一路徑，也就是最可能的隱藏狀態序列。取 $-\log$ 之後，它就是格狀圖上的最短路徑，例子與圖見 [`Shortest-Path.md` §8](Shortest-Path.md#8-最可能的序列也是最短路徑viterbi)。
 
 ### Baum-Welch Algorithm
 

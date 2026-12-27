@@ -1267,6 +1267,7 @@ $R$ 只有 1 到 3 個頂點時，位能本來就至少是 5。對滿足定理�
 | 歐拉迴路 | 多項式時間可判定 |
 | 完美配對（二分圖） | 多項式時間可解 |
 | 最小生成樹 | 多項式時間可解 |
+| 最短路徑（沒有負循環） | 多項式時間可解，見 [`Shortest-Path.md`](Shortest-Path.md) |
 | 圖著色（ $k\ge3$ ） | NP-complete |
 | 平面圖的 3 著色 | NP-complete |
 | 哈密頓路徑 | NP-complete |
@@ -1308,4 +1309,4 @@ $R$ 只有 1 到 3 個頂點時，位能本來就至少是 5。對滿足定理�
 - **記憶（未驗證）**：Euler 公式的證明與曲面上的版本、Tutte 多項式的對偶對稱證明與複雜度、Tutte 黃金恆等式與 Birkhoff 的歷史、Tait 的流等價、對偶的對偶、Ringel–Youngs 的虧格公式與 Heawood 地圖著色數、Whitney 的唯一性、Fáry 與 Tutte 定理、格點大小、平面性判定的線性時間演算法、四色定理的歷史（Appel–Haken 等）、放電規則的細節、Tait 等價的證明與年代、Kuratowski 與 Wagner 定理、五色定理的歷史與線性時間演算法、平面圖著色的複雜度、Cayley 公式與 Prüfer 序列的證明、矩陣樹定理、握手引理與歐拉迴路的充要條件的證明、偶度數圖的個數公式、Hall 定理、著色多項式、Mantel 定理、更大的 Ramsey 數、各圖論問題的複雜度分類。
 - **未涵蓋**：Euler 公式的證明、大於 6 個頂點的嵌入個數、色多項式的根位置理論與 Tutte 多項式、 $K_n$（ $n\ge8$ ）的嵌入構造、完整的放電規則與可約構形清單、擬陣的對偶、平面圖的嵌入演算法與曲面上的圖（環面等）、圖的譜、網路流與最小割、隨機圖的相變、用生成函數數樹（Cayley 的樹函數）、更一般的 Ramsey 理論。
 
-**相關筆記**：[`Combinatorics.md`](Combinatorics.md)（計數與 Ramsey）、[`Generating-Functions.md`](Generating-Functions.md)（生成函數與機率方法）、[`NP.md`](NP.md)（複雜度）、[`Matrix.md`](Matrix.md)（矩陣）。
+**相關筆記**：[`Combinatorics.md`](Combinatorics.md)（計數與 Ramsey）、[`Generating-Functions.md`](Generating-Functions.md)（生成函數與機率方法）、[`NP.md`](NP.md)（複雜度）、[`Matrix.md`](Matrix.md)（矩陣）、[`Shortest-Path.md`](Shortest-Path.md)（最短路徑）。
