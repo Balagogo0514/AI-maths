@@ -1,0 +1,10 @@
+flowchart TB
+    E1["編碼器 L1（高解析度）"] --> E2["編碼器 L2"]
+    E2 --> E3["編碼器 L3"]
+    E3 --> BN["瓶頸層 Bottleneck"]
+    BN --> D3["解碼器 L3"]
+    D3 --> D2["解碼器 L2"]
+    D2 --> D1["解碼器 L1（高解析度）"]
+    E1 -- "skip connection" --> D1
+    E2 -- "skip connection" --> D2
+    E3 -- "skip connection" --> D3

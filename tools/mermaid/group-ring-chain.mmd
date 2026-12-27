@@ -1,0 +1,11 @@
+flowchart TD
+    A["環 Ring<br/>(可不交換、可無單位元)"] --> B["含單位元的環<br/>Ring with 1"]
+    B --> C["交換環<br/>Commutative ring"]
+    B --> H["除環 Division ring<br/>(非零元皆可逆)"]
+    C --> D["整環 Integral domain<br/>(無零因子)"]
+    D --> E["唯一分解整環 UFD"]
+    E --> F["主理想整環 PID"]
+    F --> G["歐氏整環 Euclidean domain"]
+    G --> I["域 Field"]
+    H --> I
+    C --> I

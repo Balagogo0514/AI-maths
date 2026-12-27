@@ -12,6 +12,8 @@ $$
 
 本文會先區分 Euler 公式與 Euler 恆等式，再給出多種證明，包括泰勒展開、微分方程、矩陣旋轉，以及偏幾何的證明方式。
 
+> 標示「（已驗證）」者，是我用程式 [`tools/basics/check3.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check3.py) 算過的結果（隨機例子與數值計算，不是證明）；「搜尋」為查過來源、只讀搜尋摘要；其餘未標示的是標準說法，依記憶整理。更正紀錄與沒有涵蓋的部分見文末。
+
 ## 1. 什麼是 Euler 公式與 Euler 恆等式
 
 Euler 公式是
@@ -30,6 +32,14 @@ Euler 恆等式則是把 Euler 公式中的 $x$ 取成 $\pi$ 之後得到的特�
 $$
 e^{i\pi}+1=0
 $$
+
+**先說清楚 $e^{ix}$ 是什麼**：「 $e$ 自乘 $i x$ 次」沒有意義，所以要先定義。最常用的定義是級數
+
+$$
+e^{z}=\sum_{k=0}^{\infty}\frac{z^k}{k!}
+$$
+
+它對所有複數 $z$ 都收斂。下面各個證明用的都是這個定義，或與它等價的 $\lim_{n\to\infty}(1+z/n)^n$。
 
 兩者的關係是：
 
@@ -113,7 +123,7 @@ e^{ix}
 =1+ix-\frac{x^2}{2!}-i\frac{x^3}{3!}+\frac{x^4}{4!}+i\frac{x^5}{5!}-\cdots
 $$
 
-把實部與虛部分開：
+把實部與虛部分開（這個級數絕對收斂，所以可以重新排列各項）：
 
 $$
 e^{ix}
@@ -138,6 +148,15 @@ e^{ix}=\cos x+i\sin x
 $$
 
 這就證明了 Euler 公式。
+
+取 $x=\pi$，只加前幾項時的值（已驗證）：
+
+| 加到第幾次項 | 5 | 10 | 15 | 20 |
+|---|---|---|---|---|
+| 實部 | 0.1239 | −1.0018 | −1.000004 | −0.9999999999 |
+| 虛部 | 0.5240 | 0.0069 | $-8\times10^{-7}$ | $-5\times10^{-10}$ |
+
+前幾項看不出會靠近 $-1$，大約加到第 10 次項才明顯。
 
 ## 4. Euler 公式的證明二：微分方程
 
@@ -197,7 +216,7 @@ $$
 y'(x)=iy(x),\qquad y(0)=1
 $$
 
-由微分方程解的唯一性可知：
+由微分方程解的唯一性可知（也可以直接驗證： $e^{-ix}g(x)$ 的導數是 $-ie^{-ix}g+e^{-ix}\cdot ig=0$，所以它是常數，等於 $g(0)=1$）：
 
 $$
 f(x)=g(x)
@@ -261,8 +280,13 @@ $$
 
 這正是平面旋轉矩陣。
 
-另一方面，在複平面上，乘上 $e^{ix}$ 的作用也正是旋轉角 $x$。  
-因此，複數形式與矩陣形式其實在描述同一個旋轉：
+要從矩陣回到複數，不能直接說「乘上 $e^{ix}$ 就是旋轉角 $x$」，因為那正是要證明的事。改用下面的對應：
+
+$$
+a+bi\ \longleftrightarrow\ aI+bJ=\begin{pmatrix}a & -b\\ b & a\end{pmatrix}
+$$
+
+它保持加法與乘法（因為 $J^2=-I$ 對應 $i^2=-1$），也保持極限，所以級數 $e^{ix}$ 對應到 $e^{xJ}$。而 $e^{xJ}=(\cos x)I+(\sin x)J$ 對應的複數就是 $\cos x+i\sin x$，因此：
 
 $$
 e^{ix}=\cos x+i\sin x
@@ -293,8 +317,10 @@ $$
 接著看非常小的角度 $h$。由單位圓上的小角幾何可知，當 $h\to 0$ 時：
 
 $$
-\cos h \to 1,\qquad \sin h \sim h
+\cos h = 1+o(h),\qquad \sin h = h+o(h)
 $$
+
+（只知道 $\cos h\to1$ 還不夠，需要 $(\cos h-1)/h\to0$，證明見 [三角函數 §5.2](Trigonometric-Functions.md#52-兩個基本極限與弧度制)。）
 
 因此
 
@@ -331,6 +357,10 @@ $$
 $$
 \cos x+i\sin x=e^{ix}
 $$
+
+![(1+iπ/n) 的次方軌跡：n=5 與 n=10 明顯偏到圓外，n=100 幾乎貼著半圓](figures/euler-limit-path.svg)
+
+*圖：取 $x=\pi$，把 $1$ 連續乘 $n$ 次 $(1+i\pi/n)$ 的軌跡。每一步都會稍微變長，所以往外偏；終點與 $-1$ 的距離是 $1.393$（ $n=5$）、 $0.614$（ $n=10$）、 $0.051$（ $n=100$）、 $0.0049$（ $n=1000$），約為 $\pi^2/(2n)$。（已驗證）*
 
 這個證明的核心思想不是展開級數，而是：
 
@@ -434,27 +464,9 @@ $$
 - 指數形式的旋轉，走到角度 $\pi$
 - 正好抵達實軸上的 $-1$
 
-### 8.1 在 Markdown Preview Enhanced 中直接畫出幾何圖
+### 8.1 幾何圖：轉半圈到 $-1$
 
-如果要在 VS Code 的 Markdown Preview Enhanced 中直接顯示 Euler 恆等式的幾何圖，可以使用 `tikz` fenced code block。這不是一般數學公式，而是圖形語法：
-
-```tikz {showConsole=false}
-\begin{tikzpicture}[scale=2]
-  \draw[->, thick] (-1.25,0) -- (1.25,0) node[right] {$\Re$};
-  \draw[->, thick] (0,-1.25) -- (0,1.25) node[above] {$\Im$};
-
-  \draw[thick] (0,0) circle (1);
-  \draw[dashed] (0,0) -- (-1,0);
-
-  \fill (0,0) circle (0.02) node[below right] {$0$};
-  \fill (1,0) circle (0.025) node[below right] {$1$};
-  \fill (-1,0) circle (0.025) node[below left] {$-1=e^{i\pi}$};
-
-  \draw[->, blue, very thick] (0.28,0) arc[start angle=0,end angle=180,radius=0.28];
-  \node[blue] at (0,0.42) {$\pi$};
-  \node at (0.15,1.08) {$|z|=1$};
-\end{tikzpicture}
-```
+![單位圓上從 1 逆時針轉 π 到達 −1](figures/euler-pi.svg)
 
 這張圖表達的是：
 
@@ -466,27 +478,7 @@ $$
 
 如果先不把角度固定成 $\pi$，而是看一般角度 $x$，那麼單位圓上的點可以畫成：
 
-```tikz {showConsole=false}
-\begin{tikzpicture}[scale=2]
-  \draw[->, thick] (-0.2,0) -- (1.35,0) node[right] {$\Re$};
-  \draw[->, thick] (0,-0.2) -- (0,1.25) node[above] {$\Im$};
-
-  \draw[thick] (0,0) circle (1);
-  \draw[dashed] (0,0) -- (50:1);
-  \draw[dashed] (50:1) -- ({cos(50)},0);
-  \draw[dashed] (50:1) -- (0,{sin(50)});
-
-  \fill (0,0) circle (0.02) node[below left] {$0$};
-  \fill (50:1) circle (0.025) node[above right] {$e^{ix}=(\cos x,\sin x)$};
-
-  \draw[->, blue, thick] (0.28,0) arc[start angle=0,end angle=50,radius=0.28];
-  \node[blue] at (0.34,0.16) {$x$};
-
-  \node[below] at ({cos(50)},0) {$\cos x$};
-  \node[left] at (0,{sin(50)}) {$\sin x$};
-  \node at (0.85,0.95) {$|e^{ix}|=1$};
-\end{tikzpicture}
-```
+![單位圓上的點 e^(ix)，實部 cos x，虛部 sin x](figures/euler-general.svg)
 
 這張圖對應的是 Euler 公式：
 
@@ -547,6 +539,17 @@ $$
 很多所謂的幾何證明，實際上仍然會用到連續性、極限或小角近似。  
 它的差別不在於「完全不用分析」，而在於它把重點放在旋轉、單位圓與複平面的結構。
 
+### 10.4 實數的指數律不能全部照搬
+
+$e^{a+b}=e^ae^b$ 對複數仍成立，但下面兩件事不成立（已驗證）：
+
+- **指數相等，不代表次方相等**： $e^{2\pi i}=e^0=1$，但 $2\pi i\neq0$。所以 $\log(-1)$ 不只一個值， $i\pi$、 $3i\pi$、 $-i\pi$ 都可以。
+- **$(e^a)^b=e^{ab}$ 可能失敗**：取 $a=2\pi i$、 $b=1/2$，左邊是 $1^{1/2}=1$（取主值），右邊是 $e^{i\pi}=-1$。
+
+### 10.5 Euler 本人寫過這個恆等式嗎
+
+公式 $e^{ix}=\cos x+i\sin x$ 出自 Euler 1748 年的《Introductio》；更早的 1714 年，Cotes 已有對數形式的類似結果（搜尋：[維基百科](https://en.wikipedia.org/wiki/Euler%27s_formula)）。但有[論文](https://web1.pmf.ni.ac.rs/filomat-content/2025/39-6/39-6-13-25833.pdf)說 Euler 從未明確寫下 $e^{i\pi}=-1$（搜尋，只讀摘要，我沒有查原著）。
+
 ## 11. 總結
 
 Euler 公式
@@ -562,3 +565,20 @@ e^{i\pi}+1=0
 $$
 
 則是這個公式在 $x=\pi$ 時最精煉、最著名的特例。從泰勒展開、微分方程、矩陣旋轉到複平面幾何，不同證明方法都在說明同一件事：指數、三角函數與旋轉其實是同一個結構的不同語言。這也是為什麼 Euler 恆等式不只是漂亮，而是真正深刻。
+
+## 12. 更正紀錄、沒有涵蓋與相關筆記
+
+**這次更正的地方**
+
+| 位置 | 原文 | 更正 |
+|---|---|---|
+| §1 | 沒有說 $e^{ix}$ 的定義 | 補上級數定義 |
+| §5 | 用「乘上 $e^{ix}$ 就是旋轉」推出 Euler 公式 | 這是循環論證，改用 $a+bi\leftrightarrow aI+bJ$ 的對應 |
+| §6 | 由 $\cos h\to1$ 得到 $z(h)=1+ih+o(h)$ | 需要更強的 $\cos h=1+o(h)$ |
+| §8.1 | 標題與說明是某個編輯器外掛的用法 | 改成圖的標題 |
+
+原本 2 張 TikZ 圖在 GitHub 與網頁上只會顯示原始碼，已改成 SVG。
+
+**沒有涵蓋**：複對數的分支與黎曼面、 $e$ 與 $\pi$ 的無理性與超越性、四元數與旋轉群上的指數映射。
+
+**相關筆記**：[三角函數](Trigonometric-Functions.md)、[泰勒展開](Taylor.md)、[複變函數](Complex-Analysis.md)、[傅立葉級數](Fourier-Series.md)、[拉普拉斯變換](Laplace-Transform.md)。

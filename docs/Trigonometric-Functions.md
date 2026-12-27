@@ -4,6 +4,8 @@
 
 本文面向大學程度讀者，依序介紹三角函數的定義、基本性質、常用公式與證明、反三角函數與微積分關係，最後說明它們在 AI 與工程中的實際應用。
 
+> 標示「（已驗證）」者，是我用程式 [`tools/basics/check3.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check3.py) 算過的結果（隨機例子與數值計算，不是證明）；「搜尋」為查過來源、只讀搜尋摘要；其餘未標示的是標準說法，依記憶整理。更正紀錄與沒有涵蓋的部分見文末。
+
 ## 1. 為什麼需要三角函數？
 
 最早的三角函數來自測量。若已知一個角與一條邊，就能利用邊比求出其他邊長；這對天文、航海、測地都很重要。不過，三角函數的用途遠不只解三角形。
@@ -37,6 +39,8 @@ $$
 \sec\theta=\frac{1}{\cos\theta}=\frac{\text{斜邊}}{\text{鄰邊}},\qquad
 \csc\theta=\frac{1}{\sin\theta}=\frac{\text{斜邊}}{\text{對邊}}.
 $$
+
+（ $\cot\theta=1/\tan\theta$ 在 $90^\circ$ 不能直接用，因為 $\tan 90^\circ$ 沒有定義；但 $\cot 90^\circ=\cos 90^\circ/\sin 90^\circ=0$。）
 
 這套定義直觀，但只適用於 $0 < \theta < \pi/2$ 的銳角。若要處理鈍角、負角、超過 $360^\circ$ 的角，就需要更一般的定義。
 
@@ -72,57 +76,9 @@ $$
 
 *圖：單位圓定義下， $\cos\theta$ 是點 $P$ 在 $x$ 軸的投影， $\sin\theta$ 是在 $y$ 軸的投影。四個特殊點 $(1,0)$、 $(0,1)$、 $(-1,0)$、 $(0,-1)$ 分別對應 $\theta=0,\,\pi/2,\,\pi,\,3\pi/2$。*
 
-```tikz {showConsole=false}
-\begin{tikzpicture}[scale=2]
-  \draw[->, thick] (-0.2,0) -- (1.35,0) node[right] {$x$};
-  \draw[->, thick] (0,-0.2) -- (0,1.25) node[above] {$y$};
-
-  \draw[thick] (0,0) circle (1);
-  \draw[dashed] (0,0) -- (1,0);
-
-  \coordinate (P) at (50:1);
-  \draw[very thick, blue] (0,0) -- (P);
-  \draw[dashed] (P) -- ({cos(50)},0);
-  \draw[dashed] (P) -- (0,{sin(50)});
-
-  \fill (0,0) circle (0.02) node[below left] {$O$};
-  \fill (P) circle (0.025) node[above right] {$P(\cos\theta,\sin\theta)$};
-  \fill (1,0) circle (0.02) node[below right] {$1$};
-
-  \draw[->, blue, thick] (0.28,0) arc[start angle=0,end angle=50,radius=0.28];
-  \node[blue] at (0.36,0.18) {$\theta$};
-
-  \node[below] at ({cos(50)},0) {$\cos\theta$};
-  \node[left] at (0,{sin(50)}) {$\sin\theta$};
-  \node at (0.82,0.92) {$x^2+y^2=1$};
-\end{tikzpicture}
-```
-
 在這張圖中，點 $P$ 的水平座標是 $\cos\theta$，垂直座標是 $\sin\theta$。因此，三角函數不只是邊長比，也可以理解為單位圓上的座標函數。
 
-```tikz {showConsole=false}
-\begin{tikzpicture}[scale=2]
-  \draw[->, thick] (-0.2,0) -- (1.55,0) node[right] {$x$};
-  \draw[->, thick] (0,-0.2) -- (0,1.55) node[above] {$y$};
-
-  \draw[thick] (0,0) circle (1);
-  \draw[thick, orange] (1,-0.15) -- (1,1.45);
-
-  \coordinate (T) at (1,{tan(50)});
-  \draw[very thick, blue] (0,0) -- (T);
-
-  \fill (0,0) circle (0.02) node[below left] {$O$};
-  \fill (1,0) circle (0.02) node[below right] {$(1,0)$};
-  \fill (T) circle (0.025) node[above right] {$T$};
-
-  \draw[->, blue, thick] (0.28,0) arc[start angle=0,end angle=50,radius=0.28];
-  \node[blue] at (0.36,0.18) {$\theta$};
-
-  \draw[<->, red, thick] (1,0) -- (T);
-  \node[red, right] at (1,{tan(50)/2}) {$\tan\theta$};
-  \node[orange, right] at (1,1.32) {$x=1$};
-\end{tikzpicture}
-```
+![從原點出發的射線與直線 x=1 相交，高度就是 tan θ](figures/trig-tan.svg)
 
 在這張圖中，從原點出發的射線斜率是 $\tan\theta$，所以它可寫成 $y=(\tan\theta)x$。當這條射線與切線 $x=1$ 相交時，高度就等於 $\tan\theta$，這就是正切的幾何意義。
 
@@ -252,10 +208,10 @@ $$
 
 ### 4.2 畢氏恆等式
 
-由單位圓上點 $(\cos x,\sin x)$ 滿足
+由單位圓上點 $(u,v)=(\cos x,\sin x)$ 滿足
 
 $$
-x^2+y^2=1
+u^2+v^2=1
 $$
 
 可知
@@ -264,36 +220,7 @@ $$
 \cos^2 x+\sin^2 x=1.
 $$
 
-```tikz {showConsole=false}
-\begin{tikzpicture}[scale=2]
-  \draw[->, thick] (-0.2,0) -- (1.35,0) node[right] {$x$};
-  \draw[->, thick] (0,-0.2) -- (0,1.25) node[above] {$y$};
-
-  \draw[thick] (0,0) circle (1);
-  \draw[dashed] (0,0) -- (1,0);
-
-  \coordinate (P) at (50:1);
-  \coordinate (Q) at ({cos(50)},0);
-  \draw[very thick, blue] (0,0) -- (P);
-  \draw[very thick] (0,0) -- (Q);
-  \draw[very thick] (Q) -- (P);
-  \draw[dashed] (P) -- (Q);
-
-  \fill (0,0) circle (0.02) node[below left] {$O$};
-  \fill (P) circle (0.025) node[above right] {$P(\cos x,\sin x)$};
-  \fill (Q) circle (0.02);
-  \fill (1,0) circle (0.02) node[below right] {$1$};
-
-  \draw[->, blue, thick] (0.28,0) arc[start angle=0,end angle=50,radius=0.28];
-  \node[blue] at (0.36,0.18) {$x$};
-
-  \node[below] at (0.354,0) {$\cos x$};
-  \node[right] at (0.643,0.383) {$\sin x$};
-  \node[above left] at (0.354,0.421) {$1$};
-
-  \draw (0.643,0.06) -- ++(0.06,0) -- ++(0,-0.06);
-\end{tikzpicture}
-```
+![單位圓內的直角三角形：水平邊 cos x、垂直邊 sin x、斜邊 1](figures/trig-pythagoras.svg)
 
 在這張圖中，從原點到點 $P$ 的半徑長度是 $1$，水平邊與垂直邊分別是 $\cos x$ 與 $\sin x$。因此由畢氏定理立刻得到 $\cos^2 x+\sin^2 x=1$。
 
@@ -301,13 +228,13 @@ $$
 
 #### 證明
 
-單位圓的每一點都滿足方程
+單位圓的每一點 $(u,v)$ 都滿足方程（這裡用 $u,v$ 表示座標，避免和角度 $x$ 混淆）
 
 $$
-x^2+y^2=1.
+u^2+v^2=1.
 $$
 
-又由定義 $x=\cos x$、 $y=\sin x$，直接代入可得
+又由定義 $u=\cos x$、 $v=\sin x$，直接代入可得
 
 $$
 \cos^2 x+\sin^2 x=1.
@@ -315,13 +242,13 @@ $$
 
 證畢。
 
-若兩邊同除以 $\cos^2 x$，可得
+若 $\cos x\neq0$，兩邊同除以 $\cos^2 x$，可得
 
 $$
 1+\tan^2 x=\sec^2 x.
 $$
 
-若兩邊同除以 $\sin^2 x$，可得
+若 $\sin x\neq0$，兩邊同除以 $\sin^2 x$，可得
 
 $$
 1+\cot^2 x=\csc^2 x.
@@ -366,32 +293,7 @@ $$
 - $(1,0)$ 旋轉後變成 $(\cos\beta,\sin\beta)$；
 - $(0,1)$ 旋轉後變成 $(-\sin\beta,\cos\beta)$。
 
-```tikz {showConsole=false}
-\begin{tikzpicture}[scale=2]
-  \draw[->, thick] (-0.2,0) -- (1.3,0) node[right] {$x$};
-  \draw[->, thick] (0,-0.2) -- (0,1.25) node[above] {$y$};
-
-  \draw[thick] (0,0) circle (1);
-
-  \coordinate (P) at (35:1);
-  \coordinate (Q) at (75:1);
-
-  \draw[very thick, blue] (0,0) -- (P);
-  \draw[very thick, red] (0,0) -- (Q);
-
-  \fill (0,0) circle (0.02) node[below left] {$O$};
-  \fill (P) circle (0.025) node[right] {$P(\cos\alpha,\sin\alpha)$};
-  \fill (Q) circle (0.025) node[above right] {$Q(\cos(\alpha+\beta),\sin(\alpha+\beta))$};
-
-  \draw[->, blue, thick] (0.28,0) arc[start angle=0,end angle=35,radius=0.28];
-  \node[blue] at (0.34,0.12) {$\alpha$};
-
-  \draw[->, red, thick] (35:0.42) arc[start angle=35,end angle=75,radius=0.42];
-  \node[red] at (54:0.52) {$\beta$};
-
-  \node at (0.73,0.88) {$x^2+y^2=1$};
-\end{tikzpicture}
-```
+![單位圓上角度 α 的點 P 再逆時針旋轉 β 得到 Q](figures/trig-rotation-sum.svg)
 
 在這張圖中，點 $P$ 是單位圓上角度為 $\alpha$ 的點；將它逆時針旋轉 $\beta$ 後，得到點 $Q$。因此 $Q$ 一方面可寫成 $R(\beta)P$，另一方面又是角度為 $\alpha+\beta$ 的單位圓點，所以兩種表示法的座標必須一致。
 
@@ -451,7 +353,7 @@ $$
 
 #### 正切和差角公式
 
-若分母不為零，則
+若 $\tan\alpha$、 $\tan\beta$ 都有定義，且分母不為零，則
 
 $$
 \tan(\alpha+\beta)
@@ -487,45 +389,7 @@ $$
 \cos 2x=\cos^2 x-\sin^2 x.
 $$
 
-```tikz {showConsole=false}
-\begin{tikzpicture}[scale=2]
-  \draw[->, thick] (-0.2,0) -- (1.35,0) node[right] {$x$};
-  \draw[->, thick] (0,-0.2) -- (0,1.25) node[above] {$y$};
-
-  \draw[thick] (0,0) circle (1);
-
-  \coordinate (P) at (30:1);
-  \coordinate (Q) at (60:1);
-  \coordinate (Px) at ({cos(30)},0);
-  \coordinate (Py) at (0,{sin(30)});
-  \coordinate (Qx) at ({cos(60)},0);
-  \coordinate (Qy) at (0,{sin(60)});
-
-  \draw[very thick, blue] (0,0) -- (P);
-  \draw[very thick, red] (0,0) -- (Q);
-
-  \draw[dashed] (P) -- (Px);
-  \draw[dashed] (P) -- (Py);
-  \draw[dashed] (Q) -- (Qx);
-  \draw[dashed] (Q) -- (Qy);
-
-  \fill (0,0) circle (0.02) node[below left] {$O$};
-  \fill (P) circle (0.025) node[below right] {$P(\cos x,\sin x)$};
-  \fill (Q) circle (0.025) node[above right] {$Q(\cos 2x,\sin 2x)$};
-
-  \draw[->, blue, thick] (0.24,0) arc[start angle=0,end angle=30,radius=0.24];
-  \node[blue] at (0.29,0.09) {$x$};
-
-  \draw[->, red, thick] (0.42,0) arc[start angle=0,end angle=60,radius=0.42];
-  \node[red] at (0.32,0.31) {$2x$};
-
-  \node[below] at (Px) {$\cos x$};
-  \node[left] at (Py) {$\sin x$};
-  \node[below left] at (Qx) {$\cos 2x$};
-  \node[left] at (Qy) {$\sin 2x$};
-  \node[above left] at (0.27,0.47) {$1$};
-\end{tikzpicture}
-```
+![單位圓上角度 x 與 2x 的兩點及其座標](figures/trig-double.svg)
 
 在這張圖中，點 $Q$ 是單位圓上角度為 $2x$ 的點，因此它的座標直接給出 $\cos 2x$ 與 $\sin 2x$。又因為 $2x=x+x$，把上一節和角公式中的 $\alpha=\beta=x$ 代入，就得到 $\sin 2x=2\sin x\cos x$ 與 $\cos 2x=\cos^2 x-\sin^2 x$。
 
@@ -597,41 +461,7 @@ $$
 \cos^2\frac{x}{2}=\frac{1+\cos x}{2}.
 $$
 
-```tikz {showConsole=false}
-\begin{tikzpicture}[scale=2]
-  \draw[->, thick] (-0.15,0) -- (1.28,0) node[right] {$x$};
-  \draw[->, thick] (0,-0.15) -- (0,1.15) node[above] {$y$};
-
-  \draw[thick] (0,0) circle (1);
-
-  \coordinate (O) at (0,0);
-  \coordinate (A) at (1,0);
-  \coordinate (B) at (60:1);
-  \coordinate (M) at ({(1+cos(60))/2},{sin(60)/2});
-
-  \draw[very thick, blue] (O) -- (A);
-  \draw[very thick, blue] (O) -- (B);
-  \draw[very thick] (A) -- (B);
-  \draw[very thick, red] (O) -- (M);
-
-  \fill (O) circle (0.02) node[below left] {$O$};
-  \fill (A) circle (0.02) node[below right] {$A(1,0)$};
-  \fill (B) circle (0.025) node[above right] {$B(\cos x,\sin x)$};
-  \fill (M) circle (0.02) node[right] {$M$};
-
-  \draw[->, blue, thick] (0.24,0) arc[start angle=0,end angle=30,radius=0.24];
-  \draw[->, blue, thick] (30:0.31) arc[start angle=30,end angle=60,radius=0.31];
-  \node[blue] at (15:0.36) {$\frac{x}{2}$};
-  \node[blue] at (45:0.43) {$\frac{x}{2}$};
-
-  \node[below] at (0.5,0) {$1$};
-  \node[left] at (0.42,0.73) {$1$};
-  \node[above left] at (0.38,0.19) {$OM=\cos\frac{x}{2}$};
-  \node[below] at (0.86,0.20) {$AM=\sin\frac{x}{2}$};
-
-  \node[align=left, scale=0.8] at (1.52,0.74) {$OM^2=\frac{1+\cos x}{2}$\\ $AM^2=\frac{1-\cos x}{2}$};
-\end{tikzpicture}
-```
+![等腰三角形 OAB 中，弦 AB 的中點 M 把頂角 x 平分](figures/trig-half.svg)
 
 在等腰三角形 $OAB$ 中，弦 $AB$ 的中點 $M$ 會把頂角 $x$ 平分成兩個 $x/2$，因此 $OMA$ 是關鍵直角三角形。由 $OA=1$、 $OM=\cos(x/2)$、 $AM=\sin(x/2)$，再配合中點的長度關係，可得到 $\cos^2\frac{x}{2}=\frac{1+\cos x}{2}$ 與 $\sin^2\frac{x}{2}=\frac{1-\cos x}{2}$。
 
@@ -673,7 +503,11 @@ $$
 $$
 
 $$
-\cos A+\cos B=2\cos\frac{A+B}{2}\cos\frac{A-B}{2}.
+\cos A+\cos B=2\cos\frac{A+B}{2}\cos\frac{A-B}{2},
+$$
+
+$$
+\cos A-\cos B=-2\sin\frac{A+B}{2}\sin\frac{A-B}{2}.
 $$
 
 #### 證明示例
@@ -718,6 +552,8 @@ $$
 
 這種變形在積分中非常常見。
 
+本節所有公式都用 1,000 組隨機角代入過，左右兩邊相差不到 $10^{-11}$（已驗證；這是檢查有沒有抄錯，不是證明）。
+
 ## 5. 反三角函數與微積分關係
 
 ### 5.1 反三角函數的主值
@@ -737,8 +573,17 @@ y=\arcsin x \iff \sin y=x,\quad y\in\left[-\frac{\pi}{2},\frac{\pi}{2}\right],
 $$
 
 $$
+y=\arccos x \iff \cos y=x,\quad y\in[0,\pi],
+$$
+
+$$
 y=\arctan x \iff \tan y=x,\quad y\in\left(-\frac{\pi}{2},\frac{\pi}{2}\right).
 $$
+
+**兩個常見陷阱（已驗證）**
+
+- $\sin(\arcsin x)=x$ 永遠成立，但 $\arcsin(\sin x)=x$ 只在主值區間內成立。例如 $\arcsin(\sin 2)=\pi-2\approx1.142$，不是 $2$。
+- 由座標 $(x,y)$ 求角度時，用 $\arctan(y/x)$ 會分不出相反的兩個方向： $(-1,-1)$ 會得到 $45^\circ$，正確是 $-135^\circ$。程式裡要用 `atan2(y, x)`。
 
 ### 5.2 兩個基本極限與弧度制
 
@@ -752,65 +597,9 @@ $$
 \lim_{h\to 0}\frac{\cos h-1}{h}=0.
 $$
 
-```tikz {showConsole=false}
-\begin{tikzpicture}[scale=1.8]
-  \begin{scope}[shift={(0,2.0)}]
-    \draw[->, thick] (-1.15,0) -- (1.35,0);
-    \draw[->, thick] (0,-1.05) -- (0,1.2);
-    \draw[thick] (0,0) circle (1);
+![上：弧長等於 h；下：三塊面積夾出 sin h < h < tan h](figures/trig-limit.svg)
 
-    \coordinate (A) at (0:1);
-    \coordinate (B) at (35:1);
-
-    \draw[very thick, blue] (0,0) -- (A);
-    \draw[very thick, blue] (0,0) -- (B);
-    \draw[very thick, orange] (A) arc[start angle=0,end angle=35,radius=1];
-
-    \fill (0,0) circle (0.02) node[below left] {$O$};
-    \fill (A) circle (0.02);
-    \fill (B) circle (0.02);
-
-    \draw[->, blue, thick] (0.24,0) arc[start angle=0,end angle=35,radius=0.24];
-    \node[blue] at (0.30,0.10) {$h$};
-    \node[orange] at (17:1.16) {$h$};
-    \node at (0.55,0.83) {$1$};
-    \node[align=left, scale=0.75] at (1.43,0.35) {$r=1$\\ $s=h$};
-  \end{scope}
-
-  \begin{scope}[shift={(0,-0.2)}]
-    \draw[->, thick] (-1.15,0) -- (1.55,0) node[right] {$x$};
-    \draw[->, thick] (0,-0.15) -- (0,1.15) node[above] {$y$};
-    \draw[thick] (0,0) circle (1);
-    \draw[thick, orange] (1,-0.08) -- (1,0.82);
-
-    \coordinate (P) at (35:1);
-    \coordinate (Px) at ({cos(35)},0);
-    \coordinate (T) at (1,{tan(35)});
-
-    \draw[very thick, blue] (0,0) -- (P);
-    \draw[very thick, red] (0,0) -- (T);
-    \draw[dashed] (P) -- (Px);
-
-    \fill (0,0) circle (0.02) node[below left] {$O$};
-    \fill (P) circle (0.02);
-    \fill (T) circle (0.02);
-
-    \draw[->, blue, thick] (0.24,0) arc[start angle=0,end angle=35,radius=0.24];
-    \node[blue] at (0.30,0.10) {$h$};
-    \node at (17:1.12) {$h$};
-
-    \draw[<->, teal, thick] (Px) -- (P);
-    \node[teal, right] at (0.82,0.30) {$\sin h$};
-
-    \draw[<->, red, thick] (1,0) -- (T);
-    \node[red, right] at (1,0.34) {$\tan h$};
-
-    \node[align=left, scale=0.75] at (1.52,0.72) {$\sin h < h < \tan h$\\ $1<\frac{h}{\sin h}<\frac{1}{\cos h}$};
-  \end{scope}
-\end{tikzpicture}
-```
-
-在這張圖中，上半板表示在單位圓裡若角度用弧度表示，角 $h$ 對應的弧長就是 $h$ 本身；下半板則呈現 $\sin h < h < \tan h$ 的幾何夾擠，因此可進一步推出 $1 < \frac{h}{\sin h} < \frac{1}{\cos h}$，在 $h\to 0$ 時夾出 $\frac{\sin h}{h}\to 1$。
+在這張圖中，上半板表示在單位圓裡若角度用弧度表示，角 $h$ 對應的弧長就是 $h$ 本身；下半板則呈現 $0<h<\pi/2$ 時 $\sin h < h < \tan h$ 的幾何夾擠（比較三塊面積），因此可進一步推出 $1 < \frac{h}{\sin h} < \frac{1}{\cos h}$，在 $h\to 0$ 時夾出 $\frac{\sin h}{h}\to 1$。 $h<0$ 時， $\sin h/h$ 是偶函數，結果相同。
 
 第一個極限若用幾何夾擠可以證明，第二個則可由
 
@@ -827,7 +616,7 @@ $$
 \to 1\cdot 0=0.
 $$
 
-這裡的極限值依賴弧度制。若用角度制，上式不會等於 $1$。
+第一個極限依賴弧度制：若 $h$ 用角度表示， $\sin h/h\to\pi/180\approx0.01745$，不是 $1$。第二個極限則不受影響，用角度制仍是 $0$（已驗證）。
 
 ### 5.3 $\sin x,\cos x,\tan x$ 的導數
 
@@ -1027,6 +816,8 @@ $$
 \int \frac{1}{1+x^2}\,dx=\arctan x+C.
 $$
 
+前兩式看似不同，其實只差常數： $\arcsin x+\arccos x=\pi/2$（已驗證），所以兩個 $C$ 不是同一個數。
+
 ## 6. AI 與工程中的應用
 
 三角函數在 AI 中最常見的角色，不是「拿來解三角形」，而是「拿來表示週期、相位、位置與方向」。
@@ -1054,6 +845,8 @@ $$
 2. 特徵被放到單位圓上，尺度穩定。
 3. 相位差會以幾何方式反映在向量角度上。
 
+兩個都要用：只用 $\sin$ 的話，3 點與 9 點的值相同，模型分不出來（已驗證）。
+
 #### 例 3：一天中的小時編碼
 
 若 $t$ 表示一天中的小時數， $T=24$，則
@@ -1062,52 +855,15 @@ $$
 \phi(t)=\left(\sin\frac{2\pi t}{24},\ \cos\frac{2\pi t}{24}\right).
 $$
 
-此時 $t=23$ 和 $t=0$ 在平面上會落在彼此接近的位置，而不會像直接使用數值時相差 23。
+此時 $t=23$ 和 $t=0$ 在平面上會落在彼此接近的位置，而不會像直接使用數值時相差 23。圓上的距離是 $0.261$，和 0 點到 1 點一樣；最遠的 12 點則是 $2$（已驗證）。
 
-```tikz {showConsole=false}
-\begin{tikzpicture}[scale=2.1]
-  \draw[->, thick] (-1.25,0) -- (1.35,0) node[right] {$x$};
-  \draw[->, thick] (0,-1.25) -- (0,1.25) node[above] {$y$};
-  \draw[thick] (0,0) circle (1);
-
-  \coordinate (O) at (0,0);
-  \coordinate (Tzero) at (90:1);
-  \coordinate (Ttwentythree) at (105:1);
-  \coordinate (Aone) at (1:1);
-  \coordinate (Athreefivenine) at (-1:1);
-
-  \draw[very thick, blue] (O) -- (Tzero);
-  \draw[very thick, blue] (O) -- (Ttwentythree);
-  \draw[very thick, red] (O) -- (Aone);
-  \draw[very thick, red] (O) -- (Athreefivenine);
-
-  \fill (O) circle (0.02) node[below left] {$O$};
-  \fill[blue] (Tzero) circle (0.02) node[above] {$t=0$};
-  \fill[blue] (Ttwentythree) circle (0.02) node[above left] {$t=23$};
-  \fill[red] (Aone) circle (0.02) node[above right] {$1^\circ$};
-  \fill[red] (Athreefivenine) circle (0.02) node[below right] {$359^\circ$};
-
-  \draw[->, blue, thick] (104:0.74) arc[start angle=104,end angle=91,radius=0.74];
-  \draw[->, red, thick] (-1:0.82) arc[start angle=-1,end angle=1,radius=0.82];
-
-  \node[blue, scale=0.72] at (0.00,0.58) {$1$ hour apart};
-  \node[blue, scale=0.68] at (-1.34,0.84) {$\phi(t)=\left(\sin\frac{2\pi t}{24},\cos\frac{2\pi t}{24}\right)$};
-  \node[blue, align=left, scale=0.68] at (-1.42,0.48) {numeric gap: $23$ vs $0$\\ cyclic neighbors};
-
-  \node[red, scale=0.72] at (0.68,0.12) {$2^\circ$ apart};
-  \node[red, scale=0.70] at (1.30,-0.56) {$(\cos\theta,\sin\theta)$};
-  \node[red, align=left, scale=0.68] at (1.33,-0.92) {numeric gap: $359^\circ$ vs $1^\circ$\\ directional neighbors};
-
-  \node[align=left, scale=0.66] at (-1.34,-0.58) {$(\sin,\cos)$ order\\ puts $t=0$ at the top};
-  \node[align=left, scale=0.66] at (1.30,0.78) {$(\cos,\sin)$ order\\ puts $0^\circ$ at the right};
-\end{tikzpicture}
-```
+![上：24 小時排在圓上，23 與 0 相鄰；下：359° 與 1° 相鄰](figures/trig-cyclic.svg)
 
 把週期時間或方向角改寫成正弦餘弦對，會把原本有邊界斷裂的一維數值，轉成單位圓上的二維連續表示，因此週期起點與終點、接近的方向角，都會在幾何上保持接近。
 
 ### 6.2 Fourier features 與頻率表示
 
-神經網路對低頻函數通常較容易擬合，對高頻細節則可能較慢。為了讓模型更容易表示快速變化，可以先把輸入映射成多個不同頻率的正弦餘弦特徵，例如
+神經網路對低頻函數通常較容易擬合，對高頻細節則可能較慢，這種現象稱為 spectral bias（搜尋，來源同下方論文）。為了讓模型更容易表示快速變化，可以先把輸入映射成多個不同頻率的正弦餘弦特徵，例如
 
 $$
 \gamma(x)=
@@ -1118,37 +874,18 @@ $$
 \bigr].
 $$
 
-```tikz {showConsole=false}
-\begin{tikzpicture}[x=8cm,y=1.15cm]
-  \draw[->, thick] (-0.03,2.15) -- (1.08,2.15) node[right] {$x$};
-  \draw[->, thick] (-0.03,0.85) -- (1.08,0.85) node[right] {$x$};
-  \draw[->, thick] (-0.03,-0.45) -- (1.08,-0.45) node[right] {$x$};
-
-  \draw[blue, very thick, samples=120, domain=0:1]
-    plot (\x,{2.15 + 0.34*sin(360*\x)});
-  \draw[red, very thick, samples=180, domain=0:1]
-    plot (\x,{0.85 + 0.22*sin(1440*\x)});
-  \draw[orange!85!black, very thick, samples=180, domain=0:1]
-    plot (\x,{-0.45 + 0.34*sin(360*\x) + 0.22*sin(1440*\x)});
-
-  \node[blue, anchor=west] at (0.02,2.62) {$\sin(2\pi x)$};
-  \node[blue!70!black, anchor=west, scale=0.8] at (0.40,2.62) {low frequency: overall trend};
-
-  \node[red, anchor=west] at (0.02,1.32) {$0.35\sin(8\pi x)$};
-  \node[red!70!black, anchor=west, scale=0.8] at (0.44,1.32) {high frequency: fine detail};
-
-  \node[orange!85!black, anchor=west] at (0.02,0.22) {combined signal};
-  \node[black, anchor=west, scale=0.8] at (0.40,0.22) {$\sin(2\pi x)+0.35\sin(8\pi x)$};
-
-  \node[below] at (0,-0.45) {$0$};
-  \node[below] at (1,-0.45) {$1$};
-
-  \node[align=left, scale=0.78] at (0.80,-1.02)
-    {adding the high-frequency term\\ reveals finer local variation};
-\end{tikzpicture}
-```
+![低頻波、高頻波與兩者相加的訊號](figures/trig-fourier.svg)
 
 低頻成分先描述整體輪廓，高頻成分再補上局部細節；把輸入映射到多個不同頻率的正弦餘弦特徵後，模型會更容易表示快速變化的訊號。
+
+**小實驗（已驗證）**：讓兩層、每層 64 個 tanh 的小網路去擬合圖中的 $\sin(2\pi x)+0.35\sin(8\pi x)$，看高頻那一項學到幾成（3 次平均）：
+
+| 訓練步數 | 300 | 1,000 | 3,000 |
+|---|---|---|---|
+| 直接輸入 $x$ | 17% | 68% | 96% |
+| 先轉成 Fourier 特徵 | 100% | 100% | 100% |
+
+兩者的低頻項在 300 步時都已學到 98% 以上，差別只在高頻。不過這個例子對 Fourier 特徵很有利：我給的頻率 $b=1,2,4,8$ 剛好包含答案的 1 與 4。實際問題不知道頻率，要自己調；[Fourier features 論文](https://arxiv.org/abs/2006.10739)也指出，頻率的大小決定模型偏向欠擬合或過擬合（搜尋）。
 
 這種表示稱為 Fourier features。其核心想法是：
 
@@ -1172,6 +909,16 @@ $$
 
 這種表示同時使用不同頻率，使模型可以在不同尺度上感知位置差異。從數學角度看，它利用了三角函數天然適合表示相位與頻率的特性。
 
+更具體地說，把位置往後移 $k$，每一對 $(\sin,\cos)$ 就是旋轉一個只和 $k$ 有關的角度（令 $\omega_i=10000^{-2i/d}$）：
+
+$$
+\begin{pmatrix}\sin\omega_i(\text{pos}+k)\\ \cos\omega_i(\text{pos}+k)\end{pmatrix}
+=\begin{pmatrix}\cos\omega_i k & \sin\omega_i k\\ -\sin\omega_i k & \cos\omega_i k\end{pmatrix}
+\begin{pmatrix}\sin\omega_i\text{pos}\\ \cos\omega_i\text{pos}\end{pmatrix}.
+$$
+
+這就是和角公式（已驗證）。把「旋轉」直接用在 Q 與 K 上，就是 [RoPE](KV-Cache.md#142-rope旋轉位置編碼現代主流)。
+
 ### 6.4 為什麼常用 $(\cos\theta,\sin\theta)$ 或 $(\sin\theta,\cos\theta)$ 取代直接用角度？
 
 在機器學習與機器人中，若要預測方向角 $\theta$，直接回歸一個角度值常會遇到環狀不連續問題。例如：
@@ -1179,13 +926,15 @@ $$
 - $1^\circ$ 和 $359^\circ$ 的幾何方向非常接近；
 - 但若直接用數值比較，它們差了 $358^\circ$。
 
+連平均都會出錯：兩者數值平均是 $180^\circ$，剛好指向反方向；先平均向量再取角度，才得到 $0^\circ$（已驗證）。
+
 改用一對週期特徵，例如
 
 $$
 (\cos\theta,\sin\theta)
 $$
 
-後，方向資訊會被嵌入到單位圓上，鄰近方向會在向量空間中保持鄰近。實作時用 $(\sin\theta,\cos\theta)$ 或 $(\cos\theta,\sin\theta)$ 都可以，重點是保持一致。這對方向估計、姿態預測、循環時間表示都非常實用。這和 `6.1` 的時間週期編碼是同一個想法：都是把環狀變數嵌入單位圓，只是實作時可能採用不同的座標排列慣例。
+後，方向資訊會被嵌入到單位圓上，鄰近方向會在向量空間中保持鄰近。實作時用 $(\sin\theta,\cos\theta)$ 或 $(\cos\theta,\sin\theta)$ 都可以，重點是保持一致。把模型輸出的 $(c,s)$ 換回角度時用 `atan2(s, c)`，輸出不必剛好在單位圓上。這對方向估計、姿態預測、循環時間表示都非常實用。這和 `6.1` 的時間週期編碼是同一個想法：都是把環狀變數嵌入單位圓，只是實作時可能採用不同的座標排列慣例。
 
 ### 6.5 2D 旋轉矩陣與座標變換
 
@@ -1206,36 +955,7 @@ y
 \end{pmatrix}.
 $$
 
-```tikz {showConsole=false}
-\begin{tikzpicture}[scale=2.1]
-  \draw[->, thick] (-0.18,0) -- (1.42,0) node[right] {$x$-axis};
-  \draw[->, thick] (0,-0.18) -- (0,1.28) node[above] {$y$-axis};
-
-  \coordinate (O) at (0,0);
-  \coordinate (P) at (1.00,0.55);
-  \coordinate (Q) at (0.50,1.02);
-
-  \draw[very thick] (O) -- (P);
-  \draw[very thick, blue] (O) -- (Q);
-
-  \draw[dashed] (P) -- (1.00,0);
-  \draw[dashed] (P) -- (0,0.55);
-  \draw[dashed, blue] (Q) -- (0.50,0);
-  \draw[dashed, blue] (Q) -- (0,1.02);
-
-  \fill (O) circle (0.02) node[below left] {$O$};
-  \fill (P) circle (0.02) node[right] {$P(x,y)$};
-  \fill[blue] (Q) circle (0.02) node[above right] {$P'(x',y')$};
-
-  \node[below] at (1.00,0) {$x$};
-  \node[left] at (0,0.55) {$y$};
-  \node[below, blue] at (0.50,0) {$x'$};
-  \node[left, blue] at (0,1.02) {$y'$};
-
-  \draw[->, purple, thick] (29:0.34) arc[start angle=29,end angle=64,radius=0.34];
-  \node[purple] at (47:0.48) {$\theta$};
-\end{tikzpicture}
-```
+![點 P 旋轉 θ 後到 P′，長度不變、座標改變](figures/trig-rotate-point.svg)
 
 旋轉矩陣可以看成把向量整體逆時針轉過 $\theta$；同一個點在旋轉前後長度不變，但它在座標軸上的投影會改變，因此得到新的座標 $(x',y')$。
 
@@ -1250,7 +970,7 @@ $$
 
 - 電腦圖學中的物件旋轉
 - 機器人中的平面位姿更新
-- SLAM 與座標系轉換
+- SLAM 與座標系轉換（座標軸轉 $\theta$、點不動時，要用反方向 $R(-\theta)$，這是常見的正負號錯誤）
 - 影像與點雲的剛體變換
 
 #### 例 4：旋轉 $(1,0)$
@@ -1270,28 +990,7 @@ $$
 
 在圖學與機器人中，方向通常不是孤立存在，而是與位置、速度、角速度、感測器量測一起出現。
 
-```tikz
-\begin{tikzpicture}[scale=2.1]
-  \draw[->, thick] (-0.15,0) -- (1.55,0) node[right] {$x$};
-  \draw[->, thick] (0,-0.15) -- (0,1.28) node[above] {$y$};
-
-  \coordinate (P) at (0.52,0.38);
-  \coordinate (H) at ({0.52+0.66*cos(35)},{0.38+0.66*sin(35)});
-
-  \begin{scope}[shift={(0.52,0.38)}, rotate=35]
-    \fill[gray!35] (0.11,0) -- (-0.08,0.06) -- (-0.04,0) -- (-0.08,-0.06) -- cycle;
-    \draw[gray!70] (0.11,0) -- (-0.08,0.06) -- (-0.04,0) -- (-0.08,-0.06) -- cycle;
-  \end{scope}
-
-  \fill (P) circle (0.02) node[below left] {$p=(x,y)$};
-  \draw[->, very thick, blue] (P) -- (H);
-  \node[blue, above right] at (1.02,0.86) {$(\cos\theta,\sin\theta)$};
-
-  \draw[dashed, gray] (P) -- (0.76,0.38);
-  \draw[->, purple, thick] (0.70,0.38) arc[start angle=0,end angle=35,radius=0.18];
-  \node[purple] at ({0.52+0.29*cos(17)},{0.38+0.29*sin(17)}) {$\theta$};
-\end{tikzpicture}
-```
+![機器人位置 p、朝向向量與左方向量](figures/trig-heading.svg)
 
 在機器人與圖學中，朝向角 $\theta$ 常先轉成方向向量 $(\cos\theta,\sin\theta)$，再用來描述前進方向、控制更新或局部座標軸的朝向。
 
@@ -1329,6 +1028,7 @@ $$
 | 差角公式 | $\cos(\alpha-\beta)=\cos\alpha\cos\beta+\sin\alpha\sin\beta$ |
 | 倍角公式 | $\sin 2x=2\sin x\cos x$ |
 | 倍角公式 | $\cos 2x=\cos^2 x-\sin^2 x=2\cos^2 x-1=1-2\sin^2 x$ |
+| 和差化積 | $\cos A-\cos B=-2\sin\dfrac{A+B}{2}\sin\dfrac{A-B}{2}$（其餘見 §4.6） |
 | 半角公式 | $\sin^2\dfrac{x}{2}=\dfrac{1-\cos x}{2}$， $\cos^2\dfrac{x}{2}=\dfrac{1+\cos x}{2}$ |
 | 導數 | $(\sin x)'=\cos x$， $(\cos x)'=-\sin x$， $(\tan x)'=\sec^2 x$ |
 | 反函數導數 | $(\arcsin x)'=\dfrac{1}{\sqrt{1-x^2}}$， $(\arccos x)'=-\dfrac{1}{\sqrt{1-x^2}}$， $(\arctan x)'=\dfrac{1}{1+x^2}$ |
@@ -1336,3 +1036,23 @@ $$
 | 反三角積分 | $\int \dfrac{1}{\sqrt{1-x^2}}\,dx=\arcsin x+C=-\arccos x+C$， $\int \dfrac{1}{1+x^2}\,dx=\arctan x+C$ |
 
 若把本篇濃縮成一句話，可以說：三角函數是把「角度」轉成「可運算的座標與訊號」的語言，而這正是它在數學、AI 與工程中持續重要的原因。
+
+## 8. 更正紀錄、沒有涵蓋與相關筆記
+
+**這次更正的地方**
+
+| 位置 | 原文 | 更正 |
+|---|---|---|
+| §4.2 | 同一個 $x$ 既是角度又是座標（ $x=\cos x$） | 座標改用 $u,v$ |
+| §4.2、§4.3 | 沒寫除法與 $\tan$ 的條件 | 補上 $\cos x\neq0$ 等條件 |
+| §4.6 | 和差化積缺 $\cos A-\cos B$ | 補上 |
+| §5.1 | 主值定義缺 $\arccos$ | 補上 |
+| §5.2 | 用角度制時「上式不會等於 $1$」，但上式的極限是 $0$ | 只有 $\sin h/h$ 受影響， $(\cos h-1)/h$ 仍趨近 $0$ |
+| §5.2 | $\sin h<h<\tan h$ 沒寫範圍 | 補上 $0<h<\pi/2$ |
+| §6.2 的圖 | 標示 $0.35\sin(8\pi x)$，畫出來的比例卻約 $0.65$ | 按公式重畫 |
+
+原本 11 張 TikZ 圖在 GitHub 與網頁上只會顯示原始碼：10 張改成 SVG，1 張和 §2.2 的單位圓圖重複，已合併。
+
+**沒有涵蓋**：正弦定理與餘弦定理、球面三角、雙曲函數、三角函數的級數定義（見 [泰勒展開](Taylor.md)）、三維旋轉與四元數。
+
+**相關筆記**：[歐拉恆等式](Euler-Identity.md)、[傅立葉級數](Fourier-Series.md)、[泰勒展開](Taylor.md)、[複變函數](Complex-Analysis.md)、[KV Cache 與位置編碼](KV-Cache.md)。

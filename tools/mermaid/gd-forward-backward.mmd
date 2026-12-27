@@ -1,0 +1,23 @@
+flowchart TB
+    subgraph FWD["前向傳播（Forward Pass）：計算輸出"]
+        direction TB
+        X["輸入 x"] --> Z1["z₁ = W₁·x"]
+        Z1 --> A1["a₁ = φ(z₁)"]
+        A1 --> Z2["z₂ = W₂·a₁"]
+        Z2 --> A2["a₂ = φ(z₂)"]
+        A2 --> L["損失 L"]
+    end
+
+    subgraph BWD["反向傳播（Backward Pass）：計算梯度"]
+        direction TB
+        dL["dL/da₂"] --> dZ2["dL/dz₂ = δ₂"]
+        dZ2 --> dA1["dL/da₁ = W₂ᵀ·δ₂"]
+        dA1 --> dZ1["dL/dz₁ = δ₁"]
+        dZ1 --> dX["dL/dx"]
+        dZ2 -.-> dW2["dL/dW₂ = δ₂·a₁ᵀ"]
+        dZ1 -.-> dW1["dL/dW₁ = δ₁·xᵀ"]
+    end
+
+    L -. "從這裡開始反向" .-> dL
+    dW2 -- "餵給梯度下降" --> GD["θ ← θ − η·∇L"]
+    dW1 -- "餵給梯度下降" --> GD

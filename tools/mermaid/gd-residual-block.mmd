@@ -1,0 +1,5 @@
+flowchart LR
+    X["輸入 x"] --> F["F(x)（可學習變換）"]
+    X -- "恆等捷徑 identity" --> ADD(("+"))
+    F --> ADD
+    ADD --> Y["輸出 x + F(x)"]

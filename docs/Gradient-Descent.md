@@ -113,31 +113,7 @@ $$
 
 若模型有 $N$ 個參數，這需要約 $2N$ 次前向傳播，對 LLM 動輒 $10^{11}$ 參數的規模完全不可行。反向傳播的解法，是利用鏈式法則把「損失對輸出端的敏感度」沿計算圖**反向逐層傳遞**，只需一次前向 + 一次反向傳播，就能同時算出所有參數的梯度。
 
-```mermaid
-flowchart TB
-    subgraph FWD["前向傳播&#40;Forward Pass&#41;：計算輸出"]
-        direction LR
-        X["輸入 x"] --> Z1["z1 = W1·x"]
-        Z1 --> A1["a1 = φ&#40;z1&#41;"]
-        A1 --> Z2["z2 = W2·a1"]
-        Z2 --> A2["a2 = φ&#40;z2&#41;"]
-        A2 --> L["損失 L"]
-    end
-
-    subgraph BWD["反向傳播&#40;Backward Pass&#41;：計算梯度"]
-        direction RL
-        dL["dL/da2"] --> dZ2["dL/dz2 = δ2"]
-        dZ2 --> dA1["dL/da1 = W2^T·δ2"]
-        dA1 --> dZ1["dL/dz1 = δ1"]
-        dZ1 --> dX["dL/dx"]
-        dZ2 -.-> dW2["dL/dW2 = δ2·a1^T"]
-        dZ1 -.-> dW1["dL/dW1 = δ1·x^T"]
-    end
-
-    L -. "從這裡開始反向" .-> dL
-    dW2 -- "餵給梯度下降" --> GD["θ ← θ − η·∇L"]
-    dW1 -- "餵給梯度下降" --> GD
-```
+![前向傳播由輸入算到損失；反向傳播由損失往回算出各權重的梯度，交給梯度下降](figures/gd-forward-backward.svg)
 
 | | 前向傳播 | 反向傳播 |
 | --- | --- | --- |
@@ -225,29 +201,13 @@ $$
 
 基本結構示意圖：
 
-```mermaid
-flowchart LR
-    X["輸入 x"] --> F["F(x)&#40;可學習變換&#41;"]
-    X -- "恆等捷徑 identity" --> ADD(("+"))
-    F --> ADD
-    ADD --> Y["輸出 x + F(x)"]
-```
+![輸入 x 分成兩條：恆等捷徑與 F(x)，相加後輸出](figures/gd-residual-block.svg)
 
 把這個結構逐層堆疊起來，會形成一條貫穿全網路的**殘差主幹（residual stream）**：
 
-```mermaid
-flowchart LR
-    X0["x0"] -- 恆等路徑 --> X1["x1"]
-    X0 --> F1["F1"] --> X1
-    X1 -- 恆等路徑 --> X2["x2"]
-    X1 --> F2["F2"] --> X2
-    X2 -- 恆等路徑 --> X3["..."]
-    X2 --> F3["F3"] --> X3
-    X3 -- 恆等路徑 --> XL["xL"]
-    X3 --> FL["FL"] --> XL
-```
+![多個殘差區塊由上到下相連，恆等路徑貫穿全圖](figures/gd-residual-stream.svg)
 
-圖中最上方那條橫貫全圖、不經過任何 $F_l$ 的「恆等路徑」，就是反向傳播時梯度能直達最前層的捷徑；各層的 $F_l$ 只是往這條主幹上「加東西」，而不是取代它。
+圖中左側那條由上到下貫穿全圖、不經過任何 $F_l$ 的「恆等路徑」，就是反向傳播時梯度能直達最前層的捷徑；各層的 $F_l$ 只是往這條主幹上「加東西」，而不是取代它。
 
 ### 6.3 與反向傳播遞迴式的對照
 
@@ -283,23 +243,7 @@ $$
 - **Post-LN**（原始 Transformer）： $x_{l+1} = \text{LN}\big(x_l + F_l(x_l)\big)$。LayerNorm 包在殘差相加之後，恆等路徑會被 LayerNorm 的縮放與平移「打斷」，深層堆疊時梯度仍可能不穩定，訓練初期通常需要更細緻的 warmup 才能穩定收斂。
 - **Pre-LN**（現代主流 LLM，如 GPT 系列後期版本、LLaMA）： $x_{l+1} = x_l + F_l(\text{LN}(x_l))$。LayerNorm 只作用在進入子層之前，殘差主幹（residual stream） $x_l$ 本身完全不經過 LayerNorm 的縮放，第 6.2 節推導出的恆等路徑 $I$ 被完整保留，梯度流動更穩定，因此對更深的模型、更省去 warmup 需求更友善。
 
-```mermaid
-flowchart TB
-    subgraph PostLN["Post-LN&#40;原始 Transformer&#41;"]
-        A1["x_l"] --> A2["F_l&#40;x_l&#41;"]
-        A1 --> A3(("+"))
-        A2 --> A3
-        A3 --> A4["LayerNorm"]
-        A4 --> A5["x_l+1"]
-    end
-    subgraph PreLN["Pre-LN&#40;現代主流 LLM&#41;"]
-        B1["x_l"] --> B2["LayerNorm"]
-        B2 --> B3["F_l"]
-        B1 -- "恆等路徑不經過 LN" --> B4(("+"))
-        B3 --> B4
-        B4 --> B5["x_l+1"]
-    end
-```
+![Pre-LN 的 LayerNorm 在分支內；Post-LN 的 LayerNorm 在相加之後](figures/gd-pre-post-ln.svg)
 
 Post-LN 的恆等路徑在相加後還要經過 LayerNorm，捷徑被打斷；Pre-LN 的恆等路徑完全不經過 LayerNorm，第 6.2 節推導的恆等矩陣 $I$ 得以完整保留，這正是現代 LLM 多改採 Pre-LN 的關鍵原因。
 
@@ -321,32 +265,13 @@ $$
 
 其中 $F_l$ 通常是「卷積 → BatchNorm → ReLU → 卷積 → BatchNorm」的組合。這與第 6.2 節推導的結構完全一致，差別只在於 $F_l$ 內部用的是卷積層而非注意力／FFN。ResNet 因此能訓練到 50、101、甚至 152 層，遠超當時（VGG 約 19 層）的深度上限，證明了殘差結構讓很深的網路容易訓練；「讓每層只學與恆等映射的差距比較容易」是原論文的解釋，「保護梯度」則是後來常見的補充說明。後來的 Transformer 也沿用同樣的結構。另外，下圖的 ReLU 在相加**之後**，所以原版 ResNet 的捷徑也不是完全不受干擾；後續版本把它移到相加之前（記憶）。
 
-```mermaid
-flowchart LR
-    IN["輸入特徵圖"] --> C1["Conv → BN → ReLU"]
-    C1 --> C2["Conv → BN"]
-    IN -- "恆等捷徑" --> ADD(("+"))
-    C2 --> ADD
-    ADD --> RELU["ReLU"]
-    RELU --> OUT["輸出特徵圖"]
-```
+![ResNet 區塊：兩層卷積與恆等捷徑相加後再 ReLU](figures/gd-resnet-block.svg)
 
 ### 9.2 U-Net：編碼器與解碼器之間的 Skip Connection
 
 **U-Net** 最初設計用於醫學影像分割，其結構是一個對稱的「編碼器（下採樣）→ 解碼器（上採樣）」，並在對應解析度的編碼器層與解碼器層之間加入 **skip connection**：
 
-```mermaid
-flowchart TB
-    E1["編碼器 L1&#40;高解析度&#41;"] --> E2["編碼器 L2"]
-    E2 --> E3["編碼器 L3"]
-    E3 --> BN["瓶頸層 Bottleneck"]
-    BN --> D3["解碼器 L3"]
-    D3 --> D2["解碼器 L2"]
-    D2 --> D1["解碼器 L1&#40;高解析度&#41;"]
-    E1 -- "skip connection" --> D1
-    E2 -- "skip connection" --> D2
-    E3 -- "skip connection" --> D3
-```
+![U-Net：編碼器逐層下降到瓶頸，再逐層上升，同層之間有 skip connection](figures/gd-unet.svg)
 
 U-Net 的 skip connection 與第 6 節的殘差連接有關，但**做法不同**：原版 U-Net 是把兩邊的特徵**串接**（concat）起來再卷積，不是相加，所以沒有 $I+\partial F/\partial x$ 這個形式（記憶）。兩個用途是：
 
@@ -442,7 +367,7 @@ U-Net 的 skip connection 與第 6 節的殘差連接有關，但**做法不同*
 | §9.1 | ResNet 的退化與梯度消失同源 | 原論文認為不太可能是梯度消失 |
 | §9.2、§9.3 | U-Net 也含有恆等項 $I$ | U-Net 是串接，不是相加 |
 
-原本 10 處 `[[…]]` 形式的連結在 GitHub 上點不開，已改成一般連結。
+原本 10 處 `[[…]]` 形式的連結在 GitHub 上點不開，已改成一般連結。6 張 Mermaid 圖在網頁版只會顯示原始碼，已改成 SVG；其中 §6.2 殘差主幹圖的 $F_1,\dots,F_L$ 改成 $F_0,\dots,F_{L-1}$，和 $x_{l+1}=x_l+F_l(x_l)$ 一致。
 
 **沒有涵蓋**：收斂定理與凸函數的分析、動量與 Nesterov、二階方法、Muon 等較新的優化器。
 

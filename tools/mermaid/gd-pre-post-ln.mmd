@@ -1,0 +1,17 @@
+flowchart TB
+    subgraph PostLN["Post-LN（原始 Transformer）"]
+        direction TB
+        A1["x_l"] --> A2["F_l(x_l)"]
+        A1 --> A3(("+"))
+        A2 --> A3
+        A3 --> A4["LayerNorm"]
+        A4 --> A5["x_(l+1)"]
+    end
+    subgraph PreLN["Pre-LN（現代主流 LLM）"]
+        direction TB
+        B1["x_l"] --> B2["LayerNorm"]
+        B2 --> B3["F_l"]
+        B1 -- "恆等路徑不經過 LN" --> B4(("+"))
+        B3 --> B4
+        B4 --> B5["x_(l+1)"]
+    end

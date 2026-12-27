@@ -108,6 +108,12 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/check2.py` 重算 [梯度下降](../docs/Gradient-Descent.md)、[損失函數](../docs/Loss-Function.md)、[矩陣](../docs/Matrix.md) 標「已驗證」的敘述：學習率上限、Adam 與權重衰減、96 層殘差的梯度大小、重複 softmax 的損失下限、行列式與條件數、換列的必要。同樣只需要 numpy，約 2 秒；數字不符以非 0 結束。
 
+`python3 tools/basics/check3.py` 重算 [三角函數](../docs/Trigonometric-Functions.md)、[歐拉恆等式](../docs/Euler-Identity.md) 標「已驗證」的敘述：全部公式、角度制的極限、環狀編碼、Fourier 特徵的小網路、級數與極限的收斂。只需要 numpy，約 5 秒；數字不符以非 0 結束。
+
+### 流程圖（tools/mermaid/）
+
+`tools/mermaid/*.mmd` 是 [梯度下降](../docs/Gradient-Descent.md)、[群、環、域、模](../docs/Group-Theory.md)、[KV Cache](../docs/KV-Cache.md) 流程圖的原始碼。修改後重新產生 SVG：`npm i mermaid@11`，再執行 `MERMAID=<mermaid.min.js 的路徑> node tools/mermaid/render.js [名稱]`（需要 playwright）。
+
 ### 雲端環境的 setup script
 
 雲端環境 `AI-maths`（個人，只綁這個 repo）存有一段 setup script，新開的工作階段啟動時自動執行，內容如下，目的是讓 `bash tools/check/run.sh` 一開始就能跑：

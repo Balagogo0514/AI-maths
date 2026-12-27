@@ -1,0 +1,7 @@
+flowchart TB
+    CYC["循環群"] --> ABL["交換群"]
+    ABL --> NIL["冪零群"]
+    PGR["有限 p-群"] --> NIL
+    NIL --> SOL["可解群"]
+    SOL --> ALL["所有群"]
+    SIM["非交換單群<br/>（如 A₅）"] -. "不可解" .-> ALL

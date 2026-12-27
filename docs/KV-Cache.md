@@ -63,26 +63,12 @@ $$
 
 ### 3.3 Prefill / Decode 流程圖
 
-```mermaid
-flowchart TD
-    A[輸入 Prompt] --> B[Prefill]
-    B --> C[計算各層 Prompt 的 K / V]
-    C --> D[建立初始 KV Cache]
-    D --> E[開始 Decode]
-    E --> F[輸入最新 Token]
-    F --> G[只計算當前步的 Q_t / K_t / V_t]
-    G --> H[把 K_t / V_t Append 到 KV Cache]
-    H --> I[用 Q_t 對歷史 K 做 Attention Score]
-    I --> J[用權重對歷史 V 加權求和]
-    J --> K[輸出下一個 Token]
-    K --> L{是否結束生成?}
-    L -->|否| F
-    L -->|是| M[結束]
-```
+![Prefill 建立初始 KV Cache，之後 Decode 迴圈每次只處理一個新 token](figures/kv-prefill-decode.svg)
 
 這張圖對應的重點是：
 
 - `Prefill` 階段先建立整段 prompt 的 KV cache
+- 第一個輸出 token 由 `Prefill` 最後一個位置直接得到，它就是第一輪 `Decode` 的「最新 Token」
 - `Decode` 階段每次只新增一個 token 的 `Q/K/V`
 - attention 仍然會讀取歷史 `K/V`，但不再重算歷史 token 的投影
 

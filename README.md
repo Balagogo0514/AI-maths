@@ -44,8 +44,8 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [對數](docs/Logarithm.md) | 定義、基本公式與證明 |
 | [傅立葉級數](docs/Fourier-Series.md) | 週期函數的頻率分解；§11.1 由級數到變換：週期趨近無限長時 $T c_n$ 趨近 $F(n/T)$、Poisson 求和與混疊、週期函數的變換是尖峰（已驗證的數值例子，含一組圖示） |
 | [柯西方程](docs/Cauchy-Equation.md) | 函數方程與其解的結構 |
-| [歐拉恆等式](docs/Euler-Identity.md) | $e^{i\pi}+1=0$ 的多種證明 |
-| [三角函數](docs/Trigonometric-Functions.md) | 定義、單位圓與在 AI 的作用 |
+| [歐拉恆等式](docs/Euler-Identity.md) | $e^{i\pi}+1=0$ 的多種證明（級數、微分方程、矩陣、極限）、收斂的數值、複數指數律的陷阱（含圖示）|
+| [三角函數](docs/Trigonometric-Functions.md) | 定義、單位圓、常用公式與證明、反三角函數與 `atan2`、導數、週期編碼、Fourier 特徵、位置編碼與旋轉（含圖示）|
 | [調和分析](docs/Harmonic-Analysis.md) | 傅立葉變換、FFT $O(N\log N)$、卷積定理、STFT/小波、圖傅立葉/GCN、RoPE 位置編碼；掛谷猜想與 Fourier 限制猜想（Hong Wang & Zahl 2024 ℝ³ 突破） |
 | [希爾伯特空間](docs/Hilbert-Space.md) | 向量空間＋內積＋完備；正交投影、標準正交基與 Parseval、多項式空間不完備、$\ell^2$ 的單位基底距離 $\sqrt2$、DFT 的酉性（已驗證的數值例子，含五組圖示；§4.1 傅立葉級數是座標分解、部分和是投影、L² 與 Gibbs、係數衰減；§7.1 傅立葉變換是 L²(ℝ) 上的酉算子、Plancherel、Hermite 特徵基底） |
 | [偏微分方程](docs/PDE.md) | 熱方程、波方程、拉普拉斯、Navier-Stokes；三類分類；Fokker-Planck；擴散模型逆向 SDE、PINN、GNN 圖熱擴散；§4.5 為什麼熱方程的解是高斯（時間就是變異數、隨機漫步、趨近高斯、不能倒轉；含一組圖示） |

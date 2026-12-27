@@ -499,19 +499,7 @@ $$\{e\} = G_0 \trianglelefteq G_1 \trianglelefteq \cdots \trianglelefteq G_n = G
 
 ### 13.2 包含關係
 
-```mermaid
-flowchart TD
-    A["環 Ring<br/>(可不交換、可無單位元)"] --> B["含單位元的環<br/>Ring with 1"]
-    B --> C["交換環<br/>Commutative ring"]
-    B --> H["除環 Division ring<br/>(非零元皆可逆)"]
-    C --> D["整環 Integral domain<br/>(無零因子)"]
-    D --> E["唯一分解整環 UFD"]
-    E --> F["主理想整環 PID"]
-    F --> G["歐氏整環 Euclidean domain"]
-    G --> I["域 Field"]
-    H --> I
-    C --> I
-```
+![環到域的包含關係圖](figures/group-ring-chain.svg)
 
 > 嚴格的包含鏈：**域 ⊂ 歐氏整環 ⊂ PID ⊂ UFD ⊂ 整環 ⊂ 交換環 ⊂ 環**；另外 **域 = 交換的除環**。
 
@@ -528,32 +516,7 @@ flowchart TD
 
 下圖把所有代數結構放在同一張圖上。**箭頭 $A \to B$ 表示「 $B$ 是 $A$ 的特例」**（多加一條公理），因此愈往下結構愈強、例子愈少。
 
-```mermaid
-flowchart TD
-    subgraph GP["單一運算：群的一族"]
-        MG["原群 Magma<br/>只有封閉的運算"] --> SG["半群 Semigroup<br/>+ 結合律"]
-        SG --> MN["么半群 Monoid<br/>+ 單位元"]
-        MN --> GR["群 Group<br/>+ 反元素"]
-        GR --> AB["阿貝爾群<br/>+ 交換律"]
-        AB --> CY["循環群<br/>由一個元素生成"]
-    end
-
-    subgraph RG["兩個運算：環的一族"]
-        RN["環 Ring<br/>加法是阿貝爾群<br/>乘法有結合律<br/>分配律"] --> R1["含單位元環"]
-        R1 --> CR["交換環"]
-        R1 --> DR["除環 Division ring<br/>非零元皆可逆"]
-        CR --> ID["整環<br/>無零因子"]
-        ID --> UF["唯一分解整環 UFD"]
-        UF --> PD["主理想整環 PID"]
-        PD --> ED["歐氏整環"]
-        ED --> FD["域 Field<br/>可加減乘除"]
-        DR --> FD
-        FD --> FF["有限域 F_q"]
-    end
-
-    AB -. "加法部分" .-> RN
-    MN -. "乘法部分" .-> R1
-```
+![群的一族與環的一族的完整階層圖](figures/group-is-a.svg)
 
 **讀圖要點**
 
@@ -581,28 +544,11 @@ flowchart TD
 
 13.4 的箭頭是「**是一種**」（is-a）。另一種關係是「**由…組成**」（has-a）：一個結構以另一個結構為零件。兩種關係不能混為一談。
 
-```mermaid
-flowchart LR
-    AG["阿貝爾群 (M, +)"] --> MD
-    RG["環 R"] -- "作用在 M 上" --> MD["R-模 M"]
+![模由阿貝爾群與環組成；換不同的環得到向量空間、阿貝爾群、線性算子、群表示](figures/group-has-a-module.svg)
 
-    MD -- "R 為域 F" --> VS["向量空間"]
-    MD -- "R = Z" --> AG2["阿貝爾群<br/>（Z-模就是阿貝爾群）"]
-    MD -- "R = F[x]" --> LO["向量空間 + 線性算子<br/>（若爾當標準型）"]
-    MD -- "R = k[G]" --> RP["群 G 的線性表示"]
+![環的來源與產物：群環、自同態環是環；從環可取出單位群、加法群、乘法群，配上純量乘法成為代數](figures/group-has-a-ring.svg)
 
-    RG -- "取可逆元" --> UG["單位群 R^×"]
-    RG -- "只看加法" --> AG
-    RG -- "R 為域時取非零元" --> FX["乘法群 F^×"]
-
-    GP["群 G"] -- "以 G 為基" --> GRG["群環 k[G]"]
-    GRG --> RG
-    MD -- "自同態" --> EM["環 End(M)"]
-    EM --> RG
-
-    RG -- "再配上相容的純量乘法" --> ALG["k-代數"]
-    MD --> ALG
-```
+*圖：原本是一張圖，因為太寬拆成兩張，關係不變。*
 
 | 組合 | 說明 | 本文位置 |
 |------|------|----------|
@@ -619,15 +565,7 @@ flowchart LR
 
 同樣是「群」，內部還有一條由強到弱的包含鏈：
 
-```mermaid
-flowchart LR
-    CYC["循環群"] --> ABL["交換群"]
-    ABL --> NIL["冪零群"]
-    PGR["有限 p-群"] --> NIL
-    NIL --> SOL["可解群"]
-    SOL --> ALL["所有群"]
-    SIM["非交換單群<br/>（如 A_5）"] -. "不可解" .-> ALL
-```
+![循環群、交換群、冪零群、可解群、所有群的包含鏈](figures/group-class-chain.svg)
 
 | 層級 | 代表例子 | 為什麼不在更強的類別 |
 |------|----------|----------------------|
@@ -652,18 +590,7 @@ flowchart LR
 
 **三個「核」的統一觀點**
 
-```mermaid
-flowchart LR
-    GH["群同態 φ"] -- "核" --> NS["正規子群 N"]
-    RH["環同態 φ"] -- "核" --> ID["理想 I"]
-    MH["模同態 f"] -- "核" --> SM["子模 N"]
-    NS -- "取商" --> QG["商群 G/N"]
-    ID -- "取商" --> QR["商環 R/I"]
-    SM -- "取商" --> QM["商模 M/N"]
-    QG -- "第一同構定理" --> IM["≅ 像"]
-    QR -- "第一同構定理" --> IM
-    QM -- "第一同構定理" --> IM
-```
+![群、環、模的同態核、商結構與第一同構定理](figures/group-three-kernels.svg)
 
 - **理想 $=$ 環作為自身左模的子模**（所以「理想」是「子模」的特例）。
 - **正規子群 $\leftrightarrow$ 理想 $\leftrightarrow$ 子模**：三個「核」，三個「商」，同一個第一同構定理。
@@ -673,37 +600,11 @@ flowchart LR
 
 「所有元素的包含關係」最直觀的版本是**數系的嵌套**：每個數系對自己的運算是什麼結構，往上一層又多出什麼性質。
 
-```mermaid
-flowchart LR
-    N["N 自然數<br/>(N,+) 么半群"] --> Z["Z 整數<br/>歐氏整環"]
-    Z --> Q["Q 有理數<br/>域，特徵 0"]
-    Q --> R["R 實數<br/>完備有序域"]
-    R --> C["C 複數<br/>代數閉域"]
-    C --> H["H 四元數<br/>除環（不交換）"]
-
-    Z --> ZS["Z[√2]<br/>歐氏整環"]
-    ZS --> QS["Q(√2)<br/>二次域"]
-    Q --> QS
-    QS --> R
-
-    Z --> ZI["Z[i]<br/>高斯整數"]
-    ZI --> QI["Q(i)"]
-    Q --> QI
-    QI --> C
-```
+![N、Z、Q、R、C、H 與 Z[√2]、Z[i] 等的包含關係](figures/group-number-systems.svg)
 
 **有限域的包含鏈**（以特徵 2 為例，即 $\mathbb{F}_{2^d} \subseteq \mathbb{F}_{2^{12}} \iff d \mid 12$）：
 
-```mermaid
-flowchart BT
-    F2["F_2"] --> F4["F_4"]
-    F2 --> F8["F_8"]
-    F4 --> F16["F_16"]
-    F4 --> F64["F_64"]
-    F8 --> F64
-    F16 --> F4096["F_4096 = F_(2^12)"]
-    F64 --> F4096
-```
+![特徵 2 的有限域 F_2 到 F_4096 的包含關係](figures/group-finite-field-chain.svg)
 
 這張包含圖與 $\mathbb{Z}_{12}$ 的子群格（第 24.2 節）**上下顛倒**：域越大，對應的伽羅瓦子群越小（第 21.6 節）。
 
@@ -1538,17 +1439,7 @@ $$\mathrm{Gal}(f) = \mathrm{Gal}(K/F) \cong G/\mathrm{Gal}(L/K).$$
 3. 若一般多項式可用根式求解，由定理 22.10 其伽羅瓦群可解，矛盾。
 4. 故一般 $n \ge 5$ 次多項式**不可**用根式求解；也就是**不存在通用的根式公式**。 $\blacksquare$
 
-```mermaid
-flowchart TD
-    A["一般 n 次多項式<br/>Q(a1..an) 上"] --> B["伽羅瓦群 = S_n<br/>（阿廷定理，定理 22.2）"]
-    B --> C{"n >= 5 ？"}
-    C -- "是" --> D["S_n 含單群 A_n<br/>（非交換）"]
-    D --> E["S_n 不可解<br/>（推論 22.9）"]
-    C -- "否 (n=2,3,4)" --> F["S_n 可解"]
-    F --> G["可用根式<br/>（二次、三次、四次公式）"]
-    E --> H["與「根式可解 => 群可解」矛盾<br/>（定理 22.10）"]
-    H --> I["沒有通用根式公式"]
-```
+![五次以上方程沒有通用根式公式的證明流程](figures/group-quintic-flow.svg)
 
 ### 22.8 具體例子：不可解的五次方程與可解的五次方程
 
@@ -1664,7 +1555,7 @@ $$x = \sqrt[3]{-\tfrac q2 + \sqrt{\tfrac{q^2}{4} + \tfrac{p^3}{27}}} + \sqrt[3]{
 >
 > 看同一個東西在不同結構的「眼鏡」下，各自呈現什麼面貌、能回答什麼問題。
 
-### 22.1 同一個對象，六種身份
+### 23.1 同一個對象，六種身份
 
 | 觀點 | 看的是什麼 | 在 $\mathbb{Z}[\sqrt2]$ 上的結果 | 能回答的問題 |
 |------|-----------|-------------------------------|--------------|
@@ -1677,7 +1568,7 @@ $$x = \sqrt[3]{-\tfrac q2 + \sqrt{\tfrac{q^2}{4} + \tfrac{p^3}{27}}} + \sqrt[3]{
 
 下面逐一展開。
 
-### 22.2 作為群
+### 23.2 作為群
 
 **（一）加法群 $(R, +)$**
 
@@ -1715,7 +1606,7 @@ $R$ 的元素可逆，當且僅當其**範數** $N(a + b\sqrt2) = a^2 - 2b^2$ �
 
 **群同態的實例**：約化映射 $R^\times \to (R/(3))^\times = \mathbb{F}_9^\times$。在 $\mathbb{F}_9 = \mathbb{F}_3[t]/(t^2 - 2)$ 中， $\varepsilon \mapsto 1 + t$，計算得 $(1+t)^2 = 2t$、 $(1+t)^4 = 4t^2 = 8 = -1$、 $(1+t)^8 = 1$，故 $\varepsilon$ 的像階為 8，生成整個 $\mathbb{Z}_8$，此同態是**滿射**。
 
-### 22.3 作為環
+### 23.3 作為環
 
 $R$ 是整環（ $\mathbb{R}$ 的子環，沒有零因子）。以 $\lvert N \rvert$ 當「大小」可做帶餘除法，故 $R$ 是**歐氏整環** $\Rightarrow$ PID $\Rightarrow$ UFD（第 16 節）。
 
@@ -1741,7 +1632,7 @@ $$\lvert R/(\alpha) \rvert = \lvert N(\alpha) \rvert.$$
 - **商環可以有零因子**： $R/(7)$ 有零因子（對應 $(1, 0)(0, 1) = 0$），因此 $(7)$ 不是素理想。
 - **中國剩餘定理**： $(3+\sqrt2)$ 與 $(3-\sqrt2)$ 互素，所以 $R/(7) \cong R/(3+\sqrt2) \times R/(3-\sqrt2) \cong \mathbb{F}_7 \times \mathbb{F}_7$，與 $\mathbb{Z}_6 \cong \mathbb{Z}_2 \times \mathbb{Z}_3$ 同一個道理。
 
-### 22.4 作為域
+### 23.4 作為域
 
 | | $R = \mathbb{Z}[\sqrt2]$ | $K = \mathbb{Q}(\sqrt2)$ |
 |---|--------------------------|--------------------------|
@@ -1755,7 +1646,7 @@ $$\lvert R/(\alpha) \rvert = \lvert N(\alpha) \rvert.$$
 - 由 $R$ 出發，**往上**取分式域得無限域 $\mathbb{Q}(\sqrt2)$（特徵 0）。
 - 由 $R$ 出發，**往下**對極大理想取商得有限域 $\mathbb{F}_9$（特徵 3）。
 
-### 22.5 作為模
+### 23.5 作為模
 
 **（一） $R$ 是秩 2 的自由 $\mathbb{Z}$-模**
 
@@ -1799,7 +1690,7 @@ $$\det \rho(\alpha) = a^2 - 2b^2 = N(\alpha),\qquad \mathrm{tr}\rho(\alpha) = 2a
 
 同一組元素，「純量環」愈大（ $\mathbb{Z}$ → $\mathbb{F}_3$ → $\mathbb{F}_9$），結構愈乾淨：在域上一定有基，在 $\mathbb{Z}$ 上則可能有扭。
 
-### 22.6 作為伽羅瓦群
+### 23.6 作為伽羅瓦群
 
 $K = \mathbb{Q}(\sqrt2)$ 是 $x^2 - 2$ 的分裂域， $\mathrm{Gal}(K/\mathbb{Q}) = \{1, \sigma\} \cong \mathbb{Z}_2$，其中 $\sigma(a + b\sqrt2) = a - b\sqrt2$。
 
@@ -1829,7 +1720,7 @@ $$\mathrm{Frob}(t) = t^3 = t \cdot t^2 = 2t = -t = \bar\sigma(t),$$
 
 $\sqrt2 = \zeta_8 + \zeta_8^{-1} \in \mathbb{Q}(\zeta_8)$，且 $\mathrm{Gal}(\mathbb{Q}(\zeta_8)/\mathbb{Q}) \cong (\mathbb{Z}/8\mathbb{Z})^\times = \{1, 3, 5, 7\} \cong \mathbb{Z}_2 \times \mathbb{Z}_2$。固定 $\sqrt2$ 的子群是 $\{1, 7\}$（因 $\sigma_7(\zeta_8) = \zeta_8^{-1}$）。質數 $p$ 在 $\mathbb{Q}(\sqrt2)$ 中分裂 $\iff$ 其弗羅貝尼烏斯元素 $p \bmod 8$ 落在 $\{1, 7\}$，也就是 $p \equiv \pm1 \pmod 8$——與 22.3 的規律一致。
 
-### 22.7 對照：同一個對象，不同結構「看見」的差別
+### 23.7 對照：同一個對象，不同結構「看見」的差別
 
 | 結構 | 保留的資訊 | 忽略的資訊 | 在 $\mathbb{Z}[\sqrt2]$ 中的代表結論 |
 |------|-----------|-----------|----------------------------------|
@@ -1852,7 +1743,7 @@ $\sqrt2 = \zeta_8 + \zeta_8^{-1} \in \mathbb{Q}(\zeta_8)$，且 $\mathrm{Gal}(\m
 >
 > 因為 $12 = 2^2 \cdot 3$ 有兩個不同質因數，且 $4$ 是質數的平方，它同時示範了循環群、交換群的分解、有零因子的環、扭模，以及「剛好以 $\mathbb{Z}_{12}$ 為伽羅瓦群」的域擴張。
 
-### 23.1 同一個對象，六種身份
+### 24.1 同一個對象，六種身份
 
 | 觀點 | 看的是什麼 | 在 $\mathbb{Z}_{12}$ 上的結果 | 能回答的問題 |
 |------|-----------|------------------------------|--------------|
@@ -1863,7 +1754,7 @@ $\sqrt2 = \zeta_8 + \zeta_8^{-1} \in \mathbb{Q}(\zeta_8)$，且 $\mathrm{Gal}(\m
 | **模** | $\mathbb{Z}$-模／ $\mathbb{Z}_{12}$-模 | 扭模 $\mathbb{Z}_4 \oplus \mathbb{Z}_3$ | 結構定理、同態群 |
 | **伽羅瓦群** | $\mathrm{Gal}(\mathbb{F}_{2^{12}}/\mathbb{F}_2)$、 $\mathrm{Gal}(\mathbb{Q}(\zeta_{13})/\mathbb{Q})$ | 都同構於 $\mathbb{Z}_{12}$ | 中間域、尺規作圖 |
 
-### 23.2 作為群
+### 24.2 作為群
 
 **（一）加法群 $(\mathbb{Z}_{12}, +)$：循環群**
 
@@ -1893,16 +1784,7 @@ $\sqrt2 = \zeta_8 + \zeta_8^{-1} \in \mathbb{Q}(\zeta_8)$，且 $\mathrm{Gal}(\m
 - 交換群的子群皆正規，所以每個子群都能做商群，且 $\mathbb{Z}_{12}/\langle d \rangle \cong \mathbb{Z}_d$。
 - **子群格**與因數格相同：
 
-```mermaid
-flowchart TD
-    A["Z12（階 12）"] --> B["階 6"]
-    A --> C["階 4"]
-    B --> D["階 2"]
-    B --> E["階 3"]
-    C --> D
-    D --> F["{0}（階 1）"]
-    E --> F
-```
+![Z12 的子群格](figures/group-z12-lattice.svg)
 
 **直積分解（第 11 節）**：因為 $\gcd(4, 3) = 1$，
 
@@ -1953,7 +1835,7 @@ $$\mathbb{Z}_{12}^\times \cong \mathbb{Z}_2 \times \mathbb{Z}_2 = V_4\ (\text{Kl
 
 12 階群共 5 種（第 3.2 節的分類延伸）。在 $\mathbb{Z}_{12}$ 中， $n_2 = n_3 = 1$，Sylow 子群 $\mathbb{Z}_4$ 與 $\mathbb{Z}_3$ 都是正規的，所以 $\mathbb{Z}_{12} \cong \mathbb{Z}_4 \times \mathbb{Z}_3$。
 
-### 23.3 作為環
+### 24.3 作為環
 
 乘法與加法一起考慮， $\mathbb{Z}_{12}$ 成為**有單位元的交換環**。
 
@@ -1996,7 +1878,7 @@ $$\mathbb{Z}_{12} = 4\mathbb{Z}_{12} \oplus 9\mathbb{Z}_{12} = \{0, 4, 8\} \oplu
 
 此外 $\mathbb{Z}_{12} \not\cong \mathbb{Z}_2 \times \mathbb{Z}_6$（作為環也不同構，因為加法群已不同構）。
 
-### 23.4 作為域
+### 24.4 作為域
 
 | | $\mathbb{Z}_{12}$ | $\mathbb{F}_2,\ \mathbb{F}_3$ | $\mathbb{Z}_{13}$ |
 |---|:-:|:-:|:-:|
@@ -2017,7 +1899,7 @@ $$(\mathbb{Z}_{12}, +) \;\xrightarrow{\ \cong\ }\; (\mathbb{Z}_{13}^\times, \cdo
 
 這個同構的反方向就是**離散對數**，是 Diffie–Hellman 等密碼學方案的基礎（第 26 節）。
 
-### 23.5 作為模
+### 24.5 作為模
 
 **（一） $\mathbb{Z}_{12}$ 是 $\mathbb{Z}$-模（即交換群）：扭模，不是自由模**
 
@@ -2058,7 +1940,7 @@ $12 \cdot x = 0$ 對每個 $x$ 成立，所以每個元素都是扭元，不可�
 
 這也印證了第 18.2 節： $\mathrm{End}_\mathbb{Z}(\mathbb{Z}_{12}) \cong \mathbb{Z}_{12}$ 作為**環**同構。
 
-### 23.6 作為伽羅瓦群
+### 24.6 作為伽羅瓦群
 
 $\mathbb{Z}_{12}$ 不只是被研究的對象，它**本身就是伽羅瓦群**，而且出現在兩個完全不同的地方。
 
@@ -2100,7 +1982,7 @@ $$\mathrm{Gal}(\mathbb{Q}(\zeta_{13})/\mathbb{Q}) \cong (\mathbb{Z}/13\mathbb{Z}
 
 **可解性**： $\mathbb{Z}_{12}$ 是交換群，所以任何以它為伽羅瓦群的多項式都可用**根式**求解（第 21.7 節）。
 
-### 23.7 兩個統一範例的對照
+### 24.7 兩個統一範例的對照
 
 | 結構 | $\mathbb{Z}[\sqrt2]$（第 23 節，無限） | $\mathbb{Z}_{12}$（本節，有限） |
 |------|----------------------------------------|----------------------------------|

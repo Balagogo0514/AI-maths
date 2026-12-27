@@ -1,0 +1,7 @@
+flowchart TB
+    IN["輸入特徵圖"] --> C1["Conv → BN → ReLU"]
+    C1 --> C2["Conv → BN"]
+    IN -- "恆等捷徑" --> ADD(("+"))
+    C2 --> ADD
+    ADD --> RELU["ReLU"]
+    RELU --> OUT["輸出特徵圖"]

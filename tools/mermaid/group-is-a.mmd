@@ -1,0 +1,24 @@
+flowchart TD
+    subgraph GP["單一運算：群的一族"]
+        MG["原群 Magma<br/>只有封閉的運算"] --> SG["半群 Semigroup<br/>+ 結合律"]
+        SG --> MN["么半群 Monoid<br/>+ 單位元"]
+        MN --> GR["群 Group<br/>+ 反元素"]
+        GR --> AB["阿貝爾群<br/>+ 交換律"]
+        AB --> CY["循環群<br/>由一個元素生成"]
+    end
+
+    subgraph RG["兩個運算：環的一族"]
+        RN["環 Ring<br/>加法是阿貝爾群<br/>乘法有結合律<br/>分配律"] --> R1["含單位元環"]
+        R1 --> CR["交換環"]
+        R1 --> DR["除環 Division ring<br/>非零元皆可逆"]
+        CR --> ID["整環<br/>無零因子"]
+        ID --> UF["唯一分解整環 UFD"]
+        UF --> PD["主理想整環 PID"]
+        PD --> ED["歐氏整環"]
+        ED --> FD["域 Field<br/>可加減乘除"]
+        DR --> FD
+        FD --> FF["有限域 F_q"]
+    end
+
+    AB -. "加法部分" .-> RN
+    MN -. "乘法部分" .-> R1

@@ -1,0 +1,14 @@
+flowchart TD
+    A[輸入 Prompt] --> B[Prefill]
+    B --> C[計算各層 Prompt 的 K / V]
+    C --> D[建立初始 KV Cache]
+    D --> E[開始 Decode]
+    E --> F[輸入最新 Token]
+    F --> G[只計算當前步的 Q_t / K_t / V_t]
+    G --> H[把 K_t / V_t Append 到 KV Cache]
+    H --> I[用 Q_t 對歷史 K 做 Attention Score]
+    I --> J[用權重對歷史 V 加權求和]
+    J --> K[輸出下一個 Token]
+    K --> L{是否結束生成?}
+    L -->|否| F
+    L -->|是| M[結束]
