@@ -2,6 +2,10 @@
 
 奇異值分解是線性代數最核心的分解定理：**任何矩陣**（無論形狀、是否可逆）都能分解為三個幾何意義清晰的矩陣之積。PCA、推薦系統、LoRA 微調、最小二乘法……幾乎所有資料分析與 AI 方法的底層都能找到它的身影。
 
+> 標示「（已驗證）」者，是我用程式 [`tools/basics/check.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check.py) 算過的結果（隨機例子與數值計算，不是證明）；「搜尋」為查過來源、只讀搜尋摘要；其餘未標示的是標準說法，依記憶整理。更正紀錄與沒有涵蓋的部分見文末。
+
+> 用詞：本文的「列」指矩陣的**直行**（column），與 [矩陣筆記 §2](Matrix.md#2-向量行向量列向量與矩陣的最小前置) 相同；台灣教科書多半把 column 叫「行」，對照時請留意。
+
 ## 1. 定義
 
 任何 $m \times n$ 實矩陣 $A$ 都可以分解為：
@@ -10,9 +14,9 @@ $$\boxed{A = U \Sigma V^\top}$$
 
 | 矩陣 | 大小 | 性質 | 意義 |
 |------|------|------|------|
-| $U$ | $m \times m$ | 正交： $U^\top U = I$ | **左奇異向量**（輸出空間的旋轉） |
+| $U$ | $m \times m$ | 正交： $U^\top U = I$ | **左奇異向量**（輸出空間的旋轉，可能含鏡射） |
 | $\Sigma$ | $m \times n$ | 對角， $\sigma_1 \geq \cdots \geq \sigma_r > 0$ | **奇異值**（各方向的縮放量） |
-| $V$ | $n \times n$ | 正交： $V^\top V = I$ | **右奇異向量**（輸入空間的旋轉） |
+| $V$ | $n \times n$ | 正交： $V^\top V = I$ | **右奇異向量**（輸入空間的旋轉，可能含鏡射） |
 
 其中 $r = \text{rank}(A)$，奇異值按降序排列： $\sigma_1 \geq \sigma_2 \geq \cdots \geq \sigma_r > 0$。
 
@@ -28,7 +32,7 @@ $$x \xrightarrow{V^\top} \text{旋轉} \xrightarrow{\Sigma} \text{各軸縮放} 
 
 ![SVD 幾何直覺：單位圓 → 橢圓](figures/svd-geometry.svg)
 
-**關鍵洞見**： $V$ 的列向量 $v_i$ 是「輸入空間中被最大拉伸的方向」， $U$ 的列向量 $u_i$ 是「輸出空間中被拉伸到的方向」，拉伸倍率為 $\sigma_i$。
+**關鍵洞見**： $v_1$ 是「輸入空間中被拉伸最多的方向」， $v_2$ 是「與 $v_1$ 垂直的方向裡被拉伸最多的」，依此類推； $U$ 的列向量 $u_i$ 是「輸出空間中被拉伸到的方向」，拉伸倍率為 $\sigma_i$。
 
 ---
 
@@ -40,6 +44,8 @@ $$A^\top A = V \Sigma^\top \Sigma V^\top \quad \Rightarrow \quad \sigma_i = \sqr
 
 - $V$ 的列 = $A^\top A$ 的特徵向量（右奇異向量）
 - $U$ 的列 = $AA^\top$ 的特徵向量（左奇異向量）
+
+兩邊的特徵向量不能各自任選：選定 $v_i$ 之後， $u_i$ 就由 $u_i = Av_i/\sigma_i$ 決定，否則正負號會對不上。
 
 **為何 SVD 比特徵分解更通用？**
 
@@ -65,6 +71,8 @@ $$A_k = \sum_{i=1}^{k} \sigma_i \, u_i v_i^\top = U_k \Sigma_k V_k^\top$$
 
 $$A_k = \arg\min_{\text{rank}(B)\leq k} \|A - B\|_F, \quad \|A - A_k\|_F = \sqrt{\sigma_{k+1}^2 + \cdots + \sigma_r^2}$$
 
+換成譜範數， $A_k$ 也是最佳的，誤差是 $\sigma_{k+1}$。（已驗證：100 個隨機 $8\times6$ 矩陣取 $k=2$，誤差公式相符；用交替最小平方直接找秩 2 的矩陣，沒有一次比 $A_k$ 更好。）
+
 ![低秩近似：截斷 SVD 的壓縮示意](figures/svd-lowrank.svg)
 
 **壓縮比**：儲存完整 $A$ 需 $mn$ 個數，儲存 $A_k$ 只需 $k(m + n + 1)$ 個數。當 $k \ll \min(m,n)$ 時效果顯著。例： $1000 \times 1000$ 圖片取 $k=50$ → 壓縮 10 倍，視覺品質通常已足夠。
@@ -81,7 +89,7 @@ $$A_k = \arg\min_{\text{rank}(B)\leq k} \|A - B\|_F, \quad \|A - A_k\|_F = \sqrt
 | **條件數** | $\kappa(A) = \sigma_1 / \sigma_r$ | 數值穩定性；越大越病態 |
 | **偽逆** | $A^+ = V \Sigma^+ U^\top$ | 最小範數最小二乘解 |
 
-**條件數的意義**：解線性系統 $Ax = b$ 時，輸入誤差放大倍率最大為 $\kappa(A)$；若 $\kappa \gg 1$，微小的 $b$ 誤差會造成 $x$ 劇烈變動。正規化（Regularization）本質上是給 $\sigma_i$ 加上下限，降低條件數。
+**條件數的意義**：解線性系統 $Ax = b$ 時，**相對**誤差的放大倍率最大為 $\kappa(A)$（已驗證：100 個隨機 $6\times6$ 矩陣，選最壞的 $b$ 與誤差方向時，放大率剛好等於 $\kappa$）；若 $\kappa \gg 1$，微小的 $b$ 誤差會造成 $x$ 劇烈變動。正則化（Regularization）能降低條件數：嶺迴歸把 $A^\top A$ 的特徵值從 $\sigma_i^2$ 變成 $\sigma_i^2+\lambda$，等於墊高最小的那幾個。
 
 ---
 
@@ -91,7 +99,7 @@ $$A_k = \arg\min_{\text{rank}(B)\leq k} \|A - B\|_F, \quad \|A - A_k\|_F = \sqrt
 
 $$x^* = A^+ b = V \Sigma^+ U^\top b, \quad \Sigma^+_{ii} = \begin{cases} 1/\sigma_i & \sigma_i > 0 \\ 0 & \text{otherwise} \end{cases}$$
 
-這等價於 $\min_x \|Ax - b\|_2$，數值穩定性遠優於直接求法方程 $(A^\top A)x = A^\top b$（後者條件數為 $\kappa^2$）。
+這等價於 $\min_x \|Ax - b\|_2$，數值穩定性遠優於直接求法方程 $(A^\top A)x = A^\top b$（後者條件數為 $\kappa^2$，已驗證）。
 
 ---
 
@@ -111,7 +119,7 @@ $$\text{EVR}_k = \frac{\sum_{i=1}^k \sigma_i^2}{\sum_{i=1}^r \sigma_i^2}$$
 
 ### 7.2 推薦系統（矩陣分解）
 
-用戶-物品評分矩陣 $R \approx U_k \Sigma_k V_k^\top$：將用戶與物品同時嵌入 $k$ 維潛在語義空間，預測未評分項目。Netflix Prize 冠軍方法的核心即是此思想。
+用戶-物品評分矩陣 $R \approx U_k \Sigma_k V_k^\top$：將用戶與物品同時嵌入 $k$ 維潛在語義空間，預測未評分項目。Netflix Prize 讓矩陣分解廣為人知，但有兩點要分清楚：評分矩陣大多是空格，不能直接做 SVD，實際做法是只對已知評分做最佳化；冠軍方案是很多模型的組合，矩陣分解是其中重要的一部分（記憶）。
 
 ### 7.3 LSA（潛在語義分析）
 
@@ -123,11 +131,11 @@ $$\text{EVR}_k = \frac{\sum_{i=1}^k \sigma_i^2}{\sum_{i=1}^r \sigma_i^2}$$
 
 $$W = W_0 + \Delta W, \quad \Delta W = B A, \quad B \in \mathbb{R}^{d \times r},\; A \in \mathbb{R}^{r \times k},\; r \ll \min(d,k)$$
 
-假設 $\Delta W$ 本質上是低秩的，只訓練 $A, B$ 兩個小矩陣，可凍結 $W_0$，訓練參數量從 $dk$ 降至 $r(d+k)$。GPT-4 等模型微調常用此方法。
+假設 $\Delta W$ 本質上是低秩的，只訓練 $A, B$ 兩個小矩陣，可凍結 $W_0$，訓練參數量從 $dk$ 降至 $r(d+k)$。例如 $4096\times4096$ 的權重取 $r=8$，只需訓練原來的 0.39%（已驗證）。這是開放權重模型常見的微調方法。
 
 ### 7.5 注意力機制的穩定性
 
-Transformer 的 $W_Q, W_K, W_V$ 的奇異值分布影響訓練穩定性。譜正規化（Spectral Normalization）直接對 $\sigma_1(W)$ 加限制，使每層不過度放大梯度。
+Transformer 的 $W_Q, W_K, W_V$ 的奇異值分布影響訓練穩定性。譜正規化（Spectral Normalization）直接對 $\sigma_1(W)$ 加限制，使每層不過度放大訊號與梯度；它最早是為了穩定 GAN 的判別器而提出（記憶）。
 
 ![SVD 在 AI 的應用概覽](figures/svd-applications.svg)
 
@@ -137,7 +145,7 @@ Transformer 的 $W_Q, W_K, W_V$ 的奇異值分布影響訓練穩定性。譜正
 
 實際計算不直接解 $A^\top A$ 的特徵值（數值精度差），而是用 **Golub-Kahan 二對角化** + QR 迭代，複雜度 $O(mn \cdot \min(m,n))$。
 
-大型稀疏矩陣（如推薦系統）使用**截斷 SVD**（Randomized SVD）：
+大型矩陣只需要前幾個奇異值時，使用**截斷 SVD**，隨機化 SVD（Randomized SVD）是其中一種算法：
 
 $$\text{只計算前 } k \text{ 個奇異值/向量，複雜度} O(mnk)$$
 
@@ -169,3 +177,16 @@ print(f"Explained variance: {(s[:k]**2).sum() / (s**2).sum():.4f}")
 | 偽逆 $A^+$ | 最小二乘的數值穩定解 |
 | PCA | 資料矩陣 SVD 的右奇異向量 = 主成分方向 |
 | LoRA | 低秩假設 $\Delta W = BA$；微調參數量大幅下降 |
+
+## 10. 更正紀錄、沒有涵蓋與相關筆記
+
+**這次更正的地方**
+
+- 原文說每個 $v_i$ 都是「被最大拉伸的方向」，只有 $v_1$ 是。
+- 原文說正則化「給 $\sigma_i$ 加上下限」，嶺迴歸其實是在 $\sigma_i^2$ 上加一個常數。
+- 原文說「GPT-4 等模型微調常用 LoRA」，沒有公開來源，已改寫。
+- 原文把截斷 SVD 與隨機化 SVD 當成同一件事；前者是目標，後者是其中一種算法。
+
+**沒有涵蓋**：SVD 存在性的證明、Eckart–Young 定理的證明、Golub–Kahan 演算法的細節。圖示只檢查了文字，沒有重畫。
+
+**相關筆記**：[矩陣筆記 §12](Matrix.md#12-svd-奇異值分解) 從外積的角度介紹 SVD；[希爾伯特空間](Hilbert-Space.md) 把低秩近似看成投影。

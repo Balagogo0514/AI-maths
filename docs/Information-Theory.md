@@ -4,6 +4,10 @@ Shannon 資訊論由 Claude Shannon 於 1948 年在《通訊的數學理論》�
 
 資訊論奠定了現代通訊（壓縮、加密、糾錯碼）與 AI（損失函數、特徵選擇、生成模型）的數學基礎。
 
+> 標示「（已驗證）」者，是我用程式 [`tools/basics/check.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check.py) 算過的結果（隨機例子與數值計算，不是證明）；「搜尋」為查過來源、只讀搜尋摘要；其餘未標示的是標準說法，依記憶整理。更正紀錄與沒有涵蓋的部分見文末。
+
+> 分工：熵的逐步推導在 [熵](Entropy.md)；本文接著講互資訊、編碼與通道。
+
 ## 1. 資訊量的定義
 
 ### 1.1 為什麼用對數
@@ -108,7 +112,7 @@ $$
 H(X,Y) = H(Y) + H(X|Y) = H(X) + H(Y|X)
 $$
 
-**單調性**： $H(X|Y) \leq H(X)$，知道 $Y$ 只會減少（或維持）對 $X$ 的不確定性，等號成立當且僅當 $X, Y$ 獨立。
+**單調性**： $H(X|Y) \leq H(X)$，知道 $Y$ **平均而言**只會減少（或維持）對 $X$ 的不確定性，等號成立當且僅當 $X, Y$ 獨立。個別的結果不一定： $H(X|Y=y)$ 可以比 $H(X)$ 大（已驗證：200 組隨機 $3\times4$ 分布裡，86 組至少有一個這樣的 $y$）。
 
 **多變數鏈式法則**：
 
@@ -188,7 +192,12 @@ $$
 |---|---|---|
 | 優化角度 | 令 $Q$ 覆蓋 $P$ 的所有支撐 | 令 $Q$ 集中於 $P$ 的主要模式 |
 | 傾向 | mean-seeking（均值尋找） | mode-seeking（眾數尋找） |
-| 應用 | MLE、VAE 編碼器 | 知識蒸餾、EP 演算法 |
+| 應用 | MLE、EP 演算法、知識蒸餾（標準做法） | 變分推論、VAE 編碼器 |
+
+**看一個例子（已驗證）**： $P$ 是兩團高斯，中心 $\pm2$、標準差 0.5，各佔一半；只准用**一個**高斯 $Q$ 去擬合。
+
+- 前向 KL 選出中心 0、標準差約 2.05：兩團都蓋住，但中間原本沒有資料的地方也給了很高的機率。
+- 反向 KL 選出中心 2、標準差約 0.5：只挑其中一團，另一團完全放棄（選 $-2$ 也一樣好）。
 
 ## 6. 交叉熵
 
@@ -220,20 +229,29 @@ $$
 
 下界 $H(X)$ 不可突破；對長度 $n$ 的序列，每符號平均碼長趨近 $H(X)$（漸近最優性）。
 
-**實際含義**：若一份中文文字的 unigram 熵為 9 bit/字，則理論上最多能壓縮到原大小的 $9/16 \approx 56\%$（假設原始以 16 bit Unicode 存儲），不可能更小。
+**實際含義**：若一份中文文字的 unigram 熵為 9 bit/字（假設值），**逐字獨立編碼**最多能壓縮到原大小的 $9/16 \approx 56\%$（假設原始以 16 bit Unicode 存儲）。真實文字前後相關，利用上下文的壓縮可以更小；那時的下界是考慮上下文的熵率。
 
 ### 7.2 Huffman 編碼
 
-**Huffman 編碼**是達到 Shannon 下界的貪心演算法：
+**Huffman 編碼**是一種貪心演算法，在「每個符號配一個整數長度的碼」裡平均碼長最短：
 
 1. 以每個符號為葉節點，機率為權重
 2. 每次合併兩個最小機率的節點為新節點
 3. 重複直到只剩一個根節點
 4. 左支編 0，右支編 1
 
-平均碼長 $L_{\text{Huffman}}$ 滿足： $H(X) \leq L_{\text{Huffman}} < H(X) + 1$。
+平均碼長 $L_{\text{Huffman}}$ 滿足： $H(X) \leq L_{\text{Huffman}} < H(X) + 1$。只有機率都是 $1/2$ 的次方時才剛好等於 $H(X)$。
 
-**算術編碼（Arithmetic Coding）** 能更接近 Shannon 下界，現代壓縮格式（JPEG 2000、HEVC、Zstandard）的熵編碼層均基於此。
+| 分布（已驗證） | 熵 | Huffman 平均碼長（每符號） |
+|---|---|---|
+| $(\frac12,\frac14,\frac18,\frac18)$ | 1.75 | 1.75 |
+| $(0.9,0.1)$，逐個編碼 | 0.469 | 1 |
+| $(0.9,0.1)$，每 3 個一組 | 0.469 | 0.533 |
+| $(0.9,0.1)$，每 6 個一組 | 0.469 | 0.470 |
+
+把多個符號合成一組，每符號的碼長就逼近熵，這正是 §7.1 的漸近最優性。
+
+**算術編碼（Arithmetic Coding）** 能更接近 Shannon 下界，JPEG 2000 與 HEVC 的熵編碼屬於這一類（記憶）。Zstandard 用的則是 FSE（有限狀態熵編碼，屬於 ANS 家族）加上 Huffman（搜尋：[RFC 8878](https://datatracker.ietf.org/doc/rfc8878/) 第 4 節）。
 
 ## 8. 通道容量與 Shannon 第二定理
 
@@ -258,7 +276,7 @@ $$
 **正向**：若傳輸速率 $R < C$，存在長碼使錯誤機率趨近於零。  
 **逆定理**：若 $R > C$，任何編碼都無法使錯誤機率趨近於零。
 
-$C$ 是可靠傳輸的**理論極限**，對所有物理通道普適成立。
+$C$ 是可靠傳輸的**理論極限**。上面的公式針對無記憶通道；有記憶的通道要用更一般的容量定義。
 
 **AWGN 通道（加性高斯白噪聲）** 的容量是 Shannon–Hartley 定理：
 
@@ -277,11 +295,11 @@ $$
 | 二元分類 | Binary Cross-Entropy | $H(y, \hat{y})$，最小化對真實標籤的 KL 散度 |
 | 多元分類 | Categorical Cross-Entropy | 同上，推廣至 $C$ 類 |
 | 語言模型 | 負對數似然（NLL） | 等同於交叉熵；**困惑度** $= 2^H$ |
-| VAE | ELBO = $\mathbb{E}[\log p(x|z)] - D_{\text{KL}}(q\|p)$ | 重建 + 後驗與先驗的 KL |
+| VAE | ELBO = $\mathbb{E}[\log p(x\mid z)] - D_{\text{KL}}(q\Vert p)$ | 重建 + 後驗與先驗的 KL |
 
 ### 9.2 決策樹的資訊增益
 
-ID3 / C4.5 在每個節點選擇最大化**資訊增益（Information Gain）** 的特徵：
+ID3 在每個節點選擇最大化**資訊增益（Information Gain）** 的特徵（C4.5 改用增益率，見 [熵 §8.3](Entropy.md#83-決策樹中的資訊增益)）：
 
 $$
 \text{IG}(D, A) = H(D) - H(D|A)
@@ -297,21 +315,21 @@ $$
 \text{PPL} = 2^{H(p,\hat{p})} = 2^{-\frac{1}{N}\sum_{i=1}^N \log_2 \hat{p}(x_i)}
 $$
 
-困惑度可解釋為「模型在每一步需要在多少個等可能詞中選擇」。GPT-4 在 WikiText-103 上困惑度約 3–5，意味著每步僅需在 3–5 個候選中做選擇。
+困惑度可解釋為「模型在每一步需要在多少個等可能詞中選擇」。例如 GPT-2（15 億參數）在 WikiText-103 的困惑度是 17.48，相當於每步在約 17 個等可能的候選中選擇（搜尋：[Papers with Code](https://paperswithcode.com/paper/language-models-are-unsupervised-multita)）。不同斷詞與評測方式的困惑度不能直接比較。
 
 ### 9.4 Information Bottleneck 假說
 
-Tishby 等人（2017）提出深度學習的本質是 **Information Bottleneck（IB）**：中間層表示 $T$ 應當最大化對輸出 $Y$ 的資訊，同時壓縮輸入 $X$ 的資訊：
+Tishby 等人在 1999 年提出 **Information Bottleneck（IB）** 方法（年份：記憶），2017 年 Shwartz-Ziv 與 Tishby 用它解釋深度學習：中間層表示 $T$ 應當最大化對輸出 $Y$ 的資訊，同時壓縮輸入 $X$ 的資訊：
 
 $$
 \min_{p(T|X)} \quad -I(T;Y) + \beta \cdot I(T;X)
 $$
 
-$\beta$ 控制壓縮與保真的權衡（類似 VAE 的 $\beta$-VAE）。這個框架解釋了為何神經網路在訓練後期會「遺忘」輸入的細節。
+$\beta$ 控制壓縮與保真的權衡（類似 VAE 的 $\beta$-VAE）。這個框架主張神經網路在訓練後期會「遺忘」輸入的細節，但**這一點有爭議**：Saxe 等人（2018）發現壓縮現象取決於激活函數，tanh 會出現，ReLU 與線性網路不會；原作者則認為是互資訊的估計方法不好（搜尋：[ICLR 2018](https://iclr.cc/virtual/2018/poster/63)）。
 
 ### 9.5 表示學習中的互資訊最大化
 
-**SimCLR、BYOL** 等對比學習方法可理解為最大化同一樣本不同增廣版本的互資訊：
+**SimCLR** 等對比學習方法可理解為最大化同一樣本不同增廣版本的互資訊（BYOL 不用負樣本，不屬於對比學習，這個解釋也較不直接）：
 
 $$
 \max_\theta\; I(Z_1; Z_2)
@@ -334,27 +352,27 @@ $$
 
 Shannon 明確表示這套理論**不處理語義**，只處理統計結構——這條邊界後來被 AI 刻意跨越。
 
-**1951 — Huffman 編碼**：Robert Huffman 在課程作業中提交，擊敗指導教授，成為第一個達到 Shannon 下界的實用壓縮算法。
+**1951 — Huffman 編碼**：David A. Huffman 在 MIT 的課程報告中提出（1952 年發表），勝過授課教授 Robert Fano 自己的方法，是最佳的逐符號編碼（搜尋：[MAA](https://old.maa.org/press/periodicals/convergence/discovery-of-huffman-codes)）。
 
 ### 10.2 擴張（1960s–1980s）
 
 **1963 — Gallager**：提出 LDPC 碼（低密度奇偶校驗碼），理論上接近 Shannon 極限，但因計算量太大被擱置 35 年，1990 年代重新發現後成為 5G 標準。
 
-**1968 — Kolmogorov 複雜度**：用「描述長度」重新定義複雜性——一個物件的 Kolmogorov 複雜度是描述它的**最短程式長度**，連結資訊論與可計算理論。
+**1965 — Kolmogorov 複雜度**：用「描述長度」重新定義複雜性——一個物件的 Kolmogorov 複雜度是描述它的**最短程式長度**，連結資訊論與可計算理論。
 
 **1982 — Amari 資訊幾何**：用黎曼幾何重新詮釋資訊論，Fisher 資訊矩陣成為參數空間的度量張量，後來影響神經網路優化理論（Natural Gradient）。
 
 ### 10.3 與機器學習的融合（1990s–2010s）
 
-**1991 — MDL 原則（Minimum Description Length）**：最好的模型 = 壓縮資料最短的模型，統一了奧卡姆剃刀與統計學習理論：
+**1978 — MDL 原則（Minimum Description Length）**（Rissanen；搜尋：[Wikipedia](https://en.wikipedia.org/wiki/Minimum_description_length)）：最好的模型 = 壓縮資料最短的模型，統一了奧卡姆剃刀與統計學習理論：
 
 $$
 \text{MDL} = L(\text{model}) + L(\text{data} \mid \text{model})
 $$
 
-**1997 — Turbo 碼、LDPC 復活**：首次在實際系統中逼近 Shannon 極限（相差 < 0.5 dB），掀起編碼理論革命。
+**1993 — Turbo 碼；1995 年前後 — LDPC 復活**（搜尋：[Turbo code](https://en.wikipedia.org/wiki/Turbo_code)、[通道編碼回顧](https://arxiv.org/pdf/cs/0611112)）：首次以實用的編碼逼近 Shannon 極限（相差不到 1 dB，記憶），掀起編碼理論革命。
 
-**1999 — ICA**：Bell & Sejnowski 以互資訊最小化做盲源分離，直接連結統計獨立性與資訊論。
+**1995 — ICA**：Bell & Sejnowski 以「資訊最大化」做盲源分離，Comon（1994）則以輸出之間的互資訊衡量獨立性（搜尋：[PubMed](https://pubmed.ncbi.nlm.nih.gov/7584893/)），直接連結統計獨立性與資訊論。
 
 ### 10.4 資訊論進入深度學習核心（2013–今）
 
@@ -364,13 +382,13 @@ $$
 \mathcal{L} = \underbrace{\mathbb{E}[\log p(x|z)]}_{\text{重建（交叉熵）}} - \underbrace{D_{\text{KL}}(q(z|x)\|p(z))}_{\text{後驗與先驗的 KL 散度}}
 $$
 
-**2017 — Information Bottleneck（IB）假說**（Tishby & Schwartz-Ziv）：用資訊論解釋深度學習訓練的兩個階段：
+**2017 — Information Bottleneck（IB）假說**（Shwartz-Ziv & Tishby）：用資訊論解釋深度學習訓練的兩個階段：
 
 $$
 \min_{p(T|X)} \quad -I(T;Y) + \beta \cdot I(T;X)
 $$
 
-先記憶（ $I(T;X)$ 增加），後壓縮（ $I(T;X)$ 減少，保留對 $Y$ 有用的部分）。
+先記憶（ $I(T;X)$ 增加），後壓縮（ $I(T;X)$ 減少，保留對 $Y$ 有用的部分）。後半段是否普遍成立有爭議，見 §9.4。
 
 **2018 — CPC（Contrastive Predictive Coding）**：明確以互資訊為目標做自監督學習：最大化當前表示與未來觀測的 $I(X;Y)$。
 
@@ -382,15 +400,15 @@ $$
 
 **2020 — 規模律（Scaling Laws）**：Power law $L \propto N^{-\beta}$ 在資訊論視角下是壓縮尺度律——更大的模型以更短的「描述」逼近語言分布（Kolmogorov 視角）。
 
-**2022 — 擴散模型的 ELBO**：DDPM 的損失函數等價於對 KL 散度梯度的**分數匹配（Score Matching）**——資訊論的另一種面貌。
+**2020 — 擴散模型的 ELBO**：DDPM 的損失函數由 ELBO 裡一串高斯之間的 KL 散度簡化而來，等價於加權的**去噪分數匹配（Denoising Score Matching）**——資訊論的另一種面貌。
 
 ### 10.5 對深度學習的四大影響
 
 | 影響 | 具體體現 |
 |---|---|
 | **損失函數語言** | 交叉熵 = 最大化似然 = 最小化 KL 散度；所有分類/生成損失都是資訊論量 |
-| **表示學習目標** | 互資訊最大化（CPC、SimCLR）成為自監督學習的統一框架 |
-| **模型壓縮理論** | 知識蒸餾 = 最小化師生分布的 KL；剪枝 = MDL 原則 |
+| **表示學習目標** | 互資訊最大化（CPC、SimCLR）是理解自監督學習的一種常見觀點 |
+| **模型壓縮理論** | 知識蒸餾 = 最小化師生分布的 KL；剪枝可用 MDL 原則解釋 |
 | **生成模型架構** | VAE（ELBO）、Flow（精確 log-likelihood）、DDPM（score matching）都源自貝氏推斷 + 資訊論 |
 
 Shannon 的原意是解決工程問題（電報、電話）；七十年後，他的熵公式出現在每一個深度學習訓練循環的核心。這是數學歷史上最深遠的「意外應用」之一。
@@ -402,11 +420,33 @@ Shannon 的原意是解決工程問題（電報、電話）；七十年後，他
 | 自資訊 | $-\log p(x)$ | 單一事件帶來的資訊量 |
 | 熵 | $H(X) = -\sum p\log p$ | 分布的平均不確定性 |
 | 聯合熵 | $H(X,Y)$ | 兩變數的總不確定性 |
-| 條件熵 | $H(X|Y)$ | 知道 Y 後 X 的剩餘不確定性 |
-| 互資訊 | $I(X;Y) = H(X) - H(X|Y)$ | 兩變數共享的資訊量 |
+| 條件熵 | $H(X\mid Y)$ | 知道 Y 後 X 的剩餘不確定性 |
+| 互資訊 | $I(X;Y) = H(X) - H(X\mid Y)$ | 兩變數共享的資訊量 |
 | KL 散度 | $D_{\text{KL}}(P\|Q) \geq 0$ | P 相對於 Q 的「額外驚訝度」 |
 | 交叉熵 | $H(P,Q) = H(P) + D_{\text{KL}}$ | 用 Q 為 P 編碼的平均碼長 |
 | 無損壓縮定理 | $L^* \geq H(X)$ | 壓縮的理論下界 |
 | 通道容量 | $C = \max_{p(X)} I(X;Y)$ | 可靠傳輸的速率上限 |
 
 資訊論的核心洞見：**資訊是不確定性的消除，而不確定性本身可以被精確量化。** 從這個基礎出發，Shannon 建立了一個令人驚嘆的理論——它同時告訴我們壓縮的極限、通訊的極限，以及機器學習模型「理解」資料的極限。
+
+## 12. 更正紀錄、沒有涵蓋與相關筆記
+
+**這次更正的地方**
+
+| 位置 | 原文 | 更正 |
+|---|---|---|
+| §5.2 | VAE 編碼器是前向 KL；EP 與知識蒸餾是反向 KL | 剛好相反（EP 與變分推論：搜尋 [Gatsby 講義](https://www.gatsby.ucl.ac.uk/teaching/courses/ml1/lect9-slides.pdf)；蒸餾：記憶） |
+| §7.1 | 壓縮「不可能更小」 | 只對逐字獨立編碼成立 |
+| §7.2 | Zstandard 使用算術編碼 | FSE 與 Huffman |
+| §9.3 | GPT-4 困惑度約 3–5 | 找不到來源，改用有紀錄的 GPT-2 |
+| §9.4 | IB「解釋了」遺忘現象 | 有爭議 |
+| §10 | Robert Huffman | David A. Huffman；Robert 是教授 Fano 的名字 |
+| §10 | MDL 1991、Turbo 1997、ICA 1999、Kolmogorov 1968、DDPM 2022 | 1978、1993、1995、1965（記憶）、2020（記憶） |
+
+另外三個表格裡的條件符號「|」會被當成欄位分隔，導致表格破版，已改寫。
+
+**已驗證**：互資訊三種寫法相等、交叉熵分解、資料處理不等式（各 200 組）；Huffman 碼長在 $[H,H+1)$（500 組）；BSC 容量；骰子、撲克牌、10 dB 與 20 dB 的數字。
+
+**沒有涵蓋**：兩個 Shannon 定理的證明、率失真理論、互資訊的估計方法。§10 其餘年份依記憶，未逐一查證。
+
+**相關筆記**：[熵](Entropy.md)、[貝式定理](Bayes.md)、[損失函數](Loss-Function.md)、[擴散模型](Diffusion-Model.md)、[最佳傳輸](Optimal-Transport.md)（KL 以外的另一種分布距離）。

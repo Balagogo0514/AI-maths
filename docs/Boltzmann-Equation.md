@@ -190,7 +190,7 @@ $$
 | --- | --- | --- |
 | $1$ | 連續方程 $\dfrac{\partial \rho}{\partial t}+\nabla\cdot(\rho\mathbf{u})=0$ | 質量守恆 |
 | $m\mathbf{v}$ | 動量方程（可導出 Navier–Stokes） | 動量守恆 |
-| $\dfrac{1}{2}m|\mathbf{v}|^2$ | 能量方程 | 能量守恆 |
+| $\dfrac{1}{2}m\lvert\mathbf{v}\rvert^2$ | 能量方程 | 能量守恆 |
 
 這三條方程合稱**矩方程**（moment equations），是波茲曼方程與流體力學（Euler 方程、Navier–Stokes 方程）之間的橋樑。這也是為什麼波茲曼方程被視為比流體力學更「基礎」的描述層級：流體方程可以由它推導出來，但反過來不行（流體方程假設了局部平衡，波茲曼方程則不需要）。
 

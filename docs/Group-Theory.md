@@ -212,7 +212,7 @@ $$|G| = [G : H] \cdot |H|.$$
 | 推論 | 說明 |
 |------|------|
 | 元素的階整除群的階 | 取 $H = \langle g \rangle$ |
-| $g^{|G|} = e$ | 對有限群的任意 $g$ |
+| $g^{\lvert G\rvert} = e$ | 對有限群的任意 $g$ |
 | 質數階群必為循環群 | 任取 $g \ne e$， $\langle g \rangle$ 的階整除 $p$ 且大於 1，故為 $p$ |
 | **費馬小定理** | $p$ 為質數、 $p \nmid a$ 時， $a^{p-1} \equiv 1 \pmod p$（取群 $\mathbb{Z}_p^\times$） |
 | **歐拉定理** | $\gcd(a, n) = 1$ 時， $a^{\varphi(n)} \equiv 1 \pmod n$ |
@@ -375,7 +375,7 @@ $$|X / G| = \frac{1}{|G|} \sum_{g \in G} |\mathrm{Fix}(g)|.$$
 
 群 $C_3 = \{e, r, r^2\}$ 作用於 $2^3 = 8$ 種塗色：
 
-| 元素 | $|\mathrm{Fix}|$ | 原因 |
+| 元素 | $\lvert\mathrm{Fix}\rvert$ | 原因 |
 |------|------|------|
 | $e$ | 8 | 全部不變 |
 | $r$ | 2 | 三顆需同色 |
