@@ -505,7 +505,7 @@ Few-shot：  "sea otter → loutre de mer\npeppermint → menthe poivrée\nchees
 
 **問題**：GPT-3 預測「下一詞」，不是「幫助用戶」，常產生不安全、無用的輸出。
 
-**InstructGPT（Ouyang et al. 2022）**用三階段 RLHF 對齊：
+**InstructGPT**（Ouyang et al. 2022）用三階段 RLHF 對齊：
 
 ```
 Stage 1：Supervised Fine-Tuning（SFT）
@@ -875,8 +875,8 @@ $$
 
 每個圖像 patch 透過 Attention 加權選取文字 token 的資訊 → 局部語義對齊。
 
-**U-Net 時代**：Cross-Attention 只插入在 $16\times16$、 $8\times8$ 的瓶頸層，全局感受野有限。  
-**DiT 時代**：每個 Transformer Block 都含 Cross-Attention，全局感受野從第一層開始。
+**U-Net 時代（SD 1/2）**：Cross-Attention 放在 $64\times64$、 $32\times32$、 $16\times16$ 與瓶頸 $8\times8$ 層（依官方設定檔；舊版說只有後兩者，不對）。  
+**DiT 時代**：有的在每個區塊加 Cross-Attention（如 PixArt-α），有的把文字與圖像接在一起做聯合注意力（MMDiT，見 12.5）。
 
 ---
 
@@ -896,27 +896,23 @@ Latent z ∈ R^{H×W×C}
 **條件注入—adaLN-Zero**（最優方式）：
 
 $$
-y = \underbrace{\gamma(c,t)}_{\text{MLP輸出}} \cdot \text{LayerNorm}(x) + \underbrace{\beta(c,t)}_{\text{MLP輸出}}
+y = x + \alpha\cdot F\bigl((1+\gamma) \cdot \text{LayerNorm}(x) + \beta\bigr), \qquad (\alpha,\beta,\gamma)=\text{MLP}(c,t)
 $$
 
-Block 初始化時 $\gamma=1, \beta=0$（Zero 初始化），使訓練初期跳過不穩定的條件訊號。
+其中 $F$ 是注意力或前饋層。初始化時 $\alpha=\beta=\gamma=0$，每個區塊一開始都原封不動輸出 $x$，訓練較穩定（已對照 [官方程式碼](https://github.com/facebookresearch/DiT/blob/main/models.py)；舊版漏了 $\alpha$）。
 
-**為什麼 DiT 優於 U-Net？**
+**DiT 與 U-Net 的比較**（定性整理）：
 
 | 面向 | U-Net | DiT |
 |---|---|---|
 | 感受野 | 堆疊 Conv，有限 | 一層 Attn = 任意 patch 連接 |
-| Scaling | 效果飽和 | FID ∝ GFLOPs⁻ᵅ（冪律，越算越好） |
-| 解析度彈性 | 固定分辨率 | 調整 patch 數即可改變解析度 |
+| 放大規模 | 也能放大，但結構較複雜 | 計算量越大，FID 越低 |
+| 解析度彈性 | 卷積可換尺寸，但偏離訓練尺寸時品質下降 | 調整 patch 數即可改變解析度 |
 | 影片擴展 | 需特殊 3D Conv | 加 3D patch + temporal PE 自然泛化 |
 
-**Scaling Law（Peebles 2022）**：
+**規模與品質**：同樣訓練 40 萬步、不用 CFG，DiT-S/2（33M）的 FID 是 68.4，DiT-XL/2（675M）是 19.5；XL/2 訓練到 700 萬步再加 CFG，才到 2.27。
 
-$$
-\text{FID} \propto \text{GFLOPs}^{-\alpha}, \quad \alpha \approx 0.3
-$$
-
-從 DiT-S（33M）→ DiT-XL（675M），FID 從 43.5 → **2.3**，與 LLM Scaling Law 形式完全一致。
+**更正**：舊版寫「43.5 → 2.3」是數字錯列，又混用不同訓練條件；「 $\text{FID}\propto\text{GFLOPs}^{-0.3}$、與 LLM 完全一致」查不到根據，已移除。完整的表見 [擴散模型 §7.2](Diffusion-Model.md#72-diffusion-transformerdit)。
 
 ---
 
@@ -938,22 +934,22 @@ OpenAI Sora（2024）被認為是將 DiT 推廣到影片：
 ### 12.5 模型演進時間線
 
 ```
-2020  DDPM           U-Net（純 CNN）
+2020  DDPM           U-Net（CNN，加少量 Self-Attention）
   │
 2022  SD 1/2         U-Net + Cross-Attention（CLIP 文字條件）
   │
-2022  DiT            純 Transformer 骨幹，Scaling Law 驗證
+2022  DiT            純 Transformer 骨幹，越大越好
   │
 2024  Sora           Spatial-Temporal DiT，任意長寬比影片
   │
-2024  SD3 / FLUX.1   MMDiT（Multi-Modal DiT，文圖 token 交叉）
+2024  SD3 / FLUX.1   MMDiT（Multi-Modal DiT，文圖 token 聯合注意力）
 ```
 
-**MMDiT（SD3/FLUX）**：文字與圖像 token 完全平等對待，聯合 Self-Attention，不再區分 Q/K/V 的來源。
+**MMDiT（SD3/FLUX）**：文字與圖像 token 接在一起做聯合 Self-Attention，兩種 token 各用自己的權重算 Q、K、V。
 
 ---
 
-![Transformer 與 Diffusion Model](figures/diffusion-transformer.svg)
+![DiT 區塊的結構與規模比較](figures/diffusion-transformer.svg)
 
 ---
 
