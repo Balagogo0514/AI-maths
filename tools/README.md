@@ -92,7 +92,11 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/transport/dual.py` 重現同一篇 §6.1 對偶問題的實測：最佳值相等、Sinkhorn 輪流調價與下界、下界與運送成本夾住最低成本、一維的 $h$ 函數；用到 `sinkhorn.py`。
 
-兩支都只用標準庫，各約 1 秒；數字不符就以非 0 結束。
+這兩支都只用標準庫，各約 1 秒。
+
+`python3 tools/transport/flow.py` 重現 [流匹配](../docs/Flow-Matching.md) 的實測：平均速度的公式、步數與誤差、流的配對和最佳傳輸比較、每批先配對的效果、reflow、速度與 score 的換算。需要 `pip install numpy scipy`，約 7 秒。
+
+三支程式遇到數字不符，都以非 0 結束。
 
 ### 雲端環境的 setup script
 
