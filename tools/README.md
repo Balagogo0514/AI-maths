@@ -106,6 +106,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/check.py` 重算 [奇異值分解](../docs/SVD.md)、[貝式定理](../docs/Bayes.md)、[熵](../docs/Entropy.md)、[資訊論](../docs/Information-Theory.md) 標「已驗證」的敘述：低秩近似與條件數、罕見疾病與重複特徵、分組公理、互資訊與 Huffman 碼長、兩種 KL 的擬合。只需要 numpy，約 1 秒；數字不符以非 0 結束。
 
+`python3 tools/basics/check2.py` 重算 [梯度下降](../docs/Gradient-Descent.md)、[損失函數](../docs/Loss-Function.md)、[矩陣](../docs/Matrix.md) 標「已驗證」的敘述：學習率上限、Adam 與權重衰減、96 層殘差的梯度大小、重複 softmax 的損失下限、行列式與條件數、換列的必要。同樣只需要 numpy，約 2 秒；數字不符以非 0 結束。
+
 ### 雲端環境的 setup script
 
 雲端環境 `AI-maths`（個人，只綁這個 repo）存有一段 setup script，新開的工作階段啟動時自動執行，內容如下，目的是讓 `bash tools/check/run.sh` 一開始就能跑：

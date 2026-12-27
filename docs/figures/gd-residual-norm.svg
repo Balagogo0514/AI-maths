@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" font-family="system-ui,sans-serif">
+<rect width="820" height="470" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="450" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">96 層往回傳，梯度變成原來的幾倍（隨機矩陣模擬）</text>
+<text x="30" y="130" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">每層強度 0.1</text>
+<rect x="179.4470179845069" y="70" width="250.6" height="26" fill="#6f6d68" opacity="0.88"/>
+<text x="171.4470179845069" y="88" text-anchor="end" font-size="12" font-weight="400" fill="#0b0b0b">沒有殘差：4.3 × 10⁻⁹⁷ 倍</text>
+<rect x="430" y="108" width="2.9" height="26" fill="#eb6834" opacity="0.88"/>
+<text x="440.85767975718295" y="126" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有殘差：1.6 倍</text>
+<text x="30" y="240" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">每層強度 0.5</text>
+<rect x="353.92494299268503" y="180" width="76.1" height="26" fill="#6f6d68" opacity="0.88"/>
+<text x="345.92494299268503" y="198" text-anchor="end" font-size="12" font-weight="400" fill="#0b0b0b">沒有殘差：5.5 × 10⁻³⁰ 倍</text>
+<rect x="430" y="218" width="63.8" height="26" fill="#eb6834" opacity="0.88"/>
+<text x="501.788235010742" y="236" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有殘差：36,000 倍</text>
+<text x="30" y="350" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">每層強度 1.0</text>
+<rect x="429.0470179845069" y="290" width="2.0" height="26" fill="#6f6d68" opacity="0.88"/>
+<text x="421.0470179845069" y="308" text-anchor="end" font-size="12" font-weight="400" fill="#0b0b0b">沒有殘差：0.43 倍</text>
+<rect x="430" y="328" width="199.2" height="26" fill="#eb6834" opacity="0.88"/>
+<text x="637.2262848992958" y="346" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">有殘差：1.7 × 10¹⁴ 倍</text>
+<line x1="430.0" y1="58.0" x2="430.0" y2="392.0" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="430" y="412" text-anchor="middle" font-size="12" font-weight="700" fill="#0b0b0b">1 倍（不變）</text>
+<text x="140" y="412" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">← 消失</text>
+<text x="700" y="412" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">爆炸 →</text>
+<text x="410" y="442" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">殘差擋得住消失，擋不住爆炸；左右兩側的對數刻度不同。</text>
+</svg>

@@ -4,7 +4,7 @@
 
 > 標示「（已驗證）」者，是我用程式 [`tools/basics/check.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check.py) 算過的結果（隨機例子與數值計算，不是證明）；「搜尋」為查過來源、只讀搜尋摘要；其餘未標示的是標準說法，依記憶整理。更正紀錄與沒有涵蓋的部分見文末。
 
-> 用詞：本文的「列」指矩陣的**直行**（column），與 [矩陣筆記 §2](Matrix.md#2-向量行向量列向量與矩陣的最小前置) 相同；台灣教科書多半把 column 叫「行」，對照時請留意。
+> 用詞：本文的**欄**指 column（直的），與 [矩陣筆記](Matrix.md) 相同；台灣教科書常叫「行」。
 
 ## 1. 定義
 
@@ -28,11 +28,11 @@ $$\boxed{A = U \Sigma V^\top}$$
 
 $$x \xrightarrow{V^\top} \text{旋轉} \xrightarrow{\Sigma} \text{各軸縮放} \xrightarrow{U} \text{旋轉}$$
 
-把 $\mathbb{R}^n$ 中的**單位球**經 $A$ 映射後，得到 $\mathbb{R}^m$ 中的**橢球體**，各主軸長度正好是奇異值 $\sigma_1 \geq \sigma_2 \geq \cdots$，方向正好是 $U$ 的列向量。
+把 $\mathbb{R}^n$ 中的**單位球**經 $A$ 映射後，得到 $\mathbb{R}^m$ 中的**橢球體**，各主軸長度正好是奇異值 $\sigma_1 \geq \sigma_2 \geq \cdots$，方向正好是 $U$ 的欄向量。
 
 ![SVD 幾何直覺：單位圓 → 橢圓](figures/svd-geometry.svg)
 
-**關鍵洞見**： $v_1$ 是「輸入空間中被拉伸最多的方向」， $v_2$ 是「與 $v_1$ 垂直的方向裡被拉伸最多的」，依此類推； $U$ 的列向量 $u_i$ 是「輸出空間中被拉伸到的方向」，拉伸倍率為 $\sigma_i$。
+**關鍵洞見**： $v_1$ 是「輸入空間中被拉伸最多的方向」， $v_2$ 是「與 $v_1$ 垂直的方向裡被拉伸最多的」，依此類推； $U$ 的欄向量 $u_i$ 是「輸出空間中被拉伸到的方向」，拉伸倍率為 $\sigma_i$。
 
 ---
 
@@ -42,8 +42,8 @@ $$x \xrightarrow{V^\top} \text{旋轉} \xrightarrow{\Sigma} \text{各軸縮放} 
 
 $$A^\top A = V \Sigma^\top \Sigma V^\top \quad \Rightarrow \quad \sigma_i = \sqrt{\lambda_i(A^\top A)}$$
 
-- $V$ 的列 = $A^\top A$ 的特徵向量（右奇異向量）
-- $U$ 的列 = $AA^\top$ 的特徵向量（左奇異向量）
+- $V$ 的欄 = $A^\top A$ 的特徵向量（右奇異向量）
+- $U$ 的欄 = $AA^\top$ 的特徵向量（左奇異向量）
 
 兩邊的特徵向量不能各自任選：選定 $v_i$ 之後， $u_i$ 就由 $u_i = Av_i/\sigma_i$ 決定，否則正負號會對不上。
 
@@ -83,7 +83,7 @@ $$A_k = \arg\min_{\text{rank}(B)\leq k} \|A - B\|_F, \quad \|A - A_k\|_F = \sqrt
 
 | 指標 | 公式 | 意義 |
 |------|------|------|
-| **秩** | $r = \#\{\sigma_i > 0\}$ | 線性獨立行數 |
+| **秩** | $r = \#\{\sigma_i > 0\}$ | 線性獨立的欄數 |
 | **Frobenius 範數** | $\|A\|_F = \sqrt{\sum_i \sigma_i^2}$ | 所有元素平方和的根 |
 | **譜範數** | $\|A\|_2 = \sigma_1$ | 最大拉伸量 |
 | **條件數** | $\kappa(A) = \sigma_1 / \sigma_r$ | 數值穩定性；越大越病態 |
@@ -109,7 +109,7 @@ $$x^* = A^+ b = V \Sigma^+ U^\top b, \quad \Sigma^+_{ii} = \begin{cases} 1/\sigm
 
 資料矩陣 $X \in \mathbb{R}^{n \times d}$（ $n$ 筆樣本， $d$ 維特徵，已中心化），對 $X$ 做 SVD：
 
-$$X = U \Sigma V^\top \quad \Rightarrow \quad \text{主成分方向} = V \text{ 的列}$$
+$$X = U \Sigma V^\top \quad \Rightarrow \quad \text{主成分方向} = V \text{ 的欄}$$
 
 前 $k$ 個主成分捕捉最大方差， $A_k$ 是在 $k$ 維子空間中對 $X$ 的最佳重建。
 

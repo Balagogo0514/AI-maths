@@ -1,1 +1,109 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440" font-family="system-ui,-apple-system,Segoe UI,PingFang TC,Microsoft JhengHei,sans-serif" role="img" aria-label="矩陣線性變換：原始方格與經過 2×2 矩陣後的變形方格"><rect x="0.5" y="0.5" width="679" height="439" rx="12" fill="#fcfcfb" stroke="rgba(11,11,11,0.10)"/><text x="16" y="28" fill="#0b0b0b" font-size="15" font-weight="600">矩陣線性變換</text><line x1="5.0" y1="385.0" x2="5.0" y2="55.0" stroke="#e1e0d9" stroke-width="1" opacity="0.7"/><line x1="5.0" y1="385.0" x2="335.0" y2="385.0" stroke="#e1e0d9" stroke-width="1" opacity="0.7"/><line x1="60.0" y1="385.0" x2="60.0" y2="55.0" stroke="#e1e0d9" stroke-width="1" opacity="0.7"/><line x1="5.0" y1="330.0" x2="335.0" y2="330.0" stroke="#e1e0d9" stroke-width="1" opacity="0.7"/><line x1="115.0" y1="385.0" x2="115.0" y2="55.0" stroke="#e1e0d9" stroke-width="1" opacity="0.7"/><line x1="5.0" y1="275.0" x2="335.0" y2="275.0" stroke="#e1e0d9" stroke-width="1" opacity="0.7"/><line x1="170.0" y1="385.0" x2="170.0" y2="55.0" stroke="#e1e0d9" stroke-width="1" opacity="0.7"/><line x1="5.0" y1="220.0" x2="335.0" y2="220.0" stroke="#e1e0d9" stroke-width="1" opacity="0.7"/><line x1="225.0" y1="385.0" x2="225.0" y2="55.0" stroke="#e1e0d9" stroke-width="1" opacity="0.7"/><line x1="5.0" y1="165.0" x2="335.0" y2="165.0" stroke="#e1e0d9" stroke-width="1" opacity="0.7"/><line x1="280.0" y1="385.0" x2="280.0" y2="55.0" stroke="#e1e0d9" stroke-width="1" opacity="0.7"/><line x1="5.0" y1="110.0" x2="335.0" y2="110.0" stroke="#e1e0d9" stroke-width="1" opacity="0.7"/><line x1="335.0" y1="385.0" x2="335.0" y2="55.0" stroke="#e1e0d9" stroke-width="1" opacity="0.7"/><line x1="5.0" y1="55.0" x2="335.0" y2="55.0" stroke="#e1e0d9" stroke-width="1" opacity="0.7"/><line x1="-22.5" y1="220.0" x2="362.5" y2="220.0" stroke="#c3c2b7" stroke-width="1.8"/><line x1="170.0" y1="412.5" x2="170.0" y2="27.5" stroke="#c3c2b7" stroke-width="1.8"/><line x1="170.0" y1="220.0" x2="225.0" y2="220.0" stroke="#eb6834" stroke-width="3"/><line x1="170.0" y1="220.0" x2="170.0" y2="165.0" stroke="#1baf7a" stroke-width="3"/><polygon points="170.0,220.0 225.0,220.0 225.0,165.0 170.0,165.0 170.0,220.0" fill="#2a78d6" opacity="0.12" stroke="#2a78d6" stroke-width="1.5"/><line x1="190.0" y1="467.5" x2="355.0" y2="71.5" stroke="#d0d8e8" stroke-width="1" opacity="0.7"/><line x1="190.0" y1="467.5" x2="685.0" y2="368.5" stroke="#d0d8e8" stroke-width="1" opacity="0.7"/><line x1="272.5" y1="451.0" x2="437.5" y2="55.0" stroke="#d0d8e8" stroke-width="1" opacity="0.7"/><line x1="217.5" y1="401.5" x2="712.5" y2="302.5" stroke="#d0d8e8" stroke-width="1" opacity="0.7"/><line x1="355.0" y1="434.5" x2="520.0" y2="38.5" stroke="#d0d8e8" stroke-width="1" opacity="0.7"/><line x1="245.0" y1="335.5" x2="740.0" y2="236.5" stroke="#d0d8e8" stroke-width="1" opacity="0.7"/><line x1="437.5" y1="418.0" x2="602.5" y2="22.0" stroke="#d0d8e8" stroke-width="1" opacity="0.7"/><line x1="272.5" y1="269.5" x2="767.5" y2="170.5" stroke="#d0d8e8" stroke-width="1" opacity="0.7"/><line x1="520.0" y1="401.5" x2="685.0" y2="5.5" stroke="#d0d8e8" stroke-width="1" opacity="0.7"/><line x1="300.0" y1="203.5" x2="795.0" y2="104.5" stroke="#d0d8e8" stroke-width="1" opacity="0.7"/><line x1="602.5" y1="385.0" x2="767.5" y2="-11.0" stroke="#d0d8e8" stroke-width="1" opacity="0.7"/><line x1="327.5" y1="137.5" x2="822.5" y2="38.5" stroke="#d0d8e8" stroke-width="1" opacity="0.7"/><line x1="685.0" y1="368.5" x2="850.0" y2="-27.5" stroke="#d0d8e8" stroke-width="1" opacity="0.7"/><line x1="355.0" y1="71.5" x2="850.0" y2="-27.5" stroke="#d0d8e8" stroke-width="1" opacity="0.7"/><line x1="231.2" y1="277.8" x2="808.8" y2="162.2" stroke="#c3c2b7" stroke-width="1.8"/><line x1="423.8" y1="451.0" x2="616.2" y2="-11.0" stroke="#c3c2b7" stroke-width="1.8"/><line x1="520.0" y1="220.0" x2="602.5" y2="203.5" stroke="#eb6834" stroke-width="3"/><line x1="520.0" y1="220.0" x2="547.5" y2="154.0" stroke="#1baf7a" stroke-width="3"/><polygon points="520.0,220.0 602.5,203.5 630.0,137.5 547.5,154.0 520.0,220.0" fill="#2a78d6" opacity="0.12" stroke="#2a78d6" stroke-width="1.5"/><text x="170" y="409" fill="#52514e" font-size="13" text-anchor="middle">原始空間</text><text x="520" y="409" fill="#52514e" font-size="13" text-anchor="middle">變換後</text><text x="335" y="370" fill="#0b0b0b" font-size="12" text-anchor="middle" font-weight="500">A = [[1.5, 0.5], [0.3, 1.2]]</text><line x1="345" y1="220" x2="345" y2="220" stroke="#2a78d6" stroke-width="2" marker-end="url(#arrowhead)"/><defs><marker id="arrowhead" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><polygon points="0 0,8 3,0 6" fill="#2a78d6"/></marker></defs><text x="345" y="210" fill="#2a78d6" font-size="13" font-weight="600" text-anchor="middle">Ax</text><line x1="16" y1="394" x2="36" y2="394" stroke="#eb6834" stroke-width="3"/><text x="42" y="394" fill="#0b0b0b" font-size="12" dominant-baseline="middle">e₁（橘色）</text><line x1="146" y1="394" x2="166" y2="394" stroke="#1baf7a" stroke-width="3"/><text x="172" y="394" fill="#0b0b0b" font-size="12" dominant-baseline="middle">e₂（藍綠）</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 760" width="820" height="760" font-family="system-ui,sans-serif">
+<rect width="820" height="760" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="365" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">變換前：每格 1 × 1</text>
+<clipPath id="c0"><rect x="30" y="50" width="600" height="310"/></clipPath><g clip-path="url(#c0)">
+<line x1="-228.0" y1="773.0" x2="-228.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="773.0" x2="888.0" y2="773.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-166.0" y1="773.0" x2="-166.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="711.0" x2="888.0" y2="711.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-104.0" y1="773.0" x2="-104.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="649.0" x2="888.0" y2="649.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-42.0" y1="773.0" x2="-42.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="587.0" x2="888.0" y2="587.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="20.0" y1="773.0" x2="20.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="525.0" x2="888.0" y2="525.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="82.0" y1="773.0" x2="82.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="463.0" x2="888.0" y2="463.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="144.0" y1="773.0" x2="144.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="401.0" x2="888.0" y2="401.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="206.0" y1="773.0" x2="206.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="339.0" x2="888.0" y2="339.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="268.0" y1="773.0" x2="268.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="277.0" x2="888.0" y2="277.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="330.0" y1="773.0" x2="330.0" y2="-343.0" stroke="#999" stroke-width="1.4"/>
+<line x1="-228.0" y1="215.0" x2="888.0" y2="215.0" stroke="#999" stroke-width="1.4"/>
+<line x1="392.0" y1="773.0" x2="392.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="153.0" x2="888.0" y2="153.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="454.0" y1="773.0" x2="454.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="91.0" x2="888.0" y2="91.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="516.0" y1="773.0" x2="516.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="29.0" x2="888.0" y2="29.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="578.0" y1="773.0" x2="578.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="-33.0" x2="888.0" y2="-33.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="640.0" y1="773.0" x2="640.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="-95.0" x2="888.0" y2="-95.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="702.0" y1="773.0" x2="702.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="-157.0" x2="888.0" y2="-157.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="764.0" y1="773.0" x2="764.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="-219.0" x2="888.0" y2="-219.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="826.0" y1="773.0" x2="826.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="-281.0" x2="888.0" y2="-281.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="888.0" y1="773.0" x2="888.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="-343.0" x2="888.0" y2="-343.0" stroke="#d5dbe6" stroke-width="1"/>
+</g>
+<polygon points="330.0,215.0 392.0,215.0 392.0,153.0 330.0,153.0" fill="#2a78d6" fill-opacity="0.25" stroke="#2a78d6" stroke-width="1.6"/>
+<line x1="330.0" y1="215.0" x2="392.0" y2="215.0" stroke="#eb6834" stroke-width="3.5"/>
+<polygon points="392.0,215.0 381.0,220.0 381.0,210.0" fill="#eb6834"/>
+<text x="400.0" y="229.0" text-anchor="start" font-size="14" font-weight="700" fill="#eb6834">e₁</text>
+<line x1="330.0" y1="215.0" x2="330.0" y2="153.0" stroke="#1baf7a" stroke-width="3.5"/>
+<polygon points="330.0,153.0 335.0,164.0 325.0,164.0" fill="#1baf7a"/>
+<text x="324.0" y="145.0" text-anchor="end" font-size="14" font-weight="700" fill="#1baf7a">e₂</text>
+<text x="645" y="90" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">藍色區域面積 1</text>
+<text x="645" y="114" text-anchor="start" font-size="13" font-weight="400" fill="#6f6d68">e₁ = (1, 0)</text>
+<text x="645" y="138" text-anchor="start" font-size="13" font-weight="400" fill="#6f6d68">e₂ = (0, 1)</text>
+<rect x="10" y="385" width="800" height="365" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="409" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">變換後：A = [[1.5, 0.5], [0.3, 1.2]]</text>
+<clipPath id="c1"><rect x="30" y="425" width="600" height="310"/></clipPath><g clip-path="url(#c1)">
+<line x1="-786.0" y1="1427.0" x2="-228.0" y2="87.8" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-786.0" y1="1427.0" x2="888.0" y2="1092.2" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-693.0" y1="1408.4" x2="-135.0" y2="69.2" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-755.0" y1="1352.6" x2="919.0" y2="1017.8" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-600.0" y1="1389.8" x2="-42.0" y2="50.6" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-724.0" y1="1278.2" x2="950.0" y2="943.4" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-507.0" y1="1371.2" x2="51.0" y2="32.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-693.0" y1="1203.8" x2="981.0" y2="869.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-414.0" y1="1352.6" x2="144.0" y2="13.4" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-662.0" y1="1129.4" x2="1012.0" y2="794.6" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-321.0" y1="1334.0" x2="237.0" y2="-5.2" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-631.0" y1="1055.0" x2="1043.0" y2="720.2" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="1315.4" x2="330.0" y2="-23.8" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-600.0" y1="980.6" x2="1074.0" y2="645.8" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-135.0" y1="1296.8" x2="423.0" y2="-42.4" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-569.0" y1="906.2" x2="1105.0" y2="571.4" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-42.0" y1="1278.2" x2="516.0" y2="-61.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-538.0" y1="831.8" x2="1136.0" y2="497.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="51.0" y1="1259.6" x2="609.0" y2="-79.6" stroke="#999" stroke-width="1.4"/>
+<line x1="-507.0" y1="757.4" x2="1167.0" y2="422.6" stroke="#999" stroke-width="1.4"/>
+<line x1="144.0" y1="1241.0" x2="702.0" y2="-98.2" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-476.0" y1="683.0" x2="1198.0" y2="348.2" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="237.0" y1="1222.4" x2="795.0" y2="-116.8" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-445.0" y1="608.6" x2="1229.0" y2="273.8" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="330.0" y1="1203.8" x2="888.0" y2="-135.4" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-414.0" y1="534.2" x2="1260.0" y2="199.4" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="423.0" y1="1185.2" x2="981.0" y2="-154.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-383.0" y1="459.8" x2="1291.0" y2="125.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="516.0" y1="1166.6" x2="1074.0" y2="-172.6" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-352.0" y1="385.4" x2="1322.0" y2="50.6" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="609.0" y1="1148.0" x2="1167.0" y2="-191.2" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-321.0" y1="311.0" x2="1353.0" y2="-23.8" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="702.0" y1="1129.4" x2="1260.0" y2="-209.8" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-290.0" y1="236.6" x2="1384.0" y2="-98.2" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="795.0" y1="1110.8" x2="1353.0" y2="-228.4" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-259.0" y1="162.2" x2="1415.0" y2="-172.6" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="888.0" y1="1092.2" x2="1446.0" y2="-247.0" stroke="#d5dbe6" stroke-width="1"/>
+<line x1="-228.0" y1="87.8" x2="1446.0" y2="-247.0" stroke="#d5dbe6" stroke-width="1"/>
+</g>
+<polygon points="330.0,590.0 423.0,571.4 454.0,497.0 361.0,515.6" fill="#2a78d6" fill-opacity="0.25" stroke="#2a78d6" stroke-width="1.6"/>
+<line x1="330.0" y1="590.0" x2="423.0" y2="571.4" stroke="#eb6834" stroke-width="3.5"/>
+<polygon points="423.0,571.4 413.2,578.5 411.2,568.7" fill="#eb6834"/>
+<text x="431.0" y="585.4" text-anchor="start" font-size="14" font-weight="700" fill="#eb6834">Ae₁</text>
+<line x1="330.0" y1="590.0" x2="361.0" y2="515.6" stroke="#1baf7a" stroke-width="3.5"/>
+<polygon points="361.0,515.6 361.4,527.7 352.2,523.8" fill="#1baf7a"/>
+<text x="355.0" y="507.6" text-anchor="end" font-size="14" font-weight="700" fill="#1baf7a">Ae₂</text>
+<text x="645" y="465" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">藍色區域面積 1.65</text>
+<text x="645" y="489" text-anchor="start" font-size="13" font-weight="400" fill="#6f6d68">Ae₁ = 第 1 欄 (1.5, 0.3)</text>
+<text x="645" y="513" text-anchor="start" font-size="13" font-weight="400" fill="#6f6d68">Ae₂ = 第 2 欄 (0.5, 1.2)</text>
+<text x="645" y="537" text-anchor="start" font-size="13" font-weight="400" fill="#6f6d68">直線仍是直線</text>
+<text x="645" y="561" text-anchor="start" font-size="13" font-weight="400" fill="#6f6d68">平行線仍平行</text>
+</svg>
