@@ -86,6 +86,10 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 - 構形與規則的資料來自 [math-comp/fourcolor](https://github.com/math-comp/fourcolor) v1.3.1（CeCILL-B 授權），執行時才下載並核對 commit，**不收錄在這個 repo**。
 - 這些程式是佐證，不是證明：放電、五色、5 色清單、3 著色、Grötzsch 定理、位能法、曲面著色、Brooks 定理、Vizing 定理、Tait 等價、Kőnig 定理、Galvin 定理與 Birkhoff–von Neumann 定理只在小例子或抽樣的圖上測；可約性沒有檢查收縮的幾何條件。完整的證明要編譯整份 Coq 原始碼（`make`，3 個核心約 10.5 分鐘）。
 
+### 最佳傳輸的檢查程式（tools/transport/）
+
+`python3 tools/transport/sinkhorn.py` 重現 [最佳傳輸與 Sinkhorn](../docs/Optimal-Transport.md) 標「已驗證」的實測：收斂的等式與收縮上限、熵的強度與多花的成本、softmax 的最佳性、60 層混合矩陣相乘、一維依序配對。只用標準庫，約 1 秒；數字不符就以非 0 結束。
+
 ### 雲端環境的 setup script
 
 雲端環境 `AI-maths`（個人，只綁這個 repo）存有一段 setup script，新開的工作階段啟動時自動執行，內容如下，目的是讓 `bash tools/check/run.sh` 一開始就能跑：

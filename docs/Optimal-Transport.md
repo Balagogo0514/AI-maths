@@ -144,6 +144,7 @@ $\varepsilon$ 越小越準，但越慢。最後一列的成本只統計有收斂
 
 - 兩個倉庫的例子、一維依序配對、收斂的等式與收縮上限。
 - $6\times 6$ 分配問題多花的成本與輪數、softmax 的最佳性、60 層相乘的玩具實驗。
+- 程式在 [`tools/transport/sinkhorn.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/sinkhorn.py)，約 1 秒跑完，數字不符會回報失敗。
 
 **搜尋（只讀摘要）：**
 
