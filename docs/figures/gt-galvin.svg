@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 880" width="820" height="880" font-family="system-ui,sans-serif">
+<rect width="820" height="880" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="262" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 偏好：橫列喜歡小的，直行喜歡大的</text>
+<rect x="90" y="62" width="74" height="54" rx="7" fill="white" fill-opacity="0.4" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="127.0" y="94.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="170" y="62" width="74" height="54" rx="7" fill="white" fill-opacity="0.4" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="207.0" y="94.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">2</text>
+<rect x="250" y="62" width="74" height="54" rx="7" fill="white" fill-opacity="0.4" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="287.0" y="94.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">3</text>
+<rect x="90" y="122" width="74" height="54" rx="7" fill="#eb6834" fill-opacity="0.4" stroke="#eb6834" stroke-width="2.4"/>
+<text x="127.0" y="154.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">2</text>
+<rect x="170" y="122" width="74" height="54" rx="7" fill="white" fill-opacity="0.4" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="207.0" y="154.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">3</text>
+<rect x="250" y="122" width="74" height="54" rx="7" fill="#2a78d6" fill-opacity="0.4" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="287.0" y="154.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="90" y="182" width="74" height="54" rx="7" fill="#2a78d6" fill-opacity="0.4" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="127.0" y="214.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">3</text>
+<rect x="170" y="182" width="74" height="54" rx="7" fill="white" fill-opacity="0.4" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="207.0" y="214.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="250" y="182" width="74" height="54" rx="7" fill="white" fill-opacity="0.4" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="287.0" y="214.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">2</text>
+<text x="207" y="260" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">編號 = Δ 色邊著色（Δ = 3）</text>
+<text x="400" y="92" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">看橘格，編號 2：</text>
+<text x="400" y="124" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">同列比它優先的：編號 1（1 個）</text>
+<text x="400" y="156" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">同行比它優先的：編號 3（1 個）</text>
+<text x="400" y="188" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">合計 2 個，比清單的 3 色少</text>
+<text x="400" y="220" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">編號 c 的格：最多 (c − 1) + (Δ − c) = Δ − 1</text>
+<rect x="10" y="284" width="800" height="276" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="308" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 每輪處理一種顏色：在有這色的格子裡找穩定配對</text>
+<rect x="90" y="332" width="84" height="54" rx="7" fill="#eb6834" fill-opacity="0.22" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="132.0" y="364.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">1 2 4</text>
+<rect x="490" y="332" width="74" height="54" rx="7" fill="white" fill-opacity="0.55" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="527.0" y="364.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">2</text>
+<rect x="180" y="332" width="84" height="54" rx="7" fill="#1baf7a" fill-opacity="0.55" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="222.0" y="364.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">1 2 5</text>
+<rect x="570" y="332" width="74" height="54" rx="7" fill="#1baf7a" fill-opacity="0.55" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="607.0" y="364.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="270" y="332" width="84" height="54" rx="7" fill="#eb6834" fill-opacity="0.22" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="312.0" y="364.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">1 2 3</text>
+<rect x="650" y="332" width="74" height="54" rx="7" fill="white" fill-opacity="0.55" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="687.0" y="364.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">3</text>
+<rect x="90" y="392" width="84" height="54" rx="7" fill="#1baf7a" fill-opacity="0.55" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="132.0" y="424.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">1 2 3</text>
+<rect x="490" y="392" width="74" height="54" rx="7" fill="#1baf7a" fill-opacity="0.55" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="527.0" y="424.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="180" y="392" width="84" height="54" rx="7" fill="#eb6834" fill-opacity="0.22" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="222.0" y="424.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">1 4 5</text>
+<rect x="570" y="392" width="74" height="54" rx="7" fill="white" fill-opacity="0.55" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="607.0" y="424.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">5</text>
+<rect x="270" y="392" width="84" height="54" rx="7" fill="white" fill-opacity="0.22" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="312.0" y="424.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">2 4 5</text>
+<rect x="650" y="392" width="74" height="54" rx="7" fill="white" fill-opacity="0.55" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="687.0" y="424.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">4</text>
+<rect x="90" y="452" width="84" height="54" rx="7" fill="white" fill-opacity="0.22" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="132.0" y="484.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">2 3 4</text>
+<rect x="490" y="452" width="74" height="54" rx="7" fill="white" fill-opacity="0.55" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="527.0" y="484.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">4</text>
+<rect x="180" y="452" width="84" height="54" rx="7" fill="#eb6834" fill-opacity="0.22" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="222.0" y="484.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">1 3 4</text>
+<rect x="570" y="452" width="74" height="54" rx="7" fill="white" fill-opacity="0.55" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="607.0" y="484.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">3</text>
+<rect x="270" y="452" width="84" height="54" rx="7" fill="white" fill-opacity="0.22" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="312.0" y="484.0" text-anchor="middle" font-size="14.5" font-weight="700" fill="#0b0b0b">2 3 5</text>
+<rect x="650" y="452" width="74" height="54" rx="7" fill="white" fill-opacity="0.55" stroke="#e6e6e6" stroke-width="1.2"/>
+<text x="687.0" y="484.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">2</text>
+<text x="222" y="532" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">顏色 1：綠格塗 1，橘格刪掉 1</text>
+<text x="607" y="532" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">全部輪完：每格都來自自己的清單</text>
+<text x="222" y="550" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">橘格的同列或同行，一定有比它優先的綠格</text>
+<rect x="10" y="572" width="800" height="298" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="596" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 隨機順序直接挑的失敗率（已驗證，每種 500 組）</text>
+<text x="140" y="638" text-anchor="end" font-size="13.5" font-weight="700" fill="#0b0b0b">3 × 3</text>
+<rect x="154" y="618" width="206.0" height="30" rx="5" fill="#eb6834" opacity="0.5" stroke="#eb6834" stroke-width="1"/>
+<text x="370.0" y="638" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">21%</text>
+<text x="140" y="678" text-anchor="end" font-size="13.5" font-weight="700" fill="#0b0b0b">4 × 4</text>
+<rect x="154" y="658" width="356.0" height="30" rx="5" fill="#eb6834" opacity="0.5" stroke="#eb6834" stroke-width="1"/>
+<text x="520.0" y="678" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">36%</text>
+<text x="140" y="718" text-anchor="end" font-size="13.5" font-weight="700" fill="#0b0b0b">5 × 5</text>
+<rect x="154" y="698" width="396.0" height="30" rx="5" fill="#eb6834" opacity="0.5" stroke="#eb6834" stroke-width="1"/>
+<text x="560.0" y="718" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">40%</text>
+<text x="140" y="758" text-anchor="end" font-size="13.5" font-weight="700" fill="#0b0b0b">6 × 6</text>
+<rect x="154" y="738" width="414.0" height="30" rx="5" fill="#eb6834" opacity="0.5" stroke="#eb6834" stroke-width="1"/>
+<text x="578.0" y="758" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">41%</text>
+<text x="140" y="798" text-anchor="end" font-size="13.5" font-weight="700" fill="#0b0b0b">8 × 8</text>
+<rect x="154" y="778" width="396.0" height="30" rx="5" fill="#eb6834" opacity="0.5" stroke="#eb6834" stroke-width="1"/>
+<text x="560.0" y="798" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">40%</text>
+<text x="410" y="846" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">照證明的方法：2,500 組全部成功</text>
+</svg>
