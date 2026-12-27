@@ -383,7 +383,7 @@ $K_{3,3}$ 的 4 種顏色可以互換，所以固定第一條邊的清單，其�
 
 **四、分配問題可以當線性規劃解**： $n$ 個人配 $n$ 件工作，第 $i$ 人做第 $j$ 件得分 $C_{ij}$，要讓總分最高。模糊分配的總分，就是各個明確分配總分的加權平均，不會超過其中的最大值。所以允許模糊分配並不會讓最高分變高，解線性規劃就能得到整數的最佳分配。800 個隨機例子都符合（已驗證）。
 
-**五、Sinkhorn 正規化**：softmax 只讓每一列的總和是 1。如果每一行也要是 1，可以輪流把列、行正規化。元素全為正數時，一定能縮放成雙隨機矩陣（[搜尋](https://en.wikipedia.org/wiki/Doubly_stochastic_matrix)，只讀摘要），輪流正規化會收斂到它（記憶）。
+**五、Sinkhorn 正規化**：softmax 只讓每一列的總和是 1。如果每一行也要是 1，可以輪流把列、行正規化。元素全為正數時，一定能縮放成雙隨機矩陣（[搜尋](https://en.wikipedia.org/wiki/Doubly_stochastic_matrix)，只讀摘要），輪流正規化會收斂到它（證明見 [最佳傳輸與 Sinkhorn §5](Optimal-Transport.md#5-為什麼會收斂)）。
 
 - 200 個隨機的 $5\times 5$ 正矩陣，8 到 24 輪就讓每列總和的誤差小於 $10^{-10}$（已驗證）。
 - 先把分數除以溫度 $\tau$ 再取指數，溫度越低，結果越接近最好的排列。200 組 $5\times 5$ 的隨機分數，落在最好排列上的平均比重（已驗證）：
@@ -392,13 +392,13 @@ $K_{3,3}$ 的 4 種顏色可以互換，所以固定第一條邊的清單，其�
 |---|---|---|---|
 | 比重 | 26% | 39% | 61% |
 
-溫度再低，收斂會很慢，這裡沒有列入。這讓「排序」「配對」這類不連續的操作可以微分，是最佳傳輸與可微分排序常用的工具（記憶）。
+溫度再低，收斂會很慢，這裡沒有列入。這讓「排序」「配對」這類不連續的操作可以微分，是最佳傳輸與可微分排序常用的工具（記憶）。收斂的證明與在 AI 的用途，見 [最佳傳輸與 Sinkhorn](Optimal-Transport.md)。
 
 **六、為什麼需要二分圖**：三角形的每條邊放 0.5，每個頂點的總和都是 1，但三角形沒有完美配對，所以拆不成配對的加權平均。原因和 §5.3 的反例一樣，是奇數圈。
 
 **七、歷史**：定理通常歸於 Birkhoff（1946）與 von Neumann（1953），但 Hurlbert 指出 Kőnig 在 1936 年的書裡就有了（[搜尋](https://lblume.economics.cornell.edu/econ6100/Papers/A_Short_Proof_of_the_Birkhoff_Von_Neumann_Theorem.pdf)）；用二分圖配對的語言說，1916 年 Kőnig 就證過等價的結果（[搜尋](https://en.wikipedia.org/wiki/Birkhoff_polytope)）。兩者都只讀摘要。
 
-**沒有涵蓋**：Sinkhorn 收斂的證明；最少需要幾個排列矩陣。隨機矩陣不是均勻抽樣。程式是 [`tools/fourcolor/birkhoff.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/fourcolor/birkhoff.py)，只用 Python 標準庫。
+**沒有涵蓋**：最少需要幾個排列矩陣。隨機矩陣不是均勻抽樣。程式是 [`tools/fourcolor/birkhoff.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/fourcolor/birkhoff.py)，只用 Python 標準庫。
 
 ---
 

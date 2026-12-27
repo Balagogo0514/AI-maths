@@ -48,6 +48,7 @@ CATS = [
         ('Information-Theory', 'Shannon 熵、互資訊、KL 散度、無損壓縮定理、Shannon-Hartley 通道容量'),
         ('Markov-Chain', '狀態轉移與隱馬可夫模型'),
         ('Brownian-Motion', '隨機漫步的極限、二次變差、熱方程、Itô 積分'),
+        ('Optimal-Transport', '搬土問題、加熵、Sinkhorn 演算法與收斂、softmax、mHC'),
         ('Boltzmann-Equation', '統計力學分布，連結能量與機率'),
     ]),
     ('微積分與分析', [
