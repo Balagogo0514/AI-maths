@@ -88,7 +88,11 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 ### 最佳傳輸的檢查程式（tools/transport/）
 
-`python3 tools/transport/sinkhorn.py` 重現 [最佳傳輸與 Sinkhorn](../docs/Optimal-Transport.md) 標「已驗證」的實測：收斂的等式與收縮上限、熵的強度與多花的成本、softmax 的最佳性、60 層混合矩陣相乘、一維依序配對。只用標準庫，約 1 秒；數字不符就以非 0 結束。
+`python3 tools/transport/sinkhorn.py` 重現 [最佳傳輸與 Sinkhorn](../docs/Optimal-Transport.md) 標「已驗證」的實測：收斂的等式與收縮上限、熵的強度與多花的成本、softmax 的最佳性、60 層混合矩陣相乘、一維依序配對。
+
+`python3 tools/transport/dual.py` 重現同一篇 §6.1 對偶問題的實測：最佳值相等、Sinkhorn 輪流調價與下界、下界與運送成本夾住最低成本、一維的 $h$ 函數；用到 `sinkhorn.py`。
+
+兩支都只用標準庫，各約 1 秒；數字不符就以非 0 結束。
 
 ### 雲端環境的 setup script
 

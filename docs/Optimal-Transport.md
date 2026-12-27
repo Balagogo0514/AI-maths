@@ -190,8 +190,8 @@ $$W(a,b)=\max_h\ E_a[h]-E_b[h],\qquad \lvert h(x)-h(y)\rvert\le\lvert x-y\rvert$
 
 - 兩個倉庫的例子、一維依序配對、收斂的等式與收縮上限。
 - $6\times 6$ 分配問題多花的成本與輪數、softmax 的最佳性、60 層相乘的玩具實驗。
-- 對偶（§6.1）：最佳值相等、有運貨的路線價格等於運費、隨機定價都不超過最低成本、Sinkhorn 的目標只升不降、下界的差距，以及一維時照公式造出的 $h$ 達到搬土距離（各 100 組）。
-- 除了 §6.1 以外，程式在 [`tools/transport/sinkhorn.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/sinkhorn.py)，約 1 秒跑完，數字不符會回報失敗。
+- 對偶（§6.1）：最佳值相等、有運貨的路線價格等於運費、隨機定價都不超過最低成本、Sinkhorn 的目標只升不降、下界的差距、下界與運送成本夾住最低成本，以及一維時照公式造出的 $h$ 達到搬土距離（各 100 組）。
+- 程式在 [`sinkhorn.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/sinkhorn.py) 與 [`dual.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/dual.py)（§6.1），各約 1 秒跑完，數字不符會回報失敗。
 
 **搜尋（只讀摘要）：**
 
