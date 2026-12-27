@@ -15,11 +15,11 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [損失函數](docs/Loss-Function.md) | MSE、交叉熵等：衡量預測與目標的差距並提供梯度；重複 softmax 為什麼學不好（已驗證） |
 | [KV Cache 與 Attention 機制](docs/KV-Cache.md) | Scaled Dot-Product Attention（Q/K/V、√dₖ 縮放）、Multi-Head、三種 Attention 形式、位置編碼（Sinusoidal/RoPE/ALiBi）、Flash Attention（Tiling + Online Softmax）；KV Cache 原理（Prefill/Decode）、MHA/MQA/GQA、Paged Attention、量化 KV Cache、跨請求的 prefix caching、多請求同時服務時的 cache 管理、KV cache 的記憶體帳、Paged Attention、超長上下文與多 GPU 協同、KV Cache 與 Flash Attention 的分工（含示意圖）|
 | [LLM 的記憶體配置與使用](docs/LLM-Memory.md) | 權重、KV cache、啟動值、訓練狀態四類資料；容量／頻寬／延遲；記憶體階層（暫存器、SRAM、HBM、NVLink、DRAM、SSD）；HBM 的容量與頻寬對 KV cache 的影響（含百萬 token 與離開 HBM 的代價）；推論與訓練的記憶體組成（70B：140 GB 權重、每參數 16 B 的訓練狀態）；ZeRO 切分；MoE 與記憶體（總參數 vs 啟用參數、批次與被碰到的專家數）；MoE 與專家並行（all-to-all 通訊、負載不均）；MoE 與 Router（top-k 選擇、梯度、崩潰）；MoE 與 Load Balancing（輔助損失、容量上限、平衡的代價）；MoE 與 Expert Choice（專家選 token、專家數不固定、因果性與批次依賴）；MoE 與 Shared Expert（通用知識只存一份、讀取／通訊／容量的取捨）；MoE 與 Fine-grained Expert（切細專家、組合數、通訊與單卡負載）；MoE 與 Auxiliary Loss（f×P 結構、強度取捨、z-loss）；MoE 與 Capacity Factor（容量與緩衝區、丟棄與浪費、丟誰與小批次）；MoE 與 Token Dropping（位置偏誤、輸出誤差、批次依賴、dropless 的取捨）；省記憶體手段（量化、GQA、Flash Attention、checkpointing）；單卡預算規劃（含示意圖）|
-| [擴散模型](docs/Diffusion-Model.md) | DDPM 前向/逆向數學、Score SDE、DDIM、CFG、LDM；**DiT**（Patch 化、adaLN-Zero、Scaling Law FID ∝ GFLOPs⁻ᵅ）、**Cross-Attention 文字條件注入**（Q=圖像/K,V=文字）、**Sora 時空 Patch**、**MMDiT/SD3/FLUX**；骨幹演進時間線；Flow Matching；圖像/音訊/蛋白質/分子生成應用 |
+| [擴散模型](docs/Diffusion-Model.md) | DDPM 前向/逆向數學、Score SDE、DDIM、CFG、LDM；取樣步數與引導強度的一維實驗；**DiT**（adaLN-Zero、規模與 FID）、Cross-Attention 與 **MMDiT**、Sora；圖像/音訊/蛋白質/分子生成應用 |
 | [流匹配](docs/Flow-Matching.md) | 學速度場把雜訊推成資料：訓練、為什麼平均速度就夠、路為什麼會彎與步數的誤差、流會改善配對、用最佳傳輸配對、§5.1 一步生成（Consistency、MeanFlow）、和擴散模型的換算、§6.1 引導生成（CFG 為什麼變準又變窄、什麼時候引導）、§6.2 離散資料（文字）（含五組圖示） |
 | [深度學習演化史](docs/Deep-Learning-History.md) | 八個演化波次（1943–今）：感知機 → 反向傳播 → CNN → ResNet → Seq2Seq → Transformer → 大模型 → 多模態/推理模型；涵蓋 RNN/LSTM/BERT/GPT、Encoder vs Decoder、Transformer 訓練細節（AdamW、Warmup+Cosine LR、BF16 混合精度、ZeRO 分散式並行）；含七張圖示 |
 | [Transformer 架構](docs/Transformer.md) | Encoder-Decoder 全局結構、殘差連接（Pre/Post-LN）、RMSNorm、FFN/SwiGLU、Scaling Law（Chinchilla D*=20N）、MoE；**BERT**（雙向 Attention、MLM/NSP、RoBERTa/ELECTRA 等後繼）；**GPT 系列**（Causal LM、ICL、InstructGPT RLHF 三階段、GPT-4 多模態）；**Mamba/SSM**（選擇性狀態空間、並行 Scan、Mamba-2）；**Transformer vs CNN/RNN**；**DiT/Diffusion**（骨幹框架分離、Cross-Attention 條件注入、adaLN-Zero、Scaling Law、Sora 時空 Patch、MMDiT）；非線性在區塊的哪裡（softmax、FFN 激活、正規化）、純注意力的崩塌玩具實驗、激活選擇的稀疏與重尾、線性注意力（已驗證，含一組圖示）；§8.6 Encoder 的應用地圖、雙向上下文玩具實驗、雙塔與交叉編碼成本（含一組圖示）；§1.1 Encoder 與 Decoder 的差異（遮罩、未來不影響過去、Cross-Attention、參數量、平行與逐步等價；含一組圖示）；§1.2 Cross-Attention 與 Self-Attention 的關係（同一個運算、拼接加區塊遮罩、每頭秩 ≤ 來源數、對來源順序不變；含一組圖示）；§9.9 BERT 與 GPT 的關係（只換遮罩、每格機率能否相乘、反覆填空生成、訓練題數；含一組圖示） |
-| [Chain-of-Thought 推理](docs/Chain-of-Thought.md) | Few-shot CoT、Zero-shot CoT（17.7%→78.7%）、Self-Consistency（+17.9% GSM8K）、ToT、ReAct、Reflexion（語言 RL、HumanEval 67%→91%）、PoT；計算深度定理（L×T 層等效計算）；DeepSeek-R1 GRPO 四階段訓練；各模型思維鏈可見度比較；API 程式碼範例與 Prompt 誘導模板 |
+| [Chain-of-Thought 推理](docs/Chain-of-Thought.md) | Few-shot 與 Zero-shot CoT、Self-Consistency（56.5%→74.4% GSM8K）與投票何時有效的模擬、ToT、ReAct、Reflexion、PoT；計算深度理論；不忠實推理；各模型思維鏈可見度；API 範例與 Prompt 模板 |
 | [滲流理論與湧現](docs/Percolation.md) | 相變（p_c≈0.593、P∞∼(p−p_c)^β）、臨界指數、重整化群、SIR 模型、網路滲流（ER 圖）、自組織臨界性；LLM 湧現能力類比（BIG-Bench、複合技能閾值、Schaeffer 2023 度量幻覺）；量子滲流（Anderson 局域化、表面碼容錯閾值、MIPT、糾纏滲流）；貫通機率模擬、2×2 重整化 |
 
 ## 機率與統計
@@ -33,7 +33,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [馬可夫鏈與 HMM](docs/Markov-Chain.md) | 狀態轉移與隱馬可夫模型；§13 卡爾曼濾波（合併預測與觀測、雜訊設錯的後果）與粒子濾波（預測、加權、重抽樣，與精確解對照；含兩組圖示） |
 | [布朗運動](docs/Brownian-Motion.md) | 定義、從隨機漫步來、路徑的自相似與二次變差、與熱方程的對應、用亂走解拉普拉斯方程、Itô 積分、反射原理與反正弦定律、OU 過程與幾何布朗運動、§8.1 Black–Scholes 選擇權定價、§8.2 Feynman–Kac 公式（含五組圖示） |
 | [最佳傳輸與 Sinkhorn](docs/Optimal-Transport.md) | 搬土問題與 Wasserstein 距離、加熵後的解、Sinkhorn 演算法與收斂證明、ε 的取捨、§6.1 對偶問題（定價格、強對偶的證明、WGAN）、softmax 是只有列限制的版本、與 DeepSeek mHC 殘差連接的關係（含三組圖示） |
-| [波茲曼方程](docs/Boltzmann-Equation.md) | 統計力學分布，連結能量與機率 |
+| [波茲曼方程](docs/Boltzmann-Equation.md) | 非平衡氣體的演化：碰撞項、H 定理、馬克士威分布、流體方程、BGK；含「倒放碰撞可復原、隨機碰撞不行」的模擬圖；與 softmax、波茲曼機的關係 |
 
 ## 微積分與分析
 
@@ -46,7 +46,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [柯西方程](docs/Cauchy-Equation.md) | 函數方程與其解的結構；有界就是直線的證明、佈滿平面的病態解；含圖示 |
 | [歐拉恆等式](docs/Euler-Identity.md) | $e^{i\pi}+1=0$ 的多種證明（級數、微分方程、矩陣、極限）、收斂的數值、複數指數律的陷阱（含圖示）|
 | [三角函數](docs/Trigonometric-Functions.md) | 定義、單位圓、常用公式與證明、反三角函數與 `atan2`、導數、週期編碼、Fourier 特徵、位置編碼與旋轉（含圖示）|
-| [調和分析](docs/Harmonic-Analysis.md) | 傅立葉變換、FFT $O(N\log N)$、卷積定理、STFT/小波、圖傅立葉/GCN、RoPE 位置編碼；掛谷猜想與 Fourier 限制猜想（Hong Wang & Zahl 2024 ℝ³ 突破） |
+| [調和分析](docs/Harmonic-Analysis.md) | 傅立葉變換、FFT $O(N\log N)$、卷積定理、取樣定理、STFT/小波、圖傅立葉/GCN、球諧函數；頻率偏好實驗；掛谷猜想（Wang & Zahl 2025 的 ℝ³ 證明）與限制猜想 |
 | [希爾伯特空間](docs/Hilbert-Space.md) | 向量空間＋內積＋完備；正交投影、標準正交基與 Parseval、多項式空間不完備、$\ell^2$ 的單位基底距離 $\sqrt2$、DFT 的酉性（已驗證的數值例子，含五組圖示；§4.1 傅立葉級數是座標分解、部分和是投影、L² 與 Gibbs、係數衰減；§7.1 傅立葉變換是 L²(ℝ) 上的酉算子、Plancherel、Hermite 特徵基底） |
 | [偏微分方程](docs/PDE.md) | 熱方程、波方程、拉普拉斯、Navier-Stokes；三類分類；Fokker-Planck；擴散模型逆向 SDE、PINN、GNN 圖熱擴散；§4.5 為什麼熱方程的解是高斯（時間就是變異數、隨機漫步、趨近高斯、不能倒轉；含一組圖示） |
 | [雅可比矩陣](docs/Matrix-Jacobian.md) | 多變數函數的導數：局部線性近似（誤差為二階小量）、極座標例子、梯度／一維／線性函數的特例、鏈式法則與前向／反向模式（反向傳播）、行列式與換元積分、機率密度的變數變換與流模型、動力系統的穩定性（Hénon 映射、Collatz 循環的乘數）、反函數定理；含六張圖（排列與形狀、局部線性、反向傳播、行列式與面積、密度變換、動力系統）與數值驗證 |

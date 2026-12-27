@@ -29,7 +29,7 @@
 <line x1="200" y1="80" x2="223" y2="60" stroke="#d94040" stroke-width="1.5" stroke-dasharray="4,2"/>
 <polygon points="223.0,60.0 220.2,69.0 213.7,61.5" fill="#d94040"/>
 <text x="135" y="195" text-anchor="middle" font-size="8.5" font-weight="700" fill="#d94040">問題：沒有穩定的梯度方向</text>
-<text x="135" y="206" text-anchor="middle" font-size="8" fill="#898781">圖像空間 99.99% 是「無效圖像」</text>
+<text x="135" y="206" text-anchor="middle" font-size="8" fill="#898781">圖像空間幾乎全是「無效圖像」</text>
 <text x="135" y="216" text-anchor="middle" font-size="8" fill="#898781">直接從噪聲 z 映射到圖像 = 極難</text>
 <rect x="20" y="224" width="115" height="34" rx="3" fill="#d94040" opacity="0.08" stroke="#d94040" stroke-width="0.8"/>
 <text x="77" y="236" text-anchor="middle" font-size="8.5" font-weight="700" fill="#d94040">GAN 嘗試過這條路</text>

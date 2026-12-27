@@ -29,9 +29,9 @@
 <text x="137" y="201" text-anchor="middle" font-size="8.5" fill="#d94040">⟹ JS = log 2（常數）⟹ 梯度 = 0</text>
 <text x="137" y="212" text-anchor="middle" font-size="8" fill="#898781">Generator 學不到任何東西</text>
 <rect x="20" y="220" width="235" height="40" rx="3" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.8"/>
-<text x="137" y="232" text-anchor="middle" font-size="9" font-weight="700" fill="#7c56c8">高維典型集現象</text>
-<text x="137" y="244" text-anchor="middle" font-size="8.5" fill="#898781">高維高斯的質量集中在半徑 ≈ √d 的球殼</text>
-<text x="137" y="256" text-anchor="middle" font-size="8" fill="#898781">兩張圖的中點 → 離流形更遠（非典型）</text>
+<text x="137" y="232" text-anchor="middle" font-size="9" font-weight="700" fill="#7c56c8">兩張圖取平均為何不行</text>
+<text x="137" y="244" text-anchor="middle" font-size="8.5" fill="#898781">真實圖像只佔空間裡薄薄一層</text>
+<text x="137" y="256" text-anchor="middle" font-size="8" fill="#898781">中點不在流形上：疊影、對比下降</text>
 <rect x="277" y="10" width="260" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
 <text x="407" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#1baf7a">Score Function 加噪前後</text>
 <rect x="285" y="34" width="115" height="115" rx="4" fill="#f8f8f8" stroke="#898781" stroke-width="0.8"/>

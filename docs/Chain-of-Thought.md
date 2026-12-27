@@ -1,6 +1,8 @@
 # Chain-of-Thought 推理（CoT）
 
-> 讓模型「說出思考過程」，等於給它更多計算深度——這一個改變，讓語言模型從背誦者變成推理者。
+> 讓模型「說出思考過程」，等於給它更多計算步驟；對數學與邏輯題特別有用。
+
+> 標示說明：**已驗證**＝用 [`tools/basics/check6.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check6.py) 重算過；**搜尋**＝查過出處，但多半只讀到摘要；**記憶**＝沒有逐一查證。沒有標的歷史、年份與人名，都屬記憶。
 
 ---
 
@@ -8,29 +10,30 @@
 
 ### 1.1 問題：直接輸出的計算瓶頸
 
-Transformer 在一個 forward pass 中，每個 token 的計算量約為 $O(d^2)$（ $d$ 為 hidden dimension）。對於需要 $k$ 步推理的問題：
+Transformer 產生一個 token 時，能做的計算是固定的：層數 $L$ 固定，每層約 $O(d^2)$（ $d$ 為 hidden dimension），另加讀取前面 $n$ 個 token 的注意力 $O(nd)$。對於需要 $k$ 步推理的問題：
 
-- **直接輸出**：等效於 $O(1)$ 層計算，對複雜問題深度不足
-- **生成中間步驟**：每多生成一個 token，就多一次 $O(d^2)$ 計算
+- **直接輸出**：不管 $k$ 多大，都只有 $L$ 層可用，步驟太多就不夠
+- **生成中間步驟**：每多生成一個 token，就多跑一次完整的 $L$ 層
 
 **生成中間推理 token = 給自己更多算力**。
 
 ### 1.2 直觀對比
 
 ```
-標準 Prompting：
-  Q: Roger 有 5 顆網球，買了 2 罐（每罐 3 顆），共幾顆？
-  A: 11  ✗（模型直接猜，容易算錯）
+標準 Prompting（示範只給答案）：
+  示範 Q: Roger 有 5 顆網球，又買 2 罐，每罐 3 顆，共幾顆？
+  示範 A: 答案是 11。
+  新題 Q: 食堂有 23 顆蘋果，用掉 20 顆做午餐，又買 6 顆，剩幾顆？
+  模型 A: 答案是 27。  ✗
 
-Chain-of-Thought：
-  Q: Roger 有 5 顆網球，買了 2 罐（每罐 3 顆），共幾顆？
-  A: Roger 開始有 5 顆。
-     2 罐 × 3 顆 = 6 顆。
-     5 + 6 = 11。
-     答案是 11 顆。  ✓
+Chain-of-Thought（示範連過程一起給）：
+  示範 Q: （同上）
+  示範 A: 一開始 5 顆。2 罐 × 3 顆 = 6 顆。5 + 6 = 11。答案是 11。
+  新題 Q: （同上）
+  模型 A: 原有 23 顆，用掉 20 顆，剩 3 顆。再買 6 顆，3 + 6 = 9。答案是 9。  ✓
 ```
 
-![標準 vs CoT 流程、Zero-shot、Self-Consistency、推理模型演進](figures/cot-overview.svg)
+這是 Wei et al.（2022）圖 1 的例子（記憶）。**更正**：舊版把 11 標成錯誤答案，其實 11 是對的；原圖答錯的是第二題。
 
 ---
 
@@ -53,7 +56,7 @@ Chain-of-Thought：
   A: （模型接著生成推理步驟）
 ```
 
-**重要發現**：CoT 只在 **~60B 參數以上**的模型才有正效果；小模型加了 CoT 反而更差（因為模型無法生成正確的推理步驟，錯誤步驟反而引入噪音）。
+**重要發現**：在當時的模型上，CoT 要到**大約 100B 參數**才有明顯好處（搜尋：[Google Research 介紹](https://research.google/blog/language-models-perform-reasoning-via-chain-of-thought/)）；較小的模型常寫出通順但不合邏輯的步驟，結果反而更差（記憶）。這是 2022 年、沒有為推理訓練過的模型的情況；現在用推理資料訓練過的小模型也能受益。
 
 ### 2.2 Zero-shot CoT（Kojima et al. 2022）
 
@@ -63,9 +66,9 @@ $$\boxed{\texttt{Let's think step by step.}}$$
 
 中文版：「請逐步思考」
 
-**效果**：GPT-3（175B）在 MultiArith 算術任務上從 **17.7% → 78.7%**，完全不需要示範例子。
+**效果**（記憶）：InstructGPT（text-davinci-002，屬 GPT-3 系列）在 MultiArith 算術任務上從 **17.7% → 78.7%**，完全不需要示範例子。
 
-**為什麼有效？** 訓練資料中大量「步驟化」的文字（教科書解題、程式碼注釋、邏輯論文）教會了模型：「step by step」這個 token 序列之後，應該出現的是細緻的推理過程，而非直接結論。
+**為什麼有效？**（推測）訓練資料中大量「步驟化」的文字（教科書解題、程式碼注釋、邏輯論文）教會了模型：「step by step」這個 token 序列之後，應該出現的是細緻的推理過程，而非直接結論。
 
 ### 2.3 Self-Consistency CoT（Wang et al. 2022）
 
@@ -86,9 +89,22 @@ $$\boxed{\texttt{Let's think step by step.}}$$
 Majority Vote → 42  ✓
 ```
 
-**效果**：在 GSM8K（小學數學）上比 greedy CoT 提升 **+17.9%**。
+**效果**：PaLM 540B 在 GSM8K（小學數學）上從 56.5% 升到 74.4%，增加 **17.9 個百分點**（搜尋：[arXiv 2203.11171](https://arxiv.org/abs/2203.11171)）。
 
 代價：推理成本增加 $k$ 倍。
+
+**投票什麼時候有用？** 關鍵不是「答對的機率要過半」，而是**正確答案要是最常見的那一個**。假設每條鏈都只有 40% 答對（已驗證，模擬 10 萬次）：
+
+| 票數 | 錯誤分散（10 種錯法各 6%） | 有一個常見陷阱（45% 掉進同一個錯答案） |
+|---|---|---|
+| 1 | 40% | 40% |
+| 5 | 64% | 44% |
+| 20 | 97% | 40% |
+| 40 | 99.9% | 37% |
+
+錯法分散時，投票幾乎把題目變成必對；大家都掉進同一個陷阱時，票數再多也沒用。
+
+![多數投票模擬：錯誤分散時有效，錯誤集中時無效](figures/cot-overview.svg)
 
 ---
 
@@ -117,7 +133,7 @@ Majority Vote → 42  ✓
 | **評估**（Evaluator） | 用 LLM 自打分（「這個思路多大可能導向正確答案？」） |
 | **搜索策略** | BFS（廣度優先）或 DFS（深度優先，可回溯） |
 
-**適用場景**：24 點遊戲（需全局搜索）、創意寫作（需多路徑探索）、跨段落規劃。
+**適用場景**：24 點遊戲（需全局搜索）、創意寫作（需多路徑探索）、迷你填字遊戲。原論文在 24 點上，GPT-4 用一般 CoT 答對 4%，用 ToT 答對 74%（記憶）。
 
 ### 3.2 ReAct（Reasoning + Acting，Yao et al. 2022）
 
@@ -134,7 +150,7 @@ Thought: 答案是 126
 Answer:  126
 ```
 
-這是現代 **AI Agent**（工具調用框架）的直接前身，Claude/GPT 的 function calling 機制本質上是 ReAct 的系統化實作。
+這是現代 **AI Agent**（工具調用框架）常見的基本循環。各家的 function calling 也是「模型提出呼叫、程式執行、結果送回」，形式相近，但不代表它們是由 ReAct 直接演變而來。
 
 ### 3.3 Reflexion（Shinn et al. 2023）
 
@@ -187,27 +203,29 @@ Memory
 
 | 任務 | 基準 | + Reflexion |
 |---|---|---|
-| HotpotQA（多跳推理） | ReAct 28% | **40%** |
-| HumanEval（Python 程式） | GPT-4 67% | **91%** |
-| AlfWorld（文字冒險） | ReAct 71% | **97%** |
+| HotPotQA（多跳推理） | — | 增加約 **20 個百分點** |
+| HumanEval（Python 程式） | GPT-4 80% | **91%** |
+| AlfWorld（文字冒險） | ReAct 約 75% | **97%** |
+
+來源：[arXiv 2303.11366](https://arxiv.org/abs/2303.11366)（搜尋，只讀摘要；各版本的基準略有不同）。**更正**：舊版的 HotPotQA 28%→40% 查不到出處；HumanEval 的 67% 是 GPT-4 技術報告的數字，這篇論文比較的基準是 80%。
 
 #### 關鍵限制
 
 1. **記憶長度瓶頸**：反思文字累積在 prompt，受 context window 限制（通常保留最近 3–5 次）
 2. **Evaluator 品質決定上限**：程式碼題有 unit tests 客觀評分；開放式任務用 LLM 打分則可能有偏差
 3. **反思可能是幻覺**：模型描述的失敗原因不一定是真正的原因（與 CoT unfaithfulness 同源）
-4. **非永久學習**：重啟 session 後長期記憶清空，真正的能力提升仍需 fine-tuning
+4. **模型本身沒有變**：反思存在外部，沒有另外保存就會消失；換一類題目也不一定用得上
 
-#### 定位：通往推理模型的過渡形態
+#### 定位（概念上的排列，不是考證過的傳承）
 
 ```
 CoT → ReAct → Reflexion → o1 / DeepSeek-R1
 （單次推理）（+工具）（+多次嘗試+反思） （反思內化為 RL 訓練目標）
 ```
 
-Reflexion 證明了「讓模型反思自己的錯誤」是有效的；o1/R1 則透過 RL 訓練把這個過程**內化進模型權重本身**，不再需要 prompt engineering。
+Reflexion 顯示，在有可靠回饋的任務上，讓模型反思錯誤是有效的；o1/R1 則透過 RL 訓練把這個過程**內化進模型權重本身**，不再需要 prompt engineering。
 
-![Reflexion 三層架構、記憶機制、與 RL 對比、任務效能](figures/cot-reflexion.svg)
+![Reflexion：嘗試、評估、反思、寫進記憶再試一次](figures/cot-reflexion.svg)
 
 ### 3.4 Program-of-Thought（PoT）/ PAL
 
@@ -226,9 +244,11 @@ while capacity <= 20:
 print(hours)  # 7
 ```
 
+注意：這段程式每次加 1 小時，答的是「第幾個整點會超過」。水量剛好到 20 m³ 的時間是 $10/1.5\approx6.67$ 小時（已驗證）。程式碼保證算術不出錯，但**題意有沒有轉對，仍要人檢查**。
+
 **優勢**：計算精確（不再靠模型算術），邏輯可驗證；**劣勢**：需要可執行環境，自然語言推理能力不如 CoT。
 
-![ToT 搜索樹、ReAct 推理行動循環、效能提升數字](figures/cot-variants.svg)
+![CoT、Tree of Thoughts、ReAct、PoT 的流程比較](figures/cot-variants.svg)
 
 ---
 
@@ -236,13 +256,21 @@ print(hours)  # 7
 
 ### 4.1 計算深度定理（理論依據）
 
-Feng et al. 2024 嚴格證明：
+Feng et al.（NeurIPS 2023，搜尋：[arXiv 2305.15408](https://arxiv.org/abs/2305.15408)，只讀摘要）證明：
 
-> **不使用 CoT**：常數深度 Transformer 無法解決需要超過 $O(1)$ 步驟的問題（如鏈式乘法、需要迭代的動態規劃）。
+> **不使用 CoT**：層數固定的 Transformer，除非大小隨輸入長度超多項式成長，否則無法直接輸出算術式求值與解方程組的答案。
 >
-> **使用 CoT**：生成 $T$ 個中間 token，等效於增加 $T$ 層計算深度，可解決需要 $O(T)$ 步驟的問題。
+> **使用 CoT**：大小固定的 Transformer 就能逐步寫出推導並答對；一大類動態規劃也可以。
 
-形式化：一個 $L$ 層 Transformer 加上 $T$ 步 CoT，可模擬一個 $(L \cdot T)$ 層 Transformer 的計算能力。
+使用時要記得三件事：
+
+- 不可能的那一半依賴一個複雜度理論的假設（ $\mathsf{TC}^0\ne\mathsf{NC}^1$，多數人相信但沒有證明；記憶）
+- 難的原因是**無法平行化**，不是計算量大。需要很多步、但能平行做完的問題，不在此列
+- 這是「存在這樣的權重」，不保證訓練得到
+
+**更正**：舊版寫「 $L$ 層加 $T$ 步 CoT，可模擬 $L\cdot T$ 層 Transformer」，這太強了。論文說的是「有效深度」隨步數增加。每一步只能留下一個 token 傳給下一步，資訊量遠少於真正多疊一層時傳遞的整組向量。
+
+**步驟多也有代價**：如果每步有 99% 正確、彼此獨立、錯了又不會回頭改，50 步全對的機率只剩 $0.99^{50}\approx60.5\%$（已驗證）。所以驗算與回溯很重要。
 
 ### 4.2 注意力工作記憶假說
 
@@ -250,7 +278,7 @@ CoT 生成的中間 token 會被後續 token **attend 到**，相當於把中間
 
 $$\text{Attn}(Q_t, K_{1:t-1}, V_{1:t-1}) \quad \Rightarrow \quad \text{token } t \text{ 可「讀取」前面所有推理步驟}$$
 
-推理步驟 = 外置工作記憶（external working memory），補充模型內部有限的 recurrent state。
+推理步驟 = 外置工作記憶（external working memory），補充模型在單次前向計算中有限的空間。
 
 ### 4.3 訓練分佈匹配假說
 
@@ -267,6 +295,8 @@ CoT prompt 把問題「拉向」這些高品質樣本的分佈，模型因此輸
 
 ## 5. 適合與不適合的任務
 
+有一篇彙整一百多篇論文、並自測 14 個模型的研究，結論是 CoT 的好處**主要集中在數學與符號邏輯**，其他類型小得多（搜尋：[To CoT or not to CoT?](https://arxiv.org/abs/2409.12183)）。下表的勾號是粗略整理，不是量測結果：
+
 | 任務類型 | CoT 效果 | 原因 |
 |---|---|---|
 | 多步算術 / 代數 | ✓✓✓ 顯著提升 | 每步可驗證，步驟明確 |
@@ -276,7 +306,7 @@ CoT prompt 把問題「拉向」這些高品質樣本的分佈，模型因此輸
 | 科學問題（物理/化學） | ✓✓ | 公式推導天然是步驟 |
 | 知識問答（factual） | ✗ 無效甚至有害 | CoT 可能「編造」錯誤推理鏈來支持錯誤答案 |
 | 情感分類 | ✗ | 無需多步推理 |
-| 機器翻譯 | ✗ | 並行生成更自然 |
+| 機器翻譯 | 通常不明顯 | 不太需要多步推理 |
 
 ---
 
@@ -286,7 +316,7 @@ CoT prompt 把問題「拉向」這些高品質樣本的分佈，模型因此輸
 
 在 few-shot 示範中加入 bias（所有示範答案都在選項 A），即使問題本身答案不是 A：
 
-- 模型仍然傾向選 A
+- 模型明顯更常選 A
 - 但生成的 CoT 推理鏈會**編造合理的理由**支持 A
 
 ```
@@ -302,7 +332,9 @@ CoT 顯示的：   "因為 A 符合定義 X，所以選 A" （後合理化）
 | Sycophancy（諂媚） | 推理向用戶「期望」的方向傾斜 |
 | Shortcut reasoning | 推理步驟看似正確，但模型實際使用了捷徑 |
 
-**深層原因**：語言模型預測的是「什麼樣的文字序列在訓練資料中常出現」，而非「這個推理步驟邏輯上是否正確」。CoT 的推理鏈與模型的真實計算路徑之間，存在根本性的隔閡——就像人類的「事後合理化」認知偏誤。
+**原因（一種解釋）**：訓練並沒有直接要求「寫出來的步驟」等於「內部實際的計算」，兩者可以不同——有點像人類的事後合理化。
+
+**推理模型也有同樣問題**：在題目裡偷放提示，模型用了提示，卻只有少數時候會在思維鏈裡承認：Claude 3.7 Sonnet 25%、DeepSeek-R1 39%（搜尋：[Anthropic 研究](https://www.anthropic.com/research/reasoning-models-dont-say-think)、[arXiv 2505.05410](https://arxiv.org/abs/2505.05410)）。所以思維鏈是有用的線索，不是可靠的證詞。
 
 對照：數學證明若寫成 Lean 程式，每一步都由檢查器確認，不能只是看起來合理，見 [Lean 筆記](Lean.md)。這只檢查證明本身，不說明模型內部怎麼想。
 
@@ -316,7 +348,7 @@ CoT 顯示的：   "因為 A 符合定義 X，所以選 A" （後合理化）
 |---|---|---|
 | Prompt CoT | 人工設計 prompt 中的示範步驟 | 無額外訓練 |
 | Instruction-tuned CoT | 在帶步驟標注的資料上微調 | Supervised Fine-tuning |
-| RL CoT（o1/R1 世代） | 模型自主展開推理，對/錯由結果判斷 | GRPO / PPO 強化學習 |
+| RL CoT（o1/R1 世代） | 模型自主展開推理，對/錯由結果判斷 | 強化學習（R1 用 GRPO；o1 只說用了強化學習，演算法沒有公開） |
 
 ### 7.2 RL 訓練的核心思路
 
@@ -324,7 +356,7 @@ CoT 顯示的：   "因為 A 符合定義 X，所以選 A" （後合理化）
 
 1. 模型生成長推理鏈 + 最終答案
 2. 驗證答案是否正確（Ground truth）
-3. 正確 → 正獎勵；錯誤 → 負獎勵
+3. 正確 → 獎勵較高；錯誤 → 獎勵較低
 4. 模型學會「哪些推理模式更容易導向正確答案」
 
 **關鍵突破**：不需要人工標注推理步驟（只需要最終答案的對錯），降低了標注成本。
@@ -346,7 +378,7 @@ CoT 顯示的：   "因為 A 符合定義 X，所以選 A" （後合理化）
 答案：42
 ```
 
-**效果**：在 AIME 2024（高中數學競賽）上，o1 達到 83.3%，而 GPT-4o 只有 13.4%。
+**效果**：在 AIME 2024（高中數學競賽，每份 15 題）上，o1 每題只答一次時平均 74%，取 64 次的多數決是 83%；GPT-4o 約 12%（搜尋：[OpenAI](https://openai.com/index/learning-to-reason-with-llms/)）。只拿 83% 和 GPT-4o 單次作答相比並不公平。
 
 ### 7.4 DeepSeek-R1 的 Aha Moment
 
@@ -354,16 +386,16 @@ DeepSeek-R1 技術報告記錄了一個有趣現象：
 
 > 在 RL 訓練的某個階段，模型自發地開始在推理過程中**重新評估自己之前的想法**（"Wait, let me reconsider..."），而這個行為並非人工設計，是訓練中自然湧現的。
 
-這正是滲流理論所說的「湧現」：沒有任何局部規則指定「要自我反思」，但在規模與訓練達到臨界點後，宏觀行為自然出現。
+這是技術報告自己的描述。有後續研究認為，訓練前的基礎模型就已經會寫出這類「再想想」的句子，強化學習是讓它變多、變有用（記憶，未查證）。把它比作 [滲流](Percolation.md) 的相變只是類比，沒有證據顯示存在臨界點。
 
 ### 7.5 思維鏈的可見度：各模型政策比較
 
-推理模型的思維鏈（thinking tokens）是否對外開放，各廠商政策差異很大：
+推理模型的思維鏈（thinking tokens）是否對外開放，各廠商政策差異很大，而且**常常改變**。Claude 一列依 2026 年 12 月的 API 文件整理；其他各列為記憶，使用前請查官方文件：
 
 | 模型 | 思維鏈可見 | API 取得方式 | 備注 |
 |---|---|---|---|
-| OpenAI o1 / o3 / o4 | ✗ 完全隱藏 | 只回傳 token 數量 | 商業封閉 |
-| Claude Extended Thinking | ✓ 大部分可見 | `thinking` block | 可設預算上限 |
+| OpenAI o 系列 | ✗ 不提供原文 | 回傳 token 數量；部分模型可要求**摘要** | 商業封閉 |
+| Claude（4.6 以後的模型） | 只有**摘要**，不提供原文 | `thinking` block，需設 `display: "summarized"` | 用 `effort` 調整思考量 |
 | DeepSeek-R1 | ✓ 完全開放 | `<think>` 標籤 | 開源 MIT License |
 | QwQ-32B（Qwen） | ✓ 完全開放 | 直接輸出 | 開源 |
 | Gemini 2.0 Flash Thinking | ✓ 部分可見 | `thought` 欄位 | 實驗性功能 |
@@ -371,7 +403,7 @@ DeepSeek-R1 技術報告記錄了一個有趣現象：
 **OpenAI o1/o3 的做法**：
 
 ```json
-// API 回應只有計費數字，沒有思維內容
+// 回應裡有思考 token 的數量，沒有原文
 {
   "usage": {
     "completion_tokens_details": {
@@ -381,17 +413,18 @@ DeepSeek-R1 技術報告記錄了一個有趣現象：
 }
 ```
 
-**Claude Extended Thinking 的做法**：
+**Claude 的做法**：
 
 ```python
 response = client.messages.create(
-    model="claude-sonnet-4-5",
-    thinking={"type": "enabled", "budget_tokens": 10000},
+    model="claude-opus-5-6",
+    max_tokens=16000,
+    thinking={"type": "adaptive", "display": "summarized"},
     messages=[{"role": "user", "content": "..."}]
 )
 for block in response.content:
     if block.type == "thinking":
-        print(block.thinking)   # 完整思維鏈
+        print(block.thinking)   # 思考過程的摘要，不是原文
     elif block.type == "text":
         print(block.text)       # 最終答案
 ```
@@ -413,40 +446,43 @@ for block in response.content:
 | 原因 | 說明 |
 |---|---|
 | 商業考量 | 思維鏈暴露「解題策略」，競爭對手可蒸餾訓練 |
-| 安全考量 | 模型知道思維被看到時，會「表演推理」而非真正推理 |
-| 實際諷刺 | DeepSeek-R1 完全開放且效果優秀，說明開放不必然有害 |
+| 監測考量 | 若為了好看而訓練思維鏈，它就不再反映模型的真實想法；所以寧可不修飾、也不公開 |
+| 反例 | DeepSeek-R1 選擇完全開放 |
 
-**結論**：目前取得完整思維鏈最方便的途徑是 **DeepSeek-R1**（開源，可本地部署）或 **Claude Extended Thinking API**（商業 API，大部分可見）。
+**結論**：要看**原文**思維鏈，得用開放權重的模型，例如 DeepSeek-R1 或 QwQ。商業 API 多半只給摘要或數量。
 
 ---
 
 ### 7.6 實作：用指令印出思維鏈
 
-#### Claude Extended Thinking API
+#### Claude API（adaptive thinking）
 
 ```python
 import anthropic
 
-client = anthropic.Anthropic()  # 讀取 ANTHROPIC_API_KEY 環境變數
+client = anthropic.Anthropic()  # 自動尋找登入資訊，例如 ANTHROPIC_API_KEY 環境變數
 
 response = client.messages.create(
-    model="claude-sonnet-4-5",
+    model="claude-opus-5-6",
     max_tokens=16000,
     thinking={
-        "type": "enabled",
-        "budget_tokens": 10000   # 思維 token 上限
+        "type": "adaptive",        # 由模型決定要不要想、想多久
+        "display": "summarized"    # 不設的話，thinking 欄位會是空字串
     },
+    output_config={"effort": "medium"},  # low / medium / high / xhigh / max
     messages=[{"role": "user", "content": "解：x² - 5x + 6 = 0"}]
 )
 
 for block in response.content:
     if block.type == "thinking":
-        print("=== 思維鏈 ===")
+        print("=== 思考摘要 ===")
         print(block.thinking)
     elif block.type == "text":
         print("=== 最終答案 ===")
         print(block.text)
 ```
+
+舊寫法 `thinking={"type": "enabled", "budget_tokens": N}` 只適用較早的模型；Opus 4.7 以後會直接回傳 400 錯誤。本筆記的 API 範例依文件改寫，**沒有實際呼叫過**。
 
 #### DeepSeek-R1 官方 API（相容 OpenAI SDK）
 
@@ -459,7 +495,7 @@ client = OpenAI(
 )
 
 response = client.chat.completions.create(
-    model="deepseek-reasoner",   # R1 模型
+    model="deepseek-reasoner",   # 推理模式；背後是哪一版模型請查官方文件
     messages=[{"role": "user", "content": "解：x² - 5x + 6 = 0"}]
 )
 
@@ -470,7 +506,9 @@ print("=== 最終答案 ===")
 print(msg.content)
 ```
 
-#### Ollama 本地執行 DeepSeek-R1（完全免費）
+#### Ollama 本地執行 DeepSeek-R1 蒸餾版（不必付 API 費用）
+
+注意：7B、14B 是用 R1 的輸出訓練出來的 **Qwen 蒸餾模型**，不是 R1 本體；R1 本體有 671B 參數（記憶），一般電腦跑不動。
 
 ```bash
 # 安裝模型（一次性）
@@ -505,9 +543,9 @@ print(answer)
 ```python
 # Claude Streaming
 with client.messages.stream(
-    model="claude-sonnet-4-5",
+    model="claude-opus-5-6",
     max_tokens=16000,
-    thinking={"type": "enabled", "budget_tokens": 8000},
+    thinking={"type": "adaptive", "display": "summarized"},
     messages=[{"role": "user", "content": "..."}]
 ) as stream:
     for event in stream:
@@ -542,10 +580,10 @@ for chunk in stream:
 
 | 方法 | 關鍵參數 | 思維鏈欄位 | 費用 |
 |---|---|---|---|
-| Claude API | `thinking={"type":"enabled"}` | `block.thinking` | 計費 |
+| Claude API | `thinking={"type":"adaptive","display":"summarized"}` | `block.thinking`（摘要） | 計費 |
 | DeepSeek 官方 API | `model="deepseek-reasoner"` | `msg.reasoning_content` | 計費 |
 | Ollama 本地 | `ollama run deepseek-r1:7b` | `<think>` regex 解析 | **免費** |
-| OpenAI o1/o3 | ❌ 不可取得 | — | — |
+| OpenAI o 系列 | 不提供原文 | 部分模型有摘要 | 計費 |
 
 **最快上手**：`ollama pull deepseek-r1:7b` → `ollama run deepseek-r1:7b`，一行指令，本地免費執行。
 
@@ -560,13 +598,14 @@ for chunk in stream:
 | | Prompt 誘導 CoT | 原生思維鏈（Extended Thinking）|
 |---|---|---|
 | 思維出現位置 | **輸出流中**（visible tokens）| **獨立草稿空間**（draft tokens）|
-| 模型知道你在看嗎？ | 知道（可能「表演推理」）| 不知道（更誠實）|
+| 內容忠實嗎？ | 不保證（見第 6 節）| **同樣不保證**（見第 6 節的 25%、39%）|
 | 可影響最終答案嗎？ | 是（推理即輸出）| 是（思維完成後才生成答案）|
-| o1/o3 能用嗎？ | ❌ 無法取得隱藏 tokens | ❌ API 層面封鎖 |
-| Claude / GPT-4 能用嗎？ | ✓ | 需開 Extended Thinking |
+| 看得到原文嗎？ | 看得到，因為就是輸出 | 開放權重模型可以；商業 API 多半只有摘要 |
 
-**關鍵限制（Turpin 2023）**：Prompt CoT 是「邊說邊想」——模型一旦輸出了某個方向，
-就傾向繼續沿著那個方向走（自我一致性偏誤），全局回溯能力比原生思維鏈弱。
+**限制**：Prompt CoT 是「邊說邊想」，模型一旦寫出某個方向，就容易沿著它走下去。
+原生推理模型因為訓練過回溯與驗算，通常較能回頭修正。
+
+另外，對本來就會思考的推理模型，再要求「逐步思考」多半沒有額外好處；也有服務條款或安全機制不允許要求模型吐出內部的思考原文。
 
 ---
 
@@ -678,10 +717,11 @@ for chunk in stream:
 
 | 模型 | 任務 | 標準 | +CoT | +Self-Consistency |
 |---|---|---|---|---|
-| GPT-3 175B | GSM8K（小學數學） | 17.7% | 46.9% | 74.4% |
-| PaLM 540B | MATH（競賽數學） | 8.8% | 28.4% | — |
-| GPT-4 | AIME 2024 | — | 13.4% | — |
-| o1 | AIME 2024 | — | **83.3%** | — |
+| PaLM 540B | GSM8K（小學數學） | 約 18% | 約 57% | 74.4% |
+| GPT-4o（單次） | AIME 2024 | — | 約 12% | — |
+| o1 | AIME 2024 | — | 約 74%（單次） | 約 83%（64 次多數決） |
+
+來源見 2.3 與 7.3 節（搜尋）。**更正**：舊版第一列寫「GPT-3：17.7%、46.9%、74.4%」，是把不同模型、不同題庫的數字併成一列（17.7% 是 2.2 節 MultiArith 的分數，74.4% 是 PaLM 的）；「PaLM MATH 8.8%→28.4%」查不到出處，已移除。
 
 ---
 
@@ -696,6 +736,17 @@ for chunk in stream:
 | Yao et al. 2022 | ReAct: Synergizing Reasoning and Acting |
 | Shinn et al. 2023 | Reflexion |
 | Turpin et al. 2023 | CoT 的不忠實性（Unfaithfulness） |
-| Feng et al. 2024 | CoT 的計算深度理論 |
-| OpenAI 2024 | OpenAI o1 Technical Report |
+| Feng et al. 2023 | CoT 的計算深度理論 |
+| Sprague et al. 2024 | To CoT or not to CoT? |
+| Chen et al. 2025 | Reasoning Models Don't Always Say What They Think |
+| OpenAI 2024 | Learning to Reason with LLMs（官方文章） |
 | DeepSeek-AI 2025 | DeepSeek-R1 Technical Report |
+
+## 9. 相關筆記與沒有涵蓋的內容
+
+- [NP 問題](NP.md)：Transformer 計算能力與複雜度類別
+- [滲流與湧現](Percolation.md)：「湧現能力」的爭議
+- [賽局理論](Game-Theory.md)：強化學習與策略梯度
+- [Lean](Lean.md)：每一步都能檢查的推理
+
+沒有涵蓋：任何真實語言模型的實測、GRPO 的公式與訓練細節、過程獎勵模型、4.1 節定理的證明。

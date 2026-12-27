@@ -547,7 +547,7 @@
 <rect x="20" y="220" width="295" height="40" rx="4" fill="#eda100" opacity="0.09" stroke="#eda100" stroke-width="0.8"/>
 <text x="167" y="234" text-anchor="middle" font-size="9" font-weight="700" fill="#eda100">像素空間 vs 潛在空間（LDM）</text>
 <text x="167" y="246" text-anchor="middle" font-size="8" fill="#898781">像素空間：直接在 512×512 RGB 上加噪，計算量大</text>
-<text x="167" y="257" text-anchor="middle" font-size="8" fill="#898781">潛在空間：VAE 壓縮到 64×64×4 latent，快 20×</text>
+<text x="167" y="257" text-anchor="middle" font-size="8" fill="#898781">潛在空間：VAE 壓縮到 64×64×4 latent，維度 1/48</text>
 <rect x="332" y="10" width="220" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
 <text x="442" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">U-Net CNN 骨幹細節</text>
 <text x="345" y="44" font-size="9.5" font-weight="700" fill="#d94040">ResBlock 內部結構</text>

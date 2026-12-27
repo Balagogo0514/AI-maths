@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" font-family="system-ui,sans-serif">
+<rect width="820" height="400" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="380" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">取樣走幾步才夠？（一維、score 用公式精確算）</text>
+<rect x="60" y="60" width="480" height="280" fill="white" stroke="#d0d0d0"/>
+<line x1="60.0" y1="340.0" x2="540.0" y2="340.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="343.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="60.0" y1="273.3" x2="540.0" y2="273.3" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="276.3333333333333" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.1</text>
+<line x1="60.0" y1="206.7" x2="540.0" y2="206.7" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="209.66666666666666" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.2</text>
+<line x1="60.0" y1="140.0" x2="540.0" y2="140.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="143.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.3</text>
+<line x1="60.0" y1="73.3" x2="540.0" y2="73.3" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="76.33333333333331" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.4</text>
+<text x="79.00224083251562" y="358" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">5</text>
+<text x="136.8" y="358" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">10</text>
+<text x="194.59775916748438" y="358" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">20</text>
+<text x="271.00224083251555" y="358" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">50</text>
+<text x="328.79999999999995" y="358" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">100</text>
+<text x="520.8" y="358" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">1,000</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="3" opacity="1" points="79.0,139.4 136.8,260.7 194.6,305.0 271.0,325.3 328.8,328.2 520.8,331.3"/>
+<circle cx="79.0" cy="139.4" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="136.8" cy="260.7" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="194.6" cy="305.0" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="271.0" cy="325.3" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="328.8" cy="328.2" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="520.8" cy="331.3" r="4.5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="3" opacity="1" points="79.0,79.1 136.8,206.2 194.6,269.5 271.0,307.0 328.8,325.4 520.8,335.3"/>
+<circle cx="79.0" cy="79.1" r="4.5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="136.8" cy="206.2" r="4.5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="194.6" cy="269.5" r="4.5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="271.0" cy="307.0" r="4.5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="328.8" cy="325.4" r="4.5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="520.8" cy="335.3" r="4.5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<line x1="60.0" y1="329.8" x2="540.0" y2="329.8" stroke="#6f6d68" stroke-width="1.2" stroke-dasharray="4 4"/>
+<line x1="565.0" y1="95.0" x2="595.0" y2="95.0" stroke="#2a78d6" stroke-width="3"/>
+<text x="605" y="100" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">確定性（DDIM）</text>
+<line x1="565.0" y1="123.0" x2="595.0" y2="123.0" stroke="#eb6834" stroke-width="3"/>
+<text x="605" y="128" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">隨機（DDPM 式）</text>
+<text x="565" y="175" text-anchor="start" font-size="13" font-weight="400" fill="#6f6d68">縱軸：和真樣本的距離</text>
+<text x="565" y="198" text-anchor="start" font-size="13" font-weight="400" fill="#6f6d68">橫軸：步數</text>
+<text x="565" y="221" text-anchor="start" font-size="13" font-weight="400" fill="#6f6d68">　（每格不等距）</text>
+<text x="565" y="244" text-anchor="start" font-size="13" font-weight="400" fill="#6f6d68"></text>
+<text x="565" y="267" text-anchor="start" font-size="13" font-weight="400" fill="#6f6d68">虛線：兩批真樣本</text>
+<text x="565" y="290" text-anchor="start" font-size="13" font-weight="400" fill="#6f6d68">　之間的距離 0.015</text>
+</svg>

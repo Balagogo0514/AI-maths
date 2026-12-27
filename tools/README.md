@@ -114,6 +114,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/check5.py` 重算 [NP 問題](../docs/NP.md)、[賽局理論](../docs/Game-Theory.md)、[滲流](../docs/Percolation.md)、[黎曼幾何](../docs/Riemannian-Geometry.md) 標「已驗證」的敘述：真值表、歸約、剪刀石頭布的學習、GSP 反例、貫通機率與分形維數的模擬、重整化固定點、SIR、球面測地線與曲率。需要 numpy、scipy，約 7 秒；數字不符以非 0 結束。
 
+`python3 tools/basics/check6.py` 重算 [調和分析](../docs/Harmonic-Analysis.md)、[波茲曼方程](../docs/Boltzmann-Equation.md)、[Chain-of-Thought](../docs/Chain-of-Thought.md)、[擴散模型](../docs/Diffusion-Model.md) 標「已驗證」的敘述：取樣定理、循環卷積、球諧函數、有限平面的掛谷集、頻率偏好（小型網路訓練）、H 定理與倒放碰撞、多數投票、噪聲排程、取樣步數、CFG。需要 numpy、scipy，約 20 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
+
 `python3 tools/basics/shortest_path.py` 重算 [最短路徑](../docs/Shortest-Path.md) 標「已驗證」的敘述：Dijkstra、Bellman–Ford 與窮舉比對，A* 看過的格數、Johnson、對偶下界、Viterbi、換匯負循環、旅行推銷員、貪心走法的成績。只用 Python 標準庫，約 1 秒；數字不符以非 0 結束。各段共用同一串亂數，調換順序會改變數字。
 
 ### 流程圖（tools/mermaid/）

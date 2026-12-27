@@ -1,71 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="290" viewBox="0 0 580 290">
-<rect width="580" height="290" fill="#fcfcfb" rx="8"/>
-<text x="290" y="24" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0b0b0b">時頻分析：傅立葉 vs STFT vs 小波</text>
-<text x="290" y="41" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#898781">不確定性原理：時間精確 ↔ 頻率精確，不可兼得</text>
-<rect x="22" y="56" width="160" height="160" rx="6" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="1.5"/>
-<text x="102" y="72" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#2a78d6">傅立葉變換</text>
-<text x="102" y="86" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#898781">全域分解</text>
-<line x1="30" y1="200" x2="174" y2="200" stroke="#c3c2b7" stroke-width="1"/>
-<text x="102" y="213" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#898781">時間 t →</text>
-<line x1="30" y1="94" x2="30" y2="194" stroke="#c3c2b7" stroke-width="1"/>
-<text x="26" y="148" text-anchor="end" font-family="sans-serif" font-size="9" fill="#898781" transform="rotate(-90,26,148)">頻率 ξ</text>
-<rect x="40" y="98" width="128" height="8" rx="2" fill="#2a78d6" opacity="0.5"/>
-<rect x="40" y="121" width="128" height="6" rx="2" fill="#2a78d6" opacity="0.5"/>
-<rect x="40" y="144" width="128" height="5" rx="2" fill="#2a78d6" opacity="0.5"/>
-<rect x="40" y="167" width="128" height="4" rx="2" fill="#2a78d6" opacity="0.5"/>
-<text x="104" y="192" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#2a78d6">知頻率，不知時間</text>
-<rect x="196" y="56" width="160" height="160" rx="6" fill="#eb6834" opacity="0.06" stroke="#eb6834" stroke-width="1.5"/>
-<text x="276" y="72" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#eb6834">STFT</text>
-<text x="276" y="86" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#898781">固定窗大小</text>
-<line x1="204" y1="200" x2="348" y2="200" stroke="#c3c2b7" stroke-width="1"/>
-<text x="276" y="213" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#898781">時間 t →</text>
-<line x1="204" y1="94" x2="204" y2="194" stroke="#c3c2b7" stroke-width="1"/>
-<text x="200" y="148" text-anchor="end" font-family="sans-serif" font-size="9" fill="#898781" transform="rotate(-90,200,148)">頻率 ξ</text>
-<rect x="214" y="98" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<rect x="214" y="121" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<rect x="214" y="144" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<rect x="214" y="167" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<rect x="239" y="98" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<rect x="239" y="121" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<rect x="239" y="144" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<rect x="239" y="167" width="24" height="22" rx="1" fill="#eb6834" opacity="0.6"/>
-<rect x="264" y="98" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<rect x="264" y="121" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<rect x="264" y="144" width="24" height="22" rx="1" fill="#eb6834" opacity="0.6"/>
-<rect x="264" y="167" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<rect x="289" y="98" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<rect x="289" y="121" width="24" height="22" rx="1" fill="#eb6834" opacity="0.6"/>
-<rect x="289" y="144" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<rect x="289" y="167" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<rect x="314" y="98" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<rect x="314" y="121" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<rect x="314" y="144" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<rect x="314" y="167" width="24" height="22" rx="1" fill="#eb6834" opacity="0.15"/>
-<text x="278" y="192" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#eb6834">固定時頻解析度</text>
-<rect x="370" y="56" width="160" height="160" rx="6" fill="#1baf7a" opacity="0.06" stroke="#1baf7a" stroke-width="1.5"/>
-<text x="450" y="72" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#1baf7a">小波變換</text>
-<text x="450" y="86" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#898781">自適應窗</text>
-<line x1="378" y1="200" x2="522" y2="200" stroke="#c3c2b7" stroke-width="1"/>
-<text x="450" y="213" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#898781">時間 t →</text>
-<line x1="378" y1="94" x2="378" y2="194" stroke="#c3c2b7" stroke-width="1"/>
-<text x="374" y="148" text-anchor="end" font-family="sans-serif" font-size="9" fill="#898781" transform="rotate(-90,374,148)">頻率 ξ</text>
-<rect x="388" y="98" width="63" height="29" rx="1" fill="#1baf7a" opacity="0.45"/>
-<rect x="452" y="98" width="63" height="29" rx="1" fill="#1baf7a" opacity="0.2"/>
-<rect x="388" y="128" width="31" height="29" rx="1" fill="#1baf7a" opacity="0.15"/>
-<rect x="420" y="128" width="31" height="29" rx="1" fill="#1baf7a" opacity="0.15"/>
-<rect x="452" y="128" width="31" height="29" rx="1" fill="#1baf7a" opacity="0.4"/>
-<rect x="484" y="128" width="31" height="29" rx="1" fill="#1baf7a" opacity="0.15"/>
-<rect x="388" y="159" width="15" height="29" rx="1" fill="#1baf7a" opacity="0.15"/>
-<rect x="404" y="159" width="15" height="29" rx="1" fill="#1baf7a" opacity="0.15"/>
-<rect x="420" y="159" width="15" height="29" rx="1" fill="#1baf7a" opacity="0.15"/>
-<rect x="436" y="159" width="15" height="29" rx="1" fill="#1baf7a" opacity="0.5"/>
-<rect x="452" y="159" width="15" height="29" rx="1" fill="#1baf7a" opacity="0.5"/>
-<rect x="468" y="159" width="15" height="29" rx="1" fill="#1baf7a" opacity="0.15"/>
-<rect x="484" y="159" width="15" height="29" rx="1" fill="#1baf7a" opacity="0.15"/>
-<rect x="500" y="159" width="15" height="29" rx="1" fill="#1baf7a" opacity="0.15"/>
-<text x="452" y="192" text-anchor="middle" font-family="sans-serif" font-size="8" fill="#1baf7a">自適應時頻解析度</text>
-<text x="102" y="246" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#2a78d6">全域頻率分析</text>
-<text x="276" y="246" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#eb6834">語音頻譜圖</text>
-<text x="450" y="246" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1baf7a">影像/EEG 壓縮</text>
-<text x="290" y="280" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#898781">不確定性原理 Δt·Δξ ≥ 1/(4π)：亮格代表信號在該時頻區域的能量集中</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 760" width="820" height="760" font-family="system-ui,sans-serif">
+<rect width="820" height="760" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="240" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">傅立葉變換：只有頻率</text>
+<rect x="70.0" y="199.4" width="400.0" height="20.6" fill="#2a78d6" fill-opacity=".16" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="70.0" y="178.8" width="400.0" height="20.6" fill="#2a78d6" fill-opacity=".16" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="70.0" y="158.1" width="400.0" height="20.6" fill="#2a78d6" fill-opacity=".16" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="70.0" y="137.5" width="400.0" height="20.6" fill="#2a78d6" fill-opacity=".16" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="70.0" y="116.9" width="400.0" height="20.6" fill="#2a78d6" fill-opacity=".16" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="70.0" y="96.2" width="400.0" height="20.6" fill="#2a78d6" fill-opacity=".16" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="70.0" y="75.6" width="400.0" height="20.6" fill="#2a78d6" fill-opacity=".16" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="70.0" y="55.0" width="400.0" height="20.6" fill="#2a78d6" fill-opacity=".16" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="60" y="67" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">高頻</text>
+<text x="60" y="220" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">低頻</text>
+<text x="270.0" y="239" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">時間 →</text>
+<text x="500" y="90" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">頻率分得最細</text>
+<text x="500" y="116" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">完全不知道何時發生</text>
+<rect x="10" y="260" width="800" height="240" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="284" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">STFT：每格形狀都一樣</text>
+<rect x="70.0" y="387.5" width="100.0" height="82.5" fill="#eb6834" fill-opacity=".16" stroke="#eb6834" stroke-width="1.5"/>
+<rect x="70.0" y="305.0" width="100.0" height="82.5" fill="#eb6834" fill-opacity=".16" stroke="#eb6834" stroke-width="1.5"/>
+<rect x="170.0" y="387.5" width="100.0" height="82.5" fill="#eb6834" fill-opacity=".16" stroke="#eb6834" stroke-width="1.5"/>
+<rect x="170.0" y="305.0" width="100.0" height="82.5" fill="#eb6834" fill-opacity=".16" stroke="#eb6834" stroke-width="1.5"/>
+<rect x="270.0" y="387.5" width="100.0" height="82.5" fill="#eb6834" fill-opacity=".16" stroke="#eb6834" stroke-width="1.5"/>
+<rect x="270.0" y="305.0" width="100.0" height="82.5" fill="#eb6834" fill-opacity=".16" stroke="#eb6834" stroke-width="1.5"/>
+<rect x="370.0" y="387.5" width="100.0" height="82.5" fill="#eb6834" fill-opacity=".16" stroke="#eb6834" stroke-width="1.5"/>
+<rect x="370.0" y="305.0" width="100.0" height="82.5" fill="#eb6834" fill-opacity=".16" stroke="#eb6834" stroke-width="1.5"/>
+<text x="60" y="317" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">高頻</text>
+<text x="60" y="470" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">低頻</text>
+<text x="270.0" y="489" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">時間 →</text>
+<text x="500" y="340" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">窗的長度固定</text>
+<text x="500" y="366" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">時間與頻率的精細度</text>
+<text x="500" y="392" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">到處都相同</text>
+<rect x="10" y="510" width="800" height="240" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="534" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">小波：高頻用短窗，低頻用長窗</text>
+<rect x="70.0" y="699.4" width="400.0" height="20.6" fill="#1baf7a" fill-opacity=".16" stroke="#1baf7a" stroke-width="1.5"/>
+<rect x="70.0" y="678.8" width="400.0" height="20.6" fill="#1baf7a" fill-opacity=".16" stroke="#1baf7a" stroke-width="1.5"/>
+<rect x="70.0" y="637.5" width="200.0" height="41.2" fill="#1baf7a" fill-opacity=".16" stroke="#1baf7a" stroke-width="1.5"/>
+<rect x="270.0" y="637.5" width="200.0" height="41.2" fill="#1baf7a" fill-opacity=".16" stroke="#1baf7a" stroke-width="1.5"/>
+<rect x="70.0" y="555.0" width="100.0" height="82.5" fill="#1baf7a" fill-opacity=".16" stroke="#1baf7a" stroke-width="1.5"/>
+<rect x="170.0" y="555.0" width="100.0" height="82.5" fill="#1baf7a" fill-opacity=".16" stroke="#1baf7a" stroke-width="1.5"/>
+<rect x="270.0" y="555.0" width="100.0" height="82.5" fill="#1baf7a" fill-opacity=".16" stroke="#1baf7a" stroke-width="1.5"/>
+<rect x="370.0" y="555.0" width="100.0" height="82.5" fill="#1baf7a" fill-opacity=".16" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="60" y="567" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">高頻</text>
+<text x="60" y="720" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">低頻</text>
+<text x="270.0" y="739" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">時間 →</text>
+<text x="500" y="590" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">高頻：格子又窄又高</text>
+<text x="500" y="616" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">　時間準、頻率粗</text>
+<text x="500" y="642" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">低頻：格子又寬又矮</text>
+<text x="500" y="668" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">　頻率準、時間粗</text>
 </svg>

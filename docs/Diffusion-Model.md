@@ -1,6 +1,8 @@
 # 擴散模型（Diffusion Models）
 
-擴散模型（Diffusion Model）的靈感來自**熱力學第二定律**：有序系統在噪聲擾動下逐漸趨於無序。若能學會**逆轉**這個擴散過程，就能從純雜訊生成真實資料。擴散模型目前是圖像、音訊、蛋白質、分子生成的最強生成範式。
+擴散模型（Diffusion Model）的靈感來自**熱力學第二定律**：有序系統在噪聲擾動下逐漸趨於無序。若能學會**逆轉**這個擴散過程，就能從純雜訊生成真實資料。擴散模型（與近親流匹配）是目前圖像、影片、音訊、蛋白質與分子生成的主流方法之一。
+
+> 標示說明：**已驗證**＝用 [`tools/basics/check6.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check6.py) 重算過；**搜尋**＝查過出處，但多半只讀到摘要；**記憶**＝沒有逐一查證。沒有標的歷史、年份與人名，都屬記憶。
 
 ## 0. 為什麼要加噪再去噪？（而不是直接學）
 
@@ -15,7 +17,7 @@
 ```
 圖像空間的維度 = 512 × 512 × 3 = 786,432 維
 其中「有效圖像」（貓、狗、風景…）只佔極微小的一層薄薄流形
-剩下 99.99% 的空間全是「無意義的像素噪聲」
+剩下幾乎全部的空間都是「無意義的像素噪聲」
 ```
 
 **直接生成的嘗試（GAN）**：
@@ -59,7 +61,7 @@ $$
 $$
 \hat{x}_0 = \frac{x_t + (1-\bar\alpha_t)\nabla_{x_t}\log p(x_t)}{\sqrt{\bar\alpha_t}}
 \quad \Longleftrightarrow \quad
-\text{最優去噪器} \propto -\nabla_{x_t}\log p_{\sigma_t}(x_t)
+\hat\epsilon^*(x_t,t) = -\sqrt{1-\bar\alpha_t}\;\nabla_{x_t}\log p(x_t)
 $$
 
 訓練神經網路預測噪聲 $\hat\epsilon_\theta(x_t, t)$，等價於學習各噪聲等級的 Score Function。
@@ -68,7 +70,7 @@ $$
 
 ### 0.2.5 GAN 失敗的數學原因（更深層）
 
-GAN 的原始損失等價於最小化 **JS 散度**：
+判別器達到最佳時，GAN 的原始損失等價於最小化 **JS 散度**：
 
 $$\mathcal{L}_{\text{GAN}} = \mathbb{E}[\log D(x)] + \mathbb{E}[\log(1-D(G(z)))] \equiv 2\,\text{JS}(p_{\text{data}} \| p_{\text{gen}}) - 2\log 2$$
 
@@ -76,9 +78,9 @@ $$\mathcal{L}_{\text{GAN}} = \mathbb{E}[\log D(x)] + \mathbb{E}[\log(1-D(G(z)))]
 
 $$\text{JS}(p_{\text{data}} \| p_{\text{gen}}) = \log 2 \quad\text{（常數）} \implies \nabla_\theta \mathcal{L} = 0$$
 
-Generator 完全學不了任何東西。WGAN 改用 Wasserstein 距離緩解此問題，但博弈本質不變：  
+這是「判別器完美」時的理論極限；實務上常改用不會飽和的損失來避開。WGAN 改用 Wasserstein 距離緩解此問題，但博弈本質不變：  
 Generator 和 Discriminator 的**博弈均衡**（Nash equilibrium）極難達到，  
-Generator 總會找到「欺騙 D 的捷徑」而不是「生成多樣圖像」→ 模式崩塌。
+Generator 可能只找「欺騙 D 的捷徑」而不生成多樣圖像 → 模式崩塌。
 
 ---
 
@@ -95,18 +97,18 @@ $$s(x) = \nabla_x \log \frac{e^{-E(x)}}{Z} = \underbrace{-\nabla_x E(x)}_{\text{
 
 $$\mathcal{L}_{\text{SM}} = \mathbb{E}_{p(x)}\!\left[\text{tr}(\nabla_x s_\theta(x)) + \tfrac{1}{2}\|s_\theta(x)\|^2\right]$$
 
-**問題**：需要計算 Jacobian 的跡，計算量 $O(d)$， $d=786{,}432$ 維時代價巨大。
+**問題**：需要計算 Jacobian 的跡，大約要做 $d$ 次反向傳播， $d=786{,}432$ 時代價巨大。
 
 **Vincent（2011）Denoising Score Matching 的解法**：加噪聲後 score 有閉合形式：
 
-$$\nabla_{x_t} \log p_\sigma(x_t | x_0) = -\frac{x_t - x_0}{\sigma^2} = -\frac{\epsilon}{\sqrt{1-\bar\alpha_t}}$$
+$$\nabla_{x_t} \log q(x_t | x_0) = -\frac{x_t - \sqrt{\bar\alpha_t}\,x_0}{1-\bar\alpha_t} = -\frac{\epsilon}{\sqrt{1-\bar\alpha_t}}$$
 
 因此訓練目標變成：**「預測加入的噪聲 $\epsilon$」**，完全不需要計算 Jacobian，
-代價從 $O(d)$ 降到 $O(1)$。這就是為什麼 $\hat\epsilon_\theta(x_t,t)$ 等價於估計 score function。
+每個樣本只要一次反向傳播。這就是為什麼 $\hat\epsilon_\theta(x_t,t)$ 等價於估計 score function。
 
 ---
 
-### 0.2.7 高維典型集：為什麼插值失敗
+### 0.2.7 高維典型集：高斯雜訊不能直接取平均
 
 高維空間有一個反直覺的現象——**典型集（Typical Set）**：
 
@@ -114,16 +116,12 @@ $$\text{高維高斯 } \mathcal{N}(0, I_d) \text{ 的質量集中在半徑} \app
 
 驗證： $\mathbb{E}[\|x\|^2] = d$， $\text{Var}(\|x\|^2) = 2d$，故 $\|x\| \approx \sqrt{d}$ 以高概率成立。
 
-**對插值的影響**：
+**對插值的影響**：兩個獨立的高斯雜訊向量取平均，長度只剩原來的 $1/\sqrt2\approx0.707$ 倍（20 萬維，已驗證），掉到球殼內側、模型沒見過的地方。所以在**雜訊空間**插值時，常改走球面上的弧線（球面插值，slerp）。
 
-```
-圖像 A：‖xₐ‖ ≈ √d（在典型集球殼上）
-圖像 B：‖x_b‖ ≈ √d（在典型集球殼上）
-插值點：‖(xₐ+x_b)/2‖ ≈ √d/√2 ≈ 0.7√d  ← 比球殼內縮了 30%
-```
+**更正**：舊版把這個現象套在圖像上，說它是「插值後變暗、變模糊」與「VAE 模糊」的根源，不對：
 
-插值結果落在更低能量的「非典型」區域，對應**亮度偏低、細節模糊**的圖像——
-這正是 VAE 和直接插值總是模糊的數學根源。
+- 圖像不是高斯分布。兩張圖取平均，**平均亮度不變**（已驗證）；變差的原因是疊影與對比下降，如 0.1 節所說，兩張真實圖像的中點通常不是真實圖像
+- VAE 偏模糊，常見的解釋是用均方誤差重建：不確定時輸出「所有可能的平均」，細節就被抹掉
 
 ---
 
@@ -141,7 +139,7 @@ $$
 \mathcal{L} = \mathbb{E}_{t, x_0, \epsilon}\!\left[\|\epsilon - \hat\epsilon_\theta(x_t, t)\|^2\right]
 $$
 
-無對抗、無博弈、梯度穩定，訓練收斂有理論保證。
+沒有對抗、沒有博弈，訓練通常穩定得多。目標是單純的 MSE，但神經網路仍是非凸的，並沒有保證收斂到最佳。
 
 ---
 
@@ -150,6 +148,7 @@ $$
 不同噪聲等級迫使模型學不同粒度的特徵：
 
 ```
+（概念示意）
 t 大（高噪聲）→ 從模糊輪廓中去噪 → 學全局結構（這張圖大概是什麼？）
 t 中（中噪聲）→ 半清晰圖中去噪   → 學部位關係（眼睛在哪裡？）
 t 小（低噪聲）→ 幾乎清晰的圖去噪 → 學精細細節（毛髮紋理、邊緣銳利度）
@@ -165,13 +164,13 @@ t 小（低噪聲）→ 幾乎清晰的圖去噪 → 學精細細節（毛髮紋
 
 $$dx = \underbrace{f(x,t)}_{\text{漂移項}} dt + \underbrace{g(t)}_{\text{擴散係數}} dW$$
 
-DDPM 對應 $f(x,t) = -\frac{\beta(t)}{2}x$（Ornstein-Uhlenbeck 過程），這個 SDE 能將**任意分布**逐漸推向 $\mathcal{N}(0,I)$。其中 $dW$ 是布朗運動的增量；為什麼加上往原點的拉力後變異數不會無限變寬，見 [布朗運動 §8](Brownian-Motion.md#8-加上漂移隨機微分方程)。
+DDPM 對應 $f(x,t) = -\frac{\beta(t)}{2}x$（Ornstein-Uhlenbeck 過程），這個 SDE 能將（變異數有限的）任意分布逐漸推向 $\mathcal{N}(0,I)$。其中 $dW$ 是布朗運動的增量；為什麼加上往原點的拉力後變異數不會無限變寬，見 [布朗運動 §8](Brownian-Motion.md#8-加上漂移隨機微分方程)。
 
 **Anderson（1982）逆向 SDE 定理**：
 
 $$dx = \underbrace{\left[f(x,t) - g(t)^2\,\nabla_x\log p_t(x)\right]}_{\text{逆向漂移 = 前向漂移 − g²×score}} dt + g(t)\,d\bar W$$
 
-這個方程描述了如何從 $\mathcal{N}(0,I)$ **精確還原**到原始分布 $p_{\text{data}}(x)$，
+如果 score 完全正確、起點也正好是 $p_T$，這個方程會**還原出原始分布** $p_{\text{data}}(x)$（不是還原某一張特定的圖），
 唯一需要的額外項是 **score function** $\nabla_x\log p_t(x)$。
 
 **關鍵洞見**：
@@ -185,11 +184,27 @@ $$dx = \underbrace{\left[f(x,t) - g(t)^2\,\nabla_x\log p_t(x)\right]}_{\text{逆
 |---|---|---|---|
 | DDPM | 離散化逆向 **SDE**（有 $\sigma_t z$ 隨機項） | 有 | 1000 步 |
 | DDIM | 離散化逆向 **ODE**（去掉隨機項） | 無（確定性） | 50 步 |
-| DPM-Solver | 高階 ODE 求解器（3–4 步高精度） | 無 | 5–20 步 |
+| DPM-Solver | 高階 ODE 求解器（最高三階） | 無 | 10–20 步 |
+
+**少走幾步差多少？**（已驗證）取一維、兩個峰的資料分布，score 直接用公式算（沒有神經網路誤差），只改變步數，量「生成樣本與真樣本的平均距離」（Wasserstein-1）：
+
+| 步數 | 確定性（DDIM） | 隨機（DDPM 式） |
+|---|---|---|
+| 5 | 0.301 | 0.391 |
+| 10 | 0.119 | 0.201 |
+| 20 | 0.053 | 0.106 |
+| 50 | 0.022 | 0.050 |
+| 1,000 | 0.013 | 0.007 |
+
+兩批真樣本之間的距離約 0.015，所以 1,000 步時兩者都已和真樣本分不出來。步數少時，確定性取樣大約只有一半的誤差。
+
+![取樣步數與誤差：確定性取樣用較少步數達到同樣品質](figures/diffusion-steps.svg)
 
 ---
 
 ### 0.5 四種生成模型的本質比較
+
+星號是粗略印象，不是量測結果；同一類方法之間差異很大。
 
 | 方法 | 核心思路 | 訓練穩定性 | 分布覆蓋 | 生成品質 | 速度 |
 |---|---|---|---|---|---|
@@ -200,8 +215,8 @@ $$dx = \underbrace{\left[f(x,t) - g(t)^2\,\nabla_x\log p_t(x)\right]}_{\text{逆
 
 **Diffusion 訓練穩定的三個原因**：
 1. **回歸問題**，不是博弈——損失函數是 MSE，梯度方向明確
-2. **逐步監督**——每個時間步 $t$ 都有獨立的梯度訊號，不會梯度消失
-3. **無模式崩塌**——模型不能偷懶只記幾種圖，每個 $t$ 的去噪都要正確
+2. **逐步監督**——每個時間步 $t$ 都有自己的監督訊號，不必等整條鏈跑完
+3. **較少模式崩塌**——損失涵蓋每一筆訓練資料；但很少見的類型仍可能學不好
 
 ---
 
@@ -214,8 +229,8 @@ $$dx = \underbrace{\left[f(x,t) - g(t)^2\,\nabla_x\log p_t(x)\right]}_{\text{逆
 ## 1. 核心直覺
 
 ```
-有序（低熵）→ 加噪聲 → 無序（高熵）   ← 前向，確定性
-無序（高熵）← 學習去噪 ← 有序（低熵）  ← 逆向，學習的
+前向：有序（低熵）→ 加噪聲   → 無序（高熵）   規則固定、不用學（但每次加的雜訊是隨機的）
+逆向：無序（高熵）→ 學習去噪 → 有序（低熵）   由神經網路學習
 ```
 
 前向過程（加噪）是已知的物理過程；逆向過程（去噪）由神經網路學習。訓練完成後，從純高斯雜訊出發，反覆執行去噪步驟即可生成資料。
@@ -239,7 +254,14 @@ $$x_t = \sqrt{\bar{\alpha}_t}\, x_0 + \sqrt{1 - \bar{\alpha}_t}\, \epsilon, \qua
 - $t = 0$：原始資料 $x_0$
 - $t = T$：幾乎純高斯 $x_T \approx \mathcal{N}(0, I)$
 
-![噪聲排程比較：Linear vs. Cosine](figures/noise-schedule.svg)
+常見的兩種排程（ $T=1000$，已驗證）：
+
+- **線性**： $\beta_t$ 從 $10^{-4}$ 升到 $0.02$。 $\bar\alpha_t$ 在第 260 步就降到 0.5，終點 $\bar\alpha_T\approx4.0\times10^{-5}$，幾乎沒有殘留訊號
+- **餘弦**：直接指定 $\bar\alpha_t$ 的形狀，到第 497 步才降到 0.5，中段保留較多訊號
+
+**更正**：舊圖把線性排程的終點畫在 0.66、餘弦畫在 0.9，兩條都錯；若真是如此，最後一步離純雜訊還很遠。
+
+![噪聲排程比較：線性與餘弦，兩者最後都降到接近 0](figures/noise-schedule.svg)
 
 ### 2.2 逆向過程（去噪）
 
@@ -249,7 +271,9 @@ $$q(x_{t-1}|x_t, x_0) = \mathcal{N}\!\left(\tilde{\mu}_t(x_t, x_0),\; \tilde{\be
 
 $$\tilde{\mu}_t = \frac{\sqrt{\bar{\alpha}_{t-1}}\,\beta_t}{1-\bar{\alpha}_t} x_0 + \frac{\sqrt{\alpha_t}(1-\bar{\alpha}_{t-1})}{1-\bar{\alpha}_t} x_t$$
 
-神經網路 $\epsilon_\theta(x_t, t)$ 預測加入的噪聲 $\epsilon$，再還原出均值。
+神經網路 $\epsilon_\theta(x_t, t)$ 預測加入的噪聲 $\epsilon$，再還原出均值；把 $x_0$ 用 $\epsilon$ 表示代入上式，就得到 2.4 節的取樣公式（四個時間點數值相符，已驗證）。
+
+注意「仍是高斯」是在**已知** $x_0$ 時成立。不知道 $x_0$ 時，真正的逆向分布一般不是高斯，只有步子夠小時才近似——這就是需要很多步的原因。
 
 ### 2.3 損失函數
 
@@ -281,7 +305,9 @@ $$dx = \left[f(x,t) - g(t)^2\, \underbrace{\nabla_x \log p_t(x)}_{\text{score fu
 
 神經網路學習 **score function** $s_\theta(x,t) \approx \nabla_x \log p_t(x)$，訓練目標稱為 **score matching**：
 
-$$\mathcal{L}_{\text{SM}} = \mathbb{E}_{t, x_t}\!\left[\|s_\theta(x_t,t) - \nabla_{x_t}\log q(x_t|x_0)\|^2\right]$$
+$$\mathcal{L}_{\text{SM}} = \mathbb{E}_{t, x_0, x_t}\!\left[\lambda(t)\,\|s_\theta(x_t,t) - \nabla_{x_t}\log q(x_t|x_0)\|^2\right]$$
+
+其中 $\lambda(t)$ 是權重；取 $\lambda=1-\bar\alpha_t$ 就回到 2.3 節的噪聲預測損失。
 
 DDPM 是此框架的特例（ $f(x,t) = -\frac{1}{2}\beta(t)x$， $g(t) = \sqrt{\beta(t)}$）。
 
@@ -301,7 +327,7 @@ $$dx = \left[f(x,t) - \frac{1}{2}g(t)^2\,s_\theta(x,t)\right]dt$$
 
 ### 4.2 DPM-Solver
 
-將逆向 ODE 改寫為指數積分形式，高階數值解法在 20 步內達到 DDPM 1000 步的品質。
+將逆向 ODE 改寫為指數積分形式，高階數值解法約 10–20 步就能得到不錯的品質（論文宣稱，記憶）。
 
 ### 4.3 Consistency Models
 
@@ -325,12 +351,25 @@ Ho & Salimans（2021）的主流方法，訓練時隨機以機率 $p$ 丟棄條�
 
 $$\epsilon_{\text{guided}} = \epsilon_\theta(x_t, \emptyset) + w \cdot \bigl[\epsilon_\theta(x_t, c) - \epsilon_\theta(x_t, \emptyset)\bigr]$$
 
-- $w$：引導強度（guidance scale），通常 7–15
+- $w=0$ 是無條件， $w=1$ 是一般的條件生成（不放大）， $w>1$ 才是引導
+- 常用值依模型而定：Stable Diffusion 1 預設 7.5，較新的模型常用 3–5 左右（記憶）
 - $w$ 越大：越符合條件，多樣性降低
 - 一個模型同時學有條件/無條件，無需外部分類器
 - 多樣性為什麼降低、該在什麼時候引導，見 [流匹配 §6.1](Flow-Matching.md#61-引導生成cfg放大條件的影響)
 
-![CFG 引導強度與品質/多樣性權衡](figures/cfg-guidance.svg)
+**實驗（已驗證）**：兩類資料各是平均 $\pm1$、標準差 1 的常態分布，要求生成「 $+1$ 類」：
+
+| $w$ | 落在正側的比例 | 標準差 | 平均 |
+|---|---|---|---|
+| 0（無條件） | 50% | 1.40 | 0.01 |
+| 1（正確的條件分布） | 84% | 0.99 | 1.00 |
+| 3 | 100% | 0.64 | 2.02 |
+| 7.5 | 100% | 0.50 | 3.14 |
+| 15 | 100% | 0.44 | 4.29 |
+
+$w$ 大時不只變得單調（標準差縮小），平均也被推到 $+1$ 類真正的位置之外。圖像上常見的過飽和與這種「推過頭」相似。
+
+![CFG 實驗：引導越強，分布越窄，也離真正的位置越遠](figures/cfg-guidance.svg)
 
 ---
 
@@ -348,7 +387,7 @@ $$\epsilon_{\text{guided}} = \epsilon_\theta(x_t, \emptyset) + w \cdot \bigl[\ep
 
 - Encoder/Decoder：預訓練的 VQ-VAE 或 KL-VAE，訓練後**凍結**
 - 文字條件：CLIP 編碼後透過 Cross-Attention 注入 U-Net
-- **Stable Diffusion** 即基於此架構，計算量降低約 20×
+- **Stable Diffusion** 即基於此架構。維度由 786,432 降到 16,384，是原來的 1/48（已驗證）；實際計算量省多少取決於網路，舊版寫的「約 20×」沒有查到出處
 
 ![LDM 架構流程](figures/ldm-architecture.svg)
 
@@ -392,7 +431,7 @@ t=   0  ░░            （完整生成圖像）
 | 空間 | 分辨率 | 計算量 | 範例 |
 |---|---|---|---|
 | 像素空間 | 512×512×3 | 極大 | DDPM（原始） |
-| 潛在空間 | 64×64×4 | ÷20 | Stable Diffusion |
+| 潛在空間 | 64×64×4 | 維度 1/48，小很多 | Stable Diffusion |
 
 VAE Encoder 把圖像壓縮到 latent，擴散模型在 latent 上去噪，VAE Decoder 還原到像素。
 
@@ -409,12 +448,13 @@ U-Net 的 Encoder-Decoder 結構 + Skip Connection 天然滿足這個需求：
 輸入 xₜ（64×64×4）
 │
 ├── Encoder（下採樣，CNN 堆疊）
-│   ├── 64×64  ← ResBlock × 2  → 淺層特徵（邊緣、紋理）
-│   ├── 32×32  ← ResBlock × 2  → 中層特徵（形狀、局部結構）
-│   └── 16×16  ← ResBlock + Self-Attn  → 語義特徵
+│   ├── 64×64  ← （ResBlock + Self-Attn + Cross-Attn）× 2  → 淺層特徵
+│   ├── 32×32  ← （ResBlock + Self-Attn + Cross-Attn）× 2  → 中層特徵
+│   ├── 16×16  ← （ResBlock + Self-Attn + Cross-Attn）× 2  → 語義特徵
+│   └── 8×8    ← ResBlock × 2
 │
 ├── Bottleneck（8×8）
-│   └── ResBlock → Cross-Attn（文字條件）→ ResBlock
+│   └── ResBlock → Self-Attn + Cross-Attn（文字條件）→ ResBlock
 │
 ├── Decoder（上採樣，對稱）
 │   ├── 16×16 ←─────────────────────── skip from Encoder 16×16
@@ -423,6 +463,8 @@ U-Net 的 Encoder-Decoder 結構 + Skip Connection 天然滿足這個需求：
 │
 └── 輸出 ε̂（與輸入同尺寸，預測噪聲）
 ```
+
+上面是 Stable Diffusion 1 的配置（搜尋：[官方設定檔](https://github.com/CompVis/stable-diffusion/blob/main/configs/stable-diffusion/v1-inference.yaml) 的 `attention_resolutions: [4, 2, 1]`，指縮小 4、2、1 倍的層，也就是 16×16、32×32、64×64）。Decoder 也對稱地有 8×8 層，圖中省略。
 
 #### ResBlock 內部結構
 
@@ -446,14 +488,14 @@ Encoder 的中間特徵圖透過 Skip Connection 直接傳給對應的 Decoder �
 
 以 U-Net 為骨幹，加入：
 - **時間嵌入**： $t$ 透過 sinusoidal embedding → MLP，以 AdaGN 注入每個 ResBlock
-- **Self-Attention**：在中間層（ $16\times16$、 $8\times8$）加入
+- **Self-Attention**：放在哪些解析度依模型而定；原始 DDPM 只在 $16\times16$（記憶），SD 1 在 $64$、 $32$、 $16$ 與瓶頸層
 - **Cross-Attention**：文字/類別條件注入
 
 ![前向逆向過程 · U-Net CNN 骨幹 · 感受野比較](figures/diffusion-cnn.svg)
 
 ### 7.2 Diffusion Transformer（DiT）
 
-Peebles & Xie（2022）以 **純 Transformer 取代 U-Net**，發現 Diffusion Model 同樣遵循 Scaling Law。
+Peebles & Xie（2022）以 **純 Transformer 取代 U-Net**，發現計算量（Gflops）越大的 DiT，FID 一致地越低。
 
 **核心設計**：
 
@@ -462,27 +504,29 @@ Peebles & Xie（2022）以 **純 Transformer 取代 U-Net**，發現 Diffusion M
 3. **adaLN-Zero**（最優條件注入）：
 
 $$
-y = \gamma(c) \cdot \text{LayerNorm}(x) + \beta(c)
+y = x + \alpha(c)\cdot F\bigl((1+\gamma(c)) \cdot \text{LayerNorm}(x) + \beta(c)\bigr)
 $$
 
-初始化 $\gamma=1, \beta=0$（Zero init），讓模型先學會去噪再學條件引導。
+其中 $F$ 是注意力或前饋層。初始化時 $\alpha=\gamma=\beta=0$，所以每個區塊一開始都是「原封不動輸出 $x$」，訓練較穩定；「Zero」指的就是 $\alpha=0$。（已對照 [官方程式碼](https://github.com/facebookresearch/DiT/blob/main/models.py)；舊版漏了 $\alpha$。）
 
-**Scaling Law（FID ∝ GFLOPs⁻ᵅ）**：
+**規模與品質**（ImageNet 256×256，都訓練 40 萬步、不用 CFG）：
 
-| 模型 | 參數量 | FID ↓（越低越好） |
+| 模型 | 參數量（記憶） | FID ↓（越低越好） |
 |---|---|---|
-| DiT-S/2 | 33M | 43.5 |
-| DiT-B/2 | 130M | 22.1 |
-| DiT-L/2 | 458M | 9.6 |
-| DiT-XL/2 | 675M | **2.3** |
+| DiT-S/2 | 33M | 68.4 |
+| DiT-B/2 | 130M | 43.5 |
+| DiT-L/2 | 458M | 23.3（記憶） |
+| DiT-XL/2 | 675M | 19.5 |
 
-模型越大，品質越好，冪律關係與 LLM 完全一致。
+最大的 XL/2 訓練到 700 萬步、再加上 CFG，才達到 **2.27**。
+
+**更正**：舊版整張表錯了一格，還把 2.27（訓練更久、又加 CFG）和其他列放在一起比，看起來像是「變大就從 9.6 掉到 2.3」。除 L/2 外的數字依 [論文](https://arxiv.org/abs/2212.09748) 摘要與 [官方 README](https://github.com/facebookresearch/DiT) 核對（搜尋）。「冪律與 LLM 完全一致」也沒有根據，只能說趨勢相同：越大越好。
 
 ---
 
 ### 7.3 Cross-Attention 文字條件注入
 
-U-Net 與 DiT 都可透過 **Cross-Attention** 注入文字條件：
+U-Net 與部分 DiT（如 PixArt-α）透過 **Cross-Attention** 注入文字條件：
 
 $$
 \text{Cross-Attn}(Q_{\text{image}}, K_{\text{text}}, V_{\text{text}}) = \text{softmax}\!\left(\frac{Q K^\top}{\sqrt{d_k}}\right) V
@@ -495,15 +539,17 @@ $$
 
 每個圖像 patch 透過 Attention 加權選取文字資訊，實現**局部語義對齊**。
 
-**U-Net 時代（SD 1/2）**：Cross-Attention 只插入瓶頸層（ $16^2$、 $8^2$），感受野受限。  
-**DiT 時代（SD3/FLUX）**：每層 Transformer Block 皆含 Cross-Attention，全局感受野。  
-**MMDiT（SD3/FLUX.1）**：文字與圖像 token 完全平等，聯合 Self-Attention，取消 Cross-Attention 分界。
+三種把文字放進去的方式：
+
+- **U-Net + Cross-Attention（SD 1/2）**：在 $64^2$、 $32^2$、 $16^2$ 與瓶頸 $8^2$ 都有（舊版說只在 $16^2$、 $8^2$，不對）
+- **DiT + Cross-Attention（PixArt-α 等）**：每個區塊各加一層（記憶）
+- **MMDiT（SD3/FLUX.1）**：文字與圖像 token 接在一起做**聯合注意力**，沒有另外的 Cross-Attention；兩種 token 各用自己的權重（搜尋：[SD3 模型說明](https://huggingface.co/docs/diffusers/api/models/sd3_transformer2d)）
 
 ---
 
 ### 7.4 Sora：時空 Patch 擴散
 
-OpenAI Sora（2024）推廣 DiT 至影片生成：
+OpenAI Sora（2024）把 DiT 用在影片生成；官方只公開了概念，細節沒有發表：
 
 ```
 影片 ──→ 3D Patch（空間 p×p × 時間 f frames）
@@ -519,16 +565,16 @@ OpenAI Sora（2024）推廣 DiT 至影片生成：
 ### 7.5 模型演進時間線
 
 ```
-2020  DDPM           U-Net（純 CNN）
+2020  DDPM           U-Net（CNN，加少量 Self-Attention）
 2022  SD 1/2         U-Net + Cross-Attention（CLIP 文字條件）
-2022  DiT            純 Transformer，Scaling Law 驗證
+2022  DiT            純 Transformer，越大越好
 2024  Sora           Spatial-Temporal DiT，任意長寬比影片
 2024  SD3 / FLUX.1   MMDiT，文圖 token 聯合 Self-Attention
 ```
 
 ---
 
-![Transformer 與 Diffusion](figures/diffusion-transformer.svg)
+![DiT 區塊的結構與規模比較](figures/diffusion-transformer.svg)
 
 ---
 
@@ -538,21 +584,21 @@ OpenAI Sora（2024）推廣 DiT 至影片生成：
 
 | 模型 | 機構 | 核心技術 |
 |---|---|---|
-| **DALL-E 3** | OpenAI | CLIP 引導 + CFG |
+| **DALL-E 3** | OpenAI | 用模型重寫的詳細圖說訓練（[論文](https://cdn.openai.com/papers/dall-e-3.pdf) 明說不談模型細節） |
 | **Stable Diffusion 3** | Stability AI | Flow Matching + DiT |
-| **Imagen 3** | Google | 超解析度串聯擴散 |
+| **Imagen 3** | Google | 潛在擴散（[arXiv 2408.07009](https://arxiv.org/abs/2408.07009)）；串聯超解析度是第一代 Imagen |
 | **Flux** | Black Forest Labs | Rectified Flow + DiT |
 
 ### 8.2 音訊生成
 
 - **WaveGrad / DiffWave**：波形層級語音合成
 - **AudioLDM 2**：在音訊 latent space 擴散
-- **MusicLM + MusicLDM**：音樂生成
+- **MusicLDM**：音樂生成（MusicLM 名字相近，但它是自迴歸模型，不是擴散；記憶）
 
 ### 8.3 影片生成
 
 - **Sora**（OpenAI）：推測為 Spacetime Patches + DiT
-- **CogVideo / VideoLDM**：在時間維度加入 3D Attention
+- **VideoLDM、CogVideoX**：在圖像模型上加入時間維度的注意力（更早的 CogVideo 是自迴歸模型；記憶）
 - **挑戰**：時間一致性 + 計算量 $O(\text{frames} \times T)$
 
 ### 8.4 蛋白質結構設計
@@ -584,9 +630,9 @@ OpenAI Sora（2024）推廣 DiT 至影片生成：
 | 方向 | 重點 |
 |---|---|
 | **Flow Matching** | 直線化 ODE 路徑，SD3 / Flux 採用，採樣更快更穩定（原理見 [流匹配](Flow-Matching.md)） |
-| **Rectified Flow** | InstaFlow，反覆蒸餾使軌跡越來越直 |
+| **Rectified Flow** | 用模型自己產生的（雜訊, 圖像）配對重新訓練，使軌跡變直（reflow）；InstaFlow 再接蒸餾做到一步 |
 | **Discrete Diffusion** | 文字 token 的擴散（MDM / D3PM / MDLM）；原理見 [流匹配 §6.2](Flow-Matching.md#62-離散資料文字把速度換成換字的機率) |
-| **DiT Scaling** | 與 LLM 同樣的 scaling law，更大模型品質持續提升 |
+| **DiT Scaling** | 更大的模型品質持續提升 |
 | **Video DiT** | Sora / Movie Gen，時空 patch 擴散 |
 | **Distillation** | 將 1000 步 Diffusion 蒸餾至 1–4 步（ADD、LCM、Turbo） |
 
@@ -601,6 +647,19 @@ OpenAI Sora（2024）推廣 DiT 至影片生成：
 | 損失函數 | 預測噪聲的 MSE，訓練穩定無對抗 |
 | Score SDE | 連續化統一框架；DDPM 為特例 |
 | CFG | 無需外部分類器的條件引導， $w$ 控制強度 |
-| LDM | 在潛在空間擴散，計算量降低 20× |
+| LDM | 在潛在空間擴散，維度降為 1/48（SD 設定） |
 | DiT | Transformer 骨幹，更好的 scaling |
 | 加速採樣 | DDIM → DPM-Solver → Consistency Model → Flow Matching |
+
+---
+
+## 12. 相關筆記與沒有涵蓋的內容
+
+- [流匹配](Flow-Matching.md)：同一件事的另一種寫法，以及一步生成
+- [布朗運動](Brownian-Motion.md)：前向 SDE 的基礎
+- [最佳傳輸](Optimal-Transport.md)：Wasserstein 距離
+- [Transformer](Transformer.md)、[梯度下降](Gradient-Descent.md)：DiT 與 U-Net 的骨幹
+
+沒有涵蓋：ELBO 的完整推導、Anderson 逆向 SDE 定理的證明、任何真實圖像模型的訓練或測量。筆記裡的實驗都是一維、score 用公式精確算出的例子。
+
+0.5 節末的兩張圖與 7.1 節的 U-Net 圖是舊圖，只改了寫錯的字句，版面仍較擁擠。

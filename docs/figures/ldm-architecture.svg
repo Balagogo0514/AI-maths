@@ -42,5 +42,5 @@
 <text x="8" y="83" font-family="sans-serif" font-size="9" fill="#898781" transform="rotate(-90,8,79)">像素空間</text>
 <text x="8" y="191" font-family="sans-serif" font-size="9" fill="#898781" transform="rotate(-90,8,187)">潛在空間</text>
 <line x1="14" y1="48" x2="14" y2="219" stroke="#e1e0d9" stroke-width="1" stroke-dasharray="3,3"/>
-<text x="290" y="270" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#898781">Encoder/Decoder 預訓練後凍結；擴散模型在低維 z 空間訓練，計算量降低 ~20×</text>
+<text x="290" y="270" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#898781">Encoder/Decoder 預訓練後凍結；擴散模型在低維 z 空間訓練，維度降為 1/48</text>
 </svg>
