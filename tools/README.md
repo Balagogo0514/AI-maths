@@ -110,6 +110,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/check3.py` 重算 [三角函數](../docs/Trigonometric-Functions.md)、[歐拉恆等式](../docs/Euler-Identity.md) 標「已驗證」的敘述：全部公式、角度制的極限、環狀編碼、Fourier 特徵的小網路、級數與極限的收斂。只需要 numpy，約 5 秒；數字不符以非 0 結束。
 
+`python3 tools/basics/shortest_path.py` 重算 [最短路徑](../docs/Shortest-Path.md) 標「已驗證」的敘述：Dijkstra、Bellman–Ford 與窮舉比對，A* 看過的格數、Johnson、對偶下界、Viterbi、換匯負循環、旅行推銷員、貪心走法的成績。只用 Python 標準庫，約 1 秒；數字不符以非 0 結束。各段共用同一串亂數，調換順序會改變數字。
+
 ### 流程圖（tools/mermaid/）
 
 `tools/mermaid/*.mmd` 是 [梯度下降](../docs/Gradient-Descent.md)、[群、環、域、模](../docs/Group-Theory.md)、[KV Cache](../docs/KV-Cache.md)、[最短路徑](../docs/Shortest-Path.md) 流程圖的原始碼。修改後重新產生 SVG：`npm i mermaid@11`，再執行 `MERMAID=<mermaid.min.js 的路徑> node tools/mermaid/render.js [名稱]`（需要 playwright）。
