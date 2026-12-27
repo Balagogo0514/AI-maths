@@ -17,7 +17,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [LLM 的記憶體配置與使用](docs/LLM-Memory.md) | 權重、KV cache、啟動值、訓練狀態四類資料；容量／頻寬／延遲；記憶體階層（暫存器、SRAM、HBM、NVLink、DRAM、SSD）；HBM 的容量與頻寬對 KV cache 的影響（含百萬 token 與離開 HBM 的代價）；推論與訓練的記憶體組成（70B：140 GB 權重、每參數 16 B 的訓練狀態）；ZeRO 切分；MoE 與記憶體（總參數 vs 啟用參數、批次與被碰到的專家數）；MoE 與專家並行（all-to-all 通訊、負載不均）；MoE 與 Router（top-k 選擇、梯度、崩潰）；MoE 與 Load Balancing（輔助損失、容量上限、平衡的代價）；MoE 與 Expert Choice（專家選 token、專家數不固定、因果性與批次依賴）；MoE 與 Shared Expert（通用知識只存一份、讀取／通訊／容量的取捨）；MoE 與 Fine-grained Expert（切細專家、組合數、通訊與單卡負載）；MoE 與 Auxiliary Loss（f×P 結構、強度取捨、z-loss）；MoE 與 Capacity Factor（容量與緩衝區、丟棄與浪費、丟誰與小批次）；MoE 與 Token Dropping（位置偏誤、輸出誤差、批次依賴、dropless 的取捨）；省記憶體手段（量化、GQA、Flash Attention、checkpointing）；單卡預算規劃（含示意圖）|
 | [擴散模型](docs/Diffusion-Model.md) | DDPM 前向/逆向數學、Score SDE、DDIM、CFG、LDM；取樣步數與引導強度的一維實驗；**DiT**（adaLN-Zero、規模與 FID）、Cross-Attention 與 **MMDiT**、Sora；圖像/音訊/蛋白質/分子生成應用 |
 | [流匹配](docs/Flow-Matching.md) | 學速度場把雜訊推成資料：訓練、為什麼平均速度就夠、路為什麼會彎與步數的誤差、流會改善配對、用最佳傳輸配對、§5.1 一步生成（Consistency、MeanFlow）、和擴散模型的換算、§6.1 引導生成（CFG 為什麼變準又變窄、什麼時候引導）、§6.2 離散資料（文字）（含五組圖示） |
-| [深度學習演化史](docs/Deep-Learning-History.md) | 八個演化波次（1943–今）：感知機 → 反向傳播 → CNN → ResNet → Seq2Seq → Transformer → 大模型 → 多模態/推理模型；涵蓋 RNN/LSTM/BERT/GPT、Encoder vs Decoder、Transformer 訓練細節（AdamW、Warmup+Cosine LR、BF16 混合精度、ZeRO 分散式並行）；含七張圖示 |
+| [深度學習演化史](docs/Deep-Learning-History.md) | 八個演化波次（1943–今）：感知機 → 反向傳播 → CNN → ResNet → Seq2Seq → Transformer → 大模型 → 多模態/推理模型；涵蓋 RNN/LSTM/BERT/GPT、Encoder vs Decoder、Transformer 訓練細節（AdamW、Warmup+Cosine LR、BF16 混合精度、ZeRO 分散式並行）；以小實驗量測殘差與 RNN 的梯度，重算參數、KV cache、ZeRO、QLoRA 的記憶體；含 13 張圖示 |
 | [Transformer 架構](docs/Transformer.md) | Encoder-Decoder 全局結構、殘差連接（Pre/Post-LN）、RMSNorm、FFN/SwiGLU、Scaling Law（Chinchilla D*=20N）、MoE；**BERT**（雙向 Attention、MLM/NSP、RoBERTa/ELECTRA 等後繼）；**GPT 系列**（Causal LM、ICL、InstructGPT RLHF 三階段、GPT-4 多模態）；**Mamba/SSM**（選擇性狀態空間、並行 Scan、Mamba-2）；**Transformer vs CNN/RNN**；**DiT/Diffusion**（骨幹框架分離、Cross-Attention 條件注入、adaLN-Zero、Scaling Law、Sora 時空 Patch、MMDiT）；非線性在區塊的哪裡（softmax、FFN 激活、正規化）、純注意力的崩塌玩具實驗、激活選擇的稀疏與重尾、線性注意力（已驗證，含一組圖示）；§8.6 Encoder 的應用地圖、雙向上下文玩具實驗、雙塔與交叉編碼成本（含一組圖示）；§1.1 Encoder 與 Decoder 的差異（遮罩、未來不影響過去、Cross-Attention、參數量、平行與逐步等價；含一組圖示）；§1.2 Cross-Attention 與 Self-Attention 的關係（同一個運算、拼接加區塊遮罩、每頭秩 ≤ 來源數、對來源順序不變；含一組圖示）；§9.9 BERT 與 GPT 的關係（只換遮罩、每格機率能否相乘、反覆填空生成、訓練題數；含一組圖示） |
 | [Chain-of-Thought 推理](docs/Chain-of-Thought.md) | Few-shot 與 Zero-shot CoT、Self-Consistency（56.5%→74.4% GSM8K）與投票何時有效的模擬、ToT、ReAct、Reflexion、PoT；計算深度理論；不忠實推理；各模型思維鏈可見度；API 範例與 Prompt 模板 |
 | [滲流理論與湧現](docs/Percolation.md) | 相變（p_c≈0.593、P∞∼(p−p_c)^β）、臨界指數、重整化群、SIR 模型、網路滲流（ER 圖）、自組織臨界性；LLM 湧現能力類比（BIG-Bench、複合技能閾值、Schaeffer 2023 度量幻覺）；量子滲流（Anderson 局域化、表面碼容錯閾值、MIPT、糾纏滲流）；貫通機率模擬、2×2 重整化 |
@@ -60,7 +60,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | 筆記 | 內容 |
 |---|---|
 | [矩陣、內積與外積](docs/Matrix.md) | 向量運算的幾何意義與相對關係 |
-| [群、環、域、模](docs/Group-Theory.md) | 代數結構與對稱性，含群論在 AI 的應用 |
+| [群、環、域、模](docs/Group-Theory.md) | 代數結構與對稱性：Sylow、伽羅瓦理論、五次方程不可解的證明（並用質數分解「看見」伽羅瓦群）、群論在 AI 的應用與等變性實測 |
 | [黎曼幾何](docs/Riemannian-Geometry.md) | 流形、度量、測地線與曲率；球面測地線、平行移動、常態分布的幾何；含圖示 |
 | [碎形幾何](docs/Fractal.md) | 自相似性、碎形維度、IFS、Mandelbrot 集合、分岔圖與費根鮑姆常數、混沌密碼學；§8.6 實測 Logistic Map keystream 為何不可靠（週期變短、r=4 時位元是種子位數的 XOR、r=3.9999 看 40 位元就能還原種子）與 §8.7 和 Pollard rho 的二次映射連結、§8.8 實測 x²+c 的入度分布與 rho 長度（c=0、−2 是壞參數） |
 | [奇異值分解](docs/SVD.md) | $A=U\Sigma V^\top$ 幾何直覺；Eckart-Young 定理；PCA、推薦系統、LSA、LoRA 微調、譜正規化 |

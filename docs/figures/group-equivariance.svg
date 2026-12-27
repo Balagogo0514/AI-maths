@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 420" width="820" height="420" font-family="system-ui,sans-serif">
+<rect width="820" height="420" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="400" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">「先變換再算」和「先算再變換」差多少（0 = 完全等變）</text>
+<text x="240" y="86" text-anchor="end" font-size="14" font-weight="400" fill="#0b0b0b">卷積＋平移，循環邊界</text>
+<rect x="250" y="70" width="2.0" height="22" rx="3" fill="#2a78d6"/>
+<text x="258.0" y="86" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">0</text>
+<text x="240" y="120" text-anchor="end" font-size="14" font-weight="400" fill="#0b0b0b">卷積＋平移，補零邊界</text>
+<rect x="250" y="104" width="105.2" height="22" rx="3" fill="#eb6834"/>
+<text x="363.17094013009364" y="120" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">0.39</text>
+<text x="240" y="154" text-anchor="end" font-size="14" font-weight="400" fill="#0b0b0b">步幅 2＋平移 2 格</text>
+<rect x="250" y="138" width="2.0" height="22" rx="3" fill="#2a78d6"/>
+<text x="258.0" y="154" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">0</text>
+<text x="240" y="188" text-anchor="end" font-size="14" font-weight="400" fill="#0b0b0b">步幅 2＋平移 1 格</text>
+<rect x="250" y="172" width="364.6" height="22" rx="3" fill="#d94040"/>
+<text x="622.6349647857564" y="188" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">1.37</text>
+<text x="240" y="222" text-anchor="end" font-size="14" font-weight="400" fill="#0b0b0b">普通卷積＋旋轉 90°</text>
+<rect x="250" y="206" width="317.8" height="22" rx="3" fill="#d94040"/>
+<text x="575.8461395372278" y="222" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">1.19</text>
+<text x="240" y="256" text-anchor="end" font-size="14" font-weight="400" fill="#0b0b0b">四方向群卷積＋旋轉 90°</text>
+<rect x="250" y="240" width="2.0" height="22" rx="3" fill="#2a78d6"/>
+<text x="258.0" y="256" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">0</text>
+<text x="60" y="310" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">相對誤差＝兩個結果的差，除以結果本身的大小</text>
+<text x="60" y="337" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">隨機的 16×16 圖片與 3×3 濾波器，沒有訓練</text>
+</svg>
