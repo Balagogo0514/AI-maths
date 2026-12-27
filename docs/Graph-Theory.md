@@ -227,7 +227,7 @@ $v_{j-1}$ 和 $v_k$ 都缺 $d$，如果在交替的路上，就只能是路的�
 - 平面圖 $\Delta\ge 7$ 都是第一類， $\Delta=2$ 到 $5$ 兩類都有， $\Delta=6$ 仍未解決（[搜尋](https://arxiv.org/pdf/2002.10109)）。
 - 四色定理等價於「無橋的 3 正則平面圖都是第一類」（Tait，見 §8.9）。Vizing 定理保證這種圖 4 色一定夠，四色定理的難度就在於把 4 色降到 3 色。
 
-**沒有涵蓋**：有重邊的圖，上界要改成 $\Delta$ 加上最大重數（記憶）；第六點各結果的證明。搜尋的部分都只讀了摘要。
+**沒有涵蓋**：有重邊的圖，上界要改成 $\Delta$ 加上最大重數（記憶）；第六點各結果的證明。搜尋的部分都只讀了摘要。程式是 [`tools/fourcolor/vizing.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/fourcolor/vizing.py)，只用 Python 標準庫。
 
 ---
 
