@@ -120,6 +120,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/convex.py` 重算 [凸優化](../docs/Convex-Optimization.md) 標「已驗證」的敘述：凸性抽樣、步長門檻、四種方法的步數、最壞例子與下界、重球法繞圈、牛頓法、LASSO、注水與線性規劃的影子價格、對偶間隙、SVM、SGD 的誤差地板、Adam 反例、鞍點。需要 numpy、scipy，約 3 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
+`python3 tools/basics/inference.py` 重算 [統計推斷](../docs/Statistical-Inference.md) 標「已驗證」的敘述：變異數除數、標準誤、最大概似與下界、t 與 Wilson 區間的涵蓋率、p 值、檢定力、自助法、多重比較、偷看、Beta 後驗、James–Stein、模型評測的誤差。需要 numpy、scipy，約 4 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
+
 `python3 tools/basics/shortest_path.py` 重算 [最短路徑](../docs/Shortest-Path.md) 標「已驗證」的敘述：Dijkstra、Bellman–Ford 與窮舉比對，A* 看過的格數、Johnson、對偶下界、Viterbi、換匯負循環、旅行推銷員、貪心走法的成績。只用 Python 標準庫，約 1 秒；數字不符以非 0 結束。各段共用同一串亂數，調換順序會改變數字。
 
 ### 流程圖（tools/mermaid/）
