@@ -9,6 +9,8 @@ NP 問題是計算複雜度理論的核心議題，也是 AI 領域反覆遇到�
 - AI 的角色多半是提供好的啟發式，而不是證明最優
 - 神經網路本身的計算能力有理論上限
 
+> 標「已驗證」的由 [`tools/basics/check5.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check5.py) 重算過，小型例子或模擬相符不等於證明；標「搜尋」的附來源，只讀了搜尋摘要；標「記憶」的沒有查證。
+
 ## 1. 基本定義
 
 ### 1.1 問題與時間複雜度
@@ -64,19 +66,9 @@ $$
 
 這是 Clay 數學研究所千禧年大獎難題之一。實務共識是 $\mathrm{P} \ne \mathrm{NP}$，但沒有證明。只要有人為任一 NP-complete 問題找到多項式時間演算法，就等於證明 $\mathrm{P} = \mathrm{NP}$。
 
-```text
-        ┌──────────────────────────────┐
-        │ NP-hard                      │
-        │   ┌────────────────────┐     │
-        │   │ NP                 │     │
-        │   │   ┌────────┐       │     │
-        │   │   │   P    │       │     │
-        │   │   └────────┘       │     │
-        │   │        NP-complete │ ←── 交集
-        │   └────────────────────┘     │
-        └──────────────────────────────┘
-        （假設 P ≠ NP 時的示意圖）
-```
+![上圖：P≠NP 時 NP-hard 與 NP 只重疊在 NP-complete，P=NP 時幾乎合而為一；下圖：2 的根號 n 次方在 n 約 853 之後超過 n 立方](figures/np-classes.svg)
+
+*圖：上圖是類別的包含關係；下圖的說明見 11.7。*
 
 ## 2. 經典 NP-complete 問題
 
@@ -127,14 +119,14 @@ $$
 |---|---|---|---|---|
 | 0 | F | F | F | ✅（三句都靠某個文字為真） |
 | 1 | F | F | T | ❌ 第 1 句 $\text{F}\lor\text{F}\lor\text{F}$ 為假 |
-| 2 | F | T | F | ✅ |
+| 2 | F | T | F | ❌ 第 3 句 $\text{F}\lor\text{F}\lor\text{F}$ 為假 |
 | 3 | F | T | T | ✅ |
-| 4 | T | F | F | ✅ |
+| 4 | T | F | F | ❌ 第 2 句 $\text{F}\lor\text{F}\lor\text{F}$ 為假 |
 | 5 | T | F | T | ✅ |
 | 6 | T | T | F | ✅ |
 | 7 | T | T | T | ✅ |
 
-變數每多一個，表就長一倍。 $n=100$ 時 $2^{100}\approx 10^{30}$ 列，窮舉就不可行了——**求解很貴**。
+八列裡有五列成立（已驗證）。變數每多一個，表就長一倍。 $n=100$ 時 $2^{100}\approx 10^{30}$ 列，窮舉就不可行了——**求解很貴**。
 
 ### 2.2 歸約的例子
 
@@ -177,6 +169,8 @@ $(c{:}x_1)\!-\!x_1$、 $(c{:}x_2)\!-\!x_2$、 $(c{:}\lnot x_2)\!-\!\lnot x_2$。
 - 每個三角形選「非見證文字的另外兩個」：子句被 $x_1$ 見證，故三角形選 $(c{:}x_2),(c{:}\lnot x_2)$（共 $2m=2$ 個）。
 
 合計 $4$ 個節點，恰好覆蓋所有邊。於是「 $\varphi$ 可滿足」對應「存在大小 $4$ 的頂點覆蓋」，反之亦然——這就是歸約如何**把一個問題的答案搬到另一個問題上**。
+
+上面的例子只看到「可滿足」的方向。程式另外隨機產生 200 個公式（其中 14 個不可滿足），逐一窮舉兩邊，答案全部一致（已驗證）。
 
 ### 2.3 逐步演練：旅行推銷員（TSP）四城市
 
@@ -294,7 +288,11 @@ $$
 \rho = \max_{I} \frac{\mathrm{ALG}(I)}{\mathrm{OPT}(I)}
 $$
 
-某些問題連近似都很困難。依 PCP 定理，除非 $\mathrm{P}=\mathrm{NP}$，MAX-3SAT 無法被近似到優於 $7/8$ 的比例。
+某些問題連近似都很困難。除非 $\mathrm{P}=\mathrm{NP}$，MAX-3SAT 無法被近似到優於 $7/8$ 的比例。這是 Håstad 在 PCP 定理之上證明的更強結果，單靠 PCP 定理只能推出「存在某個比例達不到」（記憶）。
+
+$7/8$ 不難達到：每個子句有三個不同變數時，隨機賦值只有 $1/8$ 的機會讓它為假，平均就滿足 $7/8$ 的子句（已驗證）。所以這條結果等於說「很難比亂猜更好」。
+
+注意 MAX-3SAT 是求最大，比例小於 1；上面的 $\rho$ 是求最小問題的寫法，大於等於 1。
 
 ## 6. AI 用於組合優化
 
@@ -327,7 +325,7 @@ $$
 \nabla_\theta J(\theta) = \mathbb{E}_{\pi_\theta}\!\left[ \big(L(\pi) - b\big)\, \nabla_\theta \log \pi_\theta(\pi \mid s) \right]
 $$
 
-其中 $L(\pi)$ 為路徑長度， $b$ 為基線（baseline），用來降低方差。
+其中 $L(\pi)$ 為路徑長度， $b$ 為基線（baseline），用來降低方差。這條式子是「平均路徑長度」的梯度，所以更新時要往**反方向**走（讓長度變短）；如果 $J$ 定義成獎勵（負的長度），整條式子要再加一個負號。
 
 ### 6.3 限制
 
@@ -446,7 +444,7 @@ $$
 $$
 
 - **ETH ⇒ P ≠ NP**：若 $\mathrm{P}=\mathrm{NP}$，3-SAT 有多項式時間演算法，必然也是 $2^{o(n)}$，與 ETH 矛盾。
-- **反方向不成立**： $\mathrm{P}\ne\mathrm{NP}$ 只排除多項式時間，仍允許 $2^{\sqrt{n}}$ 這類**次指數但超多項式**的演算法，而 ETH 連這個也排除。
+- **反方向推不出來**（沒有人知道是否成立）： $\mathrm{P}\ne\mathrm{NP}$ 只排除多項式時間，仍允許 $2^{\sqrt{n}}$ 這類**次指數但超多項式**的演算法，而 ETH 連這個也排除。
 
 因此 ETH 是比 $\mathrm{P}\ne\mathrm{NP}$ **更強**的假設。
 
@@ -503,9 +501,21 @@ SETH 則推出多項式時間問題的二次下界：
 | 宣稱者 | OpenAI 與 Anthropic 各一篇預印本。報導中的標題：OpenAI 為 *The Exponential Time Hypothesis is False*；Anthropic 為 *A $2^{o(n)}$ Time Algorithm for 3-SAT*，署名為 Claude | 二手；日期與細節各來源不一（約 10 月中至下旬） |
 | 結果 | 3-SAT（ $n$ 個變數、 $O(n)$ 個子句）有次指數時間演算法；報導的界約為 $2^{O(n/\sqrt{\log n})}$，OpenAI 的確定性版本寫作 $2^{O(n\log\log n/\sqrt{\log n})}$ | 各來源寫法不一，我沒有核對 |
 | 形式化 | 報導稱兩者都附 Lean 形式化；有一則說 Anthropic 的形式化由 AI 撰寫、只經其他 AI 實例審查 | 二手。Lean 只檢查證明內部有效，不保證形式化的命題與原意一致 |
-| 獨立驗證 | 我找到的結果中沒有數學家或複雜度研究社群的確認。有一篇分析說「獨立審查進行中」，但同篇說它只是照單全收、並未評估正確性 | **尚未獨立驗證** |
+| 獨立驗證（10 月時） | 我當時找到的結果中沒有數學家或複雜度研究社群的確認。有一篇分析說「獨立審查進行中」，但同篇說它只是照單全收、並未評估正確性 | **尚未獨立驗證** |
 | 後續分析 | 已有預印本討論常數與交叉點（例如 *Limits and Constants of OpenAI's Claimed ETH Refutation*）；報導稱新界只在天文數字規模（約 $2^{6000}$ 個變數以上）才優於既有演算法 | 二手；我沒有核對數字 |
 | 對 P vs NP 的意義 | 報導稱 OpenAI 預印本自己說明結果並不意味一般 NP 問題有次指數演算法 | 依 §11.3 的邏輯，即使成立也不推出 P = NP |
+
+**2026 年 12 月底的更新**（仍是搜尋摘要；只有標明 README 的那一列讀了原文，我也沒有自己驗證）：
+
+| 項目 | 內容 |
+|---|---|
+| 第三份證明 | Noam Mazor 與 Rafael Pass 在 11 月下旬發表 *Counting from Geographic Information Retrieval: An Elementary Refutation of ETH*（[ECCC TR26-347](https://eccc.weizmann.ac.il/report/2026/347/)），宣稱用初等方法得到 $2^{o(n)}$ 的 3-SAT 計數演算法。摘要稱作者說明使用了 AI 輔助，但主要想法來自作者（搜尋：[John D. Cook 的介紹](https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/)） |
+| 第三方形式化 | Laura Hutchins 的 [Lean 專案](https://github.com/laurajoyhutchins/gir-lean)宣稱在 12 月 11 日完成上述演算法的正確性與時間界，只依賴 Lean 的三條標準公理（已讀 README，沒有自己重跑） |
+| 後續研究 | 12 月已有論文以「ETH 之後」為前提往下做（搜尋：[arXiv 2612.03668](https://arxiv.org/abs/2612.03668)） |
+| 實用性 | 另一篇估計 Anthropic 版要到約 $2^{1016}$ 個子句才划算（搜尋：[arXiv 2610.41622](https://arxiv.org/abs/2610.41622)），仍然沒有實用價值 |
+| 還沒找到的 | 經同行審查的期刊或會議版本，或複雜度研究社群的正式共識 |
+
+所以證據比 10 月時強得多：不只一份證明，也有第三方用機器檢查。但本文仍把它標為「宣稱」，讀下面依賴 ETH 的結論時，請記得這個假設可能已經不成立。若 ETH 為假，由 11.2 的 SETH ⇒ ETH 可知 SETH 也為假，11.4 的兩張表就都失去依據。
 
 怎麼讀這件事：
 
@@ -531,7 +541,9 @@ SETH 則推出多項式時間問題的二次下界：
 
 1. $\mathrm{P}\ne\mathrm{NP}$ 只排除第一列（多項式），不排除 $2^{\sqrt{n}}$ 這種**次指數**。
 2. ETH 更強：連 $2^{o(n)}$（含 $2^{\sqrt n}$）也排除，只留下「真指數」 $2^{\delta n}$。
-3. 所以**推翻 ETH**＝找到像 $2^{\sqrt n}$ 的 3-SAT 演算法。它比窮舉 $2^n$ 快得多（ $10^3$ vs $10^{30}$），卻仍遠慢於多項式——因此**不代表** $\mathrm{P}=\mathrm{NP}$。
+3. 所以**推翻 ETH**＝找到像 $2^{\sqrt n}$ 的 3-SAT 演算法。它比窮舉 $2^n$ 快得多（ $10^3$ vs $10^{30}$），但只要 $n$ 夠大，就會比任何多項式都慢——因此**不代表** $\mathrm{P}=\mathrm{NP}$。
+
+**別被 $n=100$ 騙了**：表中 $2^{\sqrt n}$ 只有 $10^3$，比 $n^3$ 的 $10^6$ 還小。「超多項式」說的是最後誰大： $2^{\sqrt n}$ 要到 $n\approx 853$ 才超過 $n^3$，到 $n=10{,}000$ 時則是 $10^{30}$ 對 $10^{12}$（已驗證，見第 1 節圖的下半部）。
 
 這張表把前面「推翻 ETH ≠ 證明 P=NP」那句話，變成可以用數字核對的具體差距。
 
@@ -597,4 +609,5 @@ SETH 則推出多項式時間問題的二次下界：
 - Impagliazzo, R. & Paturi, R. (1999). The complexity of k-SAT.
 - Impagliazzo, R., Paturi, R. & Zane, F. (2001). Which problems have strongly exponential complexity?
 - 2026 年 10 月 ETH 相關報導（二手來源，未讀原始預印本）：<https://letsdatascience.com/blog/openai-anthropic-broke-1999-conjecture-both-found-it-oct-16>、<https://en.wikipedia.org/wiki/Exponential_time_hypothesis>
+- Mazor, N. & Pass, R. (2026). Counting from Geographic Information Retrieval: An Elementary Refutation of ETH. ECCC TR26-347（只讀了搜尋摘要）。
 - Williams, V. V. (2018). On some fine-grained questions in algorithms and complexity.

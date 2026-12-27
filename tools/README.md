@@ -112,6 +112,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/check4.py` 重算 [泰勒展開](../docs/Taylor.md)、[對數](../docs/Logarithm.md)、[鏈式法則](../docs/Chain-Rule.md)、[柯西方程](../docs/Cauchy-Equation.md) 標「已驗證」的敘述：餘項上界、收斂範圍外的誤差、相消誤差、對數公式、多路徑相加、Q(√2) 上的病態解、主值。只用 Python 標準庫，不到 1 秒；數字不符以非 0 結束。
 
+`python3 tools/basics/check5.py` 重算 [NP 問題](../docs/NP.md)、[賽局理論](../docs/Game-Theory.md)、[滲流](../docs/Percolation.md)、[黎曼幾何](../docs/Riemannian-Geometry.md) 標「已驗證」的敘述：真值表、歸約、剪刀石頭布的學習、GSP 反例、貫通機率與分形維數的模擬、重整化固定點、SIR、球面測地線與曲率。需要 numpy、scipy，約 7 秒；數字不符以非 0 結束。
+
 `python3 tools/basics/shortest_path.py` 重算 [最短路徑](../docs/Shortest-Path.md) 標「已驗證」的敘述：Dijkstra、Bellman–Ford 與窮舉比對，A* 看過的格數、Johnson、對偶下界、Viterbi、換匯負循環、旅行推銷員、貪心走法的成績。只用 Python 標準庫，約 1 秒；數字不符以非 0 結束。各段共用同一串亂數，調換順序會改變數字。
 
 ### 流程圖（tools/mermaid/）

@@ -20,7 +20,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [深度學習演化史](docs/Deep-Learning-History.md) | 八個演化波次（1943–今）：感知機 → 反向傳播 → CNN → ResNet → Seq2Seq → Transformer → 大模型 → 多模態/推理模型；涵蓋 RNN/LSTM/BERT/GPT、Encoder vs Decoder、Transformer 訓練細節（AdamW、Warmup+Cosine LR、BF16 混合精度、ZeRO 分散式並行）；含七張圖示 |
 | [Transformer 架構](docs/Transformer.md) | Encoder-Decoder 全局結構、殘差連接（Pre/Post-LN）、RMSNorm、FFN/SwiGLU、Scaling Law（Chinchilla D*=20N）、MoE；**BERT**（雙向 Attention、MLM/NSP、RoBERTa/ELECTRA 等後繼）；**GPT 系列**（Causal LM、ICL、InstructGPT RLHF 三階段、GPT-4 多模態）；**Mamba/SSM**（選擇性狀態空間、並行 Scan、Mamba-2）；**Transformer vs CNN/RNN**；**DiT/Diffusion**（骨幹框架分離、Cross-Attention 條件注入、adaLN-Zero、Scaling Law、Sora 時空 Patch、MMDiT）；非線性在區塊的哪裡（softmax、FFN 激活、正規化）、純注意力的崩塌玩具實驗、激活選擇的稀疏與重尾、線性注意力（已驗證，含一組圖示）；§8.6 Encoder 的應用地圖、雙向上下文玩具實驗、雙塔與交叉編碼成本（含一組圖示）；§1.1 Encoder 與 Decoder 的差異（遮罩、未來不影響過去、Cross-Attention、參數量、平行與逐步等價；含一組圖示）；§1.2 Cross-Attention 與 Self-Attention 的關係（同一個運算、拼接加區塊遮罩、每頭秩 ≤ 來源數、對來源順序不變；含一組圖示）；§9.9 BERT 與 GPT 的關係（只換遮罩、每格機率能否相乘、反覆填空生成、訓練題數；含一組圖示） |
 | [Chain-of-Thought 推理](docs/Chain-of-Thought.md) | Few-shot CoT、Zero-shot CoT（17.7%→78.7%）、Self-Consistency（+17.9% GSM8K）、ToT、ReAct、Reflexion（語言 RL、HumanEval 67%→91%）、PoT；計算深度定理（L×T 層等效計算）；DeepSeek-R1 GRPO 四階段訓練；各模型思維鏈可見度比較；API 程式碼範例與 Prompt 誘導模板 |
-| [滲流理論與湧現](docs/Percolation.md) | 相變（p_c≈0.593、P∞∼(p−p_c)^β）、臨界指數、重整化群、SIR 模型、網路滲流（ER 圖）、自組織臨界性；LLM 湧現能力類比（BIG-Bench、複合技能閾值、Schaeffer 2023 度量幻覺）；量子滲流（Anderson 局域化、表面碼容錯閾值、MIPT、糾纏滲流）|
+| [滲流理論與湧現](docs/Percolation.md) | 相變（p_c≈0.593、P∞∼(p−p_c)^β）、臨界指數、重整化群、SIR 模型、網路滲流（ER 圖）、自組織臨界性；LLM 湧現能力類比（BIG-Bench、複合技能閾值、Schaeffer 2023 度量幻覺）；量子滲流（Anderson 局域化、表面碼容錯閾值、MIPT、糾纏滲流）；貫通機率模擬、2×2 重整化 |
 
 ## 機率與統計
 
@@ -61,7 +61,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 |---|---|
 | [矩陣、內積與外積](docs/Matrix.md) | 向量運算的幾何意義與相對關係 |
 | [群、環、域、模](docs/Group-Theory.md) | 代數結構與對稱性，含群論在 AI 的應用 |
-| [黎曼幾何](docs/Riemannian-Geometry.md) | 流形、度量、測地線與曲率 |
+| [黎曼幾何](docs/Riemannian-Geometry.md) | 流形、度量、測地線與曲率；球面測地線、平行移動、常態分布的幾何；含圖示 |
 | [碎形幾何](docs/Fractal.md) | 自相似性、碎形維度、IFS、Mandelbrot 集合、分岔圖與費根鮑姆常數、混沌密碼學；§8.6 實測 Logistic Map keystream 為何不可靠（週期變短、r=4 時位元是種子位數的 XOR、r=3.9999 看 40 位元就能還原種子）與 §8.7 和 Pollard rho 的二次映射連結、§8.8 實測 x²+c 的入度分布與 rho 長度（c=0、−2 是壞參數） |
 | [奇異值分解](docs/SVD.md) | $A=U\Sigma V^\top$ 幾何直覺；Eckart-Young 定理；PCA、推薦系統、LSA、LoRA 微調、譜正規化 |
 
@@ -75,7 +75,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [AI 與密碼學](docs/AI-Cryptography.md) | AI 對密碼學的五種影響（直接破密碼、攻擊更便宜、AI 寫的程式碼、AI 系統是新資產、量子）與對應建議；機器學習以前 32 位元預測下一位元的實驗（LCG 低位元 100%、標準來源約 0.5）；學不到不等於安全（MT19937 看 624 個輸出預測 2000 個全對、混沌映射被結構攻擊還原）；搜尋：Gohr 神經區分器、AI 程式碼的密碼誤用、NIST 後量子標準；§3.1 側信道攻擊與深度學習的模擬（無防護時模板最好、一階遮罩時一階 CPA 失效而二階 CPA 成功、我的 MLP 沒學到）；§3.2 側信道攻擊與遮罩（每多一階遮罩所需波形數乘以約 20–30 倍、雜訊讓遮罩的代價更大）；§3.3 側信道攻擊與隱藏（隨機延遲 W=16 時 N90 約 93 倍、洗牌 s=16 時約 163 倍、重新對齊後回到無防護水準）；§3.4 側信道攻擊與常數時間實作（提早離開的比較被計時還原 5/5、compare_digest 不能；平方再乘的運算總數 = 64 + HW(d)、Montgomery ladder 固定 128）；§3.5 側信道攻擊與故障注入（RSA-CRT 一個錯誤簽章就分解 300/300、AES 差分故障分析平均 2.25 對錯誤密文確定一個金鑰位元組）；§3.6 側信道攻擊與 Rowhammer（翻一個位元的 RSA 模數約 3%–5% 可完全分解、21/21 偽造簽章成功；Rowhammer 是故障注入）；§3.7 側信道攻擊與快取攻擊（AES 查表分成 16 條快取線、只觀察第一輪 5 次加密確定高 4 位元、整個加密約 50–100 次、預載入整張表無資訊）；§3.8 側信道攻擊與 Spectre（推測執行加快取側信道的抽象玩具模型：無緩解重複 3 次還原 1.000、有推測屏障約等於亂猜）；§3.9 側信道攻擊與 Meltdown（亂序執行在權限例外前轉出核心資料的抽象玩具模型：無 KPTI 重複 10 次還原 1.000、有 KPTI 約等於亂猜）；§3.10 側信道攻擊與 Foreshadow（祕密需在 L1D：q=1 時 R=10 即還原 1.000、q=0.05 時要約 100 次；PTE 反轉與清空 L1D 約等於亂猜；可信執行環境的隔離被微架構側信道越過）；§3.11 側信道攻擊與 MDS（CPU 內部緩衝區抽樣：切換時清緩衝區擋得住輪流執行、擋不住超執行緒同時執行，要關閉 SMT）；含十六組圖示（§2.5 AI 與 RSA 的風險；§3.12 ZombieLoad 的抽樣統計） |
 | [黎曼 zeta 函數](docs/Zeta-Function.md) | 定義與收斂、特殊值（ζ(2)=π²/6）、Euler 乘積（整數與質數的橋）與質數定理的關係、互質機率 6/π²、延拓與零點概觀、常見誤解（含示意圖）|
 | [黎曼猜想](docs/Riemann-Hypothesis.md) | zeta 函數、零點與素數分布；§14 應用與條件結果（RH 的等價陳述、GRH 條件結果、與物理的類比） |
-| [NP 問題](docs/NP.md) | P/NP、NP-complete 與 AI 的關係，含逐步範例 |
+| [NP 問題](docs/NP.md) | P/NP、NP-complete 與 AI 的關係，含逐步範例；類別關係圖、歸約窮舉核對、ETH 的最新進展；含圖示 |
 | [Lean](docs/Lean.md) | 寫證明的程式語言：歸納法與根號 2 的完整證明、命題即型別、從零造自然數、保證與不保證的範圍、與 AI 的關係；§8.1 Mathlib 怎麼用（自動策略、尋找定理）；§8.2 型別類別；§8.3 自訂策略；§8.4 Lake；§3.1 依值型別；§8.5 與 Coq 的關係；§8.6 與 Isabelle 的關係；§9.1 AI 怎麼寫證明（Lean 程式碼皆實際執行；含九組圖示） |
 | [組合數學](docs/Combinatorics.md) | 排列組合與隔板法、Pascal 三角與二項式定理、Stirling 近似、容斥與錯排（→1/e）、Fibonacci 與 Catalan、鴿籠原理與 Ramsey 數 R(3,3)=6、組合爆炸；多為窮舉驗證（含示意圖）|
 | [生成函數](docs/Generating-Functions.md) | 把計數序列打包成冪級數：組合操作對應乘法／加法／1/(1−xᵏ)；二項式、骰子、找零錢（292 種）、整數分拆、Fibonacci、Catalan、錯排（指數型）；與機率論的關係（機率生成函數、Poisson、zeta 分佈）、奇點決定增長速度（含示意圖）|
@@ -85,7 +85,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [冰雹猜想](docs/Collatz.md) | 3n+1 問題（考拉茲／角谷／敘拉古猜想）：定義與別名、軌道與紀錄保持者、反向樹、隨機漂移模型（步數≈10.43 ln n）、為什麼這麼難、已知結果（Conway 不可判定性、Tao 2019「幾乎所有軌道」、驗證至 2⁶⁸）、推廣與變形（qn+r 家族、F₂[x] 類比、複平面延拓、Juggler）、與本庫的連結；含軌道與停止時間散布、反向樹與進展時間線、變形對照、複平面碎形共四組圖示；第 3 章另列於下兩篇 |
 | [冰雹猜想（續）](docs/Collatz-Connections.md) | Collatz 第 3 章前半（§3.0–§3.12）：Syracuse 映射與等價陳述、2-進位／3-進位觀點、§3.0 特殊數列對照總表；與 Mersenne、Fibonacci、Lucas、Catalan、Bernoulli、Euler 數與 e、Stirling、Pell、Motzkin、Fermat 的關係（真實連結／類比／無關係，標明已驗證與記憶）；共十三組圖示 |
 | [冰雹猜想（續二）](docs/Collatz-Functions.md) | Collatz 第 3 章後半（§3.13–§3.26）：與 Riemann zeta 及動力 zeta（含 ζ 零點檢查）、Dirichlet 級數、Möbius 函數、Lambert W、Gamma 函數、Euler 乘積、Selberg 跡公式、Hecke 算子、Ramanujan 求和、Mellin／Fourier／Laplace 變換、Gauss 求和、Bernoulli 多項式的關係檢查（多數「無已知關係」，並標明已驗證與記憶）；拆檔是因為單頁公式過多時 GitHub 會有大量公式無法渲染；共十五組圖示 |
-| [賽局理論](docs/Game-Theory.md) | Nash 均衡、囚徒困境、逆向歸納、Folk Theorem、Shapley Value、VCG 機制；GAN、MARL、聯邦學習 |
+| [賽局理論](docs/Game-Theory.md) | Nash 均衡、囚徒困境、逆向歸納、Folk Theorem、Shapley Value、VCG 機制；GAN、MARL、聯邦學習；含學習不收斂與 GSP 反例圖示 |
 
 ---
 
