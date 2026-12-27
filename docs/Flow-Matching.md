@@ -248,8 +248,8 @@ $w=8$ 時平均到了 2.59，離真實的中心 1 很遠。這可以看成「引
 - 平均速度的公式、步數與誤差的表、一維等於依序配對、二維五組的成本比較。
 - 每批數量與速度分歧的表、reflow 的分歧、速度與 score 的換算。
 - 一步生成（§5.1）：兩個等式、切段數與誤差的表、斜率上限的表。
-- 引導（§6.1）：三張表、和加強版分布的比較、後半段引導的形狀變化。
-- 除了 §6.1 以外，程式在 [`flow.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/flow.py) 與 [`onestep.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/onestep.py)（§5.1），需要 numpy 與 scipy，約 7 秒與 3 秒跑完，數字不符會回報失敗。
+- 引導（§6.1）：三張表、和加強版分布的比較、後半段引導的形狀變化、速度外推等於 score 外推。
+- 程式在 [`flow.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/flow.py)、[`onestep.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/onestep.py)（§5.1）與 [`guidance.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/guidance.py)（§6.1），需要 numpy 與 scipy，各在 10 秒左右或更短跑完，數字不符會回報失敗。
 
 **搜尋（只讀摘要）：**
 

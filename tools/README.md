@@ -98,7 +98,9 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/transport/onestep.py` 重現同一篇 §5.1 一步生成的實測：Consistency 與 MeanFlow 的等式、訓練切段數與誤差、限制斜率的後果；用到 `flow.py`，約 3 秒。
 
-四支程式遇到數字不符，都以非 0 結束。
+`python3 tools/transport/guidance.py` 重現同一篇 §6.1 引導生成的實測：變準與變窄、和加強版分布的比較、引導的時段、速度外推等於 score 外推。只需要 numpy，約 10 秒。
+
+五支程式遇到數字不符，都以非 0 結束。
 
 ### 雲端環境的 setup script
 
