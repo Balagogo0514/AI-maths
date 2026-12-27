@@ -398,7 +398,7 @@ $K_{3,3}$ 的 4 種顏色可以互換，所以固定第一條邊的清單，其�
 
 **七、歷史**：定理通常歸於 Birkhoff（1946）與 von Neumann（1953），但 Hurlbert 指出 Kőnig 在 1936 年的書裡就有了（[搜尋](https://lblume.economics.cornell.edu/econ6100/Papers/A_Short_Proof_of_the_Birkhoff_Von_Neumann_Theorem.pdf)）；用二分圖配對的語言說，1916 年 Kőnig 就證過等價的結果（[搜尋](https://en.wikipedia.org/wiki/Birkhoff_polytope)）。兩者都只讀摘要。
 
-**沒有涵蓋**：Sinkhorn 收斂的證明；最少需要幾個排列矩陣。隨機矩陣不是均勻抽樣。
+**沒有涵蓋**：Sinkhorn 收斂的證明；最少需要幾個排列矩陣。隨機矩陣不是均勻抽樣。程式是 [`tools/fourcolor/birkhoff.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/fourcolor/birkhoff.py)，只用 Python 標準庫。
 
 ---
 

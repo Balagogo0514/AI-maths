@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 重現圖論 §5.1 到 §5.4、§8.8、§8.9、§8.12 到 §8.14 的數字：可約構形的獨立核對、放電規則、五色定理、5 色清單定理、平面圖 3 著色、Grötzsch 定理、Kostochka–Yancey 定理、曲面著色、Brooks 定理、Vizing 定理、Tait 等價、Kőnig 定理與 Galvin 定理的實測。
+# 重現圖論 §5.1 到 §5.5、§8.8、§8.9、§8.12 到 §8.14 的數字：可約構形的獨立核對、放電規則、五色定理、5 色清單定理、平面圖 3 著色、Grötzsch 定理、Kostochka–Yancey 定理、曲面著色、Brooks 定理、Vizing 定理、Tait 等價、Kőnig 定理、Galvin 定理與 Birkhoff–von Neumann 定理的實測。
 # 需要 Coq 8.18、MathComp 2.1、g++、python3、git
 #   Ubuntu 24.04：apt-get install coq libcoq-mathcomp-ssreflect libcoq-mathcomp
 # 中間檔放在 $WORK（預設在系統暫存目錄），不寫進 repo。
@@ -9,7 +9,7 @@ WORK=${WORK:-${TMPDIR:-/tmp}/ai-maths-fourcolor}
 SHA=43719c0fb5fb6cb0c8fc1c2db09efc632c23df90   # math-comp/fourcolor v1.3.1（CeCILL-B）
 mkdir -p "$WORK"; cd "$WORK"
 
-echo "[1/5] 三個小構形、五色定理、清單著色、3 著色、Grötzsch 定理、位能法、曲面著色、Brooks 定理、Vizing 定理、Tait 等價、Kőnig 定理、Galvin 定理（不需要 Coq）"
+echo "[1/5] 三個小構形、五色定理、清單著色、3 著色、Grötzsch 定理、位能法、曲面著色、Brooks 定理、Vizing 定理、Tait 等價、Kőnig 定理、Galvin 定理、Birkhoff–von Neumann 定理（不需要 Coq）"
 python3 "$HERE/small.py"
 python3 "$HERE/five.py"
 python3 "$HERE/listcolor.py"
@@ -22,6 +22,7 @@ python3 "$HERE/vizing.py"
 python3 "$HERE/tait.py"
 python3 "$HERE/konig.py"
 python3 "$HERE/galvin.py"
+python3 "$HERE/birkhoff.py"
 
 echo "[2/5] 取得並編譯需要的 Coq 檔（不是整份證明）"
 [ -d src ] || git -c advice.detachedHead=false clone -q --depth 1 -b v1.3.1 https://github.com/math-comp/fourcolor src
