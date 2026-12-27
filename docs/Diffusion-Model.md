@@ -585,7 +585,7 @@ OpenAI Sora（2024）推廣 DiT 至影片生成：
 |---|---|
 | **Flow Matching** | 直線化 ODE 路徑，SD3 / Flux 採用，採樣更快更穩定（原理見 [流匹配](Flow-Matching.md)） |
 | **Rectified Flow** | InstaFlow，反覆蒸餾使軌跡越來越直 |
-| **Discrete Diffusion** | 文字 token 的擴散（MDM / D3PM / MDLM） |
+| **Discrete Diffusion** | 文字 token 的擴散（MDM / D3PM / MDLM）；原理見 [流匹配 §6.2](Flow-Matching.md#62-離散資料文字把速度換成換字的機率) |
 | **DiT Scaling** | 與 LLM 同樣的 scaling law，更大模型品質持續提升 |
 | **Video DiT** | Sora / Movie Gen，時空 patch 擴散 |
 | **Distillation** | 將 1000 步 Diffusion 蒸餾至 1–4 步（ADD、LCM、Turbo） |
