@@ -95,6 +95,51 @@ $$KL(P^{\ast}\Vert P)-KL(P^{\ast}\Vert P')=\sum_{ij}P^{\ast}_{ij}\log\frac{a_i}{
 
 $\varepsilon$ 越小越準，但越慢。最後一列的成本只統計有收斂的 76 組。
 
+### 6.1 對偶問題：換成定價格
+
+把「怎麼運最省」換成「怎麼定價賺最多」。一家運輸公司願意全包：在倉庫 $i$ 每單位收 $f_i$，在店 $j$ 每單位收 $g_j$（可以是負的，代表補貼）。你願意外包的條件，是每條路線都不比自己運貴：
+
+$$\max_{f,g}\ \sum_i a_if_i+\sum_j b_jg_j,\qquad f_i+g_j\le C_{ij}$$
+
+**任何合法價格都是下界。** 對任何合法運法 $P$：
+
+$$\sum_i a_if_i+\sum_j b_jg_j=\sum_{ij}P_{ij}(f_i+g_j)\le\sum_{ij}P_{ij}C_{ij}$$
+
+兩邊相等時，有運貨的路線一定滿足 $f_i+g_j=C_{ij}$；價格低於運費的路線一定不運。
+
+**用 §1 的例子**：取 $f=(0,-1)$、 $g=(0,1)$，四條路線都合法，收入是 $-0.4+0.5=0.1$，剛好等於最低成本，所以兩邊都是最佳。價格還能預測變化：店 2 比店 1 貴 1，把 $0.1$ 的需求從店 1 移到店 2，成本就增加 $0.1$，變成 $0.2$（只在變動不太大時成立）。
+
+![對偶問題的定價例子，以及下界與運送成本夾住最佳值](figures/ot-dual.svg)
+
+**Sinkhorn 就是在輪流調價。** 令 $f_i=\varepsilon\log u_i$、 $g_j=\varepsilon\log v_j$，則 $P_{ij}=e^{(f_i+g_j-C_{ij})/\varepsilon}$。考慮平滑版的對偶目標：
+
+$$\sum_i a_if_i+\sum_j b_jg_j-\varepsilon\sum_{ij}e^{(f_i+g_j-C_{ij})/\varepsilon}$$
+
+對 $f_i$ 微分等於 0，得到 $a_i=\sum_jP_{ij}$，正是「修正列」；對 $g_j$ 微分得到「修正行」。所以每一步都是固定一邊、把另一邊調到最好，目標只升不降。
+
+**最佳值一定相等（強對偶）。** 設 $a$、 $b$ 都是正數，用 §3 的解 $P^{\ast}$ 就能證明：
+
+1. $P^{\ast}_{ij}\le 1$，所以 $f_i+g_j-C_{ij}=\varepsilon\log P^{\ast}_{ij}\le 0$，價格合法。
+2. 這組價格的收入是 $\sum_{ij}P^{\ast}_{ij}(f_i+g_j)=\sum_{ij}P^{\ast}_{ij}C_{ij}-\varepsilon H$，其中 $H$ 是 $P^{\ast}$ 的熵，不超過 $\log(nm)$。
+3. 運送成本不會低於最低成本，所以收入至少是「最低成本 $-\ \varepsilon\log(nm)$」，又不會超過最低成本。讓 $\varepsilon\to0$，兩邊就相等。
+
+**不用知道答案，也能知道離答案多遠。** 平均分配的 $n\times n$ 問題中，每次修正行之後 $P_{ij}\le 1/n$，所以價格的總收入再加 $\varepsilon\log n$ 仍是合法的下界。100 組 $6\times6$ 的問題，跑 300 輪後和真正的最低成本比較（已驗證）：
+
+| $\varepsilon$ | 平均差距 | 最大差距 |
+|---|---|---|
+| 1 | 1.518 | 1.594 |
+| 0.3 | 0.324 | 0.387 |
+| 0.1 | 0.058 | 0.091 |
+| 0.03 | 0.007 | 0.018 |
+
+$\varepsilon=1$ 時，差距比成本本身還大，下界沒有用處； $\varepsilon$ 要夠小才有意義。
+
+**和 WGAN 的關係。** 成本是距離時，兩組價格可以合成一個函數 $h$（ $f=h$、 $g=-h$）：
+
+$$W(a,b)=\max_h\ E_a[h]-E_b[h],\qquad \lvert h(x)-h(y)\rvert\le\lvert x-y\rvert$$
+
+也就是說， $h$ 的坡度不能超過 1。WGAN 用一個神經網路（critic）當 $h$，估計真假資料的距離。原本用裁切權重來限制坡度，後來 Gulrajani 等人指出裁切可能出問題，改成對梯度加懲罰（[搜尋](https://arxiv.org/pdf/1704.00028v1.pdf)）。
+
 ## 7. 和 softmax 的關係
 
 **softmax 就是只有列限制的版本。** 給定一列分數 $s_j$ 與溫度 $\tau$，要最大化「平均分數加上 $\tau$ 倍的熵」，唯一的解就是 softmax，而且任何其他分布 $q$ 都剛好差 $\tau\cdot KL(q\Vert\text{softmax})$。100 組、每組和 500 個隨機分布比較，等式都成立（已驗證）。同一件事在物理上的說法，見 [波茲曼方程 §11.1](Boltzmann-Equation.md#111-softmax-就是波茲曼分布)。
@@ -138,24 +183,26 @@ $\varepsilon$ 越小越準，但越慢。最後一列的成本只統計有收斂
 | 加熵 | 解的形狀變成 $u_iK_{ij}v_j$，好算也能微分 |
 | Sinkhorn | 輪流修正列與行，每次都更靠近答案 |
 | $\varepsilon$ | 越小越準也越慢 |
+| 對偶 | 換成定價格，最佳值相等；任何合法價格都是下界 |
 | softmax | 只有列限制的版本 |
 
 **已驗證（用程式計算或窮舉）：**
 
 - 兩個倉庫的例子、一維依序配對、收斂的等式與收縮上限。
 - $6\times 6$ 分配問題多花的成本與輪數、softmax 的最佳性、60 層相乘的玩具實驗。
-- 程式在 [`tools/transport/sinkhorn.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/sinkhorn.py)，約 1 秒跑完，數字不符會回報失敗。
+- 對偶（§6.1）：最佳值相等、有運貨的路線價格等於運費、隨機定價都不超過最低成本、Sinkhorn 的目標只升不降、下界的差距，以及一維時照公式造出的 $h$ 達到搬土距離（各 100 組）。
+- 除了 §6.1 以外，程式在 [`tools/transport/sinkhorn.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/sinkhorn.py)，約 1 秒跑完，數字不符會回報失敗。
 
 **搜尋（只讀摘要）：**
 
-- Cuturi 2013、mHC、DeepSeek-V4 的 20 輪、mHC-lite 的做法。各論文的實驗結果沒有查證。
+- Cuturi 2013、mHC、DeepSeek-V4 的 20 輪、mHC-lite 的做法、WGAN 的梯度懲罰。各論文的實驗結果沒有查證。
 
 **記憶（沒有上網查證，也沒有重新證明）：**
 
-- Birkhoff 的收縮定理、WGAN 採用搬土距離的理由。
+- Birkhoff 的收縮定理、WGAN 採用搬土距離的理由、任意距離下的 $h$ 公式、對偶的最大值一定取得到。
 
 **沒有涵蓋：**
 
-- 連續分布的最佳傳輸、對偶問題、Wasserstein 距離滿足距離公設的證明。
+- 連續分布的最佳傳輸與對偶、Wasserstein 距離滿足距離公設的證明。
 - 和流匹配、擴散模型的關係。
 - 實測都是小型例子（每邊最多 7 個點），隨機問題不是均勻抽樣。

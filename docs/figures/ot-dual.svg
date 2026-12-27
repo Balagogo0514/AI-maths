@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 582" width="820" height="582" font-family="system-ui,sans-serif">
+<rect width="820" height="582" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="250" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">① 對偶：在兩端定價，任何路線都不能比運費貴</text>
+<line x1="130" y1="102" x2="430" y2="102" stroke="#2a78d6" stroke-width="7" stroke-opacity="0.55"/>
+<line x1="130" y1="102" x2="430" y2="192" stroke="#2a78d6" stroke-width="7" stroke-opacity="0.55"/>
+<line x1="130" y1="192" x2="430" y2="102" stroke="#6f6d68" stroke-width="2" stroke-opacity="0.7" stroke-dasharray="6 5"/>
+<line x1="130" y1="192" x2="430" y2="192" stroke="#2a78d6" stroke-width="7" stroke-opacity="0.55"/>
+<rect x="68" y="77" width="124" height="50" rx="9" fill="white" stroke="#0b0b0b" stroke-width="1.6"/>
+<text x="130" y="99" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">倉庫 1</text>
+<text x="130" y="118" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">存 0.6，價 0</text>
+<rect x="68" y="167" width="124" height="50" rx="9" fill="white" stroke="#0b0b0b" stroke-width="1.6"/>
+<text x="130" y="189" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">倉庫 2</text>
+<text x="130" y="208" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">存 0.4，價 −1</text>
+<rect x="368" y="77" width="124" height="50" rx="9" fill="white" stroke="#0b0b0b" stroke-width="1.6"/>
+<text x="430" y="99" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">店 1</text>
+<text x="430" y="118" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">需 0.5，價 0</text>
+<rect x="368" y="167" width="124" height="50" rx="9" fill="white" stroke="#0b0b0b" stroke-width="1.6"/>
+<text x="430" y="189" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">店 2</text>
+<text x="430" y="208" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">需 0.5，價 1</text>
+<text x="530" y="104" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">藍線：價格 = 運費，可以運</text>
+<text x="530" y="134" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">虛線：價格 −1 &lt; 運費 1，不運</text>
+<text x="530" y="164" text-anchor="start" font-size="13.5" font-weight="400" fill="#0b0b0b">收入 0.4×(−1) + 0.5×1 = 0.1</text>
+<text x="530" y="194" text-anchor="start" font-size="13.5" font-weight="700" fill="#0b0b0b">和最低成本 0.1 相等</text>
+<text x="410" y="246" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">價 0 的地方收入是 0，所以算式只剩兩項</text>
+<rect x="10" y="272" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="296" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② ε 縮小時，下界與運送成本一起夾住最佳值（一組 6×6 例子）</text>
+<line x1="100" y1="488.0" x2="760" y2="488.0" stroke="#e6e6e6"/>
+<text x="90" y="492.0" text-anchor="end" font-size="12.5" font-weight="400" fill="#6f6d68">−1</text>
+<line x1="100" y1="438.0" x2="760" y2="438.0" stroke="#e6e6e6"/>
+<text x="90" y="442.0" text-anchor="end" font-size="12.5" font-weight="400" fill="#6f6d68">−0.5</text>
+<line x1="100" y1="388.0" x2="760" y2="388.0" stroke="#e6e6e6"/>
+<text x="90" y="392.0" text-anchor="end" font-size="12.5" font-weight="400" fill="#6f6d68">0</text>
+<line x1="100" y1="338.0" x2="760" y2="338.0" stroke="#e6e6e6"/>
+<text x="90" y="342.0" text-anchor="end" font-size="12.5" font-weight="400" fill="#6f6d68">0.5</text>
+<line x1="100" y1="358.0" x2="760" y2="358.0" stroke="#0b0b0b" stroke-width="1.6" stroke-dasharray="7 5"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.6" points="130.0,333.9 230.0,339.0 330.0,346.7 430.0,353.3 530.0,356.2 630.0,357.2 730.0,357.7"/>
+<circle cx="130" cy="333.9" r="4.5" fill="#eb6834"/>
+<circle cx="230" cy="339.0" r="4.5" fill="#eb6834"/>
+<circle cx="330" cy="346.7" r="4.5" fill="#eb6834"/>
+<circle cx="430" cy="353.3" r="4.5" fill="#eb6834"/>
+<circle cx="530" cy="356.2" r="4.5" fill="#eb6834"/>
+<circle cx="630" cy="357.2" r="4.5" fill="#eb6834"/>
+<circle cx="730" cy="357.7" r="4.5" fill="#eb6834"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="2.6" points="130.0,510.5 230.0,423.5 330.0,383.3 430.0,367.0 530.0,361.1 630.0,359.0 730.0,358.2"/>
+<circle cx="130" cy="510.5" r="4.5" fill="#2a78d6"/>
+<circle cx="230" cy="423.5" r="4.5" fill="#2a78d6"/>
+<circle cx="330" cy="383.3" r="4.5" fill="#2a78d6"/>
+<circle cx="430" cy="367.0" r="4.5" fill="#2a78d6"/>
+<circle cx="530" cy="361.1" r="4.5" fill="#2a78d6"/>
+<circle cx="630" cy="359.0" r="4.5" fill="#2a78d6"/>
+<circle cx="730" cy="358.2" r="4.5" fill="#2a78d6"/>
+<text x="130" y="528" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">1</text>
+<text x="230" y="528" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">1/2</text>
+<text x="330" y="528" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">1/4</text>
+<text x="430" y="528" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">1/8</text>
+<text x="530" y="528" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">1/16</text>
+<text x="630" y="528" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">1/32</text>
+<text x="730" y="528" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">1/64</text>
+<text x="146" y="321.9148193570972" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">Sinkhorn 的運送成本</text>
+<text x="150" y="514.457662245803" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">價格算出的下界</text>
+<text x="760" y="377.9769152870823" text-anchor="end" font-size="13" font-weight="700" fill="#0b0b0b">虛線：真正的最低成本 0.300</text>
+<text x="410" y="556" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">橫軸：ε（越往右越小）</text>
+</svg>
