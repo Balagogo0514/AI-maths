@@ -36,6 +36,7 @@ CATS = [
         ('KV-Cache', 'Scaled Dot-Product Attention（Q/K/V、√dₖ 縮放）、Multi-Head、三種 Attention 形式、位置編碼（S…'),
         ('LLM-Memory', '權重、KV cache、啟動值、訓練狀態四類資料'),
         ('Diffusion-Model', 'DDPM 前向/逆向數學、Score SDE、DDIM、CFG、LDM'),
+        ('Flow-Matching', '學速度場把雜訊推成資料、路徑為什麼會彎、最佳傳輸配對、和擴散的換算'),
         ('Deep-Learning-History', '八個演化波次（1943–今）：感知機 → 反向傳播 → CNN → ResNet → Seq2Seq → Transformer → 大模型 → 多模態…'),
         ('Transformer', 'Encoder-Decoder 全局結構、殘差連接（Pre/Post-LN）、RMSNorm、FFN/SwiGLU、Scaling Law（Chinch…'),
         ('Chain-of-Thought', 'Few-shot CoT、Zero-shot CoT（17.7%→78.7%）、Self-Consistency（+17.9% GSM8K）、ToT、R…'),

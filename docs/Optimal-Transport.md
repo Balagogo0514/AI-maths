@@ -173,6 +173,8 @@ $$W(a,b)=\max_h\ E_a[h]-E_b[h],\qquad \lvert h(x)-h(y)\rvert\le\lvert x-y\rvert$
 
 只管列在這個實驗裡也很穩定，所以這裡**不能**說明 mHC 一定要用雙隨機矩陣。差別在理論保證： $n$ 條通道時，只管列最壞可以放大 $\sqrt n$ 倍（所有列都只看同一條通道），列、行都管則永遠不超過 1 倍。
 
+**讓流匹配的路徑變直**：訓練前先用最佳傳輸把雜訊和資料配對，生成時需要的步數就變少，見 [流匹配 §5](Flow-Matching.md#5-先用最佳傳輸配對)。
+
 **直接用排列矩陣組合**：mHC-lite 指出有限輪數的 Sinkhorn 只是近似，誤差會隨深度累積，所以改用排列矩陣的加權平均來建構（[搜尋](https://arxiv.org/html/2601.05732)）。這正是 [Birkhoff–von Neumann 定理](Graph-Theory.md#55-birkhoffvon-neumann-定理雙隨機矩陣部分已驗證) 的用法。
 
 ## 9. 小結與標註
@@ -204,5 +206,4 @@ $$W(a,b)=\max_h\ E_a[h]-E_b[h],\qquad \lvert h(x)-h(y)\rvert\le\lvert x-y\rvert$
 **沒有涵蓋：**
 
 - 連續分布的最佳傳輸與對偶、Wasserstein 距離滿足距離公設的證明。
-- 和流匹配、擴散模型的關係。
 - 實測都是小型例子（每邊最多 7 個點），隨機問題不是均勻抽樣。
