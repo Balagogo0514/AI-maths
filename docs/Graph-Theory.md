@@ -337,7 +337,7 @@ $K_{3,3}$ 的 4 種顏色可以互換，所以固定第一條邊的清單，其�
 
 **七、歷史**：Dinitz 在 1979 年提出猜想，Galvin 在 1994 年證明，論文 1995 年刊出（[搜尋](https://en.wikipedia.org/wiki/Dinitz_conjecture)，只讀摘要）。清單邊著色猜想說，任何圖的邊著色改用清單都不必多一色；一般情形仍未解決（搜尋摘要）。
 
-**沒有涵蓋**：清單邊著色猜想的其他部分結果。隨機清單不是均勻抽樣。
+**沒有涵蓋**：清單邊著色猜想的其他部分結果。隨機清單不是均勻抽樣。程式是 [`tools/fourcolor/galvin.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/fourcolor/galvin.py)，只用 Python 標準庫。
 
 ---
 

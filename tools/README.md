@@ -51,14 +51,14 @@ bash tools/check/run.sh        # 第一次會自動 npm install（mathjax-full�
 
 ### 四色定理的檢查程式（tools/fourcolor/）
 
-重現圖論 [§5.1](../docs/Graph-Theory.md#51-brooks-定理部分已驗證)、[§5.2](../docs/Graph-Theory.md#52-邊著色與-vizing-定理部分已驗證)、[§5.3](../docs/Graph-Theory.md#53-kőnig-定理部分已驗證)、[§8.8](../docs/Graph-Theory.md#88-曲面上的嵌入)、[§8.9](../docs/Graph-Theory.md#89-證明的骨架部分已驗證)、[§8.12](../docs/Graph-Theory.md#812-證明的歷史記憶)、[§8.13](../docs/Graph-Theory.md#813-六色與五色部分已驗證) 與 [§8.14](../docs/Graph-Theory.md#814-複雜度部分已驗證) 的數字：633 種可約構形的獨立核對、放電規則的實測、五色定理、5 色清單定理、平面圖 3 著色、Grötzsch 定理、Kostochka–Yancey 定理、曲面著色、Brooks 定理、Vizing 定理、Tait 等價與 Kőnig 定理的實測。
+重現圖論 [§5.1](../docs/Graph-Theory.md#51-brooks-定理部分已驗證)、[§5.2](../docs/Graph-Theory.md#52-邊著色與-vizing-定理部分已驗證)、[§5.3](../docs/Graph-Theory.md#53-kőnig-定理部分已驗證)、[§5.4](../docs/Graph-Theory.md#54-galvin-定理清單邊著色部分已驗證)、[§8.8](../docs/Graph-Theory.md#88-曲面上的嵌入)、[§8.9](../docs/Graph-Theory.md#89-證明的骨架部分已驗證)、[§8.12](../docs/Graph-Theory.md#812-證明的歷史記憶)、[§8.13](../docs/Graph-Theory.md#813-六色與五色部分已驗證) 與 [§8.14](../docs/Graph-Theory.md#814-複雜度部分已驗證) 的數字：633 種可約構形的獨立核對、放電規則的實測、五色定理、5 色清單定理、平面圖 3 著色、Grötzsch 定理、Kostochka–Yancey 定理、曲面著色、Brooks 定理、Vizing 定理、Tait 等價、Kőnig 定理與 Galvin 定理的實測。
 
 ```bash
 apt-get install coq libcoq-mathcomp-ssreflect libcoq-mathcomp   # Ubuntu 24.04：Coq 8.18、MathComp 2.1
 bash tools/fourcolor/run.sh                                     # 4 核心約 4–5 分鐘
 ```
 
-最後逐項和筆記的數字比對，全部相符才以 0 結束。中間檔放在系統暫存目錄（可用環境變數 `WORK` 指定），不寫進 repo。`small.py`、`five.py`、`listcolor.py`、`threecolor.py`、`grotzsch.py`、`potential.py`、`surface.py`、`brooks.py`、`vizing.py`、`tait.py` 與 `konig.py` 不需要 Coq，可以單獨執行。
+最後逐項和筆記的數字比對，全部相符才以 0 結束。中間檔放在系統暫存目錄（可用環境變數 `WORK` 指定），不寫進 repo。`small.py`、`five.py`、`listcolor.py`、`threecolor.py`、`grotzsch.py`、`potential.py`、`surface.py`、`brooks.py`、`vizing.py`、`tait.py`、`konig.py` 與 `galvin.py` 不需要 Coq，可以單獨執行。
 
 | 檔案 | 作用 |
 |---|---|
@@ -74,6 +74,7 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 | `vizing.py` | Vizing 定理：證明寫成的演算法（每一步都檢查）、2 到 7 個頂點的連通圖的第一類與第二類、完全圖與 Petersen 圖；用到 `threecolor.py` 的求解器；數字不符就回報失敗 |
 | `tait.py` | Tait 等價：平面與環面三角剖分的區域 4 著色與邊 3 著色分開窮舉再比對、 $K_7$ 環面圖、有橋的圖；數字不符就回報失敗 |
 | `konig.py` | Kőnig 定理：二分圖的邊著色、照證明造出最小覆蓋再和窮舉比對、非二分圖對照、拉丁方陣個數；數字不符就回報失敗 |
+| `galvin.py` | Galvin 定理：偏好加穩定配對的清單邊著色（每一步都檢查）、 $K_{3,3}$ 的所有 4 選 3 清單、隨機清單、隨便挑的失敗率對照；數字不符就回報失敗 |
 | `tri.py` | 產生隨機三角剖分（`discharge.py` 與 `five.py`、`listcolor.py`、`threecolor.py`、`grotzsch.py` 共用），以及翻邊（`surface.py` 與 `tait.py` 也用） |
 | `extract.v` | 從 Coq 印出 71 個放電規則、633 種構形與收縮邊 |
 | `decode.py` | 把建構指令還原成圖，並核對邊數、外圈與內部度數 |
@@ -82,7 +83,7 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 | `report.py` | 產生對照組、彙整並比對 |
 
 - 構形與規則的資料來自 [math-comp/fourcolor](https://github.com/math-comp/fourcolor) v1.3.1（CeCILL-B 授權），執行時才下載並核對 commit，**不收錄在這個 repo**。
-- 這些程式是佐證，不是證明：放電、五色、5 色清單、3 著色、Grötzsch 定理、位能法、曲面著色、Brooks 定理、Vizing 定理、Tait 等價與 Kőnig 定理只在小圖或抽樣的圖上測；可約性沒有檢查收縮的幾何條件。完整的證明要編譯整份 Coq 原始碼（`make`，3 個核心約 10.5 分鐘）。
+- 這些程式是佐證，不是證明：放電、五色、5 色清單、3 著色、Grötzsch 定理、位能法、曲面著色、Brooks 定理、Vizing 定理、Tait 等價、Kőnig 定理與 Galvin 定理只在小圖或抽樣的圖上測；可約性沒有檢查收縮的幾何條件。完整的證明要編譯整份 Coq 原始碼（`make`，3 個核心約 10.5 分鐘）。
 
 ### 雲端環境的 setup script
 
