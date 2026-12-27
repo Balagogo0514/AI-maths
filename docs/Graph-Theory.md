@@ -590,7 +590,7 @@ $$k-1\le 6-\frac{6c}{k}\ \Longrightarrow\ k^2-7k+6c\le 0\ \Longrightarrow\ k\le 
 - Tait 在 1880 年提出這個等價（[搜尋](https://arxiv.org/pdf/1306.2725)，只讀摘要）。他還猜想這類圖中的 3-連通圖都有哈密頓圈，若成立就能推出四色定理：圈的長度是偶數，可以兩色交替，剩下的邊塗第三色。Tutte 在 1946 年找到反例（搜尋摘要）。
 - Snark 是邊無法 3 著色的無橋 3 正則圖（通常還要求沒有太短的圈），Petersen 圖是最小的例子。四色定理也可以說成「沒有平面的 snark」（[搜尋](https://en.wikipedia.org/wiki/Snark_%28graph_theory%29)，只讀摘要）。
 
-**沒有涵蓋**：Jordan 曲線定理與「三角剖分的對偶是平面圖」都直接引用；第七點的證明。實測只到 12 個區域，而且隨機抽樣不均勻。
+**沒有涵蓋**：Jordan 曲線定理與「三角剖分的對偶是平面圖」都直接引用；第七點的證明。實測只到 12 個區域，而且隨機抽樣不均勻。程式是 [`tools/fourcolor/tait.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/fourcolor/tait.py)，只用 Python 標準庫。
 
 ### 8.10 色多項式（部分已驗證）
 
