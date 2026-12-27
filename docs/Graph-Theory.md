@@ -279,7 +279,7 @@ $v_{j-1}$ 和 $v_k$ 都缺 $d$，如果在交替的路上，就只能是路的�
 
 **七、後來的發展**：Galvin 在 1990 年代中期證明，每條邊各有一份 $\Delta$ 色的清單時，二分圖照樣塗得完； $K_{n,n}$ 的情形就是 Dinitz 猜想（[搜尋](https://en.wikipedia.org/wiki/List_edge-coloring)，只讀摘要）。平面圖的頂點著色改用清單要多一色（§8.13），二分圖的邊著色卻不必。一般圖是否也如此，是清單邊著色猜想，就我所知仍未解決（記憶）。
 
-**沒有涵蓋**：Birkhoff–von Neumann 與 Galvin 定理的證明。隨機抽樣不均勻。
+**沒有涵蓋**：Birkhoff–von Neumann 與 Galvin 定理的證明。隨機抽樣不均勻。程式是 [`tools/fourcolor/konig.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/fourcolor/konig.py)，只用 Python 標準庫。
 
 ---
 
