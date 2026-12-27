@@ -4,6 +4,8 @@
 
 > 三篇的分工：[鏈式法則](Chain-Rule.md) 講微積分的定理與證明；[反向傳播](Backpropagation.md) 講神經網路的完整推導與自動微分；[反向傳播與鏈式法則](Backpropagation-Chain-Rule.md) 講兩者的關係，以及為什麼要從輸出端開始乘。
 
+> 標「已驗證」的由 [`tools/basics/check4.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check4.py) 重算過，數值相符不等於證明；標「記憶」的沒有查證。
+
 ## 1. 定義
 
 設
@@ -38,6 +40,10 @@ $$
 \text{總變化率} = \text{外層變化率} \times \text{內層變化率}
 $$
 
+![上圖：x 的一小段經過兩次放大，倍率相乘；下圖：x 分兩條路徑影響 y，各自相乘再相加](figures/chain-rule-lines.svg)
+
+*圖：上圖是一條鏈，倍率相乘；下圖是兩條路徑，相乘後相加（見 5.2）。*
+
 ## 3. 證明
 
 由 $g$ 在 $x$ 可微，可寫成
@@ -67,7 +73,7 @@ f(g(x) + \Delta u) - f(g(x))
 = f'(g(x))\Delta u + \varepsilon_2 \Delta u
 $$
 
-其中當 $\Delta u \to 0$ 時， $\varepsilon_2 \to 0$。
+其中當 $\Delta u \to 0$ 時， $\varepsilon_2 \to 0$；並規定 $\Delta u=0$ 時 $\varepsilon_2=0$（這時等式兩邊都是 0，仍然成立）。
 
 設
 
@@ -224,6 +230,30 @@ $$
 (f \circ g)'(x) = f'(g(x))g'(x)
 $$
 
+### 4.1 補上缺口： $\Delta g=0$ 怎麼辦
+
+上面把 $r(\Delta g)/t$ 拆成兩個分數時，要求 $\Delta g\neq 0$。但 $t\to 0$ 的過程中， $\Delta g$ 有可能一再等於 0，例如
+
+$$
+g(x)=x^2\sin\frac{1}{x}\ (x\neq 0),\qquad g(0)=0
+$$
+
+它在 $0$ 可微，卻在 $t=\frac{1}{\pi},\frac{1}{2\pi},\frac{1}{3\pi},\ldots$ 都有 $\Delta g=0$，而這些點一路逼近 0。所以不能說「 $t$ 夠小就不會遇到」。
+
+補法是定義
+
+$$
+\rho(u)=\frac{r(u)}{u}\ (u\neq 0),\qquad \rho(0)=0
+$$
+
+由於 $r(0)=0$，不論 $u$ 是不是 0 都有 $r(u)=\rho(u)\,u$，而且 $\rho(u)\to 0=\rho(0)$。於是
+
+$$
+\frac{r(\Delta g)}{t}=\rho(\Delta g)\cdot\frac{\Delta g}{t}\to 0\cdot g'(x)=0
+$$
+
+全程沒有除以 $\Delta g$，證明就完整了。常見的「直接約分 $\frac{\Delta y}{\Delta u}\cdot\frac{\Delta u}{\Delta x}$」之所以不算嚴格證明，缺的就是這一步。
+
 ## 5. 例子
 
 設
@@ -252,6 +282,48 @@ $$
 = 5u^4 \cdot 6x
 = 30x(3x^2 + 1)^4
 $$
+
+### 5.1 把圖上的數字算一遍
+
+圖的上半部是 $u=x^2$、 $y=u^2/9$，從 $x=1.5$ 出發。局部倍率是
+
+$$
+\frac{du}{dx}=2x=3,\qquad \frac{dy}{du}=\frac{2u}{9}=0.5,\qquad \frac{dy}{dx}=3\times 0.5=1.5
+$$
+
+實際移動一小段，倍率會隨著距離縮短而接近 1.5（已驗證）：
+
+| $\Delta x$ | 0.1 | 0.01 | 0.001 |
+| --- | --- | --- | --- |
+| $\Delta y/\Delta x$ | 1.66 | 1.515 | 1.5015 |
+
+導數是極限下的倍率，不是任何一段實際距離的倍率。
+
+### 5.2 不只一條路徑時：相乘之後要相加
+
+若 $x$ 透過 $a$ 和 $b$ 兩個中間量影響 $y=F(a,b)$，而且 $F$ 可微，則
+
+$$
+\frac{dy}{dx}=\frac{\partial y}{\partial a}\frac{da}{dx}+\frac{\partial y}{\partial b}\frac{db}{dx}
+$$
+
+例如 $y=x^2\sin x$，取 $a=x^2$、 $b=\sin x$，在 $x=1$：
+
+$$
+\frac{dy}{dx}=\sin 1\cdot 2+1\cdot\cos 1\approx 1.683+0.540=2.223
+$$
+
+與數值微分相符（已驗證）。把 $a,b$ 換回一般函數，這就是乘法的微分公式。殘差連接與權重共用，也要用這個「各路徑相加」的版本；網路上的完整例子見[反向傳播與鏈式法則](Backpropagation-Chain-Rule.md)。
+
+### 5.3 二階導數不能只把倍率相乘
+
+對 $(f\circ g)'=f'(g)\,g'$ 再微分一次，要同時用到乘法公式：
+
+$$
+(f\circ g)''=f''(g)\,(g')^2+f'(g)\,g''
+$$
+
+最容易漏掉的是後面那一項。以 $\sin(x^2)$ 在 $x=1$ 為例，正確值是 $-2.285$；漏掉後項會算成 $-3.366$（已驗證）。
 
 ## 6. 在 AI 中的對應應用
 
@@ -306,3 +378,10 @@ $$
 $$
 
 雖然鏈式法則不屬於微分方程，但在求解微分方程、變數代換、座標變換時都很常使用。
+
+## 8. 相關筆記與沒有涵蓋的內容
+
+- [泰勒展開](Taylor.md)：一階近似的誤差有多大
+- [反向傳播](Backpropagation.md)、[反向傳播與鏈式法則](Backpropagation-Chain-Rule.md)：多層網路與矩陣版本
+
+沒有涵蓋：多變數版本的證明、三階以上的一般公式、隨機過程的版本（伊藤公式會多出一項，見[布朗運動](Brownian-Motion.md)）。ReLU 在 0 不可微，嚴格來說不符合本文的條件；實作上是直接指定一個值（記憶）。

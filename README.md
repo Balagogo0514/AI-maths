@@ -39,11 +39,11 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 
 | 筆記 | 內容 |
 |---|---|
-| [鏈式法則](docs/Chain-Rule.md) | 複合函數求導，反向傳播的數學根基 |
-| [泰勒展開](docs/Taylor.md) | 以多項式逼近函數的推導與證明 |
-| [對數](docs/Logarithm.md) | 定義、基本公式與證明 |
+| [鏈式法則](docs/Chain-Rule.md) | 複合函數求導，反向傳播的數學根基；補上 Δg=0 的證明缺口、多路徑相加、二階導數；含圖示 |
+| [泰勒展開](docs/Taylor.md) | 以多項式逼近函數的推導與證明；兩個反例（超出收斂範圍、收斂到別的函數）、餘項趨近 0 的證明、相消誤差；含圖示 |
+| [對數](docs/Logarithm.md) | 定義、基本公式與證明；對數尺、log 的底數慣例、機器學習為何取對數；含圖示 |
 | [傅立葉級數](docs/Fourier-Series.md) | 週期函數的頻率分解；§11.1 由級數到變換：週期趨近無限長時 $T c_n$ 趨近 $F(n/T)$、Poisson 求和與混疊、週期函數的變換是尖峰（已驗證的數值例子，含一組圖示） |
-| [柯西方程](docs/Cauchy-Equation.md) | 函數方程與其解的結構 |
+| [柯西方程](docs/Cauchy-Equation.md) | 函數方程與其解的結構；有界就是直線的證明、佈滿平面的病態解；含圖示 |
 | [歐拉恆等式](docs/Euler-Identity.md) | $e^{i\pi}+1=0$ 的多種證明（級數、微分方程、矩陣、極限）、收斂的數值、複數指數律的陷阱（含圖示）|
 | [三角函數](docs/Trigonometric-Functions.md) | 定義、單位圓、常用公式與證明、反三角函數與 `atan2`、導數、週期編碼、Fourier 特徵、位置編碼與旋轉（含圖示）|
 | [調和分析](docs/Harmonic-Analysis.md) | 傅立葉變換、FFT $O(N\log N)$、卷積定理、STFT/小波、圖傅立葉/GCN、RoPE 位置編碼；掛谷猜想與 Fourier 限制猜想（Hong Wang & Zahl 2024 ℝ³ 突破） |

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 640" width="820" height="640" font-family="system-ui,sans-serif">
+<rect width="820" height="640" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">兩次放大接在一起：倍率相乘</text>
+<line x1="140.0" y1="95.0" x2="700.0" y2="95.0" stroke="#999" stroke-width="1.5"/>
+<line x1="175.0" y1="95.0" x2="210.0" y2="95.0" stroke="#0b0b0b" stroke-width="8"/>
+<text x="125" y="100" text-anchor="end" font-size="15" font-weight="700" fill="#0b0b0b">x</text>
+<text x="222.00000000000006" y="85" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">長度 0.1</text>
+<text x="175.00000000000003" y="119" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">1.5</text>
+<text x="214.00000000000006" y="119" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">1.6</text>
+<line x1="140.0" y1="190.0" x2="700.0" y2="190.0" stroke="#999" stroke-width="1.5"/>
+<line x1="241.5" y1="190.0" x2="350.0" y2="190.0" stroke="#2a78d6" stroke-width="8"/>
+<text x="125" y="195" text-anchor="end" font-size="15" font-weight="700" fill="#2a78d6">u = x²</text>
+<text x="362.0" y="180" text-anchor="start" font-size="13" font-weight="700" fill="#2a78d6">長度 0.31（約 3 倍）</text>
+<text x="241.5" y="214" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">2.25</text>
+<text x="350.0" y="214" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">2.56</text>
+<line x1="140.0" y1="285.0" x2="700.0" y2="285.0" stroke="#999" stroke-width="1.5"/>
+<line x1="196.9" y1="285.0" x2="254.9" y2="285.0" stroke="#eb6834" stroke-width="8"/>
+<text x="125" y="290" text-anchor="end" font-size="15" font-weight="700" fill="#eb6834">y = u²/9</text>
+<text x="266.8622222222223" y="275" text-anchor="start" font-size="13" font-weight="700" fill="#eb6834">長度 0.166（約 0.5 倍）</text>
+<text x="196.875" y="309" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">0.5625</text>
+<text x="258.8622222222223" y="309" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">0.728</text>
+<line x1="175.0" y1="100.0" x2="241.5" y2="185.0" stroke="#bbb" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="210.0" y1="100.0" x2="350.0" y2="185.0" stroke="#bbb" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="241.5" y1="195.0" x2="196.9" y2="280.0" stroke="#bbb" stroke-width="1" stroke-dasharray="4 3"/>
+<line x1="350.0" y1="195.0" x2="254.9" y2="280.0" stroke="#bbb" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="410" y="328" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">在 x = 1.5：局部倍率 3 × 0.5 = 1.5，實際 0.166 / 0.1 = 1.66，區間越短越接近 1.5</text>
+<rect x="10" y="350" width="800" height="280" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="374" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">兩條路徑：各自相乘，再相加（y = x² · sin x，在 x = 1）</text>
+<line x1="172.0" y1="482.8" x2="338.0" y2="437.2" stroke="#2a78d6" stroke-width="2.4"/>
+<polygon points="338.0,437.2 328.7,444.9 326.1,435.3" fill="#2a78d6"/>
+<text x="255.0" y="440.0" text-anchor="middle" font-size="14" font-weight="700" fill="#2a78d6">2x = 2</text>
+<line x1="462.0" y1="437.2" x2="628.0" y2="482.8" stroke="#2a78d6" stroke-width="2.4"/>
+<polygon points="628.0,482.8 616.1,484.7 618.7,475.1" fill="#2a78d6"/>
+<text x="545.0" y="440.0" text-anchor="middle" font-size="14" font-weight="700" fill="#2a78d6">b = 0.841</text>
+<line x1="172.0" y1="497.2" x2="338.0" y2="542.8" stroke="#eb6834" stroke-width="2.4"/>
+<polygon points="338.0,542.8 326.1,544.7 328.7,535.1" fill="#eb6834"/>
+<text x="255.0" y="554.0" text-anchor="middle" font-size="14" font-weight="700" fill="#eb6834">cos x = 0.540</text>
+<line x1="462.0" y1="542.8" x2="628.0" y2="497.2" stroke="#eb6834" stroke-width="2.4"/>
+<polygon points="628.0,497.2 618.7,504.9 616.1,495.3" fill="#eb6834"/>
+<text x="545.0" y="554.0" text-anchor="middle" font-size="14" font-weight="700" fill="#eb6834">a = 1</text>
+<rect x="48" y="466" width="124" height="48" rx="8" fill="white" stroke="#0b0b0b" stroke-width="2"/>
+<text x="110" y="487" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">x</text>
+<text x="110" y="505" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">1</text>
+<rect x="338" y="406" width="124" height="48" rx="8" fill="white" stroke="#2a78d6" stroke-width="2"/>
+<text x="400" y="427" text-anchor="middle" font-size="14" font-weight="700" fill="#2a78d6">a = x²</text>
+<text x="400" y="445" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">1</text>
+<rect x="338" y="526" width="124" height="48" rx="8" fill="white" stroke="#eb6834" stroke-width="2"/>
+<text x="400" y="547" text-anchor="middle" font-size="14" font-weight="700" fill="#eb6834">b = sin x</text>
+<text x="400" y="565" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">0.841</text>
+<rect x="628" y="466" width="124" height="48" rx="8" fill="white" stroke="#0b0b0b" stroke-width="2"/>
+<text x="690" y="487" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">y = a · b</text>
+<text x="690" y="505" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">0.841</text>
+<text x="410" y="612" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">藍色路徑 2 × 0.841 = 1.683　＋　橘色路徑 0.540 × 1 = 0.540　＝　2.223</text>
+</svg>
