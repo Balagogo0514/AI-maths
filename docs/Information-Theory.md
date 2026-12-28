@@ -69,8 +69,8 @@ $$
 
 在 $p=0.5$ 時達到最大值 1 bit。
 
-![左：二元熵函數 H_b(p) 在 p=0.5 達到 1 bit 極大值；右：Shannon-Hartley 通道容量 C=log₂(1+SNR) 隨信噪比的對數增長](figures/info-theory-curves.svg)
-*圖左：二元熵曲線——均勻分布（ $p=0.5$）不確定性最大，確定事件（ $p=0$ 或 $1$）熵為零。圖右：Shannon-Hartley 定理——通道容量隨 S/N 對數增長，10 dB ≈ 3.46 bit/s/Hz，20 dB ≈ 6.66 bit/s/Hz。*
+![上：二元熵在 p = 0.5 最大，為 1 bit；下：通道容量 log₂(1+SNR) 隨訊號雜訊比緩慢增加](figures/info-theory-curves.svg)
+*圖上：二元熵曲線——均勻分布（ $p=0.5$）不確定性最大，確定事件（ $p=0$ 或 $1$）熵為零。圖下：Shannon-Hartley 定理——通道容量隨 S/N 對數增長：S/N 為 10 倍（10 dB）時 3.46 bit/s/Hz，100 倍（20 dB）6.66，1,000 倍（30 dB）9.97（已驗證， [`tools/basics/redraw3.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw3.py)）。*
 
 ### 2.2 連續隨機變數：微分熵
 

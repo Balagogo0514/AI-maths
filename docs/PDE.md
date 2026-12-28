@@ -95,7 +95,9 @@ $\mathbf{v}$：流速； $p$：壓力； $\mu$：黏滯係數； $\rho$：密度
 | **拋物型** | $\Delta = 0$ | 熱方程 | 擴散、平滑 |
 | **雙曲型** | $\Delta > 0$ | 波方程 | 振盪、傳播 |
 
-![三類 PDE 解的行為比較](figures/pde-types.svg)
+![三類 PDE：橢圓型的穩定溫度、拋物型的擴散、雙曲型的波分成兩半往兩邊跑](figures/pde-types.svg)
+
+*圖：上，方形板的上邊固定 1 度、其餘三邊 0 度，正中央恰好 0.25。中， $u_t=u_{xx}$ 的點源解在三個時刻的樣子。下， $u_{tt}=u_{xx}$，起初靜止的一個鼓包。都是數值算出來的（已驗證， [`tools/basics/redraw3.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw3.py)）。*
 
 三種類型對應完全不同的初邊值條件設置與解的正則性。
 

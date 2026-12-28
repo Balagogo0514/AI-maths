@@ -30,7 +30,9 @@ $$x \xrightarrow{V^\top} \text{旋轉} \xrightarrow{\Sigma} \text{各軸縮放} 
 
 把 $\mathbb{R}^n$ 中的**單位球**經 $A$ 映射後，得到 $\mathbb{R}^m$ 中的**橢球體**，各主軸長度正好是奇異值 $\sigma_1 \geq \sigma_2 \geq \cdots$，方向正好是 $U$ 的欄向量。
 
-![SVD 幾何直覺：單位圓 → 橢圓](figures/svd-geometry.svg)
+![SVD 幾何直覺：單位圓先轉、再沿軸拉、再轉，變成橢圓](figures/svd-geometry.svg)
+
+*圖： $A=\begin{pmatrix}2&1\\0&1\end{pmatrix}$， $\sigma_1=2.288$、 $\sigma_2=0.874$，相乘等於 $\lvert\det A\rvert=2$（已驗證， [`tools/basics/redraw3.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw3.py)）。這個例子的 $U$、 $V$ 都是純旋轉；行列式為負的矩陣，其中一步要多一次鏡射。*
 
 **關鍵洞見**： $v_1$ 是「輸入空間中被拉伸最多的方向」， $v_2$ 是「與 $v_1$ 垂直的方向裡被拉伸最多的」，依此類推； $U$ 的欄向量 $u_i$ 是「輸出空間中被拉伸到的方向」，拉伸倍率為 $\sigma_i$。
 

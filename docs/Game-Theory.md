@@ -179,7 +179,7 @@ $$\phi_i(v) = \sum_{S \subseteq N \setminus \{i\}} \frac{|S|!\,(n-|S|-1)!}{n!}\b
 
 **計算複雜度**：精確計算需 $O(2^n)$， $n$ 大時用蒙地卡羅近似。
 
-![Shapley Value 邊際貢獻計算](figures/shapley-value.svg)
+![Shapley Value：三人合作賺 9，列出六種加入順序各人多賺多少，平均得 3.5、3、2.5](figures/shapley-value.svg)
 
 ---
 

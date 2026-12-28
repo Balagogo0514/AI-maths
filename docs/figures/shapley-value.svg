@@ -1,59 +1,92 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="310" viewBox="0 0 580 310">
-<rect width="580" height="310" fill="#fcfcfb" rx="8"/>
-<text x="290" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0b0b0b">Shapley Value：公平分配邊際貢獻</text>
-<text x="290" y="44" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#898781">範例：v({A,B,C})=9，計算各玩家在所有加入順序中邊際貢獻的平均</text>
-<text x="24" y="62" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0b0b0b">聯盟值 v(S)</text>
-<text x="34" y="80" font-family="monospace" font-size="10" fill="#0b0b0b">∅ = 0</text>
-<text x="34" y="100" font-family="monospace" font-size="10" fill="#0b0b0b">{A} = 0</text>
-<text x="34" y="120" font-family="monospace" font-size="10" fill="#0b0b0b">{B} = 0</text>
-<text x="34" y="140" font-family="monospace" font-size="10" fill="#0b0b0b">{C} = 0</text>
-<text x="34" y="160" font-family="monospace" font-size="10" fill="#0b0b0b">{A,B} = 5</text>
-<text x="34" y="180" font-family="monospace" font-size="10" fill="#0b0b0b">{A,C} = 4</text>
-<text x="34" y="200" font-family="monospace" font-size="10" fill="#0b0b0b">{B,C} = 3</text>
-<text x="34" y="220" font-family="monospace" font-size="10" fill="#1baf7a">{A,B,C} = 9 ★</text>
-<text x="200" y="62" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0b0b0b">6 種加入順序（邊際貢獻）</text>
-<text x="200" y="80" font-family="sans-serif" font-size="10" font-weight="bold" fill="#898781">順序</text>
-<text x="268" y="80" font-family="sans-serif" font-size="10" font-weight="bold" fill="#898781">A</text>
-<text x="300" y="80" font-family="sans-serif" font-size="10" font-weight="bold" fill="#898781">B</text>
-<text x="332" y="80" font-family="sans-serif" font-size="10" font-weight="bold" fill="#898781">C</text>
-<text x="200" y="96" font-family="monospace" font-size="9" fill="#898781">A→B→C</text>
-<text x="284" y="96" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#eb6834">0</text>
-<text x="316" y="96" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#2a78d6">5</text>
-<text x="348" y="96" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1baf7a">4</text>
-<text x="200" y="116" font-family="monospace" font-size="9" fill="#898781">A→C→B</text>
-<text x="284" y="116" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#eb6834">0</text>
-<text x="316" y="116" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#2a78d6">5</text>
-<text x="348" y="116" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1baf7a">4</text>
-<text x="200" y="136" font-family="monospace" font-size="9" fill="#898781">B→A→C</text>
-<text x="284" y="136" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#eb6834">5</text>
-<text x="316" y="136" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#2a78d6">0</text>
-<text x="348" y="136" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1baf7a">4</text>
-<text x="200" y="156" font-family="monospace" font-size="9" fill="#898781">B→C→A</text>
-<text x="284" y="156" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#eb6834">6</text>
-<text x="316" y="156" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#2a78d6">0</text>
-<text x="348" y="156" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1baf7a">3</text>
-<text x="200" y="176" font-family="monospace" font-size="9" fill="#898781">C→A→B</text>
-<text x="284" y="176" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#eb6834">4</text>
-<text x="316" y="176" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#2a78d6">5</text>
-<text x="348" y="176" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1baf7a">0</text>
-<text x="200" y="196" font-family="monospace" font-size="9" fill="#898781">C→B→A</text>
-<text x="284" y="196" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#eb6834">6</text>
-<text x="316" y="196" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#2a78d6">3</text>
-<text x="348" y="196" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1baf7a">0</text>
-<line x1="264" y1="208" x2="360" y2="208" stroke="#c3c2b7" stroke-width="1"/>
-<text x="284" y="220" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#eb6834">Σ=21</text>
-<text x="316" y="220" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#2a78d6">Σ=18</text>
-<text x="348" y="220" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#1baf7a">Σ=15</text>
-<text x="458" y="62" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#0b0b0b">Shapley Value φᵢ</text>
-<rect x="390" y="109" width="52" height="133" fill="#eb6834" opacity="0.8" rx="4"/>
-<text x="416" y="101" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#eb6834">3.5</text>
-<text x="416" y="254" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0b0b0b">玩家 A</text>
-<rect x="458" y="128" width="52" height="114" fill="#2a78d6" opacity="0.8" rx="4"/>
-<text x="484" y="120" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#2a78d6">3.0</text>
-<text x="484" y="254" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0b0b0b">玩家 B</text>
-<rect x="526" y="147" width="52" height="95" fill="#1baf7a" opacity="0.8" rx="4"/>
-<text x="552" y="139" text-anchor="middle" font-family="sans-serif" font-size="13" font-weight="bold" fill="#1baf7a">2.5</text>
-<text x="552" y="254" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#0b0b0b">玩家 C</text>
-<text x="458" y="272" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#898781">3.5+3.0+2.5 = 9.0 = v(N) ✓</text>
-<text x="290" y="300" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#898781">φᵢ = Σ [|S|!(n−|S|−1)!/n!]·[v(S∪{i}) − v(S)]，唯一滿足效率性、對稱性、虛擬玩家性、可加性的分配</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1036" width="820" height="1036" font-family="system-ui,sans-serif">
+<rect width="820" height="1036" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="250" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">三人合作賺 9，該怎麼分？</text>
+<rect x="48.0" y="80.0" width="138.0" height="100.0" fill="#6f6d68" fill-opacity="0.1" rx="8" stroke="#6f6d68" stroke-width="1.5"/>
+<text x="117" y="112" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">一個人</text>
+<text x="117" y="156" text-anchor="middle" font-size="28" font-weight="700" fill="#0b0b0b">0</text>
+<rect x="194.0" y="80.0" width="138.0" height="100.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="263" y="112" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">A 和 B</text>
+<text x="263" y="156" text-anchor="middle" font-size="28" font-weight="700" fill="#2a78d6">5</text>
+<rect x="340.0" y="80.0" width="138.0" height="100.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="409" y="112" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">A 和 C</text>
+<text x="409" y="156" text-anchor="middle" font-size="28" font-weight="700" fill="#2a78d6">4</text>
+<rect x="486.0" y="80.0" width="138.0" height="100.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="555" y="112" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">B 和 C</text>
+<text x="555" y="156" text-anchor="middle" font-size="28" font-weight="700" fill="#2a78d6">3</text>
+<rect x="632.0" y="80.0" width="138.0" height="100.0" fill="#eb6834" fill-opacity="0.1" rx="8" stroke="#eb6834" stroke-width="1.5"/>
+<text x="701" y="112" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">三個人</text>
+<text x="701" y="156" text-anchor="middle" font-size="28" font-weight="700" fill="#eb6834">9</text>
+<text x="410" y="226" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">數字是那幾個人合作能賺多少</text>
+<rect x="10" y="276" width="800" height="430" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="300" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">把 6 種加入順序都試一遍，看每人加入時多賺多少</text>
+<text x="230" y="345" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">加入順序</text>
+<text x="400" y="345" text-anchor="middle" font-size="17" font-weight="700" fill="#eb6834">A</text>
+<text x="520" y="345" text-anchor="middle" font-size="17" font-weight="700" fill="#2a78d6">B</text>
+<text x="640" y="345" text-anchor="middle" font-size="17" font-weight="700" fill="#1baf7a">C</text>
+<line x1="130.0" y1="396.0" x2="700.0" y2="396.0" stroke="#eee" stroke-width="1.5"/>
+<text x="230" y="382" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">A → B → C</text>
+<rect x="368.0" y="362.0" width="64.0" height="30.0" fill="#eb6834" fill-opacity="0.06" rx="5"/>
+<text x="400" y="382" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">0</text>
+<rect x="488.0" y="362.0" width="64.0" height="30.0" fill="#2a78d6" fill-opacity="0.51" rx="5"/>
+<text x="520" y="382" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">5</text>
+<rect x="608.0" y="362.0" width="64.0" height="30.0" fill="#1baf7a" fill-opacity="0.42" rx="5"/>
+<text x="640" y="382" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">4</text>
+<line x1="130.0" y1="438.0" x2="700.0" y2="438.0" stroke="#eee" stroke-width="1.5"/>
+<text x="230" y="424" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">A → C → B</text>
+<rect x="368.0" y="404.0" width="64.0" height="30.0" fill="#eb6834" fill-opacity="0.06" rx="5"/>
+<text x="400" y="424" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">0</text>
+<rect x="488.0" y="404.0" width="64.0" height="30.0" fill="#2a78d6" fill-opacity="0.51" rx="5"/>
+<text x="520" y="424" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">5</text>
+<rect x="608.0" y="404.0" width="64.0" height="30.0" fill="#1baf7a" fill-opacity="0.42" rx="5"/>
+<text x="640" y="424" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">4</text>
+<line x1="130.0" y1="480.0" x2="700.0" y2="480.0" stroke="#eee" stroke-width="1.5"/>
+<text x="230" y="466" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">B → A → C</text>
+<rect x="368.0" y="446.0" width="64.0" height="30.0" fill="#eb6834" fill-opacity="0.51" rx="5"/>
+<text x="400" y="466" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">5</text>
+<rect x="488.0" y="446.0" width="64.0" height="30.0" fill="#2a78d6" fill-opacity="0.06" rx="5"/>
+<text x="520" y="466" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">0</text>
+<rect x="608.0" y="446.0" width="64.0" height="30.0" fill="#1baf7a" fill-opacity="0.42" rx="5"/>
+<text x="640" y="466" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">4</text>
+<line x1="130.0" y1="522.0" x2="700.0" y2="522.0" stroke="#eee" stroke-width="1.5"/>
+<text x="230" y="508" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">B → C → A</text>
+<rect x="368.0" y="488.0" width="64.0" height="30.0" fill="#eb6834" fill-opacity="0.6000000000000001" rx="5"/>
+<text x="400" y="508" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">6</text>
+<rect x="488.0" y="488.0" width="64.0" height="30.0" fill="#2a78d6" fill-opacity="0.06" rx="5"/>
+<text x="520" y="508" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">0</text>
+<rect x="608.0" y="488.0" width="64.0" height="30.0" fill="#1baf7a" fill-opacity="0.33" rx="5"/>
+<text x="640" y="508" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">3</text>
+<line x1="130.0" y1="564.0" x2="700.0" y2="564.0" stroke="#eee" stroke-width="1.5"/>
+<text x="230" y="550" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">C → A → B</text>
+<rect x="368.0" y="530.0" width="64.0" height="30.0" fill="#eb6834" fill-opacity="0.42" rx="5"/>
+<text x="400" y="550" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">4</text>
+<rect x="488.0" y="530.0" width="64.0" height="30.0" fill="#2a78d6" fill-opacity="0.51" rx="5"/>
+<text x="520" y="550" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">5</text>
+<rect x="608.0" y="530.0" width="64.0" height="30.0" fill="#1baf7a" fill-opacity="0.06" rx="5"/>
+<text x="640" y="550" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">0</text>
+<line x1="130.0" y1="606.0" x2="700.0" y2="606.0" stroke="#eee" stroke-width="1.5"/>
+<text x="230" y="592" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">C → B → A</text>
+<rect x="368.0" y="572.0" width="64.0" height="30.0" fill="#eb6834" fill-opacity="0.6000000000000001" rx="5"/>
+<text x="400" y="592" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">6</text>
+<rect x="488.0" y="572.0" width="64.0" height="30.0" fill="#2a78d6" fill-opacity="0.33" rx="5"/>
+<text x="520" y="592" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">3</text>
+<rect x="608.0" y="572.0" width="64.0" height="30.0" fill="#1baf7a" fill-opacity="0.06" rx="5"/>
+<text x="640" y="592" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">0</text>
+<text x="230" y="650" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">合計 ÷ 6</text>
+<text x="400" y="650" text-anchor="middle" font-size="17" font-weight="700" fill="#eb6834">21 ÷ 6</text>
+<text x="520" y="650" text-anchor="middle" font-size="17" font-weight="700" fill="#2a78d6">18 ÷ 6</text>
+<text x="640" y="650" text-anchor="middle" font-size="17" font-weight="700" fill="#1baf7a">15 ÷ 6</text>
+<text x="410" y="688" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">每一列加起來都是 9</text>
+<rect x="10" y="722" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="746" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">平均下來，就是每個人該拿的</text>
+<text x="128" y="809.0" text-anchor="end" font-size="18" font-weight="400" fill="#0b0b0b">A</text>
+<rect x="140.0" y="785.0" width="480.0" height="38.0" fill="#eb6834" fill-opacity="0.9" rx="3"/>
+<text x="629.0" y="809.0" text-anchor="start" font-size="18" font-weight="700" fill="#0b0b0b">3.5</text>
+<text x="128" y="863.0" text-anchor="end" font-size="18" font-weight="400" fill="#0b0b0b">B</text>
+<rect x="140.0" y="839.0" width="411.4" height="38.0" fill="#2a78d6" fill-opacity="0.9" rx="3"/>
+<text x="560.4285714285714" y="863.0" text-anchor="start" font-size="18" font-weight="700" fill="#0b0b0b">3</text>
+<text x="128" y="917.0" text-anchor="end" font-size="18" font-weight="400" fill="#0b0b0b">C</text>
+<rect x="140.0" y="893.0" width="342.9" height="38.0" fill="#1baf7a" fill-opacity="0.9" rx="3"/>
+<text x="491.85714285714283" y="917.0" text-anchor="start" font-size="18" font-weight="700" fill="#0b0b0b">2.5</text>
+<text x="410" y="986" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">3.5 + 3 + 2.5 = 9，剛好分完</text>
 </svg>

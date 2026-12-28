@@ -154,9 +154,9 @@ $$
 
 一個區塊裡的非線性只來自三處：注意力的 **softmax**（跨 token）、FFN 的**激活函數**（逐 token），以及**正規化層**。各個投影矩陣與殘差相加都是線性的。
 
-![Transformer 的非線性：區塊裡的位置、純注意力的崩塌、激活的選擇與線性注意力](figures/tf-nonlinear.svg)
+![Transformer 的非線性：三個不是線性的位置、只疊注意力會讓各字變一樣、閘控激活的極端值較多、線性注意力省下的乘法](figures/tf-nonlinear.svg)
 
-**已驗證**（隨機權重的小例子， $n=8$、 $d=16$）：用可加性差距 $f(X_1+X_2)-f(X_1)-f(X_2)$ 測線性，0 代表線性：
+**已驗證**（隨機權重的小例子， $n=8$、 $d=16$；本小節數字由 [`tools/basics/redraw3.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw3.py) 重算）：用可加性差距 $f(X_1+X_2)-f(X_1)-f(X_2)$ 測線性，0 代表線性：
 
 | 部分 | 差距 | 結論 |
 |---|---|---|
