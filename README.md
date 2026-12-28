@@ -2,7 +2,7 @@
 
 AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、微積分與分析、線性代數與幾何，以及數論與計算理論。全部以繁體中文撰寫，並含 LaTeX 公式（在 GitHub 上會自動渲染）。
 
-> 共 63 篇筆記。點標題即可開啟對應筆記。
+> 共 64 篇筆記。點標題即可開啟對應筆記。
 
 ## 深度學習核心
 
@@ -69,6 +69,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [黎曼幾何](docs/Riemannian-Geometry.md) | 流形、度量、測地線與曲率；球面測地線、平行移動、常態分布的幾何；含圖示 |
 | [碎形幾何](docs/Fractal.md) | 自相似性、碎形維度、IFS、Mandelbrot 集合、分岔圖與費根鮑姆常數、混沌密碼學；§8.6 實測 Logistic Map keystream 為何不可靠（週期變短、r=4 時位元是種子位數的 XOR、r=3.9999 看 40 位元就能還原種子）與 §8.7 和 Pollard rho 的二次映射連結、§8.8 實測 x²+c 的入度分布與 rho 長度（c=0、−2 是壞參數） |
 | [奇異值分解](docs/SVD.md) | $A=U\Sigma V^\top$ 幾何直覺；Eckart-Young 定理；PCA、推薦系統、LSA、LoRA 微調、譜正規化 |
+| [特徵值與矩陣分解](docs/Matrix-Factorization.md) | 特徵值的意義與陷阱、譜定理、LU 與換列、Cholesky、QR 與數值誤差、冪迭代與 PageRank、QR 演算法、SVD 存在與 Eckart–Young 的證明、隨機化 SVD、PCA 的雜訊門檻、極分解與 Muon（含四組圖示，數字已驗證） |
 
 ## 數論與計算理論
 

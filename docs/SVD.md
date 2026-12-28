@@ -187,6 +187,8 @@ print(f"Explained variance: {(s[:k]**2).sum() / (s**2).sum():.4f}")
 - 原文說「GPT-4 等模型微調常用 LoRA」，沒有公開來源，已改寫。
 - 原文把截斷 SVD 與隨機化 SVD 當成同一件事；前者是目標，後者是其中一種算法。
 
-**沒有涵蓋**：SVD 存在性的證明、Eckart–Young 定理的證明、Golub–Kahan 演算法的細節。圖示只檢查了文字，沒有重畫。
+SVD 存在性與 Eckart–Young 定理的證明、隨機化 SVD 的實測，見 [特徵值與矩陣分解 §6](Matrix-Factorization.md#6-svd任何矩陣都能拆)。
+
+**沒有涵蓋**：Golub–Kahan 演算法的細節。圖示只檢查了文字，沒有重畫。
 
 **相關筆記**：[矩陣筆記 §12](Matrix.md#12-svd-奇異值分解) 從外積的角度介紹 SVD；[希爾伯特空間](Hilbert-Space.md) 把低秩近似看成投影。

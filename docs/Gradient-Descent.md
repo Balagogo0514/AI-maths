@@ -369,6 +369,6 @@ U-Net 的 skip connection 與第 6 節的殘差連接有關，但**做法不同*
 
 原本 10 處 `[[…]]` 形式的連結在 GitHub 上點不開，已改成一般連結。6 張 Mermaid 圖在網頁版只會顯示原始碼，已改成 SVG；其中 §6.2 殘差主幹圖的 $F_1,\dots,F_L$ 改成 $F_0,\dots,F_{L-1}$，和 $x_{l+1}=x_l+F_l(x_l)$ 一致。
 
-**沒有涵蓋**：Muon 等較新的優化器。收斂定理、凸函數、動量與 Nesterov、牛頓法，見 [凸優化](Convex-Optimization.md)。
+**沒有涵蓋**：Muon 等較新優化器的訓練實測（Muon 的更新方向從哪裡來，見 [特徵值與矩陣分解 §8](Matrix-Factorization.md#8-極分解離它最近的旋轉)）。收斂定理、凸函數、動量與 Nesterov、牛頓法，見 [凸優化](Convex-Optimization.md)。
 
 **相關筆記**：[反向傳播](Backpropagation.md)、[損失函數](Loss-Function.md)、[Transformer](Transformer.md)、[深度學習演化史](Deep-Learning-History.md)。
