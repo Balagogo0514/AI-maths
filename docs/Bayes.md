@@ -310,6 +310,8 @@ AI 世界中的資料經常不完整、不乾淨、有雜訊。貝式方法不�
 
 連續參數的貝式推論與共軛先驗（Beta–二項），見 [統計推斷 §8](Statistical-Inference.md#8-貝氏推斷把有多相信寫成分布)。
 
-**沒有涵蓋**：MCMC 與變分推論的做法、先驗怎麼選的爭論。
+MCMC 與變分推論的做法，見 [抽樣與變分推論](Sampling-Variational.md)。
+
+**沒有涵蓋**：先驗怎麼選的爭論。
 
 **相關筆記**：[統計推斷](Statistical-Inference.md)、[馬可夫鏈](Markov-Chain.md)（濾波）、[資訊論](Information-Theory.md)（KL 散度）、[擴散模型](Diffusion-Model.md)。

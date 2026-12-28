@@ -324,7 +324,7 @@ U-Net 的 skip connection 與第 6 節的殘差連接有關，但**做法不同*
 | 模型壓縮 | 剪枝、蒸餾 | 縮小模型規模同時保留效能 |
 | 生成策略 | 取樣策略（Greedy、Top-k、Top-p、Temperature） | 控制輸出的隨機性與品質（temperature 對應 softmax 溫度，見 [波茲曼方程 §11.1](Boltzmann-Equation.md#111-softmax-就是波茲曼分布)） |
 | 吞吐量 | 批次推理 / Continuous Batching | 同時服務多個請求，提升 GPU 利用率 |
-| 吞吐量 | 投機解碼（Speculative Decoding） | 用小模型先猜測、大模型驗證，加速自迴歸生成 |
+| 吞吐量 | 投機解碼（Speculative Decoding） | 用小模型先猜測、大模型驗證，加速自迴歸生成（為什麼結果不變，見 [抽樣與變分推論 §9.2](Sampling-Variational.md#92-投機解碼拒絕抽樣的變形)） |
 | 架構相容 | 殘差連接 | 訓練時設計進架構，推理時前向計算依然要走這條路徑，但不涉及梯度 |
 
 > **補充：KV Cache 為何在標準訓練中用不到，以及 RLHF 是個例外**
