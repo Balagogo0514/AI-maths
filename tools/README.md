@@ -132,6 +132,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/ode.py` 重算 [微分方程數值解](../docs/Numerical-ODE.md) 標「已驗證」的敘述：各方法的階數、剛性、自動步長、能量、混沌、熱方程、對流方程、隨機微分方程、擴散取樣、倒著解。需要 numpy、scipy，約 5 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
+`python3 tools/basics/redraw.py` 重算擴散模型與滲流筆記裡重畫的圖：曲線資料的 score 場、逆向路徑、有限尺度縮放、隨機網路與傳染病。需要 numpy、scipy，約 3 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
+
 `python3 tools/basics/shortest_path.py` 重算 [最短路徑](../docs/Shortest-Path.md) 標「已驗證」的敘述：Dijkstra、Bellman–Ford 與窮舉比對，A* 看過的格數、Johnson、對偶下界、Viterbi、換匯負循環、旅行推銷員、貪心走法的成績。只用 Python 標準庫，約 1 秒；數字不符以非 0 結束。各段共用同一串亂數，調換順序會改變數字。
 
 ### 流程圖（tools/mermaid/）

@@ -220,9 +220,13 @@ $$dx = \underbrace{\left[f(x,t) - g(t)^2\,\nabla_x\log p_t(x)\right]}_{\text{逆
 
 ---
 
-![為何加噪再去噪 · Score Function · 生成模型比較](figures/diffusion-why.svg)
+![上圖：S 形曲線上任兩點的中點多半掉到曲線外；下圖：雜訊大與雜訊小時的 score 方向](figures/diffusion-why.svg)
 
-![流形假說 · Score Function 向量場 · SDE 理論](figures/diffusion-score.svg)
+上圖的 S 形曲線扮演「真實圖像」：任取兩點，73% 的中點離曲線超過 0.1。下圖的箭頭由公式算出；從純雜訊沿 score 走回來，99% 的點落在曲線 0.05 以內（已驗證， [`tools/basics/redraw.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw.py)）。
+
+![圖像逐漸加噪、分布逐漸變成高斯、確定性與隨機的逆向路徑](figures/diffusion-score.svg)
+
+下圖兩種走法各走 300 步，最後樣本離原點的平均距離都是 1.50、標準差 0.25，與資料一致（已驗證）。
 
 ---
 
@@ -391,7 +395,7 @@ $w$ 大時不只變得單調（標準差縮小），平均也被推到 $+1$ 類�
 - 文字條件：CLIP 編碼後透過 Cross-Attention 注入 U-Net
 - **Stable Diffusion** 即基於此架構。維度由 786,432 降到 16,384，是原來的 1/48（已驗證）；實際計算量省多少取決於網路，舊版寫的「約 20×」沒有查到出處
 
-![LDM 架構流程](figures/ldm-architecture.svg)
+![LDM：訓練時先壓縮再加噪，生成時從純雜訊去噪再解碼](figures/ldm-architecture.svg)
 
 ---
 
@@ -493,7 +497,9 @@ Encoder 的中間特徵圖透過 Skip Connection 直接傳給對應的 Decoder �
 - **Self-Attention**：放在哪些解析度依模型而定；原始 DDPM 只在 $16\times16$（記憶），SD 1 在 $64$、 $32$、 $16$ 與瓶頸層
 - **Cross-Attention**：文字/類別條件注入
 
-![前向逆向過程 · U-Net CNN 骨幹 · 感受野比較](figures/diffusion-cnn.svg)
+![U-Net 的縮小、放大與 skip 連接，以及卷積與注意力的感受野](figures/diffusion-cnn.svg)
+
+**更正**：舊圖把「估計原圖 $\hat x_0=(x_t-\sqrt{1-\bar\alpha_t}\,\hat\epsilon)/\sqrt{\bar\alpha_t}$」誤標成 $x_{t-1}$；正確的一步取樣見 [§2.4](#24-採樣ddpm)。
 
 ### 7.2 Diffusion Transformer（DiT）
 

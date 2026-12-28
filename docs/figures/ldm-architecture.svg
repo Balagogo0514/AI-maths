@@ -1,46 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="280" viewBox="0 0 580 280">
-<defs><marker id="arr2a78d6" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#2a78d6"/></marker><marker id="arreb6834" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#eb6834"/></marker><marker id="arr1baf7a" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#1baf7a"/></marker><marker id="arreda100" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#eda100"/></marker><marker id="arr898781" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#898781"/></marker></defs>
-<marker id="arr9b59b6" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#9b59b6"/></marker>
-<rect width="580" height="280" fill="#fcfcfb" rx="8"/>
-<text x="290" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0b0b0b">Latent Diffusion Model（LDM）架構</text>
-<rect x="18" y="52" width="78" height="55" rx="8" fill="#e8f0fb" stroke="#2a78d6" stroke-width="1.5"/>
-<text x="57" y="79" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0b0b0b">圖像 x</text>
-<text x="57" y="95" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#898781">像素空間</text>
-<rect x="118" y="52" width="78" height="55" rx="8" fill="#fef3ea" stroke="#eb6834" stroke-width="1.5"/>
-<text x="157" y="79" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0b0b0b">Encoder</text>
-<text x="157" y="95" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#898781">VAE/VQVAE</text>
-<rect x="248" y="160" width="78" height="55" rx="8" fill="#e8f7f1" stroke="#1baf7a" stroke-width="1.5"/>
-<text x="287" y="187" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0b0b0b">z₀</text>
-<text x="287" y="203" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#898781">潛在空間</text>
-<rect x="358" y="160" width="78" height="55" rx="8" fill="#fef9e3" stroke="#eda100" stroke-width="1.5"/>
-<text x="397" y="187" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0b0b0b">擴散模型</text>
-<text x="397" y="203" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#898781">U-Net/DiT</text>
-<rect x="468" y="160" width="78" height="55" rx="8" fill="#e8f7f1" stroke="#1baf7a" stroke-width="1.5"/>
-<text x="507" y="187" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0b0b0b">z̃₀</text>
-<text x="507" y="203" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#898781">去噪後</text>
-<rect x="358" y="52" width="78" height="55" rx="8" fill="#fef3ea" stroke="#eb6834" stroke-width="1.5"/>
-<text x="397" y="79" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0b0b0b">Decoder</text>
-<text x="397" y="95" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#898781">VAE/VQVAE</text>
-<rect x="468" y="52" width="78" height="55" rx="8" fill="#e8f0fb" stroke="#2a78d6" stroke-width="1.5"/>
-<text x="507" y="79" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#0b0b0b">圖像 x̂</text>
-<text x="507" y="95" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#898781">還原</text>
-<line x1="96" y1="79" x2="118" y2="79" stroke="#eb6834" stroke-width="1.8" marker-end="url(#arreb6834)"/>
-<text x="107" y="72" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#eb6834">編碼</text>
-<path d="M 157 107 L 157 150 L 287 150 L 287 160" fill="none" stroke="#1baf7a" stroke-width="1.8" marker-end="url(#arr1baf7a)" stroke-dasharray="5,3"/>
-<text x="222" y="146" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#1baf7a">z = E(x)</text>
-<line x1="326" y1="187" x2="358" y2="187" stroke="#eda100" stroke-width="1.8" marker-end="url(#arreda100)"/>
-<text x="342" y="180" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#eda100">前向加噪/逆向去噪</text>
-<line x1="436" y1="187" x2="468" y2="187" stroke="#1baf7a" stroke-width="1.8" marker-end="url(#arr1baf7a)"/>
-<path d="M 507 160 L 507 150 L 397 150 L 397 107" fill="none" stroke="#eb6834" stroke-width="1.8" marker-end="url(#arreb6834)" stroke-dasharray="5,3"/>
-<text x="452" y="146" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#eb6834">x̂ = D(z̃₀)</text>
-<line x1="436" y1="79" x2="468" y2="79" stroke="#2a78d6" stroke-width="1.8" marker-end="url(#arr2a78d6)"/>
-<text x="452" y="72" text-anchor="middle" font-family="sans-serif" font-size="9" fill="#2a78d6">解碼</text>
-<rect x="352" y="229" width="90" height="30" rx="6" fill="#f0eaf8" stroke="#9b59b6" stroke-width="1.2"/>
-<text x="397" y="248" text-anchor="middle" font-family="sans-serif" font-size="10" font-weight="bold" fill="#6c3483">文字條件 c</text>
-<line x1="397" y1="229" x2="397" y2="217" stroke="#9b59b6" stroke-width="1.5" marker-end="url(#arr9b59b6)"/>
-<text x="445" y="243" font-family="sans-serif" font-size="9" fill="#898781" font-style="italic">CLIP + Cross-Attention</text>
-<text x="8" y="83" font-family="sans-serif" font-size="9" fill="#898781" transform="rotate(-90,8,79)">像素空間</text>
-<text x="8" y="191" font-family="sans-serif" font-size="9" fill="#898781" transform="rotate(-90,8,187)">潛在空間</text>
-<line x1="14" y1="48" x2="14" y2="219" stroke="#e1e0d9" stroke-width="1" stroke-dasharray="3,3"/>
-<text x="290" y="270" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#898781">Encoder/Decoder 預訓練後凍結；擴散模型在低維 z 空間訓練，維度降為 1/48</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 540" width="820" height="540" font-family="system-ui,sans-serif">
+<rect width="820" height="540" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="245" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">訓練：在壓縮過的小空間裡加雜訊、學去雜訊</text>
+<g transform="translate(30,0)">
+<rect x="35.0" y="85.0" width="130.0" height="76.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="35.0" y="85.0" width="130.0" height="76.0" fill="#2a78d6" fill-opacity="0.1" rx="8"/>
+<text x="100.0" y="120.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">圖像</text>
+<text x="100.0" y="140.0" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">512×512×3</text>
+<rect x="215.0" y="85.0" width="110.0" height="76.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#6f6d68" stroke-width="1.5"/>
+<rect x="215.0" y="85.0" width="110.0" height="76.0" fill="#6f6d68" fill-opacity="0.1" rx="8"/>
+<text x="270.0" y="120.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">編碼器</text>
+<text x="270.0" y="140.0" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">已凍結</text>
+<rect x="375.0" y="85.0" width="130.0" height="76.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#1baf7a" stroke-width="1.5"/>
+<rect x="375.0" y="85.0" width="130.0" height="76.0" fill="#1baf7a" fill-opacity="0.1" rx="8"/>
+<text x="440.0" y="120.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">潛在表示</text>
+<text x="440.0" y="140.0" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">64×64×4</text>
+<rect x="565.0" y="85.0" width="160.0" height="76.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#1baf7a" stroke-width="1.5"/>
+<rect x="565.0" y="85.0" width="160.0" height="76.0" fill="#1baf7a" fill-opacity="0.1" rx="8"/>
+<text x="645.0" y="120.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">加雜訊後的</text>
+<text x="645.0" y="140.0" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">潛在表示</text>
+<line x1="168.0" y1="123.0" x2="211.0" y2="123.0" stroke="#0b0b0b" stroke-width="2.2"/>
+<polygon points="211.0,123.0 200.0,128.0 200.0,118.0" fill="#0b0b0b"/>
+<line x1="328.0" y1="123.0" x2="371.0" y2="123.0" stroke="#0b0b0b" stroke-width="2.2"/>
+<polygon points="371.0,123.0 360.0,128.0 360.0,118.0" fill="#0b0b0b"/>
+<line x1="508.0" y1="123.0" x2="561.0" y2="123.0" stroke="#0b0b0b" stroke-width="2.2"/>
+<polygon points="561.0,123.0 550.0,128.0 550.0,118.0" fill="#0b0b0b"/>
+<text x="535" y="112" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">加噪</text>
+<text x="100" y="190" text-anchor="middle" font-size="14" font-weight="400" fill="#2a78d6">786,432 個數字</text>
+<text x="440" y="190" text-anchor="middle" font-size="14" font-weight="400" fill="#1baf7a">16,384 個數字</text>
+<text x="380" y="232" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">要處理的數字只剩 1/48。圖：Stable Diffusion 1 的設定</text>
+</g>
+<rect x="10" y="265" width="800" height="265" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="289" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">生成：不需要編碼器，從純雜訊開始</text>
+<g transform="translate(30,0)">
+<rect x="35.0" y="335.0" width="130.0" height="76.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#1baf7a" stroke-width="1.5"/>
+<rect x="35.0" y="335.0" width="130.0" height="76.0" fill="#1baf7a" fill-opacity="0.1" rx="8"/>
+<text x="100.0" y="370.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">純雜訊</text>
+<text x="100.0" y="390.0" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">64×64×4</text>
+<rect x="215.0" y="335.0" width="130.0" height="76.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#7c56c8" stroke-width="1.5"/>
+<rect x="215.0" y="335.0" width="130.0" height="76.0" fill="#7c56c8" fill-opacity="0.1" rx="8"/>
+<text x="280.0" y="370.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">去雜訊網路</text>
+<text x="280.0" y="390.0" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">U-Net 或 DiT</text>
+<rect x="395.0" y="335.0" width="110.0" height="76.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#6f6d68" stroke-width="1.5"/>
+<rect x="395.0" y="335.0" width="110.0" height="76.0" fill="#6f6d68" fill-opacity="0.1" rx="8"/>
+<text x="450.0" y="370.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">解碼器</text>
+<text x="450.0" y="390.0" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">已凍結</text>
+<rect x="565.0" y="335.0" width="160.0" height="76.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="565.0" y="335.0" width="160.0" height="76.0" fill="#2a78d6" fill-opacity="0.1" rx="8"/>
+<text x="645.0" y="370.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">新的圖像</text>
+<text x="645.0" y="390.0" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">512×512×3</text>
+<line x1="168.0" y1="373.0" x2="211.0" y2="373.0" stroke="#0b0b0b" stroke-width="2.2"/>
+<polygon points="211.0,373.0 200.0,378.0 200.0,368.0" fill="#0b0b0b"/>
+<line x1="348.0" y1="373.0" x2="391.0" y2="373.0" stroke="#0b0b0b" stroke-width="2.2"/>
+<polygon points="391.0,373.0 380.0,378.0 380.0,368.0" fill="#0b0b0b"/>
+<line x1="508.0" y1="373.0" x2="561.0" y2="373.0" stroke="#0b0b0b" stroke-width="2.2"/>
+<polygon points="561.0,373.0 550.0,378.0 550.0,368.0" fill="#0b0b0b"/>
+<path d="M 320 333 C 320 302 240 302 240 329" fill="none" stroke="#7c56c8" stroke-width="2.2"/>
+<line x1="240.0" y1="322.0" x2="240.0" y2="333.0" stroke="#7c56c8" stroke-width="2.2"/>
+<polygon points="240.0,333.0 235.0,322.0 245.0,322.0" fill="#7c56c8"/>
+<text x="350" y="322" text-anchor="start" font-size="13" font-weight="400" fill="#6f6d68">重複很多步</text>
+<rect x="200.0" y="452.0" width="160.0" height="54.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#eb6834" stroke-width="1.5"/>
+<rect x="200.0" y="452.0" width="160.0" height="54.0" fill="#eb6834" fill-opacity="0.1" rx="8"/>
+<text x="280.0" y="476.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">文字條件</text>
+<text x="280.0" y="496.0" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">CLIP 編碼</text>
+<line x1="280.0" y1="450.0" x2="280.0" y2="415.0" stroke="#eb6834" stroke-width="2.2"/>
+<polygon points="280.0,415.0 285.0,426.0 275.0,426.0" fill="#eb6834"/>
+<text x="380" y="484" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">每一步都用交叉注意力看文字</text>
+</g>
 </svg>

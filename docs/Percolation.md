@@ -453,7 +453,13 @@ $$P_\infty(p, L) = L^{-\beta/\nu} \tilde{P}\!\left[(p-p_c) L^{1/\nu}\right]$$
 
 $\tilde{P}$ 是普適縮放函數。**實驗/模擬方法**：畫 $P_\infty L^{\beta/\nu}$ vs $(p-p_c)L^{1/\nu}$，不同 $L$ 的曲線應塌縮到同一條——用於數值確定 $p_c$ 和臨界指數。
 
-![有限尺度縮放、SIR 相變曲線、網路滲流巨分量](figures/perc-scaling.svg)
+![有限尺度縮放前後的曲線，以及傳染病與隨機網路共用的相變曲線](figures/perc-scaling.svg)
+
+**已驗證**（ [`tools/basics/redraw.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw.py)）：正方格的格點滲流，邊長 32 到 256。縮放前，四條曲線最多相差 0.17；用 $\beta/\nu=5/48$、 $1/\nu=3/4$ 縮放後，最多相差 0.04。邊長有限，不會完全重合。
+
+最下面一格是 §6 與 §7 的比較：5 萬個節點的隨機網路，以及 5 萬人的傳染病（只算有爆發的），都落在 $S=1-e^{-kS}$ 上。
+
+**更正**：舊圖標題寫「有限尺度縮放」，圖裡其實沒有，這次補上。
 
 ---
 
