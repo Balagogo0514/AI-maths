@@ -1,67 +1,76 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
-<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
-<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">RSA 流程與小例子</text>
-<text x="141.0" y="42.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">p=61、q=53 → n=3233，φ=3120，e=17，d=2753</text>
-<rect x="18" y="52" width="246" height="25" rx="4" fill="#2a78d6" opacity="0.09" stroke="#2a78d6" stroke-width="0.9"/>
-<text x="26.0" y="63.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">產生金鑰</text>
-<text x="26.0" y="73.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#2a78d6">n=pq；d ≡ e⁻¹ (mod φ(n))</text>
-<rect x="18" y="82" width="246" height="25" rx="4" fill="#eb6834" opacity="0.09" stroke="#eb6834" stroke-width="0.9"/>
-<text x="26.0" y="93.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">加密</text>
-<text x="26.0" y="103.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#eb6834">c = mᵉ mod n；65 → 2790</text>
-<rect x="18" y="112" width="246" height="25" rx="4" fill="#1baf7a" opacity="0.09" stroke="#1baf7a" stroke-width="0.9"/>
-<text x="26.0" y="123.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">解密</text>
-<text x="26.0" y="133.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#1baf7a">m = cᵈ mod n；2790 → 65</text>
-<rect x="18" y="142" width="246" height="25" rx="4" fill="#7c56c8" opacity="0.09" stroke="#7c56c8" stroke-width="0.9"/>
-<text x="26.0" y="153.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">簽章</text>
-<text x="26.0" y="163.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#7c56c8">s = mᵈ mod n；驗證 sᵉ ≡ m (mod n)</text>
-<rect x="18" y="176" width="246" height="108" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
-<text x="141.0" y="190.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">已驗證</text>
-<text x="26.0" y="205.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 對 n=3233 的每一個 m 都還原（共 3233 個）</text>
-<text x="26.0" y="218.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">  其中 113 個 m 與 n 不互質，也成立</text>
-<text x="26.0" y="232.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 用 λ(n)=lcm(60,52)=780 得 d'=413，同樣成立</text>
-<text x="26.0" y="246.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 2048 位元：隨機訊息加解密還原</text>
-<text x="141.0" y="266.0" text-anchor="middle" font-size="5.7" font-weight="400" fill="#898781">還原的完整證明（中國剩餘定理）為記憶，沒有重做</text>
-<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">2048 位元的成本與填充</text>
-<text x="415.0" y="42.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">單次運算時間（這台機器）</text>
-<text x="298.0" y="62.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#0b0b0b">加密（e=65537）</text>
-<rect x="298.0" y="66" width="1.5" height="9" fill="#1baf7a" opacity="0.85"/>
-<text x="303.5" y="74.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#1baf7a">0.14 ms</text>
-<text x="298.0" y="90.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#0b0b0b">解密（中國剩餘定理）</text>
-<rect x="298.0" y="94" width="54.3" height="9" fill="#2a78d6" opacity="0.85"/>
-<text x="356.3" y="102.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#2a78d6">5.7 ms</text>
-<text x="298.0" y="118.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#0b0b0b">解密（一般）</text>
-<rect x="298.0" y="122" width="190.0" height="9" fill="#eb6834" opacity="0.85"/>
-<text x="492.0" y="130.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#eb6834">19.9 ms</text>
-<text x="415.0" y="146.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#0b0b0b">解密約為加密的 145 倍；CRT 比一般解密快 3.50 倍</text>
-<rect x="290" y="156" width="250" height="128" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
-<text x="415.0" y="170.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">OAEP / PSS（已驗證，用 cryptography 函式庫）</text>
-<text x="298.0" y="186.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 同一明文加密兩次 → 密文不同，都能解密</text>
-<text x="298.0" y="199.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 2048 位元、SHA-256 的 OAEP：最多 190 位元組</text>
-<text x="298.0" y="212.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">  （256 − 2×32 − 2），191 位元組被拒絕</text>
-<text x="298.0" y="225.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ PSS：驗證原訊息通過、竄改後失敗</text>
-<text x="298.0" y="238.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">  同訊息簽兩次 → 簽章不同</text>
-<text x="415.0" y="262.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#d94040">耗時隨機器與負載而變，只有倍數有意義</text>
-<text x="415.0" y="275.0" text-anchor="middle" font-size="5.7" font-weight="400" fill="#898781">（單次或少次平均，不是基準測試）</text>
-<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">課本 RSA 的缺陷與攻擊面</text>
-<rect x="566" y="38" width="236" height="104" rx="4" fill="#d94040" opacity="0.06" stroke="#d94040" stroke-width="0.9"/>
-<text x="684.0" y="52.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">已驗證（無填充的課本 RSA）</text>
-<text x="574.0" y="68.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 乘法同態：E(m₁)E(m₂) = E(m₁m₂)</text>
-<text x="574.0" y="83.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 確定性：同一明文永遠同一密文</text>
-<text x="574.0" y="98.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 原始簽章可偽造：s₁s₂ 是 m₁m₂ 的有效簽章</text>
-<text x="574.0" y="113.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ e=3 且訊息短：對密文開整數立方根即得明文</text>
-<text x="574.0" y="132.0" text-anchor="start" font-size="5.9" font-weight="700" fill="#0b0b0b">→ 實務必須用 OAEP（加密）與 PSS（簽章）</text>
-<rect x="566" y="150" width="236" height="60" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
-<text x="684.0" y="164.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">分解成本（Pollard rho，只是小規模）</text>
-<text x="574.0" y="178.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">n 為 24 位元約 0.02 ms；44 位元約 0.55 ms</text>
-<text x="574.0" y="191.0" text-anchor="start" font-size="5.6" font-weight="400" fill="#0b0b0b">約 35 倍；與 n 的四分之一次方相符（記憶：公式）</text>
-<text x="574.0" y="203.0" text-anchor="start" font-size="5.8" font-weight="700" fill="#d94040">不能外推到 2048 位元</text>
-<rect x="566" y="218" width="236" height="66" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
-<text x="684.0" y="231.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#0b0b0b">秀爾演算法的古典一半（已驗證）</text>
-<text x="574.0" y="245.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">n=15、a=7：階 r=4 → gcd 得 3 與 5</text>
-<text x="574.0" y="257.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">n=21、a=2：階 r=6 → gcd 得 7 與 3</text>
-<text x="574.0" y="269.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#0b0b0b">n=3233、a=3：階 r=260 → gcd 得 61 與 53</text>
-<text x="684.0" y="281.0" text-anchor="middle" font-size="5.7" font-weight="700" fill="#d94040">量子求階那一步我沒有模擬</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1430" width="820" height="1430" font-family="system-ui,sans-serif">
+<rect width="820" height="1430" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="230" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">小例子：公鑰上鎖，私鑰開鎖</text>
+<rect x="40.0" y="85.0" width="150.0" height="80.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="115.0" y="122.0" text-anchor="middle" font-size="22" font-weight="700" fill="#0b0b0b">65</text>
+<text x="115.0" y="146.0" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">訊息</text>
+<rect x="335.0" y="85.0" width="150.0" height="80.0" fill="#7c56c8" fill-opacity="0.1" rx="8" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="410.0" y="122.0" text-anchor="middle" font-size="22" font-weight="700" fill="#0b0b0b">2,790</text>
+<text x="410.0" y="146.0" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">密文</text>
+<rect x="630.0" y="85.0" width="150.0" height="80.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="705.0" y="122.0" text-anchor="middle" font-size="22" font-weight="700" fill="#0b0b0b">65</text>
+<text x="705.0" y="146.0" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">還原</text>
+<line x1="200.0" y1="125.0" x2="317.0" y2="125.0" stroke="#1baf7a" stroke-width="3"/>
+<path d="M325.0 125.0L313.1 130.3L313.1 119.7z" fill="#1baf7a"/>
+<text x="262" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#1baf7a">17 次方</text>
+<line x1="495.0" y1="125.0" x2="612.0" y2="125.0" stroke="#eb6834" stroke-width="3"/>
+<path d="M620.0 125.0L608.1 130.3L608.1 119.7z" fill="#eb6834"/>
+<text x="557" y="108" text-anchor="middle" font-size="15" font-weight="700" fill="#eb6834">2,753 次方</text>
+<text x="410" y="212" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">每次都除以 3,233 取餘數</text>
+<rect x="10" y="256" width="800" height="250" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="280" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">2,048 位元：解密比加密慢得多</text>
+<text x="208" y="331.0" text-anchor="end" font-size="15" font-weight="400" fill="#0b0b0b">加密</text>
+<rect x="220.0" y="310.0" width="3.0" height="32.0" fill="#1baf7a" fill-opacity="0.9" rx="3"/>
+<text x="232.0251256281407" y="331.0" text-anchor="start" font-size="15" font-weight="700" fill="#0b0b0b">0.14 毫秒</text>
+<text x="208" y="383.0" text-anchor="end" font-size="15" font-weight="400" fill="#0b0b0b">解密，用 p、q 加速</text>
+<rect x="220.0" y="362.0" width="123.2" height="32.0" fill="#2a78d6" fill-opacity="0.9" rx="3"/>
+<text x="352.16582914572865" y="383.0" text-anchor="start" font-size="15" font-weight="700" fill="#0b0b0b">5.7 毫秒</text>
+<text x="208" y="435.0" text-anchor="end" font-size="15" font-weight="400" fill="#0b0b0b">解密，直接算</text>
+<rect x="220.0" y="414.0" width="430.0" height="32.0" fill="#eb6834" fill-opacity="0.9" rx="3"/>
+<text x="659.0" y="435.0" text-anchor="start" font-size="15" font-weight="700" fill="#0b0b0b">19.9 毫秒</text>
+<text x="410" y="485" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">一台機器的量測，只看倍數</text>
+<rect x="10" y="522" width="800" height="430" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="546" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">課本版的 RSA 不能直接用</text>
+<text x="40" y="590" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">同一句話加密兩次</text>
+<text x="150" y="639" text-anchor="end" font-size="15" font-weight="400" fill="#0b0b0b">課本版</text>
+<rect x="170.0" y="610.0" width="170.0" height="46.0" fill="#d94040" fill-opacity="0.12" rx="6" stroke="#d94040" stroke-width="1.5"/>
+<text x="255" y="639" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">2790</text>
+<rect x="360.0" y="610.0" width="170.0" height="46.0" fill="#d94040" fill-opacity="0.12" rx="6" stroke="#d94040" stroke-width="1.5"/>
+<text x="445" y="639" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">2790</text>
+<text x="560" y="639" text-anchor="start" font-size="15" font-weight="700" fill="#d94040">一模一樣，看得出重複</text>
+<text x="150" y="701" text-anchor="end" font-size="15" font-weight="400" fill="#0b0b0b">加上填充</text>
+<rect x="170.0" y="672.0" width="170.0" height="46.0" fill="#1baf7a" fill-opacity="0.12" rx="6" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="255" y="701" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">密文甲</text>
+<rect x="360.0" y="672.0" width="170.0" height="46.0" fill="#1baf7a" fill-opacity="0.12" rx="6" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="445" y="701" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">密文乙</text>
+<text x="560" y="701" text-anchor="start" font-size="15" font-weight="700" fill="#1baf7a">每次不同</text>
+<text x="40" y="770" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">訊息短、用 3 次方加密</text>
+<rect x="170.0" y="795.0" width="63.0" height="34.0" fill="#eb6834" fill-opacity="0.9" rx="2"/>
+<rect x="170" y="795" width="400" height="34" fill="none" stroke="#999"/>
+<text x="585" y="817" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">n：2,048 位元</text>
+<text x="170" y="852" text-anchor="start" font-size="15" font-weight="400" fill="#d94040">m³ 只有約 333 位元，沒超過 n，直接開立方根就還原</text>
+<text x="40" y="900" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">兩個密文相乘</text>
+<text x="210" y="900" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">= 兩個訊息相乘後的密文，所以密文能被竄改</text>
+<text x="40" y="932" text-anchor="start" font-size="15" font-weight="700" fill="#1baf7a">實務一定要加填充：加密用 OAEP，簽章用 PSS</text>
+<rect x="10" y="968" width="800" height="430" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="992" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">Shor 演算法：找到「繞一圈幾步」，就能分解</text>
+<circle cx="210" cy="1185" r="105" fill="none" stroke="#c4c4bf" stroke-width="2"/>
+<circle cx="210.0" cy="1080.0" r="22" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="210.0" y="1085.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">1</text>
+<circle cx="315.0" cy="1185.0" r="22" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="315.0" y="1190.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">7</text>
+<circle cx="210.0" cy="1290.0" r="22" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="210.0" y="1295.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">4</text>
+<circle cx="105.0" cy="1185.0" r="22" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="105.0" y="1190.0" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">13</text>
+<text x="210" y="1180" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">每步乘 7</text>
+<text x="210" y="1204" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">除以 15 取餘數</text>
+<text x="210" y="1335" text-anchor="middle" font-size="17" font-weight="700" fill="#2a78d6">4 步繞一圈</text>
+<text x="400" y="1110" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">一圈 4 步，取一半：7² = 49</text>
+<text x="400" y="1154" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">49 − 1 = 48，和 15 的公因數是 3</text>
+<text x="400" y="1198" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">49 + 1 = 50，和 15 的公因數是 5</text>
+<text x="400" y="1242" text-anchor="start" font-size="18" font-weight="700" fill="#2a78d6">15 = 3 × 5</text>
+<text x="400" y="1300" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">數很大時，數不完一圈有幾步</text>
+<text x="400" y="1328" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">量子電腦只負責這一步</text>
 </svg>
