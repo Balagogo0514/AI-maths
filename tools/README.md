@@ -144,7 +144,7 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/zeta.py` 重算 [黎曼 zeta 函數](../docs/Zeta-Function.md) 的數字：級數、特殊值、Euler 乘積、質數定理、互質比例、前十個零點。需要 numpy、mpmath，約 1 秒；數字不符以非 0 結束。
 
-`python3 tools/basics/redraw3.py` 重算 9 張零散圖的數字（碎形、梯度下降、PDE、SVD、賽局、資訊論、複變函數、Transformer、激活函數），約 6 秒。`python3 tools/basics/counting.py` 重算 [組合數學](../docs/Combinatorics.md) 與 [生成函數](../docs/Generating-Functions.md) 的數字：排列組合、錯排、Catalan、骨牌、Ramsey 染色、找零錢、分拆數、zeta 分佈等，多為窮舉。只用標準函式庫，約 1 秒；數字不符以非 0 結束。
+`python3 tools/basics/collatz.py`、`collatz2.py`、`collatz3.py` 重算冰雹猜想三檔 32 張圖的數字與主要表格（需要 numpy、sympy、mpmath），各約 4、1、3 秒。`python3 tools/basics/redraw3.py` 重算 9 張零散圖的數字（碎形、梯度下降、PDE、SVD、賽局、資訊論、複變函數、Transformer、激活函數），約 6 秒。`python3 tools/basics/counting.py` 重算 [組合數學](../docs/Combinatorics.md) 與 [生成函數](../docs/Generating-Functions.md) 的數字：排列組合、錯排、Catalan、骨牌、Ramsey 染色、找零錢、分拆數、zeta 分佈等，多為窮舉。只用標準函式庫，約 1 秒；數字不符以非 0 結束。
 
 `python3 tools/basics/backprop.py` 重算 [反向傳播](../docs/Backpropagation.md) 與 [反向傳播與鏈式法則](../docs/Backpropagation-Chain-Rule.md) 的數字：小網路的梯度、自己寫的自動微分、RNN、二階導數、softmax 的溢位、SPSA、乘法順序與 20 層的梯度長度。需要 numpy、sympy，約 1 秒；數字不符以非 0 結束。
 

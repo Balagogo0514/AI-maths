@@ -1,103 +1,81 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
-<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
-<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">平均步數：6.952 ln n</text>
-<text x="141.0" y="42.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">E[τ] ≈ ln n / |μ|，μ = ½ ln(3/4)；z M(θ) = 1 的根</text>
-<line x1="46" y1="150" x2="262" y2="150" stroke="#898781" stroke-width="0.8"/>
-<line x1="46" y1="150" x2="46" y2="58" stroke="#898781" stroke-width="0.8"/>
-<line x1="43" y1="139.6" x2="262" y2="139.6" stroke="#eee" stroke-width="0.6"/>
-<text x="40.0" y="142.6" text-anchor="end" font-size="7" font-weight="400" fill="#898781">50</text>
-<line x1="43" y1="113.8" x2="262" y2="113.8" stroke="#eee" stroke-width="0.6"/>
-<text x="40.0" y="116.8" text-anchor="end" font-size="7" font-weight="400" fill="#898781">75</text>
-<line x1="43" y1="87.9" x2="262" y2="87.9" stroke="#eee" stroke-width="0.6"/>
-<text x="40.0" y="90.9" text-anchor="end" font-size="7" font-weight="400" fill="#898781">100</text>
-<line x1="46.0" y1="138.8" x2="262.0" y2="72.5" stroke="#eb6834" stroke-width="1.4" stroke-dasharray="5,3"/>
-<circle cx="45.6" cy="139.6" r="3.2" fill="#2a78d6"/>
-<circle cx="99.5" cy="123.4" r="3.2" fill="#2a78d6"/>
-<circle cx="153.5" cy="106.9" r="3.2" fill="#2a78d6"/>
-<circle cx="207.6" cy="90.4" r="3.2" fill="#2a78d6"/>
-<circle cx="261.6" cy="73.7" r="3.2" fill="#2a78d6"/>
-<text x="46.0" y="160.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">10³</text>
-<text x="100.0" y="160.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">10⁴</text>
-<text x="154.0" y="160.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">10⁵</text>
-<text x="208.0" y="160.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">10⁶</text>
-<text x="262.0" y="160.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">10⁷</text>
-<text x="154.0" y="170.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">n</text>
-<text x="49.0" y="56.0" text-anchor="start" font-size="7" font-weight="700" fill="#0b0b0b">藍：實測平均（每尺度 20000 個 n）　橘虛線：6.952 ln n</text>
-<rect x="18" y="176" width="246" height="108" rx="4" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="0.9"/>
-<text x="141.0" y="190.0" text-anchor="middle" font-size="7.8" font-weight="700" fill="#0b0b0b">T 到 1 的步數，n ∈ [N, 2N]，N = 10³ … 10⁷</text>
-<text x="141.0" y="203.0" text-anchor="middle" font-size="7.8" font-weight="700" fill="#1baf7a">相鄰尺度的斜率：6.80、6.93、6.93、6.97</text>
-<text x="141.0" y="216.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">預測 6.952 = 10.43 / 1.5（§5 標準映射的 10.43）</text>
-<text x="141.0" y="231.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">預測值比實測平均高約 1 步（常數項）</text>
-<text x="141.0" y="245.0" text-anchor="middle" font-size="8" font-weight="700" fill="#1baf7a">平均上吻合（隨機模型的 Laplace 型預測）</text>
-<text x="141.0" y="259.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">矩母函數 E[z^τ] ≈ n^(−θ(z))，θ 解 z·M(θ) = 1（推導，記憶）</text>
-<text x="141.0" y="272.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#d94040">只是數值吻合，不是證明；真實奇偶性並非獨立</text>
-<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">變異數：101.4 ln n</text>
-<text x="415.0" y="42.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">Var[τ] ≈ σ² ln n / |μ|³，σ² = 0.30174</text>
-<line x1="322" y1="150" x2="540" y2="150" stroke="#898781" stroke-width="0.8"/>
-<line x1="322" y1="150" x2="322" y2="58" stroke="#898781" stroke-width="0.8"/>
-<line x1="319" y1="133.1" x2="540" y2="133.1" stroke="#eee" stroke-width="0.6"/>
-<text x="316.0" y="136.1" text-anchor="end" font-size="7" font-weight="400" fill="#898781">750</text>
-<line x1="319" y1="116.2" x2="540" y2="116.2" stroke="#eee" stroke-width="0.6"/>
-<text x="316.0" y="119.2" text-anchor="end" font-size="7" font-weight="400" fill="#898781">1000</text>
-<line x1="319" y1="99.2" x2="540" y2="99.2" stroke="#eee" stroke-width="0.6"/>
-<text x="316.0" y="102.2" text-anchor="end" font-size="7" font-weight="400" fill="#898781">1250</text>
-<line x1="319" y1="82.3" x2="540" y2="82.3" stroke="#eee" stroke-width="0.6"/>
-<text x="316.0" y="85.3" text-anchor="end" font-size="7" font-weight="400" fill="#898781">1500</text>
-<line x1="322.0" y1="133.7" x2="540.0" y2="70.4" stroke="#eb6834" stroke-width="1.4" stroke-dasharray="5,3"/>
-<line x1="321.6" y1="136.4" x2="321.6" y2="135.5" stroke="#2a78d6" stroke-width="1.4"/>
-<circle cx="321.6" cy="136.0" r="3.2" fill="#2a78d6"/>
-<line x1="376.0" y1="125.7" x2="376.0" y2="124.5" stroke="#2a78d6" stroke-width="1.4"/>
-<circle cx="376.0" cy="125.1" r="3.2" fill="#2a78d6"/>
-<line x1="430.5" y1="110.1" x2="430.5" y2="108.7" stroke="#2a78d6" stroke-width="1.4"/>
-<circle cx="430.5" cy="109.4" r="3.2" fill="#2a78d6"/>
-<line x1="485.0" y1="94.4" x2="485.0" y2="92.6" stroke="#2a78d6" stroke-width="1.4"/>
-<circle cx="485.0" cy="93.5" r="3.2" fill="#2a78d6"/>
-<line x1="539.6" y1="81.3" x2="539.6" y2="79.2" stroke="#2a78d6" stroke-width="1.4"/>
-<circle cx="539.6" cy="80.3" r="3.2" fill="#2a78d6"/>
-<text x="322.0" y="160.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">10³</text>
-<text x="376.5" y="160.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">10⁴</text>
-<text x="431.0" y="160.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">10⁵</text>
-<text x="485.5" y="160.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">10⁶</text>
-<text x="540.0" y="160.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">10⁷</text>
-<text x="431.0" y="170.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">n</text>
-<text x="325.0" y="56.0" text-anchor="start" font-size="7" font-weight="700" fill="#0b0b0b">藍：實測變異數（±1 標準誤）　橘虛線：101.4 ln n</text>
-<rect x="290" y="176" width="250" height="108" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
-<text x="415.0" y="190.0" text-anchor="middle" font-size="7.8" font-weight="700" fill="#0b0b0b">實測 / 預測：0.956、0.892、0.912、0.927、0.914</text>
-<text x="415.0" y="203.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">（0.89 到 0.96 倍）</text>
-<text x="415.0" y="216.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1baf7a">相鄰尺度的斜率：70、101、102、85，預測 101.4</text>
-<text x="415.0" y="231.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">兩端的偏離與取樣誤差相當（斜率誤差約 ±9，估計）</text>
-<text x="415.0" y="245.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">sd：26.6（10³）到 39.1（10⁷）</text>
-<text x="415.0" y="259.0" text-anchor="middle" font-size="8" font-weight="700" fill="#1baf7a">變異數約在 10% 內吻合</text>
-<text x="415.0" y="272.0" text-anchor="middle" font-size="8" font-weight="700" fill="#d94040">數值吻合，不是證明</text>
-<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">指數增長率 = 收斂橫坐標</text>
-<text x="684.0" y="42.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">令 z = e^(−s)，Σ c_d z^d 的收斂橫坐標 = c_d 的指數增長率</text>
-<line x1="596" y1="150" x2="796" y2="150" stroke="#898781" stroke-width="0.8"/>
-<line x1="596" y1="150" x2="596" y2="58" stroke="#898781" stroke-width="0.8"/>
-<line x1="593" y1="128.0" x2="796" y2="128.0" stroke="#eee" stroke-width="0.6"/>
-<text x="590.0" y="131.0" text-anchor="end" font-size="7" font-weight="400" fill="#898781">0.20</text>
-<line x1="593" y1="106.0" x2="796" y2="106.0" stroke="#eee" stroke-width="0.6"/>
-<text x="590.0" y="109.0" text-anchor="end" font-size="7" font-weight="400" fill="#898781">0.25</text>
-<line x1="593" y1="84.0" x2="796" y2="84.0" stroke="#eee" stroke-width="0.6"/>
-<text x="590.0" y="87.0" text-anchor="end" font-size="7" font-weight="400" fill="#898781">0.30</text>
-<line x1="596" y1="113.0" x2="796" y2="113.0" stroke="#eb6834" stroke-width="1.3" stroke-dasharray="4,3"/>
-<text x="795.0" y="124.0" text-anchor="end" font-size="7.2" font-weight="700" fill="#eb6834">ln λ = 0.2341</text>
-<polyline points="596.0,89.4 600.4,117.8 604.9,68.0 609.3,105.4 613.8,89.4 618.2,132.7 622.7,120.9 627.1,127.7 631.6,94.4 636.0,120.9 640.4,113.0 644.9,120.7 649.3,112.4 653.8,117.2 658.2,111.5 662.7,112.8 667.1,109.0 671.6,115.4 676.0,115.5 680.4,112.1 684.9,112.6 689.3,111.6 693.8,111.4 698.2,113.6 702.7,114.8 707.1,113.1 711.6,112.5 716.0,112.0 720.4,113.1 724.9,113.9 729.3,113.2 733.8,112.5 738.2,112.9 742.7,113.5 747.1,113.4 751.6,113.2 756.0,112.8 760.4,113.0 764.9,112.8 769.3,112.8 773.8,113.1 778.2,113.1 782.7,113.0 787.1,113.1 791.6,112.9" fill="none" stroke="#2a78d6" stroke-width="1.6"/>
-<text x="596.0" y="160.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">10</text>
-<text x="640.4" y="160.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">20</text>
-<text x="684.9" y="160.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">30</text>
-<text x="729.3" y="160.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">40</text>
-<text x="773.8" y="160.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">50</text>
-<text x="696.0" y="170.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">深度 d</text>
-<text x="599.0" y="56.0" text-anchor="start" font-size="7.2" font-weight="700" fill="#0b0b0b">藍：ln(|L_(d+1)| / |L_d|)（反向樹層大小）</text>
-<rect x="566" y="176" width="236" height="108" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
-<text x="684.0" y="190.0" text-anchor="middle" font-size="7.8" font-weight="700" fill="#0b0b0b">d = 50…53：0.2339、0.2340、0.2342、0.2340</text>
-<text x="684.0" y="203.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1baf7a">§3.9 的 λ = (1 + √(7/3))/2，ln λ = 0.2341（吻合）</text>
-<text x="684.0" y="217.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">Σ_d |L_d| e^(−sd) 在 s &gt; 0.2341 收斂（已驗證）</text>
-<text x="684.0" y="231.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#0b0b0b">週期軌道：N_k = 2^k，ζ_T = 1/(1−2z) 極點在 z = ½</text>
-<text x="684.0" y="244.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">⇒ 橫坐標 s = ln 2（拓撲熵，§3.13、§3.19）</text>
-<text x="684.0" y="258.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">Laplace 方法 = Stirling（§3.9），通用</text>
-<text x="684.0" y="272.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#d94040">無已知結果把軌道或猜想本身連到 Laplace 變換</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1236" width="820" height="1236" font-family="system-ui,sans-serif">
+<rect width="820" height="1236" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="408.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">平均要走幾步：公式估得很準</text>
+<rect x="110" y="70" width="580" height="270" fill="white" stroke="#d0d0d0"/>
+<text x="102" y="318.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">40</text>
+<line x1="110.0" y1="313.0" x2="690.0" y2="313.0" stroke="#eee" stroke-width="1"/>
+<text x="102" y="264.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">60</text>
+<line x1="110.0" y1="259.0" x2="690.0" y2="259.0" stroke="#eee" stroke-width="1"/>
+<text x="102" y="210.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">80</text>
+<line x1="110.0" y1="205.0" x2="690.0" y2="205.0" stroke="#eee" stroke-width="1"/>
+<text x="102" y="156.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">100</text>
+<line x1="110.0" y1="151.0" x2="690.0" y2="151.0" stroke="#eee" stroke-width="1"/>
+<text x="102" y="102.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">120</text>
+<line x1="110.0" y1="97.0" x2="690.0" y2="97.0" stroke="#eee" stroke-width="1"/>
+<text x="136.36363636363637" y="362" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1,000</text>
+<text x="268.18181818181824" y="362" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1 萬</text>
+<text x="400.0" y="362" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10 萬</text>
+<text x="531.8181818181818" y="362" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">100 萬</text>
+<text x="663.6363636363636" y="362" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1,000 萬</text>
+<polyline fill="none" stroke="#d94040" stroke-width="2.2" opacity="1" points="123.2,288.4 676.8,106.9"/>
+<circle cx="136.4" cy="285.9" r="7" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="136.36363636363637" y="315.892" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">50</text>
+<circle cx="268.2" cy="243.7" r="7" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="268.18181818181824" y="273.664" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">66</text>
+<circle cx="400.0" cy="200.6" r="7" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="400.0" y="230.59900000000002" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">82</text>
+<circle cx="531.8" cy="157.5" r="7" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="531.8181818181818" y="187.48000000000002" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">98</text>
+<circle cx="663.6" cy="114.1" r="7" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="663.6363636363636" y="144.118" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">114</text>
+<text x="320.90909090909093" y="142.9" text-anchor="middle" font-size="16" font-weight="700" fill="#d94040">紅線：6.952 × ln n</text>
+<text x="410" y="396" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸是起點大小，每種取 2 萬個；奇數一次做完兩個動作</text>
+</g>
+<g transform="translate(0 -18.0)">
+<rect x="10" y="450" width="800" height="388.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="474" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">差異有多大：公式高估約一成</text>
+<text x="138" y="537.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">1,000</text>
+<rect x="150.0" y="515.0" width="171.0" height="34.0" fill="#2a78d6" fill-opacity="0.9" rx="3"/>
+<text x="329.9738562091503" y="537.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">707（公式的 96%）</text>
+<text x="138" y="587.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">1 萬</text>
+<rect x="150.0" y="565.0" width="209.9" height="34.0" fill="#2a78d6" fill-opacity="0.9" rx="3"/>
+<text x="368.90849673202615" y="587.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">868（公式的 89%）</text>
+<text x="138" y="637.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">10 萬</text>
+<rect x="150.0" y="615.0" width="266.0" height="34.0" fill="#2a78d6" fill-opacity="0.9" rx="3"/>
+<text x="425.01307189542484" y="637.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">1,100（公式的 91%）</text>
+<text x="138" y="687.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">100 萬</text>
+<rect x="150.0" y="665.0" width="322.8" height="34.0" fill="#2a78d6" fill-opacity="0.9" rx="3"/>
+<text x="481.84313725490193" y="687.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">1,335（公式的 93%）</text>
+<text x="138" y="737.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">1,000 萬</text>
+<rect x="150.0" y="715.0" width="370.0" height="34.0" fill="#2a78d6" fill-opacity="0.9" rx="3"/>
+<text x="529.0" y="737.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">1,530（公式的 91%）</text>
+<text x="410" y="790" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">長條是步數的變異數</text>
+<text x="410" y="816" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">公式把奇偶當成互不相干，實際上並不是</text>
+</g>
+<g transform="translate(0 -26.0)">
+<rect x="10" y="860" width="800" height="388.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="884" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">收斂的界線，就是成長有多快</text>
+<rect x="110" y="920" width="560" height="250" fill="white" stroke="#d0d0d0"/>
+<text x="102" y="1175.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">1</text>
+<line x1="110.0" y1="1170.0" x2="670.0" y2="1170.0" stroke="#eee" stroke-width="1"/>
+<text x="102" y="1091.6666666666667" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">百萬</text>
+<line x1="110.0" y1="1086.7" x2="670.0" y2="1086.7" stroke="#eee" stroke-width="1"/>
+<text x="102" y="1008.3333333333334" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">兆</text>
+<line x1="110.0" y1="1003.3" x2="670.0" y2="1003.3" stroke="#eee" stroke-width="1"/>
+<text x="102" y="925.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">百萬兆</text>
+<line x1="110.0" y1="920.0" x2="670.0" y2="920.0" stroke="#eee" stroke-width="1"/>
+<text x="110.0" y="1192" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="206.55172413793105" y="1192" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10</text>
+<text x="303.1034482758621" y="1192" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">20</text>
+<text x="399.65517241379314" y="1192" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">30</text>
+<text x="496.2068965517242" y="1192" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">40</text>
+<text x="592.7586206896551" y="1192" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">50</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="3.5" opacity="1" points="110.0,1170.0 119.7,1165.8 129.3,1161.6 139.0,1157.5 148.6,1153.3 158.3,1149.1 167.9,1144.9 177.6,1140.7 187.2,1136.6 196.9,1132.4 206.6,1128.2 216.2,1124.0 225.9,1119.8 235.5,1115.6 245.2,1111.5 254.8,1107.3 264.5,1103.1 274.1,1098.9 283.8,1094.7 293.4,1090.6 303.1,1086.4 312.8,1082.2 322.4,1078.0 332.1,1073.8 341.7,1069.7 351.4,1065.5 361.0,1061.3 370.7,1057.1 380.3,1052.9 390.0,1048.8 399.7,1044.6 409.3,1040.4 419.0,1036.2 428.6,1032.0 438.3,1027.8 447.9,1023.7 457.6,1019.5 467.2,1015.3 476.9,1011.1 486.6,1006.9 496.2,1002.8 505.9,998.6 515.5,994.4 525.2,990.2 534.8,986.0 544.5,981.9 554.1,977.7 563.8,973.5 573.4,969.3 583.1,965.1 592.8,961.0 602.4,956.8 612.1,952.6 621.7,948.4 631.4,944.2 641.0,940.0 650.7,935.9 660.3,931.7 670.0,927.5"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="3.5" opacity="1" points="110.0,1170.0 119.7,1170.0 129.3,1170.0 139.0,1170.0 148.6,1170.0 158.3,1165.8 167.9,1165.8 177.6,1161.6 187.2,1161.6 196.9,1159.2 206.6,1159.2 216.2,1157.5 225.9,1156.1 235.5,1154.1 245.2,1152.6 254.8,1150.8 264.5,1149.7 274.1,1148.4 283.8,1147.2 293.4,1145.5 303.1,1144.2 312.8,1142.8 322.4,1141.5 332.1,1140.1 341.7,1138.7 351.4,1137.3 361.0,1135.9 370.7,1134.4 380.3,1133.0 390.0,1131.6 399.7,1130.2 409.3,1128.8 419.0,1127.4 428.6,1125.9 438.3,1124.5 447.9,1123.1 457.6,1121.7 467.2,1120.3 476.9,1118.9 486.6,1117.5 496.2,1116.1 505.9,1114.7 515.5,1113.2 525.2,1111.8 534.8,1110.4 544.5,1109.0 554.1,1107.6 563.8,1106.2 573.4,1104.8 583.1,1103.4 592.8,1102.0 602.4,1100.5 612.1,1099.1 621.7,1097.7 631.4,1096.3 641.0,1094.9 650.7,1093.5 660.3,1092.1 670.0,1090.7"/>
+<text x="370.6896551724138" y="1000.5555555555555" text-anchor="middle" font-size="16" font-weight="700" fill="#eb6834">2-進位的週期點：每步 2 倍</text>
+<text x="515.5172413793103" y="1147.7777777777778" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">反向樹：每層 1.264 倍</text>
+<text x="410" y="1226" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸是步數，縱軸是個數（對數刻度）</text>
+</g>
 </svg>

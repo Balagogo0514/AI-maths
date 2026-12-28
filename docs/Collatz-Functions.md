@@ -4,7 +4,7 @@
 
 拆檔的原因：我觀察到單頁公式超過約 1800 個時，GitHub 會有大量公式顯示 "Unable to render expression"（這是觀察，不是官方說明），所以把第 3 章分成兩個檔案，每個檔案約 1000 到 1200 個公式。
 
-每節都標明「已驗證」或「記憶」，沒有關係就明說，並附一張圖示：Collatz 與 Riemann zeta 及動力 zeta、Dirichlet 級數、Möbius 函數、Lambert W、Gamma 函數、Euler 乘積、Selberg 跡公式、Hecke 算子、Ramanujan 求和、Mellin／Fourier／Laplace 變換、Gauss 求和、Bernoulli 多項式。
+每節都標明「已驗證」或「記憶」，沒有關係就明說，並附圖示（圖上的數字與主要表格由 [`tools/basics/collatz3.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/collatz3.py) 重算，已驗證；都是有限範圍的計算，不是證明）：Collatz 與 Riemann zeta 及動力 zeta、Dirichlet 級數、Möbius 函數、Lambert W、Gamma 函數、Euler 乘積、Selberg 跡公式、Hecke 算子、Ramanujan 求和、Mellin／Fourier／Laplace 變換、Gauss 求和、Bernoulli 多項式。
 
 ---
 
@@ -24,6 +24,7 @@
 - [3.24 Laplace 變換](#324-laplace-變換)
 - [3.25 Gauss 求和](#325-gauss-求和)
 - [3.26 Bernoulli 多項式](#326-bernoulli-多項式)
+- [更正紀錄](#更正紀錄)
 
 ---
 
@@ -66,7 +67,7 @@ $$
 
 **2. 對數密度與 $\zeta$ 在 $s=1$ 的極點**
 
-Tao（§7.1）用的是**對數密度**，定義為 $\frac1{\ln x}\sum_{n\in A,\,n\le x}\frac1n$ 的極限，與 $\zeta(s)=\sum n^{-s}$ 在 $s=1$ 的極點是同一個尺度：集合 $A$ 的 Dirichlet 級數在 $s\to1^+$ 的行為 $\sim\delta/(s-1)$， $\delta$ 就是它的密度（Abelian 方向，記憶）。例如與 6 互質的整數，Dirichlet 級數為 $\zeta(s)(1-2^{-s})(1-3^{-s})$，留數 $1/3$。我的環境沒有 mpmath，所以只做了部分和檢查： $\sum_{n\le10^6,\,\gcd(n,6)=1}1/n\,/\ln10^6=0.377$（偶數為 $0.496$，趨向 $1/2$），朝 $1/3$ 的收斂很慢（誤差約 $1/\ln x$），這只是相容，不算驗證。
+Tao（§7.1）用的是**對數密度**，定義為 $\frac1{\ln x}\sum_{n\in A,\,n\le x}\frac1n$ 的極限，與 $\zeta(s)=\sum n^{-s}$ 在 $s=1$ 的極點是同一個尺度：集合 $A$ 的 Dirichlet 級數在 $s\to1^+$ 的行為 $\sim\delta/(s-1)$， $\delta$ 就是它的密度（Abelian 方向，記憶）。例如與 6 互質的整數，Dirichlet 級數為 $\zeta(s)(1-2^{-s})(1-3^{-s})$，留數 $1/3$。我只做了部分和檢查： $\sum_{n\le10^6,\,\gcd(n,6)=1}1/n\,/\ln10^6=0.377$（偶數為 $0.496$，趨向 $1/2$），朝 $1/3$ 的收斂很慢（誤差約 $1/\ln x$），這只是相容，不算驗證。
 
 **3. Euler 因子 2 與 3：Syracuse 映射的像**
 
@@ -101,9 +102,9 @@ Tao（§7.1）用的是**對數密度**，定義為 $\frac1{\ln x}\sum_{n\in A,\
 | Euler 因子 2、3 | 像與 6 互質，初等事實 |
 | $\zeta$ 的零點、RH | 無已知關係； $\zeta_T$ 無零點，零點頻率的振盪未檢出（資訊量低） |
 
-![Riemann zeta 與動力 zeta：週期點、循環的 Euler 乘積、對數密度](figures/collatz-zeta.svg)
+![五個循環各貢獻一個因子；走 k 步回到自己的整數個數；對數密度的收斂](figures/collatz-zeta.svg)
 
-![ζ 的零點檢查：動力 zeta 的零點與極點、Dirichlet 級數的收斂域、b_N 的振盪掃描](figures/collatz-zeta-zeros.svg)
+![動力 zeta 的極點都在單位圓上；ζ 的零點在級數收斂範圍之外；零點頻率沒有訊號](figures/collatz-zeta-zeros.svg)
 
 ### 3.14 Dirichlet 級數
 
@@ -155,7 +156,7 @@ Dirichlet 級數有 Euler 乘積，需要係數是乘性的，但步數不是：
 | 平均停止時間 | $3.492$ 理想 vs $3.4816$ 實測 |
 | 乘性／Euler 乘積／ $L$ 函數 | 無（ $\text{steps}(15)\ne35,\,12$） |
 
-![Dirichlet 級數：反向樹的層級數分割 ζ(s)、停止時間分布與平均值、非乘性](figures/collatz-dirichlet.svg)
+![每層加起來離 ζ(2) 的缺口；第一次比自己小的步數分布；步數不能用因數拆開](figures/collatz-dirichlet.svg)
 
 ### 3.15 Möbius 函數
 
@@ -191,10 +192,12 @@ $\mu(n)\in\{-1,0,1\}$ 被認為「看起來像隨機符號」；Sarnak 猜想（
 
 | $N$ | $\sum\mu(n)(-1)^{\text{steps}(n)}$ | $\sum\mu(n)(-1)^{\sigma(n)}$ | 隨機游走 sd | Mertens $M(N)$ |
 |---|---|---|---|---|
-| $10^3$ | 9（ $+0.37$ sd） | $-21$（ $-0.85$ sd） | 25 | 1 |
-| $10^4$ | 102（ $+1.31$ sd） | $-134$（ $-1.72$ sd） | 78 | $-24$ |
-| $10^5$ | 143（ $+0.58$ sd） | $-139$（ $-0.56$ sd） | 247 | $-49$ |
-| $10^6$ | 925（ $+1.19$ sd） | 65（ $+0.08$ sd） | 780 | 211 |
+| $10^3$ | 10（ $+0.41$ sd） | $-21$（ $-0.85$ sd） | 25 | 2 |
+| $10^4$ | 103（ $+1.32$ sd） | $-134$（ $-1.72$ sd） | 78 | $-23$ |
+| $10^5$ | 144（ $+0.58$ sd） | $-139$（ $-0.56$ sd） | 247 | $-48$ |
+| $10^6$ | 926（ $+1.19$ sd） | 65（ $+0.08$ sd） | 780 | 212 |
+
+（第一欄與 $M(N)$ 含 $n=1$；停止時間從 $n=2$ 起算。）
 
 $N\ge10^3$ 的所有取樣點（每 5000 取一點）兩個和都落在 $\pm3$ sd 內（已驗證），沒有偵測到相關性。這與 Sarnak 猜想的精神一致，但那條猜想針對零熵系統，Collatz 的步數函數是否屬於可套用的範圍，我沒有把握（記憶，未查證）。所以這只是**數值觀察，不是定理**，也不能當作該猜想的實例。（順帶一提，Mertens 函數的 $M(x)=O(x^{1/2+\varepsilon})$ 等價於 Riemann 猜想，依記憶，見 [`Riemann-Hypothesis.md`](Riemann-Hypothesis.md)；這與 Collatz 無關。）
 
@@ -220,7 +223,7 @@ Möbius 函數的核心身分 $1/\zeta(s)=\sum\mu(n)n^{-s}$ 需要乘性的係�
 | $\mu$ 與 $\text{steps}$、 $\sigma$ 的隨機性 | 數值觀察， $N\le10^6$ 無相關，非定理 |
 | Syracuse 像的無平方比例 | 弱檢查，近乎平凡 |
 
-![Möbius 函數：恰好週期 k 的原始循環數、μ 與 Collatz 統計量的隨機游走對照、Syracuse 像的無平方比例](figures/collatz-mobius.svg)
+![扣掉重複後的循環個數；μ 和步數奇偶的部分和；沒有平方因數的比例](figures/collatz-mobius.svg)
 
 ### 3.16 Lambert W 函數
 
@@ -275,7 +278,7 @@ Collatz 的反向樹並不是「所有一元—二元樹」，而是**固定的�
 | 與 Cayley 樹的 $W$ | 結構不同，無關 |
 | 循環、軌道、停止時間 | 無已知關係 |
 
-![Lambert W 函數：S(N) 成本模型與擬合的 b、W 反解的誤差、W 的兩支與樹的半徑對照](figures/collatz-lambert.svg)
+![總步數公式的誤差；用 Lambert W 反解的誤差；W 的兩支](figures/collatz-lambert.svg)
 
 ### 3.17 Gamma 函數
 
@@ -308,7 +311,7 @@ $m=1$ 時，乘積隨 $s$ 只長 $\dfrac{\sqrt\pi}{\Gamma(2/3)}\,s^{1/6}=1.3089\
 
 兩個上界的 $\ln$ 的相對差約為 $s/m$（ $x=s/m$ 從 $10^{-3}$ 到 $4$ 都驗證過，介於 $0.3x$ 與 $1.1x$ 之間）。只有 $s\gtrsim m$ 時 Gamma 形式才明顯更緊；另外，近似式 $((m+2s)/m)^{1/6}$ 與 Gamma 閉式的最大相對差是 $1.2\times10^{-7}$（ $m=10^6+1$）。
 
-實際情形是 $n_{\min}>2^{68}$（§3.8 的假設）、 $k\ge2.78\times10^{10}$ 即 $s\approx1.7\times10^{10}$， $s/m\approx6\times10^{-11}$，所以兩個上界的 $\ln$ 只差約 $6\times10^{-11}$ 的比例（**估計**；雙精度的 `lgamma` 在 $10^{20}$ 的參數下相減會失真，所以我沒有直接算）。它是漂亮的閉式，但不會改變 §3.8 的結論。這是我自己的推導，是否有人這樣用過我沒查證。
+實際情形是 $n_{\min}>2^{68}$（§3.8 的假設；改用 2025 年的 $2^{71}$ 差別更小）、 $k\ge2.78\times10^{10}$ 即 $s\approx1.7\times10^{10}$， $s/m\approx6\times10^{-11}$，所以兩個上界的 $\ln$ 只差約 $6\times10^{-11}$ 的比例（**估計**；雙精度的 `lgamma` 在 $10^{20}$ 的參數下相減會失真，所以我沒有直接算）。它是漂亮的閉式，但不會改變 §3.8 的結論。這是我自己的推導，是否有人這樣用過我沒查證。
 
 **2. Gamma 當作階乘與二項係數的延拓（已在 §3.9 涵蓋）**
 
@@ -327,7 +330,7 @@ $\Gamma(s)\sum a_nn^{-s}=\int_0^\infty t^{s-1}\sum a_ne^{-nt}\,dt$ 可以套在 
 | Mellin 變換與 Gamma 因子 | 通用恆等式；Collatz 無函數方程，無作用 |
 | 軌道、停止時間 | 無已知關係 |
 
-![Gamma 函數：循環乘積的閉式與漸近式、Gamma 乘積與粗上界的比較、兩個上界的相對差](figures/collatz-gamma.svg)
+![循環乘積的實際最大值長得很慢；Gamma 精確值和粗略上界；實際情形沒有差別](figures/collatz-gamma.svg)
 
 ### 3.18 Euler 乘積
 
@@ -384,7 +387,7 @@ $p=5,\dots,23$ 的相對偏差（實測比例 $\times\,p-1$）絕對值都不超
 | 循環恆等式的乘積 | 對元素取乘積，不是 Euler 乘積 |
 | 步數 | 非乘性，無 Euler 乘積 |
 
-![Euler 乘積：Lyndon 字的 Euler 乘積、Syracuse 像被 p 整除的比例、像中質數個數對 3/ln m](figures/collatz-eulerprod.svg)
+![不重複的圈像質數；乘起來是 1/(1−2z)；被質數整除的比例；質數個數](figures/collatz-eulerprod.svg)
 
 ### 3.19 Selberg 跡公式
 
@@ -444,7 +447,7 @@ Selberg 的質測地線定理說，長度 $\le x$ 的原始閉測地線約有 $e
 | 循環乘數 | 整理成表，無譜的意義 |
 | 雙曲曲面、Laplacian、RH 類比 | 無（群是可解的，推論） |
 
-![Selberg 跡公式：位移的離散跡公式與譜、質軌道定理的類比、整數循環的乘數](figures/collatz-selberg.svg)
+![數圈和算特徵值得到同一個數；不重複的圈接近 2^k/k；五個循環的倍率](figures/collatz-selberg.svg)
 
 ### 3.20 Hecke 算子
 
@@ -466,10 +469,12 @@ $$
 
 | $p$ | $(LU_pa)_n\ne(U_pLa)_n$ 的比例 | $R$ 與 $U_p$ 不交換的比例 |
 |---|---|---|
-| 2 | $7122/15000$（約 $47\%$） | $9487/19999$（約 $47\%$） |
-| 3 | $1574/10000$（約 $16\%$） | $3142/19999$（約 $16\%$） |
-| 5 | $1887/6000$（約 $31\%$） | $3789/12000$（約 $32\%$） |
-| 7 | $683/4285$（約 $16\%$） | 未算 |
+| 2 | $\frac12$ | $\frac12$ |
+| 3 | $\frac16$ | $\frac16$ |
+| 5 | $\frac13$ | $\frac13$ |
+| 7 | $\frac16$（ $714/4285$） | 未算 |
+
+這裡的隨機數取得夠大（到 $10^{15}$），兩個不同的下標不會碰巧拿到相同的數。
 
 Hecke 代數是交換的，所以 $L$ 不在其中。原因在 $R$ 的移位 $n\mapsto(n-1)/3$：在 $q$-展開上，下標平移 $-1$ 不是模形式的運算（推論）。
 
@@ -502,7 +507,7 @@ $U_2$ 對應 $2^{-s}$ 因子，也就是 Euler 乘積在 $p=2$ 的因子： $F_{
 | 分支屬於 Hecke 陪集 | 對，但對任何本原整數矩陣都成立；Collatz 用奇偶性挑一個（近乎定義） |
 | 與模形式、 $L$ 函數的關係 | 無已知關係；無 Euler 乘積 |
 
-![Hecke 算子：分支是 Hecke 陪集的元素並由奇偶性挑出一個像、轉移算子與 U_p 不交換、Dirichlet 級數的角度](figures/collatz-hecke.svg)
+![從 7 出發的 12 個像只取 11；和 Hecke 算子不能交換的比例；問題出在減 1](figures/collatz-hecke.svg)
 
 ### 3.21 Ramanujan 求和
 
@@ -542,7 +547,7 @@ $$
 | Ramanujan 和 $c_q(n)$ | 2-進同餘類指示函數的標準展開，無 Collatz 特有資訊 |
 | 與猜想的關係 | 無已知關係 |
 
-![Ramanujan 求和：正規化值與分支不動點、層級和 S_d 的比值、Ramanujan 和與 2-進同餘類](figures/collatz-ramanujan.svg)
+![1+2+4+… 在 2-進位裡等於 −1；每層總和越來越大；Ramanujan 和拼出 8 的倍數](figures/collatz-ramanujan.svg)
 
 ### 3.22 Mellin 變換
 
@@ -604,7 +609,7 @@ $$
 | 反向樹的 $2^{-1}+3\cdot\frac16=1$ | 代數恆等式，依賴均勻假設 |
 | 更新定理 $F_d(1)\to1/a$ | 試過，深度不足，無結論 |
 
-![Mellin 變換：伸縮的矩函數、軌道最大值的尾巴、Mellin–Perron 與更新定理的嘗試](figures/collatz-mellin.svg)
+![倍率 s 次方的平均在 0 和 1 都是 1；衝到 x 倍高的機會約 0.82/x；每層 1/n 總和沒有結論](figures/collatz-mellin.svg)
 
 ### 3.23 Fourier 變換
 
@@ -665,7 +670,7 @@ $$
 | 整個延拓的頻譜 | 只有 $0,\pm\tfrac12$ |
 | 與猜想本身 | 沒有證明；Tao 的方法只給「幾乎所有」 |
 
-![Fourier 變換：Syr^K 的穩態與 TV 距離、steps(n) 的 dyadic 譜線、轉移算子在頻率空間](figures/collatz-fourier.svg)
+![除以 27 的餘數走 3 步就定型；步數的頻譜；倒著走在頻率上的樣子](figures/collatz-fourier.svg)
 
 ### 3.24 Laplace 變換
 
@@ -717,7 +722,7 @@ Laplace 方法（對形如 $\int e^{-nf}$ 的積分取極值點）就是 Stirlin
 | Laplace 方法 | = Stirling，通用 |
 | 與猜想本身 | 無已知關係 |
 
-![Laplace 變換：首次通過時間的平均與變異數、反向樹層大小的指數增長率](figures/collatz-laplace.svg)
+![平均步數；步數的變異數；週期點和反向樹的成長](figures/collatz-laplace.svg)
 
 ### 3.25 Gauss 求和
 
@@ -764,7 +769,7 @@ Gauss 和在 $L$ 函數的函數方程裡當根數（記憶）。Collatz 的層�
 | 三角形數當起點 | 無特殊性（已驗證，約 0.8 個標準誤） |
 | 與猜想本身 | 無已知關係 |
 
-![Gauss 求和：單位群的階、二次 Gauss 和與巧合、三角形數當 Collatz 起點](figures/collatz-gauss.svg)
+![乘 2 走遍、乘 3 只走一半；更大的模數；三角形數當起點](figures/collatz-gauss.svg)
 
 ### 3.26 Bernoulli 多項式
 
@@ -814,4 +819,13 @@ $$
 | Faulhaber 同餘類和 | 精確恆等式，已驗證，通用 |
 | 與猜想本身 | 無已知關係 |
 
-![Bernoulli 多項式：加倍映射轉移算子的本徵函數、同餘類的正規化和、Faulhaber 同餘類和](figures/collatz-bernpoly.svg)
+![Bernoulli 多項式做一次加倍等比縮小；同餘類的正規化和；有限和的精確公式](figures/collatz-bernpoly.svg)
+
+---
+
+## 更正紀錄
+
+重算圖表時改正了兩張表：
+
+- §3.15： $\sum\mu(n)(-1)^{\text{steps}(n)}$ 與 $M(N)$ 原本漏了 $n=1$ 那一項，每格少 $1$（ $M(10^3)$ 應為 $2$，不是 $1$）。結論不變。
+- §3.20：原本的比例是 $47\%,16\%,31\%,16\%$，正確是 $\frac12,\frac16,\frac13,\frac16$。最可能的原因是舊程式的隨機數範圍太小，有些不同的位置碰巧相等而被算成「相同」（推測，舊程式沒有留下）。結論不變。
