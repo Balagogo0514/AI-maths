@@ -1,99 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
-<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
-<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">定義：ζ(s) = Σ 1/nˢ</text>
-<text x="141.0" y="42.0" text-anchor="middle" font-size="7.0" font-weight="400" fill="#898781">實部大於 1 時收斂；s 可以是複數</text>
-<text x="18.0" y="60.0" text-anchor="start" font-size="6.8" font-weight="700" fill="#0b0b0b">對 n ≤ N 求和，逼近 ζ(2) 與 ζ(3)（已驗證）</text>
-<text x="34.0" y="74.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#898781">N</text>
-<text x="112.0" y="74.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#2a78d6">s = 2（→ 1.6449340668）</text>
-<text x="212.0" y="74.0" text-anchor="middle" font-size="6.2" font-weight="700" fill="#1baf7a">s = 3（→ 1.2020569032）</text>
-<rect x="18" y="80" width="246" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
-<text x="34.0" y="91.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">10</text>
-<text x="112.0" y="91.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#2a78d6">1.5497677312</text>
-<text x="212.0" y="91.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#1baf7a">1.1975319857</text>
-<rect x="18" y="97" width="246" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
-<text x="34.0" y="108.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">100</text>
-<text x="112.0" y="108.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#2a78d6">1.6349839002</text>
-<text x="212.0" y="108.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#1baf7a">1.2020074007</text>
-<rect x="18" y="114" width="246" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
-<text x="34.0" y="125.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">1,000</text>
-<text x="112.0" y="125.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#2a78d6">1.6439345667</text>
-<text x="212.0" y="125.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#1baf7a">1.2020564037</text>
-<rect x="18" y="131" width="246" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
-<text x="34.0" y="142.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">10,000</text>
-<text x="112.0" y="142.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#2a78d6">1.6448340718</text>
-<text x="212.0" y="142.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#1baf7a">1.2020568982</text>
-<rect x="18" y="148" width="246" height="15" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
-<text x="34.0" y="159.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#0b0b0b">1,000,000</text>
-<text x="112.0" y="159.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#2a78d6">1.6449330668</text>
-<text x="212.0" y="159.0" text-anchor="middle" font-size="6.5" font-weight="700" fill="#1baf7a">1.2020569032</text>
-<text x="141.0" y="176.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">s = 1 時是調和級數：發散，但像對數一樣緩慢</text>
-<text x="24.0" y="193.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">到 100 項</text>
-<text x="96.0" y="193.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#d94040">Σ 1/n = 5.1874</text>
-<text x="190.0" y="193.0" text-anchor="start" font-size="6.4" font-weight="400" fill="#898781">ln N + γ = 5.1824</text>
-<text x="24.0" y="207.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">到 10,000 項</text>
-<text x="96.0" y="207.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#d94040">Σ 1/n = 9.7876</text>
-<text x="190.0" y="207.0" text-anchor="start" font-size="6.4" font-weight="400" fill="#898781">ln N + γ = 9.7876</text>
-<text x="24.0" y="221.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#0b0b0b">到 1,000,000 項</text>
-<text x="96.0" y="221.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#d94040">Σ 1/n = 14.3927</text>
-<text x="190.0" y="221.0" text-anchor="start" font-size="6.4" font-weight="400" fill="#898781">ln N + γ = 14.3927</text>
-<rect x="18" y="230" width="246" height="54" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
-<text x="141.0" y="243.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#0b0b0b">收斂的條件（記憶）：實部大於 1</text>
-<text x="141.0" y="256.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#0b0b0b">s = 1 是 ζ 延拓後唯一的極點；發散速度就是 ln N</text>
-<text x="141.0" y="269.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">γ = 0.5772156649… 是 Euler–Mascheroni 常數</text>
-<text x="141.0" y="280.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
-<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">特殊值：偶數點與 π 有關</text>
-<text x="415.0" y="42.0" text-anchor="middle" font-size="7.0" font-weight="400" fill="#898781">數值與 π 的冪對照（已驗證，25 位精度）</text>
-<rect x="290" y="52" width="250" height="26" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
-<text x="296.0" y="63.0" text-anchor="start" font-size="7.6" font-weight="700" fill="#0b0b0b">ζ(2)</text>
-<text x="332.0" y="63.0" text-anchor="start" font-size="7.2" font-weight="700" fill="#2a78d6">1.6449340668</text>
-<text x="536.0" y="63.0" text-anchor="end" font-size="7.0" font-weight="700" fill="#0b0b0b">= π²/6</text>
-<text x="296.0" y="74.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#898781">巴塞爾問題</text>
-<rect x="290" y="82" width="250" height="26" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
-<text x="296.0" y="93.0" text-anchor="start" font-size="7.6" font-weight="700" fill="#0b0b0b">ζ(4)</text>
-<text x="332.0" y="93.0" text-anchor="start" font-size="7.2" font-weight="700" fill="#2a78d6">1.0823232337</text>
-<text x="536.0" y="93.0" text-anchor="end" font-size="7.0" font-weight="700" fill="#0b0b0b">= π⁴/90</text>
-<rect x="290" y="112" width="250" height="26" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
-<text x="296.0" y="123.0" text-anchor="start" font-size="7.6" font-weight="700" fill="#0b0b0b">ζ(6)</text>
-<text x="332.0" y="123.0" text-anchor="start" font-size="7.2" font-weight="700" fill="#2a78d6">1.0173430620</text>
-<text x="536.0" y="123.0" text-anchor="end" font-size="7.0" font-weight="700" fill="#0b0b0b">= π⁶/945</text>
-<rect x="290" y="142" width="250" height="26" rx="4" fill="#2a78d6" opacity="0.07" stroke="#2a78d6" stroke-width="0.9"/>
-<text x="296.0" y="153.0" text-anchor="start" font-size="7.6" font-weight="700" fill="#0b0b0b">ζ(8)</text>
-<text x="332.0" y="153.0" text-anchor="start" font-size="7.2" font-weight="700" fill="#2a78d6">1.0040773562</text>
-<text x="536.0" y="153.0" text-anchor="end" font-size="7.0" font-weight="700" fill="#0b0b0b">= π⁸/9450</text>
-<rect x="290" y="172" width="250" height="26" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
-<text x="296.0" y="183.0" text-anchor="start" font-size="7.6" font-weight="700" fill="#0b0b0b">ζ(3)</text>
-<text x="332.0" y="183.0" text-anchor="start" font-size="7.2" font-weight="700" fill="#eb6834">1.2020569032</text>
-<text x="536.0" y="183.0" text-anchor="end" font-size="7.0" font-weight="700" fill="#0b0b0b">Apéry 常數</text>
-<text x="296.0" y="194.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#898781">是否為 π 的冪的有理倍？沒有已知的這種式子（記憶）</text>
-<rect x="290" y="206" width="250" height="78" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
-<text x="415.0" y="219.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">偶數點 ζ(2n) 是 π^(2n) 的有理倍（記憶：Bernoulli 數公式）</text>
-<text x="415.0" y="232.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#0b0b0b">奇數點 ζ(3)、ζ(5)…沒有這樣的公式（記憶）</text>
-<text x="415.0" y="245.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#0b0b0b">ζ(3) 是無理數（Apéry 1978，記憶）</text>
-<text x="415.0" y="259.0" text-anchor="middle" font-size="6.3" font-weight="400" fill="#898781">數值驗證只涵蓋 ζ(2)、ζ(4)、ζ(6)、ζ(8) 與 π 冪的等式</text>
-<text x="415.0" y="272.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
-<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">級數 vs 完整函數</text>
-<rect x="566" y="42" width="236" height="22" rx="4" fill="#d94040" opacity="0.08" stroke="#d94040" stroke-width="0.9"/>
-<text x="572.0" y="52.0" text-anchor="start" font-size="7.0" font-weight="700" fill="#0b0b0b">原級數</text>
-<text x="572.0" y="61.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#d94040">Re s 大於 1 才收斂</text>
-<rect x="566" y="68" width="236" height="22" rx="4" fill="#1baf7a" opacity="0.08" stroke="#1baf7a" stroke-width="0.9"/>
-<text x="572.0" y="78.0" text-anchor="start" font-size="7.0" font-weight="700" fill="#0b0b0b">延拓後的 ζ</text>
-<text x="572.0" y="87.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#1baf7a">整個複平面，只有 s = 1 一個極點（記憶）</text>
-<rect x="566" y="94" width="236" height="22" rx="4" fill="#2a78d6" opacity="0.08" stroke="#2a78d6" stroke-width="0.9"/>
-<text x="572.0" y="104.0" text-anchor="start" font-size="7.0" font-weight="700" fill="#0b0b0b">ζ(0) = −1/2</text>
-<text x="572.0" y="113.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#2a78d6">-0.5（已驗證）</text>
-<rect x="566" y="120" width="236" height="22" rx="4" fill="#2a78d6" opacity="0.08" stroke="#2a78d6" stroke-width="0.9"/>
-<text x="572.0" y="130.0" text-anchor="start" font-size="7.0" font-weight="700" fill="#0b0b0b">ζ(−1) = −1/12</text>
-<text x="572.0" y="139.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#2a78d6">-0.0833333333（已驗證）</text>
-<rect x="566" y="146" width="236" height="22" rx="4" fill="#2a78d6" opacity="0.08" stroke="#2a78d6" stroke-width="0.9"/>
-<text x="572.0" y="156.0" text-anchor="start" font-size="7.0" font-weight="700" fill="#0b0b0b">ζ(−2) = 0</text>
-<text x="572.0" y="165.0" text-anchor="start" font-size="6.3" font-weight="700" fill="#2a78d6">平凡零點（已驗證）</text>
-<rect x="566" y="178" width="236" height="106" rx="4" fill="#d94040" opacity="0.06" stroke="#d94040" stroke-width="0.9"/>
-<text x="684.0" y="192.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#0b0b0b">「1+2+3+… = −1/12」是常見誤解</text>
-<text x="684.0" y="206.0" text-anchor="middle" font-size="6.7" font-weight="400" fill="#0b0b0b">級數發散；−1/12 是延拓後 ζ(−1) 的值</text>
-<text x="684.0" y="220.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">（詳見 Analytic-Continuation.md §5）</text>
-<text x="684.0" y="236.0" text-anchor="middle" font-size="6.7" font-weight="700" fill="#0b0b0b">ζ 指延拓後的整個函數，不是那個級數</text>
-<text x="684.0" y="252.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">延拓與零點的細節見下兩張圖與其他筆記</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1200" width="820" height="1200" font-family="system-ui,sans-serif">
+<rect width="820" height="1200" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="400" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">s 大於 1 會停下來；s = 1 一直長，只是很慢</text>
+<rect x="70" y="60" width="560" height="280" fill="white" stroke="#d0d0d0"/>
+<line x1="70.0" y1="340.0" x2="630.0" y2="340.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="65" y="343.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<line x1="70.0" y1="246.7" x2="630.0" y2="246.7" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="65" y="249.66666666666669" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">5</text>
+<line x1="70.0" y1="153.3" x2="630.0" y2="153.3" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="65" y="156.33333333333334" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">10</text>
+<line x1="70.0" y1="60.0" x2="630.0" y2="60.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="65" y="63.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">15</text>
+<polyline fill="none" stroke="#d94040" stroke-width="3.5" opacity="1" points="70.0,321.3 98.1,312.0 114.5,305.8 126.2,301.1 135.2,297.4 142.6,294.3 148.9,291.6 154.3,289.3 159.1,287.2 163.3,285.3 167.2,283.6 170.7,282.1 174.0,280.6 177.0,279.3 182.4,276.9 184.8,275.8 187.2,274.8 189.4,273.8 193.4,272.0 195.3,271.1 198.8,269.5 202.1,268.1 205.1,266.7 207.9,265.4 210.5,264.2 212.9,263.1 215.3,262.1 218.5,260.6 221.5,259.2 224.3,258.0 226.9,256.8 230.2,255.3 233.2,253.9 236.0,252.6 238.6,251.4 241.6,250.1 244.5,248.8 247.1,247.5 250.1,246.2 252.8,244.9 255.4,243.7 258.3,242.4 261.3,241.1 264.1,239.8 266.7,238.6 269.7,237.2 272.6,235.9 275.2,234.7 278.2,233.3 280.9,232.0 283.7,230.7 286.5,229.5 289.4,228.2 292.2,226.9 295.1,225.5 297.8,224.3 300.7,223.0 303.6,221.6 306.3,220.4 309.1,219.1 311.9,217.8 314.7,216.5 317.6,215.2 320.4,213.9 323.3,212.6 326.1,211.3 328.9,210.0 331.7,208.7 334.5,207.4 337.3,206.1 340.1,204.8 342.9,203.5 345.8,202.2 348.6,200.9 351.4,199.6 354.2,198.3 357.0,197.0 359.8,195.7 362.6,194.5 365.5,193.2 368.3,191.9 371.1,190.6 373.9,189.3 376.7,188.0 379.5,186.7 382.3,185.4 385.2,184.1 388.0,182.8 390.8,181.5 393.6,180.2 396.4,178.9 399.2,177.6 402.1,176.3 404.9,175.0 407.7,173.7 410.5,172.4 413.3,171.1 416.1,169.8 418.9,168.5 421.8,167.2 424.6,165.9 427.4,164.6 430.2,163.3 433.0,162.1 435.8,160.8 438.6,159.5 441.5,158.2 444.3,156.9 447.1,155.6 449.9,154.3 452.7,153.0 455.5,151.7 458.3,150.4 461.2,149.1 464.0,147.8 466.8,146.5 469.6,145.2 472.4,143.9 475.2,142.6 478.0,141.3 480.9,140.0 483.7,138.7 486.5,137.4 489.3,136.1 492.1,134.8 494.9,133.5 497.7,132.2 500.6,130.9 503.4,129.7 506.2,128.4 509.0,127.1 511.8,125.8 514.6,124.5 517.4,123.2 520.3,121.9 523.1,120.6 525.9,119.3 528.7,118.0 531.5,116.7 534.3,115.4 537.1,114.1 539.9,112.8 542.8,111.5 545.6,110.2 548.4,108.9 551.2,107.6 554.0,106.3 556.8,105.0 559.6,103.7 562.5,102.4 565.3,101.1 568.1,99.8 570.9,98.6 573.7,97.3 576.5,96.0 579.3,94.7 582.2,93.4 585.0,92.1 587.8,90.8 590.6,89.5 593.4,88.2 596.2,86.9 599.0,85.6 601.9,84.3 604.7,83.0 607.5,81.7 610.3,80.4 613.1,79.1 615.9,77.8 618.7,76.5 621.6,75.2 624.4,73.9 627.2,72.6 630.0,71.3"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="3.5" opacity="1" points="70.0,321.3 98.1,316.7 114.5,314.6 126.2,313.4 135.2,312.7 142.6,312.2 148.9,311.8 154.3,311.5 159.1,311.3 163.3,311.1 167.2,310.9 170.7,310.8 174.0,310.7 177.0,310.6 182.4,310.4 184.8,310.4 187.2,310.3 189.4,310.3 193.4,310.2 195.3,310.1 198.8,310.1 202.1,310.0 205.1,309.9 207.9,309.9 210.5,309.9 212.9,309.8 215.3,309.8 218.5,309.8 221.5,309.7 224.3,309.7 226.9,309.7 230.2,309.7 233.2,309.6 236.0,309.6 238.6,309.6 241.6,309.6 244.5,309.5 247.1,309.5 250.1,309.5 252.8,309.5 255.4,309.5 258.3,309.5 261.3,309.5 264.1,309.4 266.7,309.4 269.7,309.4 272.6,309.4 275.2,309.4 278.2,309.4 280.9,309.4 283.7,309.4 286.5,309.4 289.4,309.4 292.2,309.4 295.1,309.4 297.8,309.4 300.7,309.4 303.6,309.4 306.3,309.3 309.1,309.3 311.9,309.3 314.7,309.3 317.6,309.3 320.4,309.3 323.3,309.3 326.1,309.3 328.9,309.3 331.7,309.3 334.5,309.3 337.3,309.3 340.1,309.3 342.9,309.3 345.8,309.3 348.6,309.3 351.4,309.3 354.2,309.3 357.0,309.3 359.8,309.3 362.6,309.3 365.5,309.3 368.3,309.3 371.1,309.3 373.9,309.3 376.7,309.3 379.5,309.3 382.3,309.3 385.2,309.3 388.0,309.3 390.8,309.3 393.6,309.3 396.4,309.3 399.2,309.3 402.1,309.3 404.9,309.3 407.7,309.3 410.5,309.3 413.3,309.3 416.1,309.3 418.9,309.3 421.8,309.3 424.6,309.3 427.4,309.3 430.2,309.3 433.0,309.3 435.8,309.3 438.6,309.3 441.5,309.3 444.3,309.3 447.1,309.3 449.9,309.3 452.7,309.3 455.5,309.3 458.3,309.3 461.2,309.3 464.0,309.3 466.8,309.3 469.6,309.3 472.4,309.3 475.2,309.3 478.0,309.3 480.9,309.3 483.7,309.3 486.5,309.3 489.3,309.3 492.1,309.3 494.9,309.3 497.7,309.3 500.6,309.3 503.4,309.3 506.2,309.3 509.0,309.3 511.8,309.3 514.6,309.3 517.4,309.3 520.3,309.3 523.1,309.3 525.9,309.3 528.7,309.3 531.5,309.3 534.3,309.3 537.1,309.3 539.9,309.3 542.8,309.3 545.6,309.3 548.4,309.3 551.2,309.3 554.0,309.3 556.8,309.3 559.6,309.3 562.5,309.3 565.3,309.3 568.1,309.3 570.9,309.3 573.7,309.3 576.5,309.3 579.3,309.3 582.2,309.3 585.0,309.3 587.8,309.3 590.6,309.3 593.4,309.3 596.2,309.3 599.0,309.3 601.9,309.3 604.7,309.3 607.5,309.3 610.3,309.3 613.1,309.3 615.9,309.3 618.7,309.3 621.6,309.3 624.4,309.3 627.2,309.3 630.0,309.3"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="3.5" opacity="1" points="70.0,321.3 98.1,319.0 114.5,318.3 126.2,318.0 135.2,317.9 142.6,317.8 148.9,317.7 154.3,317.7 159.1,317.7 163.3,317.6 167.2,317.6 170.7,317.6 174.0,317.6 177.0,317.6 182.4,317.6 184.8,317.6 187.2,317.6 189.4,317.6 193.4,317.6 195.3,317.6 198.8,317.6 202.1,317.6 205.1,317.6 207.9,317.6 210.5,317.6 212.9,317.6 215.3,317.6 218.5,317.6 221.5,317.6 224.3,317.6 226.9,317.6 230.2,317.6 233.2,317.6 236.0,317.6 238.6,317.6 241.6,317.6 244.5,317.6 247.1,317.6 250.1,317.6 252.8,317.6 255.4,317.6 258.3,317.6 261.3,317.6 264.1,317.6 266.7,317.6 269.7,317.6 272.6,317.6 275.2,317.6 278.2,317.6 280.9,317.6 283.7,317.6 286.5,317.6 289.4,317.6 292.2,317.6 295.1,317.6 297.8,317.6 300.7,317.6 303.6,317.6 306.3,317.6 309.1,317.6 311.9,317.6 314.7,317.6 317.6,317.6 320.4,317.6 323.3,317.6 326.1,317.6 328.9,317.6 331.7,317.6 334.5,317.6 337.3,317.6 340.1,317.6 342.9,317.6 345.8,317.6 348.6,317.6 351.4,317.6 354.2,317.6 357.0,317.6 359.8,317.6 362.6,317.6 365.5,317.6 368.3,317.6 371.1,317.6 373.9,317.6 376.7,317.6 379.5,317.6 382.3,317.6 385.2,317.6 388.0,317.6 390.8,317.6 393.6,317.6 396.4,317.6 399.2,317.6 402.1,317.6 404.9,317.6 407.7,317.6 410.5,317.6 413.3,317.6 416.1,317.6 418.9,317.6 421.8,317.6 424.6,317.6 427.4,317.6 430.2,317.6 433.0,317.6 435.8,317.6 438.6,317.6 441.5,317.6 444.3,317.6 447.1,317.6 449.9,317.6 452.7,317.6 455.5,317.6 458.3,317.6 461.2,317.6 464.0,317.6 466.8,317.6 469.6,317.6 472.4,317.6 475.2,317.6 478.0,317.6 480.9,317.6 483.7,317.6 486.5,317.6 489.3,317.6 492.1,317.6 494.9,317.6 497.7,317.6 500.6,317.6 503.4,317.6 506.2,317.6 509.0,317.6 511.8,317.6 514.6,317.6 517.4,317.6 520.3,317.6 523.1,317.6 525.9,317.6 528.7,317.6 531.5,317.6 534.3,317.6 537.1,317.6 539.9,317.6 542.8,317.6 545.6,317.6 548.4,317.6 551.2,317.6 554.0,317.6 556.8,317.6 559.6,317.6 562.5,317.6 565.3,317.6 568.1,317.6 570.9,317.6 573.7,317.6 576.5,317.6 579.3,317.6 582.2,317.6 585.0,317.6 587.8,317.6 590.6,317.6 593.4,317.6 596.2,317.6 599.0,317.6 601.9,317.6 604.7,317.6 607.5,317.6 610.3,317.6 613.1,317.6 615.9,317.6 618.7,317.6 621.6,317.6 624.4,317.6 627.2,317.6 630.0,317.6"/>
+<text x="300" y="110" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">s = 1：還在長，沒有盡頭</text>
+<text x="640" y="76.38666666666666" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">14.39</text>
+<text x="640" y="303.29333333333335" text-anchor="start" font-size="16" font-weight="700" fill="#eb6834">s = 2：1.645</text>
+<text x="640" y="331.56266666666664" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">s = 3：1.202</text>
+<text x="70.0" y="362" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<text x="163.33333333333331" y="362" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10</text>
+<text x="256.66666666666663" y="362" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">100</text>
+<text x="350.0" y="362" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1,000</text>
+<text x="443.3333333333333" y="362" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1 萬</text>
+<text x="536.6666666666667" y="362" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10 萬</text>
+<text x="630.0" y="362" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">100 萬</text>
+<text x="350" y="390" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">加了幾項；縱軸是總和</text>
+<rect x="10" y="426" width="800" height="350" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="450" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">s 越大，離終點的距離縮得越快</text>
+<rect x="130" y="480" width="560" height="230" fill="white" stroke="#d0d0d0"/>
+<line x1="130.0" y1="489.8" x2="690.0" y2="489.8" stroke="#999" stroke-width="1"/>
+<text x="122" y="494.7872340425532" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">1</text>
+<line x1="130.0" y1="489.8" x2="690.0" y2="489.8" stroke="#eee" stroke-width="1"/>
+<text x="122" y="568.1914893617021" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">千分之一</text>
+<line x1="130.0" y1="563.2" x2="690.0" y2="563.2" stroke="#eee" stroke-width="1"/>
+<text x="122" y="641.5957446808511" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">百萬分之一</text>
+<line x1="130.0" y1="636.6" x2="690.0" y2="636.6" stroke="#eee" stroke-width="1"/>
+<text x="122" y="715.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">十億分之一</text>
+<line x1="130.0" y1="710.0" x2="690.0" y2="710.0" stroke="#eee" stroke-width="1"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="3" opacity="1" points="130.0,494.4 270.0,514.8 410.0,538.8 550.0,563.2 690.0,587.7"/>
+<circle cx="130.0" cy="494.4" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="270.0" cy="514.8" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="410.0" cy="538.8" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="550.0" cy="563.2" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="690.0" cy="587.7" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="3" opacity="1" points="130.0,506.8 270.0,547.1 410.0,595.1 550.0,644.0 690.0,692.9"/>
+<circle cx="130.0" cy="506.8" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="270.0" cy="547.1" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="410.0" cy="595.1" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="550.0" cy="644.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="690.0" cy="692.9" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="700" y="592.6595744680851" text-anchor="start" font-size="16" font-weight="700" fill="#eb6834">s = 2</text>
+<text x="700" y="697.8723404255319" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">s = 3</text>
+<text x="130.0" y="732" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<text x="270.0" y="732" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10</text>
+<text x="410.0" y="732" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">100</text>
+<text x="550.0" y="732" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1,000</text>
+<text x="690.0" y="732" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">1 萬</text>
+<text x="410" y="760" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">加了幾項；縱軸是還差多少</text>
+<rect x="10" y="792" width="800" height="390" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="816" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">偶數點都和 π 的次方有關；ζ(3) 還沒有人找到這種式子</text>
+<rect x="50.0" y="845.0" width="110.0" height="50.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="105.0" y="876.0" text-anchor="middle" font-size="19" font-weight="700" fill="#0b0b0b">ζ(2)</text>
+<text x="180" y="876" text-anchor="middle" font-size="20" font-weight="400" fill="#0b0b0b">=</text>
+<rect x="200.0" y="845.0" width="320.0" height="50.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="360.0" y="876.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">π² ÷ 6</text>
+<text x="560" y="876" text-anchor="start" font-size="18" font-weight="400" fill="#0b0b0b">1.644934…</text>
+<rect x="50.0" y="909.0" width="110.0" height="50.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="105.0" y="940.0" text-anchor="middle" font-size="19" font-weight="700" fill="#0b0b0b">ζ(4)</text>
+<text x="180" y="940" text-anchor="middle" font-size="20" font-weight="400" fill="#0b0b0b">=</text>
+<rect x="200.0" y="909.0" width="320.0" height="50.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="360.0" y="940.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">π⁴ ÷ 90</text>
+<text x="560" y="940" text-anchor="start" font-size="18" font-weight="400" fill="#0b0b0b">1.082323…</text>
+<rect x="50.0" y="973.0" width="110.0" height="50.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="105.0" y="1004.0" text-anchor="middle" font-size="19" font-weight="700" fill="#0b0b0b">ζ(6)</text>
+<text x="180" y="1004" text-anchor="middle" font-size="20" font-weight="400" fill="#0b0b0b">=</text>
+<rect x="200.0" y="973.0" width="320.0" height="50.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="360.0" y="1004.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">π⁶ ÷ 945</text>
+<text x="560" y="1004" text-anchor="start" font-size="18" font-weight="400" fill="#0b0b0b">1.017343…</text>
+<rect x="50.0" y="1037.0" width="110.0" height="50.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="105.0" y="1068.0" text-anchor="middle" font-size="19" font-weight="700" fill="#0b0b0b">ζ(8)</text>
+<text x="180" y="1068" text-anchor="middle" font-size="20" font-weight="400" fill="#0b0b0b">=</text>
+<rect x="200.0" y="1037.0" width="320.0" height="50.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="360.0" y="1068.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">π⁸ ÷ 9450</text>
+<text x="560" y="1068" text-anchor="start" font-size="18" font-weight="400" fill="#0b0b0b">1.004077…</text>
+<rect x="50.0" y="1101.0" width="110.0" height="50.0" fill="#eb6834" fill-opacity="0.1" rx="8" stroke="#eb6834" stroke-width="1.5"/>
+<text x="105.0" y="1132.0" text-anchor="middle" font-size="19" font-weight="700" fill="#0b0b0b">ζ(3)</text>
+<text x="180" y="1132" text-anchor="middle" font-size="20" font-weight="400" fill="#0b0b0b">=</text>
+<rect x="200.0" y="1101.0" width="320.0" height="50.0" fill="#eb6834" fill-opacity="0.1" rx="8" stroke="#eb6834" stroke-width="1.5"/>
+<text x="360.0" y="1132.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">沒有已知的這種式子（記憶）</text>
+<text x="560" y="1132" text-anchor="start" font-size="18" font-weight="400" fill="#0b0b0b">1.202057…</text>
 </svg>

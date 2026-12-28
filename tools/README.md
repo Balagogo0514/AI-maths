@@ -142,6 +142,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/continuation.py` 重算 [解析延拓](../docs/Analytic-Continuation.md) 的數字：重新展開、Γ 與 ζ 的值、函數方程式、零點計數、顯式公式、Mertens 函數、多值與缺項級數。需要 numpy、mpmath，約 7 秒；數字不符以非 0 結束。
 
+`python3 tools/basics/zeta.py` 重算 [黎曼 zeta 函數](../docs/Zeta-Function.md) 的數字：級數、特殊值、Euler 乘積、質數定理、互質比例、前十個零點。需要 numpy、mpmath，約 1 秒；數字不符以非 0 結束。
+
 `python3 tools/basics/primes.py` 重算 [質數理論](../docs/Prime-Theory.md) 的數字：質數計數、特殊質數、RSA、Diffie–Hellman、橢圓曲線、Shor 的理想輸出。需要 numpy、sympy、mpmath（有 cryptography 會多檢查填充），約 5 秒；數字不符以非 0 結束。
 
 `python3 tools/basics/kvcache.py` 重算 KV Cache 筆記：cache 大小、分頁的浪費、前綴重用、批次排程、超長上下文、分塊 softmax。需要 numpy，不到 1 秒；數字不符以非 0 結束。
