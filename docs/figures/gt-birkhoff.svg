@@ -79,7 +79,7 @@
 <rect x="738.7" y="160.0" width="34" height="34" rx="5" fill="#1baf7a" fill-opacity="0.000" stroke="#e6e6e6"/>
 <text x="755.6666666666667" y="182.0" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">0</text>
 <text x="500" y="236" text-anchor="middle" font-size="13" font-weight="700" fill="#0b0b0b">排列矩陣的加權平均，權重總和是 1</text>
-<text x="410" y="260" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">每列每行的總和一直相等，所以每一步都找得到下一個排列矩陣</text>
+<text x="410" y="260" text-anchor="middle" font-size="12.5" font-weight="400" fill="#6f6d68">每列每欄的總和一直相等，所以每一步都找得到下一個排列矩陣</text>
 <rect x="10" y="286" width="800" height="262" fill="white" rx="8" stroke="#e0e0e0"/>
 <text x="410" y="310" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② Sinkhorn：溫度越低，越接近最好的排列（顏色越深，數值越大）</text>
 <rect x="40.0" y="338.0" width="29" height="29" rx="5" fill="#2a78d6" fill-opacity="0.163" stroke="#e6e6e6"/>

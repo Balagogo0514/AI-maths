@@ -34,7 +34,7 @@
 <text x="250" y="538" text-anchor="start" font-size="12.5" font-weight="700" fill="#d94040">1.1×10¹⁹ 年</text>
 <text x="26" y="568" text-anchor="start" font-size="12.5" font-weight="700" fill="#0b0b0b">10¹⁸ 次</text>
 <text x="250" y="568" text-anchor="start" font-size="12.5" font-weight="700" fill="#d94040">1.1×10¹³ 年</text>
-<text x="26" y="614" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">宇宙年齡約 1.4×10¹⁰ 年（記憶），所以即使每秒 10¹⁸ 次運算，也差上千倍。</text>
+<text x="26" y="614" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">宇宙年齡約 1.4×10¹⁰ 年（記憶），所以即使每秒 10¹⁸ 次運算，也要約 770 倍的宇宙年齡。</text>
 <text x="26" y="640" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">這只是通用攻擊的成本；專用攻擊與量子電腦是下面兩格。</text>
 <rect x="10" y="710" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
 <text x="410" y="734" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 什麼情況下不難？</text>

@@ -113,7 +113,7 @@
 <text x="616.7847900390625" y="608" text-anchor="start" font-size="11.5" font-weight="700" fill="#eb6834">模擬 0.247</text>
 <rect x="500" y="616" width="110.0" height="14" fill="#6f6d68" opacity="0.88"/>
 <text x="618.0" y="628" text-anchor="start" font-size="11.5" font-weight="400" fill="#6f6d68">公式 0.250</text>
-<text x="430" y="640" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">公式 (1−γ)/(3−2γ) 是我記得的（Eyal–Sirer）</text>
+<text x="430" y="647" text-anchor="start" font-size="11" font-weight="400" fill="#6f6d68">公式 (1−γ)/(3−2γ) 是我記得的（Eyal–Sirer）</text>
 <rect x="18" y="666" width="384" height="150" rx="5" fill="#d94040" opacity="0.07" stroke="#d94040" stroke-width="1"/>
 <text x="30" y="688" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">三明治攻擊（x·y=k 池，手續費 0.3%）</text>
 <text x="30" y="708" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">受害者換 100 X：正常得 90.7 Y；被夾得 64.0 Y（差 29.5%）</text>

@@ -211,5 +211,5 @@
 <text x="655" y="859" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">輸入一句，輸出一句</text>
 <text x="655" y="899" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">適合</text>
 <text x="655" y="921" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">翻譯、摘要</text>
-<text x="400" y="960" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">方格：第幾列的詞，看得到第幾行的詞。右邊的輸出還會再看整段輸入</text>
+<text x="400" y="960" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">方格：第幾列的詞，看得到第幾欄的詞。右邊的輸出還會再看整段輸入</text>
 </svg>
