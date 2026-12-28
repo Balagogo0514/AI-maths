@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" font-family="system-ui,sans-serif">
+<rect width="820" height="430" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="410" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">分界線有無限多條，梯度下降自己挑了「離兩邊最遠」的</text>
+<rect x="50" y="55" width="480" height="335" fill="white" stroke="#d0d0d0"/>
+<line x1="290.0" y1="55.0" x2="290.0" y2="390.0" stroke="#999" stroke-width="1"/>
+<line x1="50.0" y1="222.5" x2="530.0" y2="222.5" stroke="#999" stroke-width="1"/>
+<circle cx="438.6" cy="94.1" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="456.1" cy="222.9" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="415.8" cy="104.6" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="384.1" cy="211.2" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="328.9" cy="65.9" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="383.1" cy="138.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="376.9" cy="128.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="485.1" cy="202.4" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="417.0" cy="175.2" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="344.9" cy="180.4" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="420.6" cy="95.7" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="470.3" cy="145.4" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="353.8" cy="118.4" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="419.4" cy="145.4" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="374.1" cy="150.9" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="497.8" cy="85.3" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="470.4" cy="118.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="403.9" cy="144.5" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="425.7" cy="129.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="405.9" cy="179.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="204.8" cy="315.2" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="193.8" cy="307.3" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="187.3" cy="279.8" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="189.9" cy="272.9" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="122.7" cy="354.3" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="158.6" cy="234.4" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="127.3" cy="337.2" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="251.0" cy="361.8" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="137.6" cy="316.6" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="133.4" cy="326.0" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="203.2" cy="292.1" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="167.6" cy="366.2" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="191.9" cy="293.8" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="166.4" cy="267.5" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="172.8" cy="301.4" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="177.0" cy="328.4" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="124.5" cy="354.0" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="198.8" cy="326.2" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="167.4" cy="256.2" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="232.2" cy="314.5" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="328.9" cy="255.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="251.1" cy="203.0" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<line x1="404.5" y1="389.9" x2="175.5" y2="55.1" stroke="#b8c0c8" stroke-width="2.5"/>
+<line x1="370.2" y1="390.0" x2="209.8" y2="55.0" stroke="#7c56c8" stroke-width="2.5"/>
+<line x1="299.2" y1="389.6" x2="280.8" y2="55.4" stroke="#d94040" stroke-width="2.5"/>
+<line x1="290.0" y1="389.9" x2="290.0" y2="55.1" stroke="#0b0b0b" stroke-width="2.5" stroke-dasharray="7 5"/>
+<line x1="560.0" y1="95.0" x2="590.0" y2="95.0" stroke="#b8c0c8" stroke-width="3"/>
+<text x="600" y="100" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">走 1 步</text>
+<line x1="560.0" y1="123.0" x2="590.0" y2="123.0" stroke="#7c56c8" stroke-width="3"/>
+<text x="600" y="128" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">走 100 步</text>
+<line x1="560.0" y1="151.0" x2="590.0" y2="151.0" stroke="#d94040" stroke-width="3"/>
+<text x="600" y="156" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">走 10 萬步</text>
+<line x1="560.0" y1="179.0" x2="590.0" y2="179.0" stroke="#0b0b0b" stroke-width="3"/>
+<text x="600" y="184" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">最大間隔（虛線）</text>
+<text x="560" y="225" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">沒有人叫它這樣選，</text>
+<text x="560" y="250" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">訓練目標裡也沒寫</text>
+<text x="560" y="275" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68"></text>
+<text x="560" y="300" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">和最大間隔的夾角：</text>
+<text x="560" y="325" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">34° → 26° → 3°</text>
+<text x="560" y="350" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68"></text>
+<text x="560" y="375" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">越走越慢</text>
+</svg>

@@ -124,6 +124,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/sampling.py` 重算 [抽樣與變分推論](../docs/Sampling-Variational.md) 標「已驗證」的敘述：蒙地卡羅誤差、重要性抽樣、Metropolis 步伐、R-hat、Gibbs、Langevin 偏差、HMC、平均場、ELBO、EM、梯度雜訊、投機解碼。需要 numpy、scipy，約 4 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
+`python3 tools/basics/learning.py` 重算 [學習理論](../docs/Learning-Theory.md) 標「已驗證」的敘述：Hoeffding、挑選的代價、直線的分法數、Rademacher、偏差與變異、交叉驗證、隨機標籤、雙重下降、良性過擬合、最短解與最大間隔、分布改變。需要 numpy、scipy，約 6 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
+
 `python3 tools/basics/shortest_path.py` 重算 [最短路徑](../docs/Shortest-Path.md) 標「已驗證」的敘述：Dijkstra、Bellman–Ford 與窮舉比對，A* 看過的格數、Johnson、對偶下界、Viterbi、換匯負循環、旅行推銷員、貪心走法的成績。只用 Python 標準庫，約 1 秒；數字不符以非 0 結束。各段共用同一串亂數，調換順序會改變數字。
 
 ### 流程圖（tools/mermaid/）

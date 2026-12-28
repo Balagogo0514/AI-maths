@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 400" width="820" height="400" font-family="system-ui,sans-serif">
+<rect width="820" height="400" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="380" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">雙重下降：特徵數和資料數相等時最糟</text>
+<rect x="70" y="60" width="480" height="280" fill="white" stroke="#d0d0d0"/>
+<line x1="70.0" y1="329.2" x2="550.0" y2="329.2" stroke="#999" stroke-width="1"/>
+<polyline fill="none" stroke="#d94040" stroke-width="3" opacity="1" points="70.0,329.8 132.8,332.0 195.6,331.4 258.4,325.2 295.1,311.1 321.2,281.0 331.9,246.3 336.8,214.4 341.4,70.1 345.8,207.5 350.0,241.9 357.9,270.4 378.1,301.4 404.2,317.1 440.9,321.8 487.2,322.6 550.0,321.6"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="3" opacity="1" points="70.0,330.3 132.8,332.8 195.6,334.5 258.4,334.8 295.1,333.0 321.2,332.2 331.9,331.8 336.8,331.5 341.4,330.9 345.8,330.5 350.0,330.3 357.9,329.8 378.1,329.1 404.2,328.1 440.9,326.0 487.2,324.0 550.0,321.9"/>
+<line x1="341.4" y1="340.0" x2="341.4" y2="60.0" stroke="#6f6d68" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="70.0" y="357" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">5</text>
+<text x="195.59105982190025" y="357" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">20</text>
+<text x="341.39776495547505" y="357" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">100</text>
+<text x="440.92632507724477" y="357" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">300</text>
+<text x="550.0" y="357" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">1,000</text>
+<text x="62" y="333.2307692307692" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">1</text>
+<text x="62" y="225.53846153846155" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">10</text>
+<text x="62" y="117.84615384615384" text-anchor="end" font-size="12" font-weight="400" fill="#6f6d68">100</text>
+<line x1="575.0" y1="95.0" x2="605.0" y2="95.0" stroke="#d94040" stroke-width="3"/>
+<text x="615" y="100" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">不加正則</text>
+<line x1="575.0" y1="123.0" x2="605.0" y2="123.0" stroke="#2a78d6" stroke-width="3"/>
+<text x="615" y="128" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">加 L2 正則</text>
+<text x="575" y="165" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">橫軸：用幾個特徵</text>
+<text x="575" y="187" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">縱軸：新資料的誤差</text>
+<text x="575" y="209" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">（都是對數刻度）</text>
+<text x="575" y="231" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68"></text>
+<text x="575" y="253" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">虛線：資料有 100 筆</text>
+<text x="575" y="275" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68"></text>
+<text x="575" y="297" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">過了虛線又降下來，</text>
+<text x="575" y="319" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">但加了正則，山峰</text>
+<text x="575" y="341" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">根本不會出現</text>
+</svg>
