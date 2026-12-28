@@ -165,7 +165,7 @@ $$
 
 各手段可以疊加，但倍數不能直接相乘，品質、延遲與實作成本的代價也各不相同（記憶）。
 
-![KV cache 的記憶體帳：一個請求的大小隨上下文長度成長、一個節點能同時放幾個請求、把 cache 壓小的手段](figures/kv-memory-budget.svg)
+![13 萬 token 的對話要存多少、對話越長能同時服務的人越少，以及把 cache 變小的做法](figures/kv-memory-budget.svg)
 
 ## 6. 對不同 Attention 形式的影響
 
@@ -203,7 +203,7 @@ KV cache 最直接服務的就是 decoder 裡的 causal self-attention。
 
 ### 7.3 Paged Attention
 
-> 標示「（已驗證）」的，是我用小程式實際檢查過的結果；「（記憶）」是依印象整理、沒有查證的說法；標「玩具」的數字是我假設分布算出來的示範，不是實測。
+> 標示「（已驗證）」的，是我用小程式實際檢查過的結果；「（記憶）」是依印象整理、沒有查證的說法；標「玩具」的數字是我假設分布算出來的示範，不是實測。數字可以用 [kvcache.py](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/kvcache.py) 重算（§5.1、§12.7 至 §12.9、§15.3 也是），隨機模擬可能差零點幾個百分點。
 
 **一句話**：KV cache 是「要存什麼」（每層每個 token 的 `K` 與 `V`），Paged Attention 是「怎麼存、怎麼讀」：用分頁的方式管理這塊記憶體，並讓 attention 能讀不連續的區塊。它不改變 attention 的數學，也不減少 cache 的內容，減少的是**浪費**，並讓**共享**變容易。
 
@@ -220,7 +220,7 @@ KV cache 最直接服務的就是 decoder 裡的 causal self-attention。
 - attention 的 kernel 依 block table 去讀不連續的區塊。
 - 這個做法是 vLLM 的作者提出的（記憶，我沒有查證論文的細節）。
 
-**它不改變什麼（已驗證）**：§12.8 的小例子（8 維、block 大小 4）：兩個請求放在同一個 batch，各自依自己的 block table 讀取 `K/V`，結果與各自單獨算的最大差是 `2.2e-16`；若 table 誤指到別人的 block，輸出差 `1.30`。所以「分頁」只是儲存與定址的方式，算出來的注意力相同。
+**它不改變什麼（已驗證）**：§12.8 的小例子（8 維、block 大小 4）：兩個請求放在同一個 batch，各自依自己的 block table 讀取 `K/V`，結果與各自單獨算的差小於 `1e-14`；若 table 誤指到別人的 block，輸出差 `1.39`。所以「分頁」只是儲存與定址的方式，算出來的注意力相同。
 
 **它帶來什麼**：
 
@@ -258,7 +258,7 @@ block 小，浪費少，但 table 與管理成本高；block 大，table 小，�
 | Paged Attention | 減少浪費、易於共享（管理方式） |
 | Flash Attention（§15） | 減少 attention 計算的記憶體讀寫（計算方式） |
 
-![Paged Attention：連續預留與分頁的對比、block 大小的取捨、共享前綴與 copy-on-write](figures/kv-paged-attention.svg)
+![預留整段與分塊領取的浪費、塊的大小與浪費比例，以及四個版本共用同一個開頭](figures/kv-paged-attention.svg)
 
 細節與相關主題見 §5.1（記憶體帳）、§12.4（beam search）、§12.7（跨請求 prefix caching）、§12.8（多請求同時服務）。
 
@@ -469,8 +469,8 @@ $$
 **為什麼前綴可以重用（已驗證）**：在 causal attention 下，位置 `i` 的 `K/V` 只取決於 token `1..i`，與後面接什麼無關。我用一個隨機權重的 2 層因果 Transformer（維度 16，numpy 小例子，不是真實 LLM）檢查：
 
 - 前綴 40 個 token，後面接兩種不同的後綴（15 個與 25 個 token）：前綴的 `K/V` 在兩層都完全相同（最大差 0.0）。
-- 只改第 20 個 token：位置小於 20 的 `K/V` 在兩層都不變（差 0.0）；位置 20 以後，第 2 層的 `K/V` 每個位置都改變（每個位置的最大差至少 0.019）。第 1 層後面的位置不變，因為第 1 層的 `K/V` 只取決於自己的 token 與位置，但更深的層會變，所以實際上要從第一個不同的位置起整段重算。
-- 拿掉 causal mask（雙向注意力）：第 1 層的前綴 `K` 仍相同，但第 2 層的前綴 `K` 就差到 2.05，前綴無法重用（對應 §6.2）。
+- 只改第 20 個 token：位置小於 20 的 `K/V` 在兩層都不變（差 0.0）；位置 20 以後，第 2 層的 `K/V` 每個位置都改變（每個位置的最大差至少 0.011）。第 1 層後面的位置不變，因為第 1 層的 `K/V` 只取決於自己的 token 與位置，但更深的層會變，所以實際上要從第一個不同的位置起整段重算。
+- 拿掉 causal mask（雙向注意力）：第 1 層的前綴 `K` 仍相同，但第 2 層的前綴 `K` 就差到 0.83，前綴無法重用（對應 §6.2）。
 
 所以重用的條件是：
 
@@ -488,7 +488,7 @@ $$
 
 **共享與寫入（記憶）**：區塊用引用計數管理：多個序列可以指向同一個物理 block，這正是 §7.3 的分頁式管理提供的間接層；需要寫入共享 block 時（例如分叉後各自續寫）採 copy-on-write；沒有請求在用的 block 先留著，下個請求可能命中，記憶體不足時再依 LRU 之類的策略淘汰。
 
-![跨請求的 prefix caching：共用前綴的 block、因果注意力下前綴 K 與後綴無關的驗證、成本的算術例子](figures/kv-prefix-caching.svg)
+![相同開頭直接重用、改中間一個 token 後面全部要重算，以及重用省下的計算與空間](figures/kv-prefix-caching.svg)
 
 **效益的算術例子**（算術，不是實測）：
 
@@ -522,8 +522,8 @@ $$
 
 系統把顯存切成固定大小的 block，每個請求有自己的 block table（邏輯 block → 物理 block）。我用一個小例子驗證：8 維、block 大小 4，請求 A 有 11 個 token（block 0、3、5），請求 B 有 7 個 token（block 1、2），block 在池子裡交錯排列。
 
-- 兩個請求放在同一個 batch，各自依自己的 block table 讀取 `K/V` 算 attention，結果與各自單獨算的最大差是 `2.2e-16`（浮點誤差）。
-- 如果 B 的 table 誤指到 A 的 block，輸出就與正確結果差 `1.30`，也就是輸出被別人的內容污染。
+- 兩個請求放在同一個 batch，各自依自己的 block table 讀取 `K/V` 算 attention，結果與各自單獨算的差小於 `1e-14`（浮點誤差）。
+- 如果 B 的 table 誤指到 A 的 block，輸出就與正確結果差 `1.39`，也就是輸出被別人的內容污染。
 
 所以「隔離」靠的是 block table：物理上交錯無妨，邏輯上各讀各的。
 
@@ -554,7 +554,7 @@ decode 每一步只產生 1 個 token，卻要把整份模型權重讀一遍，�
 
 這個比較只說明分頁為什麼省記憶體，不是任何系統的實測；實際倍數取決於真實的長度分布。
 
-![多請求同時服務：共用記憶體池與各請求的 block table、連續批次 vs 靜態批次、連續預留 vs 分頁](figures/kv-multi-request.svg)
+![共用空間裡各請求讀自己的塊、整批更換與有空就補的排程，以及同樣空間能放幾人](figures/kv-multi-request.svg)
 
 **5. 記憶體不夠時（記憶）**
 
@@ -606,8 +606,8 @@ decode 每一步只產生 1 個 token，卻要把整份模型權重讀一遍，�
 
 **分片後再合併是精確的（已驗證）**：每一段各自算 `(最大值 m, softmax 分母 l, 加權和 o)`，再用最大值對齊後相加，就得到整份 attention 的結果。我用隨機資料驗證（維度 64，4096 個 token，切成 8 段）：
 
-- 一次合併 8 段與一次算完整份的最大差是 `8.3e-17`。
-- 逐段累加（環狀的做法）與完整結果的最大差是 `7.3e-17`。
+- 一次合併 8 段與一次算完整份的差小於 `1e-14`。
+- 逐段累加（環狀的做法）與完整結果的差小於 `1e-14`。
 
 所以切分不改變數學，只是把一個大的 softmax 拆成可平行的小塊；prefill 時把 n 的平方的計算分攤，decode 時每張卡只讀 1/8 的 cache。代價是通訊必須和計算重疊（記憶）。
 
@@ -628,7 +628,7 @@ decode 每一步只產生 1 個 token，卻要把整份模型權重讀一遍，�
 | 拆開 prefill 與 decode | 工作階段 | 兩者瓶頸不同 | 要傳輸 KV cache |
 | 縮小或換出 cache | cache 本身 | 容量 | 品質或延遲的代價 |
 
-![一百萬 token 的上下文：三個瓶頸、序列 parallel 的精確合併、切層／切 head／切 token 三種切法](figures/kv-long-context-multigpu.svg)
+![一百萬 token 的 cache 要 5 張卡、計算量隨長度平方成長，以及切層、切頭、切 token 三種分法](figures/kv-long-context-multigpu.svg)
 
 **一句話**：百萬 token 時，cache 要幾百 GB、prefill 要 n 的平方的計算；用 tensor 與 pipeline 把模型放下，再用序列 parallel 把 token 切到多張卡上平行算 attention，並盡量把 cache 縮小。
 
@@ -859,7 +859,7 @@ decode 時 query 長度為 1，分數只有一列 $T$ 個元素： $T=10^6$ 時�
 
 Flash Attention 不縮小 KV cache。cache 太大要靠 GQA（§7.1）、量化（§12.5）、滑動視窗（§7.2）、分頁（§7.3）、前綴共享（§12.7）與多 GPU 切分（§12.9）。
 
-![KV Cache 與 Flash Attention：prefill 的 n² 矩陣、decode 的 KV 讀取與 flash-decoding、兩個旋鈕的 2x2 分工](figures/kv-flashattention.svg)
+![分塊計算不存整張分數表、生成時慢在讀 KV，以及兩種技術的四種組合](figures/kv-flashattention.svg)
 
 ---
 
@@ -874,7 +874,7 @@ Q/K/V 投影（每組）：768 × 64 × 12 = 589,824 個參數
 三組共：1,769,472 個參數
 
 Attention 矩陣（每頭）：1024 × 1024 = 1,048,576 個數
-全部 12 頭：12,582,912 個數 ≈ 48 MB（float32）
+全部 12 頭：12,582,912 個數 ≈ 50 MB（float32）
 
 KV Cache（1 層，float32）：
   2（K+V）× 12（頭）× 1024（seq）× 64（dₖ）× 4 bytes ≈ 6.3 MB
