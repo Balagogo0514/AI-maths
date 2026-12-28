@@ -142,7 +142,7 @@ $$
 - **與熵的關係**： $I(X;X) = H(X)$（一個變數與自身的互資訊等於它的熵）
 
 ![Shannon 資訊量 Venn 圖，展示 H(X)、H(Y)、H(X,Y)、I(X;Y)、H(X|Y)、H(Y|X) 六量之間的關係](figures/information-venn.svg)
-*圖：Shannon 資訊量關係。左圓 = $H(X)$，右圓 = $H(Y)$，交集 = $I(X;Y)$，左差 = $H(X|Y)$，右差 = $H(Y|X)$，全集 = $H(X,Y)$。*
+*圖：Shannon 資訊量關係。左圓 = $H(X)$，右圓 = $H(Y)$，交集 = $I(X;Y)$，左差 = $H(X|Y)$，右差 = $H(Y|X)$，全集 = $H(X,Y)$。下半部以「公平的位元、一成機率傳錯」實際計算（已驗證， [`tools/basics/redraw2.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw2.py)）。*
 
 ### 4.2 條件互資訊與資料處理不等式
 

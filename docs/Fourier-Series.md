@@ -199,9 +199,9 @@ $$
 f(x)\sim \frac{4}{\pi}\left(\sin x+\frac{1}{3}\sin 3x+\frac{1}{5}\sin 5x+\cdots\right).
 $$
 
-![方波的傅立葉諧波疊加，從1個到6個奇次諧波逐步逼近目標方波](figures/fourier-harmonics.svg)
+![方波的傅立葉諧波疊加：1、2、6 個奇次諧波逐步逼近目標方波](figures/fourier-harmonics.svg)
 
-*圖：方波的諧波疊加。虛線為目標方波；四條實線依次加入更多奇次諧波，可見疊加愈多高次項，曲線就愈貼近方波，但在跳躍點附近仍出現振盪（Gibbs 現象）。*
+*圖：方波的諧波疊加。虛線為目標方波；三條實線分別是 1、2、6 個奇次諧波，可見疊加愈多高次項，曲線就愈貼近方波，但在跳躍點附近仍出現振盪（Gibbs 現象）；加到 200 個，最高點仍約 1.18（已驗證， [`tools/basics/redraw2.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw2.py)）。*
 
 這個展開有兩個很有代表性的現象：
 

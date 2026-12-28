@@ -288,7 +288,7 @@ $$
 
 ![sin x 的泰勒展開逐步逼近：n=1、3、5、7 階多項式與真實曲線的比較](figures/taylor-sin-approx.svg)
 
-*圖： $\sin x$ 的麥克勞林展開（ $a=0$）。階數越高，在更大的 $x$ 範圍內都能貼近真實曲線；但在展開中心遠處（ $|x|$ 大時），低階多項式會明顯偏離。*
+*圖： $\sin x$ 的麥克勞林展開（ $a=0$）。階數越高，在更大的 $x$ 範圍內都能貼近真實曲線；但在展開中心遠處（ $|x|$ 大時），低階多項式會明顯偏離。圖例旁的數字是從 0 往右走，誤差超過 0.1 之前能到的 $x$（已驗證， [`tools/basics/redraw2.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw2.py)）。*
 
 例如取 `x=0.1`：
 

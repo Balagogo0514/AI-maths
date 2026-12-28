@@ -134,6 +134,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/redraw.py` 重算擴散模型與滲流筆記裡重畫的圖：曲線資料的 score 場、逆向路徑、有限尺度縮放、隨機網路與傳染病。需要 numpy、scipy，約 3 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
+`python3 tools/basics/redraw2.py` 重算第二批重畫的 20 張圖：滲流、科赫雪花、低秩近似、Transformer 參數量、AMM、賽局、互資訊、Merkle、逆向 SDE、泰勒、方波、激活函數、熱方程與 Fokker-Planck。需要 numpy、scipy，約 2 秒；數字不符以非 0 結束。
+
 `python3 tools/basics/shortest_path.py` 重算 [最短路徑](../docs/Shortest-Path.md) 標「已驗證」的敘述：Dijkstra、Bellman–Ford 與窮舉比對，A* 看過的格數、Johnson、對偶下界、Viterbi、換匯負循環、旅行推銷員、貪心走法的成績。只用 Python 標準庫，約 1 秒；數字不符以非 0 結束。各段共用同一串亂數，調換順序會改變數字。
 
 ### 流程圖（tools/mermaid/）

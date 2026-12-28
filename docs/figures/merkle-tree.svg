@@ -1,44 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="320" viewBox="0 0 580 320">
-<rect width="580" height="320" fill="#fcfcfb" rx="8"/>
-<text x="290" y="26" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0b0b0b">Merkle Tree：交易完整性驗證</text>
-<text x="290" y="44" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#898781">Merkle Proof 只需 O(log n) 個雜湊值即可驗證任意一筆交易</text>
-<line x1="100" y1="256" x2="100" y2="225" stroke="#e1e0d9" stroke-width="1.5"/>
-<line x1="196" y1="256" x2="196" y2="225" stroke="#e1e0d9" stroke-width="1.5"/>
-<line x1="326" y1="256" x2="326" y2="225" stroke="#e1e0d9" stroke-width="1.5"/>
-<line x1="422" y1="256" x2="422" y2="225" stroke="#e1e0d9" stroke-width="1.5"/>
-<line x1="100" y1="196" x2="148" y2="169" stroke="#2a78d6" stroke-width="2"/>
-<line x1="196" y1="196" x2="148" y2="169" stroke="#2a78d6" stroke-width="2"/>
-<line x1="326" y1="196" x2="374" y2="169" stroke="#eb6834" stroke-width="2"/>
-<line x1="422" y1="196" x2="374" y2="169" stroke="#2a78d6" stroke-width="2"/>
-<line x1="148" y1="141" x2="261" y2="114" stroke="#2a78d6" stroke-width="2"/>
-<line x1="374" y1="141" x2="261" y2="114" stroke="#1baf7a" stroke-width="2"/>
-<rect x="63" y="256" width="74" height="28" rx="5" fill="#fcfcfb" stroke="#c3c2b7" stroke-width="1.8"/>
-<text x="100" y="275" text-anchor="middle" font-family="monospace" font-size="10" font-weight="normal" fill="#c3c2b7">Tx A</text>
-<rect x="159" y="256" width="74" height="28" rx="5" fill="#fcfcfb" stroke="#c3c2b7" stroke-width="1.8"/>
-<text x="196" y="275" text-anchor="middle" font-family="monospace" font-size="10" font-weight="normal" fill="#c3c2b7">Tx B</text>
-<rect x="289" y="256" width="74" height="28" rx="5" fill="#fff3ee" stroke="#eb6834" stroke-width="1.8"/>
-<text x="326" y="275" text-anchor="middle" font-family="monospace" font-size="10" font-weight="bold" fill="#eb6834">Tx C</text>
-<rect x="385" y="256" width="74" height="28" rx="5" fill="#fcfcfb" stroke="#c3c2b7" stroke-width="1.8"/>
-<text x="422" y="275" text-anchor="middle" font-family="monospace" font-size="10" font-weight="normal" fill="#c3c2b7">Tx D</text>
-<rect x="63" y="196" width="74" height="28" rx="5" fill="#fcfcfb" stroke="#c3c2b7" stroke-width="1.8"/>
-<text x="100" y="215" text-anchor="middle" font-family="monospace" font-size="10" font-weight="normal" fill="#c3c2b7">H(A)</text>
-<rect x="159" y="196" width="74" height="28" rx="5" fill="#fcfcfb" stroke="#c3c2b7" stroke-width="1.8"/>
-<text x="196" y="215" text-anchor="middle" font-family="monospace" font-size="10" font-weight="normal" fill="#c3c2b7">H(B)</text>
-<rect x="289" y="196" width="74" height="28" rx="5" fill="#fff3ee" stroke="#eb6834" stroke-width="1.8"/>
-<text x="326" y="215" text-anchor="middle" font-family="monospace" font-size="10" font-weight="bold" fill="#eb6834">H(C)</text>
-<rect x="385" y="196" width="74" height="28" rx="5" fill="#eef4fb" stroke="#2a78d6" stroke-width="1.8"/>
-<text x="422" y="215" text-anchor="middle" font-family="monospace" font-size="10" font-weight="normal" fill="#2a78d6">H(D)</text>
-<rect x="111" y="141" width="74" height="28" rx="5" fill="#eef4fb" stroke="#2a78d6" stroke-width="1.8"/>
-<text x="148" y="160" text-anchor="middle" font-family="monospace" font-size="10" font-weight="normal" fill="#2a78d6">H(AB)</text>
-<rect x="337" y="141" width="74" height="28" rx="5" fill="#fcfcfb" stroke="#c3c2b7" stroke-width="1.8"/>
-<text x="374" y="160" text-anchor="middle" font-family="monospace" font-size="10" font-weight="normal" fill="#c3c2b7">H(CD)</text>
-<rect x="221" y="86" width="80" height="28" rx="5" fill="#edfaf4" stroke="#1baf7a" stroke-width="1.8"/>
-<text x="261" y="105" text-anchor="middle" font-family="monospace" font-size="10" font-weight="bold" fill="#1baf7a">Root Hash</text>
-<rect x="16" y="254" width="12" height="12" rx="2" fill="#eb6834" opacity="0.7"/>
-<text x="32" y="264" font-family="sans-serif" font-size="10" fill="#0b0b0b">驗證目標 Tx C</text>
-<rect x="176" y="254" width="12" height="12" rx="2" fill="#2a78d6" opacity="0.7"/>
-<text x="192" y="264" font-family="sans-serif" font-size="10" fill="#0b0b0b">Proof 所需節點（O(log n)）</text>
-<rect x="336" y="254" width="12" height="12" rx="2" fill="#1baf7a" opacity="0.7"/>
-<text x="352" y="264" font-family="sans-serif" font-size="10" fill="#0b0b0b">Root Hash</text>
-<text x="290" y="308" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#898781">Root Hash 存入區塊頭，任何交易被竄改都會導致 Root 不一致</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 560" width="820" height="560" font-family="system-ui,sans-serif">
+<rect width="820" height="560" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="540" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">只憑兩個雜湊，就能確認交易 C 在區塊裡</text>
+<line x1="400.0" y1="106.0" x2="220.0" y2="168.0" stroke="#c4c4bf" stroke-width="1.5"/>
+<line x1="400.0" y1="106.0" x2="580.0" y2="168.0" stroke="#eb6834" stroke-width="3.5"/>
+<line x1="220.0" y1="214.0" x2="130.0" y2="276.0" stroke="#c4c4bf" stroke-width="1.5"/>
+<line x1="220.0" y1="214.0" x2="310.0" y2="276.0" stroke="#c4c4bf" stroke-width="1.5"/>
+<line x1="580.0" y1="214.0" x2="490.0" y2="276.0" stroke="#eb6834" stroke-width="3.5"/>
+<line x1="580.0" y1="214.0" x2="670.0" y2="276.0" stroke="#c4c4bf" stroke-width="1.5"/>
+<line x1="130.0" y1="322.0" x2="130.0" y2="376.0" stroke="#c4c4bf" stroke-width="1.5"/>
+<line x1="310.0" y1="322.0" x2="310.0" y2="376.0" stroke="#c4c4bf" stroke-width="1.5"/>
+<line x1="490.0" y1="322.0" x2="490.0" y2="376.0" stroke="#eb6834" stroke-width="3.5"/>
+<line x1="670.0" y1="322.0" x2="670.0" y2="376.0" stroke="#c4c4bf" stroke-width="1.5"/>
+<rect x="338.0" y="60.0" width="124.0" height="46.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#1baf7a" stroke-width="1.5"/>
+<rect x="338.0" y="60.0" width="124.0" height="46.0" fill="#1baf7a" fill-opacity="0.1" rx="8"/>
+<text x="400.0" y="88.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">根雜湊</text>
+<rect x="158.0" y="168.0" width="124.0" height="46.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="158.0" y="168.0" width="124.0" height="46.0" fill="#2a78d6" fill-opacity="0.1" rx="8"/>
+<text x="220.0" y="196.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">H(AB)</text>
+<rect x="518.0" y="168.0" width="124.0" height="46.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#eb6834" stroke-width="1.5"/>
+<rect x="518.0" y="168.0" width="124.0" height="46.0" fill="#eb6834" fill-opacity="0.1" rx="8"/>
+<text x="580.0" y="196.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">H(CD)</text>
+<rect x="68.0" y="276.0" width="124.0" height="46.0" fill="#f3f3f1" fill-opacity="1" rx="8" stroke="#c4c4bf" stroke-width="1.5"/>
+<text x="130" y="304" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">H(A)</text>
+<rect x="68.0" y="376.0" width="124.0" height="46.0" fill="#f3f3f1" fill-opacity="1" rx="8" stroke="#c4c4bf" stroke-width="1.5"/>
+<text x="130" y="404" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">交易 A</text>
+<rect x="248.0" y="276.0" width="124.0" height="46.0" fill="#f3f3f1" fill-opacity="1" rx="8" stroke="#c4c4bf" stroke-width="1.5"/>
+<text x="310" y="304" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">H(B)</text>
+<rect x="248.0" y="376.0" width="124.0" height="46.0" fill="#f3f3f1" fill-opacity="1" rx="8" stroke="#c4c4bf" stroke-width="1.5"/>
+<text x="310" y="404" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">交易 B</text>
+<rect x="428.0" y="276.0" width="124.0" height="46.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#eb6834" stroke-width="1.5"/>
+<rect x="428.0" y="276.0" width="124.0" height="46.0" fill="#eb6834" fill-opacity="0.1" rx="8"/>
+<text x="490.0" y="304.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">H(C)</text>
+<rect x="428.0" y="376.0" width="124.0" height="46.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#eb6834" stroke-width="1.5"/>
+<rect x="428.0" y="376.0" width="124.0" height="46.0" fill="#eb6834" fill-opacity="0.1" rx="8"/>
+<text x="490.0" y="404.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">交易 C</text>
+<rect x="608.0" y="276.0" width="124.0" height="46.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="608.0" y="276.0" width="124.0" height="46.0" fill="#2a78d6" fill-opacity="0.1" rx="8"/>
+<text x="670.0" y="304.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">H(D)</text>
+<rect x="608.0" y="376.0" width="124.0" height="46.0" fill="#f3f3f1" fill-opacity="1" rx="8" stroke="#c4c4bf" stroke-width="1.5"/>
+<text x="670" y="404" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">交易 D</text>
+<rect x="50.0" y="448.0" width="16.0" height="16.0" fill="#eb6834" fill-opacity="0.9" rx="3"/>
+<text x="73" y="461" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">自己算的：從 C 一路往上</text>
+<rect x="300.0" y="448.0" width="16.0" height="16.0" fill="#2a78d6" fill-opacity="0.9" rx="3"/>
+<text x="323" y="461" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">別人給的：H(D) 與 H(AB)</text>
+<rect x="550.0" y="448.0" width="16.0" height="16.0" fill="#1baf7a" fill-opacity="0.9" rx="3"/>
+<text x="573" y="461" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">區塊頭裡的：最後拿來比對</text>
+<text x="400" y="500" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">C 被改掉一個字，算出來的根就對不上</text>
+<text x="400" y="526" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">一百萬筆交易，也只要附上 20 個雜湊</text>
 </svg>

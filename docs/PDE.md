@@ -37,7 +37,9 @@ $$\frac{\partial u}{\partial t} = \alpha \nabla^2 u$$
 
 $u(x,t)$：溫度； $\alpha > 0$：熱擴散率。描述熱能從高溫向低溫**擴散**的過程。
 
-![熱方程演化](figures/heat-equation.svg)
+![熱方程：溫度隨時間變平，細的波消得比較快](figures/heat-equation.svg)
+
+**已驗證**（ [`tools/basics/redraw2.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw2.py)）：初始溫度取 $\sin\pi x+0.3\sin3\pi x$、 $\alpha=1$；圖中用的公式與差分法直接計算的結果相差不到 0.0001。
 
 **解的性質**：
 - 初始溫度分布 $u(x,0) = f(x)$ 隨時間「磨平」
@@ -212,7 +214,15 @@ $$\frac{\partial p}{\partial t} = -\frac{\partial}{\partial x}[f(x,t)p] + \frac{
 - 第一項（漂移項）：確定性的「推流」
 - 第二項（擴散項）：噪聲導致的概率擴散
 
-![Fokker-Planck 機率密度擴散演化](figures/fokker-planck.svg)
+![許多粒子各自亂走，合起來的分布滿足 Fokker-Planck 方程](figures/fokker-planck.svg)
+
+上圖取 $f=0$、 $g=1$，方程是 $\partial_t p=\frac12\partial_x^2p$，從原點出發的解是變異數為 $t$ 的常態分布：
+
+$$p(x,t)=\frac{1}{\sqrt{2\pi t}}\,e^{-x^2/2t}$$
+
+**已驗證**（ [`tools/basics/redraw2.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw2.py)）：20 萬個粒子的模擬在 $t=0.1$、0.5、1.5 的變異數是 0.1、0.5、1.5。
+
+> **更正**：舊圖把方程寫成有 $\frac12$，畫的卻是變異數 $2t$ 的解（那是沒有 $\frac12$ 的方程的解），代回方程不成立。
 
 ---
 
@@ -234,7 +244,9 @@ $$dx = \left[-\frac{\beta(t)}{2}x - \beta(t)\nabla_x \log p_t(x)\right]dt + \sqr
 
 其中 $\nabla_x \log p_t(x)$ 是 **score function**，由神經網路學習近似。生成圖片 = 求解逆向 SDE。
 
-![擴散模型前向加噪與逆向去噪](figures/diffusion-model-sde.svg)
+![前向把曲線變成雜訊，逆向從雜訊生成一條新曲線](figures/diffusion-model-sde.svg)
+
+圖中兩排都是實際算出來的（已驗證， [`tools/basics/redraw2.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw2.py)）。「資料」是隨機的平滑曲線，這種資料的 score 有精確公式，不需要神經網路；逆向走 4000 步後，200 條生成曲線的平滑程度與起伏大小，和真資料到小數第一位都相同。舊圖的終點標成「還原資料」，會讓人誤會：逆向生成的是新樣本，不是找回原來那一筆。
 
 | 階段 | PDE 對應 |
 |---|---|

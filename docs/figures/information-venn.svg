@@ -1,32 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="580" height="410" viewBox="0 0 580 410">
-<rect width="580" height="410" fill="#fcfcfb" rx="8"/>
-<text x="290" y="28" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="bold" fill="#0b0b0b">Shannon 資訊量關係圖</text>
-<defs>
-<clipPath id="cl"><circle cx="210" cy="215" r="150"/></clipPath>
-<clipPath id="cr"><circle cx="370" cy="215" r="150"/></clipPath>
-</defs>
-<circle cx="210" cy="215" r="150" fill="#2a78d6" opacity="0.18" stroke="none"/>
-<circle cx="370" cy="215" r="150" fill="#eb6834" opacity="0.18" stroke="none"/>
-<circle cx="370" cy="215" r="150" fill="#1baf7a" opacity="0.35" clip-path="url(#cl)" stroke="none"/>
-<circle cx="210" cy="215" r="150" fill="none" stroke="#2a78d6" stroke-width="2"/>
-<circle cx="370" cy="215" r="150" fill="none" stroke="#eb6834" stroke-width="2"/>
-<line x1="60" y1="393" x2="520" y2="393" stroke="#898781" stroke-width="1.2"/>
-<line x1="60" y1="388" x2="60" y2="398" stroke="#898781" stroke-width="1.2"/>
-<line x1="520" y1="388" x2="520" y2="398" stroke="#898781" stroke-width="1.2"/>
-<text x="290" y="409" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#898781" font-style="italic">H(X,Y)</text>
-<text x="127" y="207" text-anchor="middle" font-family="sans-serif" font-size="12" font-style="italic" fill="#2a78d6">H(X|Y)</text>
-<text x="127" y="225" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#898781">（已知Y後</text>
-<text x="127" y="239" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#898781">X的不確定性）</text>
-<text x="290" y="207" text-anchor="middle" font-family="sans-serif" font-size="12" font-style="italic" fill="#1baf7a">I(X;Y)</text>
-<text x="290" y="225" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#898781">（互資訊）</text>
-<text x="453" y="207" text-anchor="middle" font-family="sans-serif" font-size="12" font-style="italic" fill="#eb6834">H(Y|X)</text>
-<text x="453" y="225" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#898781">（已知X後</text>
-<text x="453" y="239" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#898781">Y的不確定性）</text>
-<text x="210" y="53" text-anchor="middle" font-family="sans-serif" font-size="13" font-style="italic" font-weight="bold" fill="#2a78d6">H(X)</text>
-<text x="370" y="53" text-anchor="middle" font-family="sans-serif" font-size="13" font-style="italic" font-weight="bold" fill="#eb6834">H(Y)</text>
-<text x="565" y="55" text-anchor="end" font-family="monospace" font-size="11" fill="#0b0b0b">H(X,Y) = H(X) + H(Y|X)</text>
-<text x="565" y="77" text-anchor="end" font-family="monospace" font-size="11" fill="#0b0b0b">H(X,Y) = H(Y) + H(X|Y)</text>
-<text x="565" y="99" text-anchor="end" font-family="monospace" font-size="11" fill="#1baf7a">I(X;Y) = H(X) − H(X|Y)</text>
-<text x="565" y="121" text-anchor="end" font-family="monospace" font-size="11" fill="#1baf7a">I(X;Y) = H(Y) − H(Y|X)</text>
-<text x="565" y="143" text-anchor="end" font-family="monospace" font-size="11" fill="#898781">I(X;Y) ≥ 0（等號：獨立）</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 640" width="820" height="640" font-family="system-ui,sans-serif">
+<rect width="820" height="640" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="360" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">兩件事的資訊量，重疊的部分就是互資訊</text>
+<circle cx="320" cy="205" r="135" fill="#2a78d6" fill-opacity=".15" stroke="#2a78d6" stroke-width="2.5"/>
+<circle cx="480" cy="205" r="135" fill="#eb6834" fill-opacity=".15" stroke="#eb6834" stroke-width="2.5"/>
+<path d="M400 96.3A135 135 0 0 1 400 313.7A135 135 0 0 1 400 96.3z" fill="#1baf7a" fill-opacity=".2"/>
+<text x="255" y="200" text-anchor="middle" font-size="18" font-weight="700" fill="#2a78d6">H(X|Y)</text>
+<text x="255" y="226" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">只有 X 知道的</text>
+<text x="400" y="200" text-anchor="middle" font-size="18" font-weight="700" fill="#1baf7a">I(X;Y)</text>
+<text x="400" y="226" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">兩邊都知道</text>
+<text x="545" y="200" text-anchor="middle" font-size="18" font-weight="700" fill="#eb6834">H(Y|X)</text>
+<text x="545" y="226" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">只有 Y 知道的</text>
+<text x="195" y="95" text-anchor="end" font-size="18" font-weight="700" fill="#2a78d6">H(X)</text>
+<text x="605" y="95" text-anchor="start" font-size="18" font-weight="700" fill="#eb6834">H(Y)</text>
+<line x1="185.0" y1="352.0" x2="615.0" y2="352.0" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="185.0" y1="345.0" x2="185.0" y2="359.0" stroke="#0b0b0b" stroke-width="1.5"/>
+<line x1="615.0" y1="345.0" x2="615.0" y2="359.0" stroke="#0b0b0b" stroke-width="1.5"/>
+<rect x="335.0" y="340.0" width="130.0" height="24.0" fill="#ffffff" fill-opacity="1" rx="0"/>
+<text x="400" y="358" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">全部：H(X,Y)</text>
+<rect x="10" y="380" width="800" height="250" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="404" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">實際算一次：傳一個位元，有一成機率傳錯</text>
+<text x="110" y="446" text-anchor="end" font-size="15" font-weight="700" fill="#0b0b0b">X 送出</text>
+<text x="110" y="494" text-anchor="end" font-size="15" font-weight="700" fill="#0b0b0b">Y 收到</text>
+<text x="110" y="542" text-anchor="end" font-size="15" font-weight="700" fill="#0b0b0b">合起來</text>
+<rect x="125.0" y="424.0" width="168.8" height="34.0" fill="#2a78d6" fill-opacity="0.85" rx="3"/>
+<text x="209.42000000000002" y="447" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0.469</text>
+<rect x="293.8" y="424.0" width="191.2" height="34.0" fill="#1baf7a" fill-opacity="0.85" rx="3"/>
+<text x="389.42" y="447" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0.531</text>
+<rect x="293.8" y="472.0" width="191.2" height="34.0" fill="#1baf7a" fill-opacity="0.85" rx="3"/>
+<text x="389.42" y="495" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0.531</text>
+<rect x="485.0" y="472.0" width="168.8" height="34.0" fill="#eb6834" fill-opacity="0.85" rx="3"/>
+<text x="569.42" y="495" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0.469</text>
+<rect x="125.0" y="520.0" width="168.8" height="34.0" fill="#2a78d6" fill-opacity="0.85" rx="3"/>
+<text x="209.42000000000002" y="543" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0.469</text>
+<rect x="293.8" y="520.0" width="191.2" height="34.0" fill="#1baf7a" fill-opacity="0.85" rx="3"/>
+<text x="389.42" y="543" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0.531</text>
+<rect x="485.0" y="520.0" width="168.8" height="34.0" fill="#eb6834" fill-opacity="0.85" rx="3"/>
+<text x="569.42" y="543" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0.469</text>
+<text x="680" y="446" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">共 1</text>
+<text x="680" y="494" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">共 1</text>
+<text x="680" y="542" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">共 1.469</text>
+<text x="400" y="588" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">綠色是真正傳到的資訊：每個位元只有 0.531</text>
+<text x="400" y="612" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">X 與 Y 毫無關係時，綠色會變成 0；它不會是負的</text>
 </svg>

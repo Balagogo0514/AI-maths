@@ -73,7 +73,9 @@ $$A_k = \arg\min_{\text{rank}(B)\leq k} \|A - B\|_F, \quad \|A - A_k\|_F = \sqrt
 
 換成譜範數， $A_k$ 也是最佳的，誤差是 $\sigma_{k+1}$。（已驗證：100 個隨機 $8\times6$ 矩陣取 $k=2$，誤差公式相符；用交替最小平方直接找秩 2 的矩陣，沒有一次比 $A_k$ 更好。）
 
-![低秩近似：截斷 SVD 的壓縮示意](figures/svd-lowrank.svg)
+![只留前 1、3、8 項還原一張 48×48 的圖，以及它的奇異值](figures/svd-lowrank.svg)
+
+上圖的圖像與誤差是實際算出來的（已驗證， [`tools/basics/redraw2.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw2.py)）：48×48 的簡單圖形，留 8 項時相對誤差 7%，並與上面的誤差公式相符。
 
 **壓縮比**：儲存完整 $A$ 需 $mn$ 個數，儲存 $A_k$ 只需 $k(m + n + 1)$ 個數。當 $k \ll \min(m,n)$ 時效果顯著。例： $1000 \times 1000$ 圖片取 $k=50$ → 壓縮 10 倍，視覺品質通常已足夠。
 

@@ -42,7 +42,9 @@ $$p_c^{\text{site}} \approx 0.5927, \quad p_c^{\text{bond}} = \frac{1}{2}（精�
 
 三角格： $p_c^{\text{site}} = \frac{1}{2}$（精確，對偶論證）。
 
-![滲流格點示意：p 從 0.3 到 0.9，三個相態](figures/perc-lattice.svg)
+![同一片 40×40 格點，在 p=0.35、0.593、0.80 的最大一塊](figures/perc-lattice.svg)
+
+**已驗證**（ [`tools/basics/redraw2.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw2.py)）：這種 40×40 的格點各試 1000 次，上下貫通的比例依序是 0%、54%、100%。中間那張是挑過的：臨界點附近大約一半會貫通，這裡選了貫通的一次。舊圖的中間那張沒有貫通，而且說明寫的 $p$ 範圍與圖不符，已更正。
 
 ---
 
@@ -78,7 +80,9 @@ $$\xi \sim |p - p_c|^{-\nu}, \quad \nu = 4/3 \quad \text{（2D）}$$
 
 $p \to p_c$ 時 $\xi \to \infty$：在臨界點，系統在**所有尺度**都有結構（尺度無關性）。
 
-![滲流序參數 P∞(p) 與相關長度 ξ(p) 曲線](figures/perc-order.svg)
+![最大一塊的佔比、其他塊的寬度，以及二維臨界指數](figures/perc-order.svg)
+
+**已驗證**（同一支程式）：兩條曲線是邊長 256 的模擬，每點平均 16 次。舊圖沒有畫出 $\xi(p)$，這次補上。有限格點的高峰出現在 $p=0.61$，略高於 0.593；無限大時才正好在臨界點（記憶）。圖中的指數值見 3.1。
 
 ---
 

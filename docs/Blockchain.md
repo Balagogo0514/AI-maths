@@ -172,7 +172,7 @@ Hash(A) Hash(B) Hash(C) Hash(D)
 
 **Merkle Proof**：只需 $O(\log n)$ 個 hash 即可驗證某筆交易是否在區塊中，無需下載全部交易（輕節點驗證的基礎）。
 
-![Merkle Tree 結構與 Merkle Proof](figures/merkle-tree.svg)
+![Merkle Tree：驗證交易 C 需要哪些雜湊](figures/merkle-tree.svg)
 
 ---
 
@@ -364,7 +364,9 @@ Vitalik 提出，三者難以同時兼顧：
 | Optimistic Rollup | 部分去中心化 | ~2000 TPS |
 | ZK Rollup | 部分去中心化 | ~100,000 TPS |
 
-![區塊鏈三難困境](figures/blockchain-trilemma.svg)
+![區塊鏈三難困境：三個頂點與幾種取捨](figures/blockchain-trilemma.svg)
+
+圖中的位置是定性的示意，不是量出來的；吞吐量與節點數沿用上表（記憶）。
 
 ### ZK Rollup 原理
 
@@ -417,7 +419,9 @@ $$\text{IL}(r) = \frac{2\sqrt{r}}{1+r} - 1$$
 
 $r=4$（價格漲 4 倍）時 IL ≈ −20%； $r=0.25$（跌至 1/4）時 IL ≈ −20%（對稱）。
 
-![AMM 恆積曲線與無常損失](figures/amm-curve.svg)
+![AMM：一筆兌換少拿多少，以及價格變動後的無常損失](figures/amm-curve.svg)
+
+圖中的數字由 [`tools/basics/redraw2.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw2.py) 算出（已驗證）：無常損失是直接拿「放進池子」與「拿著不動」的價值相比，與上面的公式相符。這裡沒有計入手續費收入。
 
 ---
 

@@ -37,7 +37,7 @@ $$\begin{array}{c|cc}
 
 **核心矛盾**：個體理性 ≠ 集體最優。這是市場失靈、軍備競賽、公共財問題的數學根源。
 
-![囚徒困境收益矩陣](figures/prisoner-dilemma.svg)
+![囚徒困境：四種結果與兩人各自的選擇](figures/prisoner-dilemma.svg)
 
 **優勢策略消去法（IESDS）**：反覆刪除被嚴格優勢的策略，剩下的為可理性化策略（兩人賽局時兩者相同；三人以上要看是否允許別人的策略彼此相關）。
 
@@ -108,7 +108,7 @@ $$\begin{array}{c|cc}
 
 **子賽局完美均衡（SPNE）**：只保留在每個子賽局都是 Nash 均衡的策略，消除不可信威脅。
 
-![動態賽局樹與逆向歸納](figures/entry-game-tree.svg)
+![進入賽局：從最後一步往回推](figures/entry-game-tree.svg)
 
 ---
 

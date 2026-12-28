@@ -137,7 +137,7 @@ $$
 
 閘控機制（ $\odot$ 逐元素乘）讓模型動態選擇哪些維度通過，性能明顯優於 ReLU/GELU。
 
-![FFN 變體、殘差正規化、參數分布](figures/transformer-components.svg)
+![正規化的位置、FFN 的四種寫法、LLaMA-3 8B 一層的參數分布](figures/transformer-components.svg)
 
 | FFN 變體 | 激活函數 | 閘控 | 代表模型 |
 |---|---|---|---|
@@ -146,7 +146,9 @@ $$
 | **SwiGLU** | Swish + GLU | ✓ | LLaMA-3、PaLM、Qwen |
 | GeGLU | GELU + GLU | ✓ | T5 v1.1 |
 
-**參數比例**：FFN 通常占每層參數的 **60–65%**，Attention 占 35–40%（Attention : FFN ≈ 1 : 2）。
+**參數比例**（已驗證算術， [`tools/basics/redraw2.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw2.py)）：標準設定（ $d_\text{ff}=4d$、K 與 V 不共用）FFN 占每層的 **66.7%**，Attention : FFN = 1 : 2。LLaMA-3 8B 的 32 個 Q 頭只配 8 個 KV 頭，FFN 占到 **80.8%**，約 1 : 4.2。
+
+> **更正**：舊版寫「FFN 占 60–65%」；舊圖標明是 LLaMA-3 8B，卻把 K、V 當成沒有共用，又寫成 1 : 2.1，兩個數字都不對。8 個 KV 頭與 14336 的前饋寬度來自[公開的設定檔](https://huggingface.co/jerryzh168/llama3-8B/blob/main/config.json)（搜尋，只讀摘要）。
 
 ### 非線性在 Transformer 區塊的哪裡
 
@@ -181,7 +183,7 @@ $$
 
 - **稀疏性**：ReLU 有 $50.0\%$ 的輸出恰好為 0；GELU 沒有任何一個恰好為 0（但約 $2\%$ 落在 $|a|<0.01$ 內）。
 - **重尾**：峰度（高斯為 3）：GELU 約 $6.1$，SwiGLU（ $\mathrm{SiLU}(z)\cdot w$）約 $21.9$；最大值 GELU $5.0$、SwiGLU $13.8$。閘控的乘積讓分佈更重尾，與「GLU 類 LLM 有激活尖峰、使量化更難」的說法方向一致（論文題目為 *Mitigating Quantization Errors Due to Activation Spikes in GLU-Based LLMs*，我只看到題目，沒有讀內容）。
-- **參數占比（已驗證算術）**： $d=4096$、多頭注意力（不含 GQA 與嵌入層）：注意力 $4d^2=67{,}108{,}864$，標準 FFN $8d^2=134{,}217{,}728$（占區塊 $66.7\%$）；11,008 維的 SwiGLU FFN 約占 $66.8\%$。上面「60–65%」是一般性的說法，使用 GQA 時注意力占比更小。
+- **參數占比（已驗證算術）**： $d=4096$、多頭注意力（不含 GQA 與嵌入層）：注意力 $4d^2=67{,}108{,}864$，標準 FFN $8d^2=134{,}217{,}728$（占區塊 $66.7\%$）；11,008 維的 SwiGLU FFN 約占 $66.8\%$。使用 GQA 時注意力占比更小，例子見上面的「參數比例」。
 
 **替換 softmax：線性注意力（已驗證）**：softmax 注意力就是對 $\exp(q\cdot k/\sqrt{d})$ 做歸一化（已驗證兩者相同）。若換成特徵映射 $\varphi(x)=\mathrm{elu}(x)+1$，就能用結合律改變乘法順序： $(\varphi(Q)\varphi(K)^{T})V$ 與 $\varphi(Q)\big(\varphi(K)^{T}V\big)$ 結果相同（差異約 $2\times10^{-16}$）， $n=64$、 $d=16$ 時乘加次數從 $n^2d=65{,}536$ 降到 $nd^2=16{,}384$。代價是品質與表示能力的取捨，這部分是記憶，我沒有驗證。
 
@@ -205,7 +207,7 @@ $$
 = 38.6\text{M} + 0.8\text{M} + 12 \times 7.08\text{M} \approx 124\text{M 參數}
 $$
 
-![代表模型參數對比、Scaling Law、GPT-2 計算](figures/transformer-scaling.svg)
+![代表模型的尺寸、GPT-2 small 的參數分布、放大參數與資料的效果](figures/transformer-scaling.svg)
 
 ---
 
@@ -228,8 +230,9 @@ $$
 LLaMA-3 8B 以 15 兆 tokens 訓練（大幅超出 Chinchilla 最優），
 犧牲訓練效率換取推理時的高性能（over-training 策略）。
 
-**深度 vs 寬度**：相同參數量下，增加層數（深度）通常比增加 $d_\text{model}$（寬度）更有效率，
-這也是為什麼大模型傾向於深而窄（例如 GPT-3：96 層， $d=12288$）。
+**深度 vs 寬度**：Kaplan 等人的結論是，總參數量固定時，做深或做寬對表現的影響**很小**，只有太淺（少於 2 層）或比例極端時才明顯變差（搜尋，只讀摘要：[論文](https://arxiv.org/abs/2001.08361)）。
+
+> **更正**：舊版與舊圖寫「增加深度比增加寬度更有效率，所以大模型傾向深而窄」，並歸給 Kaplan 2020，這與論文的結論不符。GPT-3 有 96 層、 $d=12288$，也稱不上窄。
 
 | 模型 | 層數 | d_model | 頭數 | d_ff | 參數 |
 |---|---|---|---|---|---|
