@@ -1,198 +1,165 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
-<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
-<rect x="10" y="10" width="290" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="155.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">停止時間 k 的奇偶向量數 N_k</text>
-<line x1="48" y1="160" x2="288" y2="160" stroke="#898781" stroke-width="0.8"/>
-<line x1="48" y1="160" x2="48" y2="52" stroke="#898781" stroke-width="0.8"/>
-<line x1="45" y1="160.0" x2="288" y2="160.0" stroke="#eee" stroke-width="0.6"/>
-<text x="42.0" y="163.0" text-anchor="end" font-size="7.5" font-weight="400" fill="#898781">0</text>
-<line x1="45" y1="139.0" x2="288" y2="139.0" stroke="#eee" stroke-width="0.6"/>
-<text x="42.0" y="142.0" text-anchor="end" font-size="7.5" font-weight="400" fill="#898781">10</text>
-<line x1="45" y1="117.9" x2="288" y2="117.9" stroke="#eee" stroke-width="0.6"/>
-<text x="42.0" y="120.9" text-anchor="end" font-size="7.5" font-weight="400" fill="#898781">100</text>
-<line x1="45" y1="96.9" x2="288" y2="96.9" stroke="#eee" stroke-width="0.6"/>
-<text x="42.0" y="99.9" text-anchor="end" font-size="7.5" font-weight="400" fill="#898781">1000</text>
-<rect x="49.5" y="153.7" width="7.0" height="6.3" rx="1.5" fill="#eb6834" opacity="0.75"/>
-<text x="53.0" y="170.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">1</text>
-<rect x="59.5" y="153.7" width="7.0" height="6.3" rx="1.5" fill="#eb6834" opacity="0.75"/>
-<line x1="70.0" y1="152" x2="76.0" y2="158" stroke="#d94040" stroke-width="1.4"/>
-<line x1="76.0" y1="152" x2="70.0" y2="158" stroke="#d94040" stroke-width="1.4"/>
-<text x="73.0" y="170.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">3</text>
-<rect x="79.5" y="153.7" width="7.0" height="6.3" rx="1.5" fill="#eb6834" opacity="0.75"/>
-<rect x="89.5" y="150.0" width="7.0" height="10.0" rx="1.5" fill="#eb6834" opacity="0.75"/>
-<text x="93.0" y="170.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">5</text>
-<line x1="100.0" y1="152" x2="106.0" y2="158" stroke="#d94040" stroke-width="1.4"/>
-<line x1="106.0" y1="152" x2="100.0" y2="158" stroke="#d94040" stroke-width="1.4"/>
-<rect x="109.5" y="147.3" width="7.0" height="12.7" rx="1.5" fill="#eb6834" opacity="0.75"/>
-<text x="113.0" y="170.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">7</text>
-<rect x="119.5" y="141.0" width="7.0" height="19.0" rx="1.5" fill="#eb6834" opacity="0.75"/>
-<line x1="130.0" y1="152" x2="136.0" y2="158" stroke="#d94040" stroke-width="1.4"/>
-<line x1="136.0" y1="152" x2="130.0" y2="158" stroke="#d94040" stroke-width="1.4"/>
-<text x="133.0" y="170.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">9</text>
-<rect x="139.5" y="136.6" width="7.0" height="23.4" rx="1.5" fill="#eb6834" opacity="0.75"/>
-<line x1="150.0" y1="152" x2="156.0" y2="158" stroke="#d94040" stroke-width="1.4"/>
-<line x1="156.0" y1="152" x2="150.0" y2="158" stroke="#d94040" stroke-width="1.4"/>
-<text x="153.0" y="170.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">11</text>
-<rect x="159.5" y="128.6" width="7.0" height="31.4" rx="1.5" fill="#eb6834" opacity="0.75"/>
-<rect x="169.5" y="119.3" width="7.0" height="40.7" rx="1.5" fill="#eb6834" opacity="0.75"/>
-<text x="173.0" y="170.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">13</text>
-<line x1="180.0" y1="152" x2="186.0" y2="158" stroke="#d94040" stroke-width="1.4"/>
-<line x1="186.0" y1="152" x2="180.0" y2="158" stroke="#d94040" stroke-width="1.4"/>
-<rect x="189.5" y="112.9" width="7.0" height="47.1" rx="1.5" fill="#eb6834" opacity="0.75"/>
-<text x="193.0" y="170.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">15</text>
-<rect x="199.5" y="103.6" width="7.0" height="56.4" rx="1.5" fill="#eb6834" opacity="0.75"/>
-<line x1="210.0" y1="152" x2="216.0" y2="158" stroke="#d94040" stroke-width="1.4"/>
-<line x1="216.0" y1="152" x2="210.0" y2="158" stroke="#d94040" stroke-width="1.4"/>
-<text x="213.0" y="170.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">17</text>
-<rect x="219.5" y="97.2" width="7.0" height="62.8" rx="1.5" fill="#eb6834" opacity="0.75"/>
-<line x1="230.0" y1="152" x2="236.0" y2="158" stroke="#d94040" stroke-width="1.4"/>
-<line x1="236.0" y1="152" x2="230.0" y2="158" stroke="#d94040" stroke-width="1.4"/>
-<text x="233.0" y="170.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">19</text>
-<rect x="239.5" y="88.0" width="7.0" height="72.0" rx="1.5" fill="#eb6834" opacity="0.75"/>
-<rect x="249.5" y="77.8" width="7.0" height="82.2" rx="1.5" fill="#eb6834" opacity="0.75"/>
-<text x="253.0" y="170.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">21</text>
-<line x1="260.0" y1="152" x2="266.0" y2="158" stroke="#d94040" stroke-width="1.4"/>
-<line x1="266.0" y1="152" x2="260.0" y2="158" stroke="#d94040" stroke-width="1.4"/>
-<rect x="269.5" y="70.7" width="7.0" height="89.3" rx="1.5" fill="#eb6834" opacity="0.75"/>
-<text x="273.0" y="170.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">23</text>
-<rect x="279.5" y="61.0" width="7.0" height="99.0" rx="1.5" fill="#eb6834" opacity="0.75"/>
-<text x="283.0" y="170.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">24</text>
-<text x="168.0" y="181.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">停止時間 k（對數縱軸，× 表示 N_k = 0）</text>
-<text x="54.0" y="62.0" text-anchor="start" font-size="8.5" font-weight="700" fill="#0b0b0b">N_k > 0 ⇔ k = ⌊s·log₂3⌋ + 1</text>
-<text x="54.0" y="73.0" text-anchor="start" font-size="8" font-weight="700" fill="#d94040">k = 3, 6, 9, 11, 14, 17, 19, 22 不可能</text>
-<rect x="18" y="192" width="274" height="92" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
-<text x="155.0" y="206.0" text-anchor="middle" font-size="8.5" font-weight="700" fill="#7c56c8">把門檻 3^s &lt; 2^k 換成 4^s &lt; 2^k（q=4，零漂移）</text>
-<text x="155.0" y="219.0" text-anchor="middle" font-size="8" font-weight="400" fill="#898781">奇數步 +1、偶數步 −1 的首次穿越序列數 = Catalan 數</text>
-<text x="155.0" y="234.0" text-anchor="middle" font-size="8.5" font-weight="700" fill="#0b0b0b">長度 2m+1：1, 1, 2, 5, 14, 42, 132, 429, 1430, …</text>
-<text x="155.0" y="246.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">（m ≤ 10 已驗證）</text>
-<text x="155.0" y="262.0" text-anchor="middle" font-size="8.5" font-weight="700" fill="#eb6834">實測 60 位元隨機起點：P(停止時間=4) = 0.0624</text>
-<text x="155.0" y="274.0" text-anchor="middle" font-size="8" font-weight="400" fill="#898781">理論 N₄/2⁴ = 1/16 = 0.0625</text>
-<rect x="312" y="10" width="232" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="428.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">尾端：指數衰減 vs 冪律衰減</text>
-<line x1="352" y1="196" x2="534" y2="196" stroke="#898781" stroke-width="0.8"/>
-<line x1="352" y1="196" x2="352" y2="52" stroke="#898781" stroke-width="0.8"/>
-<line x1="349" y1="196.0" x2="534" y2="196.0" stroke="#eee" stroke-width="0.6"/>
-<text x="346.0" y="199.0" text-anchor="end" font-size="7.5" font-weight="400" fill="#898781">10^-3</text>
-<line x1="349" y1="149.3" x2="534" y2="149.3" stroke="#eee" stroke-width="0.6"/>
-<text x="346.0" y="152.3" text-anchor="end" font-size="7.5" font-weight="400" fill="#898781">10^-2</text>
-<line x1="349" y1="102.7" x2="534" y2="102.7" stroke="#eee" stroke-width="0.6"/>
-<text x="346.0" y="105.7" text-anchor="end" font-size="7.5" font-weight="400" fill="#898781">10^-1</text>
-<line x1="349" y1="56.0" x2="534" y2="56.0" stroke="#eee" stroke-width="0.6"/>
-<text x="346.0" y="59.0" text-anchor="end" font-size="7.5" font-weight="400" fill="#898781">1</text>
-<polyline points="352.0,70.0 355.1,84.1 358.2,84.1 361.3,89.9 364.3,98.1 367.4,98.1 370.5,102.4 373.6,108.7 376.7,108.7 379.8,112.2 382.8,112.2 385.9,114.7 389.0,118.9 392.1,118.9 395.2,121.5 398.3,125.6 401.4,125.6 404.4,128.0 407.5,128.0 410.6,129.9 413.7,133.1 416.8,133.1 419.9,135.2 422.9,138.5 426.0,138.5 429.1,140.5 432.2,143.8 435.3,143.8 438.4,145.8 441.5,145.8 444.5,147.4 447.6,150.1 450.7,150.1 453.8,151.8 456.9,154.7 460.0,154.7 463.1,156.5 466.1,156.5 469.2,157.8 472.3,160.3 475.4,160.3 478.5,161.9 481.6,164.5 484.6,164.5 487.7,166.1 490.8,168.8 493.9,168.8 497.0,170.4 500.1,170.4 503.2,171.7 506.2,174.0 509.3,174.0 512.4,175.4 515.5,177.9 518.6,177.9 521.7,179.4 524.7,179.4 527.8,180.6 530.9,182.8 534.0,182.8" fill="none" stroke="#eb6834" stroke-width="1.8"/>
-<polyline points="352.0,70.0 355.1,70.0 358.2,75.9 361.3,75.9 364.3,79.6 367.4,79.6 370.5,82.3 373.6,82.3 376.7,84.4 379.8,84.4 382.8,86.2 385.9,86.2 389.0,87.7 392.1,87.7 395.2,89.0 398.3,89.0 401.4,90.1 404.4,90.1 407.5,91.2 410.6,91.2 413.7,92.1 416.8,92.1 419.9,93.0 422.9,93.0 426.0,93.8 429.1,93.8 432.2,94.5 435.3,94.5 438.4,95.2 441.5,95.2 444.5,95.9 447.6,95.9 450.7,96.5 453.8,96.5 456.9,97.0 460.0,97.0 463.1,97.6 466.1,97.6 469.2,98.1 472.3,98.1 475.4,98.6 478.5,98.6 481.6,99.0 484.6,99.0 487.7,99.5 490.8,99.5 493.9,99.9 497.0,99.9 500.1,100.3 503.2,100.3 506.2,100.7 509.3,100.7 512.4,101.1 515.5,101.1 518.6,101.5 521.7,101.5 524.7,101.8 527.8,101.8 530.9,102.2 534.0,102.2" fill="none" stroke="#2a78d6" stroke-width="1.8"/>
-<text x="352.0" y="206.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">1</text>
-<text x="379.8" y="206.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">10</text>
-<text x="410.6" y="206.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">20</text>
-<text x="441.5" y="206.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">30</text>
-<text x="472.3" y="206.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">40</text>
-<text x="503.2" y="206.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">50</text>
-<text x="534.0" y="206.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">60</text>
-<text x="443.0" y="217.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">K</text>
-<text x="358.0" y="164.0" text-anchor="start" font-size="8" font-weight="700" fill="#eb6834">橘：Collatz（q=3，負漂移）</text>
-<text x="358.0" y="175.0" text-anchor="start" font-size="8" font-weight="700" fill="#2a78d6">藍：Catalan 類比（q=4，零漂移）</text>
-<text x="358.0" y="186.0" text-anchor="start" font-size="7.5" font-weight="400" fill="#898781">縱軸：P(停止時間 &gt; K)</text>
-<rect x="320" y="228" width="216" height="56" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
-<text x="428.0" y="242.0" text-anchor="middle" font-size="8.5" font-weight="700" fill="#0b0b0b">Σ N_k/2^k：K=10 → 0.9375，K=40 → 0.9942</text>
-<text x="428.0" y="255.0" text-anchor="middle" font-size="8" font-weight="400" fill="#898781">趨向 1（Terras：密度為 1）</text>
-<text x="428.0" y="268.0" text-anchor="middle" font-size="8.5" font-weight="700" fill="#eb6834">K≈60：Collatz 0.0019 vs 類比 0.103</text>
-<text x="428.0" y="279.0" text-anchor="middle" font-size="8" font-weight="400" fill="#898781">3n+1 是「次臨界」：負漂移 ⇒ 指數尾</text>
-<rect x="556" y="10" width="254" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="683.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">2-進位與 Catalan 猜想</text>
-<text x="683.0" y="42.0" text-anchor="middle" font-size="8.5" font-weight="700" fill="#0b0b0b">C_n 為奇數的 n（橘）：n = 0..63</text>
-<rect x="586.0" y="50.0" width="11.0" height="11.0" rx="1.5" fill="#eb6834" opacity="0.9"/>
-<text x="591.5" y="58.0" text-anchor="middle" font-size="5.5" font-weight="700" fill="white">0</text>
-<rect x="598.2" y="50.0" width="11.0" height="11.0" rx="1.5" fill="#eb6834" opacity="0.9"/>
-<text x="603.7" y="58.0" text-anchor="middle" font-size="5.5" font-weight="700" fill="white">1</text>
-<rect x="610.4" y="50.0" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="622.6" y="50.0" width="11.0" height="11.0" rx="1.5" fill="#eb6834" opacity="0.9"/>
-<text x="628.1" y="58.0" text-anchor="middle" font-size="5.5" font-weight="700" fill="white">3</text>
-<rect x="634.8" y="50.0" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="647.0" y="50.0" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="659.2" y="50.0" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="671.4" y="50.0" width="11.0" height="11.0" rx="1.5" fill="#eb6834" opacity="0.9"/>
-<text x="676.9" y="58.0" text-anchor="middle" font-size="5.5" font-weight="700" fill="white">7</text>
-<rect x="683.6" y="50.0" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="695.8" y="50.0" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="708.0" y="50.0" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="720.2" y="50.0" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="732.4" y="50.0" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="744.6" y="50.0" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="756.8" y="50.0" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="769.0" y="50.0" width="11.0" height="11.0" rx="1.5" fill="#eb6834" opacity="0.9"/>
-<text x="774.5" y="58.0" text-anchor="middle" font-size="5.5" font-weight="700" fill="white">15</text>
-<rect x="586.0" y="62.2" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="598.2" y="62.2" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="610.4" y="62.2" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="622.6" y="62.2" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="634.8" y="62.2" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="647.0" y="62.2" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="659.2" y="62.2" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="671.4" y="62.2" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="683.6" y="62.2" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="695.8" y="62.2" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="708.0" y="62.2" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="720.2" y="62.2" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="732.4" y="62.2" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="744.6" y="62.2" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="756.8" y="62.2" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="769.0" y="62.2" width="11.0" height="11.0" rx="1.5" fill="#eb6834" opacity="0.9"/>
-<text x="774.5" y="70.2" text-anchor="middle" font-size="5.5" font-weight="700" fill="white">31</text>
-<rect x="586.0" y="74.4" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="598.2" y="74.4" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="610.4" y="74.4" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="622.6" y="74.4" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="634.8" y="74.4" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="647.0" y="74.4" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="659.2" y="74.4" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="671.4" y="74.4" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="683.6" y="74.4" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="695.8" y="74.4" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="708.0" y="74.4" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="720.2" y="74.4" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="732.4" y="74.4" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="744.6" y="74.4" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="756.8" y="74.4" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="769.0" y="74.4" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="586.0" y="86.6" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="598.2" y="86.6" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="610.4" y="86.6" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="622.6" y="86.6" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="634.8" y="86.6" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="647.0" y="86.6" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="659.2" y="86.6" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="671.4" y="86.6" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="683.6" y="86.6" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="695.8" y="86.6" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="708.0" y="86.6" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="720.2" y="86.6" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="732.4" y="86.6" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="744.6" y="86.6" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="756.8" y="86.6" width="11.0" height="11.0" rx="1.5" fill="#e9e9e9" opacity="0.8"/>
-<rect x="769.0" y="86.6" width="11.0" height="11.0" rx="1.5" fill="#eb6834" opacity="0.9"/>
-<text x="774.5" y="94.6" text-anchor="middle" font-size="5.5" font-weight="700" fill="white">63</text>
-<text x="683.0" y="108.0" text-anchor="middle" font-size="8.5" font-weight="700" fill="#eb6834">n = 2^k − 1（Mersenne 數，§3.3）</text>
-<text x="683.0" y="121.0" text-anchor="middle" font-size="8.5" font-weight="700" fill="#0b0b0b">v₂(C_n) = s₂(n+1) − 1 = s₂(n) − v₂(n+1)</text>
-<text x="683.0" y="133.0" text-anchor="middle" font-size="8" font-weight="400" fill="#898781">奇數 n：T 的起始連續奇數步 = v₂(n+1)</text>
-<text x="683.0" y="148.0" text-anchor="middle" font-size="8" font-weight="400" fill="#898781">⇒ v₂(C_n) + 起始爬升步數 = s₂(n)（n&lt;3000 已驗證）</text>
-<line x1="566" y1="157" x2="800" y2="157" stroke="#e8e8e8" stroke-width="1"/>
-<text x="683.0" y="171.0" text-anchor="middle" font-size="9" font-weight="700" fill="#7c56c8">|2^k − 3^s| = 1 的解 ⇔ 三個最小循環</text>
-<text x="572.0" y="186.0" text-anchor="start" font-size="8" font-weight="700" fill="#898781">(k, s)</text>
-<text x="628.0" y="186.0" text-anchor="start" font-size="8" font-weight="700" fill="#898781">2^k − 3^s</text>
-<text x="700.0" y="186.0" text-anchor="start" font-size="8" font-weight="700" fill="#898781">循環（捷徑映射 T）</text>
-<rect x="566" y="191" width="234" height="15" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.5"/>
-<text x="572.0" y="202.0" text-anchor="start" font-size="8.5" font-weight="700" fill="#0b0b0b">(1, 1)</text>
-<text x="628.0" y="202.0" text-anchor="start" font-size="8.5" font-weight="700" fill="#7c56c8">-1</text>
-<text x="700.0" y="202.0" text-anchor="start" font-size="8.5" font-weight="400" fill="#0b0b0b">{-1}</text>
-<rect x="566" y="208" width="234" height="15" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.5"/>
-<text x="572.0" y="219.0" text-anchor="start" font-size="8.5" font-weight="700" fill="#0b0b0b">(2, 1)</text>
-<text x="628.0" y="219.0" text-anchor="start" font-size="8.5" font-weight="700" fill="#7c56c8">+1</text>
-<text x="700.0" y="219.0" text-anchor="start" font-size="8.5" font-weight="400" fill="#0b0b0b">{1, 2}</text>
-<rect x="566" y="225" width="234" height="15" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.5"/>
-<text x="572.0" y="236.0" text-anchor="start" font-size="8.5" font-weight="700" fill="#0b0b0b">(3, 2)</text>
-<text x="628.0" y="236.0" text-anchor="start" font-size="8.5" font-weight="700" fill="#7c56c8">-1</text>
-<text x="700.0" y="236.0" text-anchor="start" font-size="8.5" font-weight="400" fill="#0b0b0b">{-10, -7, -5}</text>
-<text x="683.0" y="256.0" text-anchor="middle" font-size="8" font-weight="400" fill="#898781">下一個循環 {−17, …}：k=11, s=7，分母 −139</text>
-<text x="683.0" y="270.0" text-anchor="middle" font-size="8" font-weight="400" fill="#898781">k&lt;300, s&lt;200 內 |2^k−3^s| = 1 僅此（已驗證）</text>
-<text x="683.0" y="282.0" text-anchor="middle" font-size="8" font-weight="400" fill="#898781">Catalan 猜想（Mihăilescu 2002，記憶）：3²−2³ = 1</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1498" width="820" height="1498" font-family="system-ui,sans-serif">
+<rect width="820" height="1498" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="390.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">第一次降到比自己小，剛好用幾步？有些步數不可能</text>
+<rect x="80.0" y="268.9" width="42.0" height="31.1" fill="#eb6834" fill-opacity="0.88" rx="3"/>
+<text x="101" y="260.8777217195012" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">1</text>
+<text x="101" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<rect x="131.0" y="268.9" width="42.0" height="31.1" fill="#eb6834" fill-opacity="0.88" rx="3"/>
+<text x="152" y="260.8777217195012" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">1</text>
+<text x="152" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">2</text>
+<rect x="182.0" y="300.0" width="42.0" height="1.0" fill="#6f6d68" fill-opacity="0.88" rx="3"/>
+<text x="203" y="292.0" text-anchor="middle" font-size="16" font-weight="700" fill="#d94040">0</text>
+<text x="203" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">3</text>
+<rect x="233.0" y="268.9" width="42.0" height="31.1" fill="#eb6834" fill-opacity="0.88" rx="3"/>
+<text x="254" y="260.8777217195012" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">1</text>
+<text x="254" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">4</text>
+<rect x="284.0" y="250.7" width="42.0" height="49.3" fill="#eb6834" fill-opacity="0.88" rx="3"/>
+<text x="305" y="242.6723559884009" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">2</text>
+<text x="305" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">5</text>
+<rect x="335.0" y="300.0" width="42.0" height="1.0" fill="#6f6d68" fill-opacity="0.88" rx="3"/>
+<text x="356" y="292.0" text-anchor="middle" font-size="16" font-weight="700" fill="#d94040">0</text>
+<text x="356" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">6</text>
+<rect x="386.0" y="237.8" width="42.0" height="62.2" fill="#eb6834" fill-opacity="0.88" rx="3"/>
+<text x="407" y="229.75544343900242" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">3</text>
+<text x="407" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">7</text>
+<rect x="437.0" y="206.6" width="42.0" height="93.4" fill="#eb6834" fill-opacity="0.88" rx="3"/>
+<text x="458" y="198.63316515850363" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">7</text>
+<text x="458" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">8</text>
+<rect x="488.0" y="300.0" width="42.0" height="1.0" fill="#6f6d68" fill-opacity="0.88" rx="3"/>
+<text x="509" y="292.0" text-anchor="middle" font-size="16" font-weight="700" fill="#d94040">0</text>
+<text x="509" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">9</text>
+<rect x="539.0" y="184.8" width="42.0" height="115.2" fill="#eb6834" fill-opacity="0.88" rx="3"/>
+<text x="560" y="176.83388533180243" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">12</text>
+<text x="560" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10</text>
+<rect x="590.0" y="300.0" width="42.0" height="1.0" fill="#6f6d68" fill-opacity="0.88" rx="3"/>
+<text x="611" y="292.0" text-anchor="middle" font-size="16" font-weight="700" fill="#d94040">0</text>
+<text x="611" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">11</text>
+<rect x="641.0" y="145.8" width="42.0" height="154.2" fill="#eb6834" fill-opacity="0.88" rx="3"/>
+<text x="662" y="137.8141237719193" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">30</text>
+<text x="662" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">12</text>
+<rect x="692.0" y="100.0" width="42.0" height="200.0" fill="#eb6834" fill-opacity="0.88" rx="3"/>
+<text x="713" y="92.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">85</text>
+<text x="713" y="322" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">13</text>
+<line x1="70.0" y1="300.0" x2="750.0" y2="300.0" stroke="#999" stroke-width="1.5"/>
+<text x="410" y="352" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸是步數，數字是有幾種走法（長條高度用對數）</text>
+<text x="410" y="378" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">3、6、9、11 步是 0 種；起點很小時會有例外</text>
+</g>
+<g transform="translate(0 -2.0)">
+<rect x="10" y="416" width="800" height="408.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="440" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">乘 3 很快就降到比自己小；換成乘 4 會拖很久</text>
+<rect x="110" y="475" width="580" height="270" fill="white" stroke="#d0d0d0"/>
+<line x1="110.0" y1="483.7" x2="690.0" y2="483.7" stroke="#999" stroke-width="1"/>
+<text x="102" y="488.7096774193549" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">100%</text>
+<line x1="110.0" y1="483.7" x2="690.0" y2="483.7" stroke="#eee" stroke-width="1"/>
+<text x="102" y="575.8064516129032" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">10%</text>
+<line x1="110.0" y1="570.8" x2="690.0" y2="570.8" stroke="#eee" stroke-width="1"/>
+<text x="102" y="662.9032258064516" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">1%</text>
+<line x1="110.0" y1="657.9" x2="690.0" y2="657.9" stroke="#eee" stroke-width="1"/>
+<text x="102" y="750.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0.1%</text>
+<line x1="110.0" y1="745.0" x2="690.0" y2="745.0" stroke="#eee" stroke-width="1"/>
+<text x="110.0" y="767" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="303.3333333333333" y="767" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">20</text>
+<text x="496.66666666666663" y="767" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">40</text>
+<text x="690.0" y="767" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">60</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="3.5" opacity="1" points="119.7,509.9 129.3,536.1 139.0,536.1 148.7,547.0 158.3,562.4 168.0,562.4 177.7,570.2 187.3,582.1 197.0,582.1 206.7,588.6 216.3,588.6 226.0,593.3 235.7,601.2 245.3,601.2 255.0,605.9 264.7,613.6 274.3,613.6 284.0,618.2 293.7,618.2 303.3,621.7 313.0,627.7 322.7,627.7 332.3,631.5 342.0,637.7 351.7,637.7 361.3,641.4 371.0,647.6 380.7,647.6 390.3,651.3 400.0,651.3 409.7,654.3 419.3,659.3 429.0,659.3 438.7,662.6 448.3,667.9 458.0,667.9 467.7,671.2 477.3,671.2 487.0,673.8 496.7,678.4 506.3,678.4 516.0,681.3 525.7,686.1 535.3,686.1 545.0,689.2 554.7,694.1 564.3,694.1 574.0,697.2 583.7,697.2 593.3,699.6 603.0,703.9 612.7,703.9 622.3,706.6 632.0,711.2 641.7,711.2 651.3,714.0 661.0,714.0 670.7,716.3 680.3,720.3 690.0,720.3"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="3.5" opacity="1" points="119.7,509.9 129.3,509.9 139.0,520.8 148.7,520.8 158.3,527.7 168.0,527.7 177.7,532.8 187.3,532.8 197.0,536.7 206.7,536.7 216.3,540.0 226.0,540.0 235.7,542.8 245.3,542.8 255.0,545.3 264.7,545.3 274.3,547.4 284.0,547.4 293.7,549.4 303.3,549.4 313.0,551.1 322.7,551.1 332.3,552.8 342.0,552.8 351.7,554.2 361.3,554.2 371.0,555.6 380.7,555.6 390.3,556.9 400.0,556.9 409.7,558.1 419.3,558.1 429.0,559.2 438.7,559.2 448.3,560.3 458.0,560.3 467.7,561.3 477.3,561.3 487.0,562.3 496.7,562.3 506.3,563.2 516.0,563.2 525.7,564.0 535.3,564.0 545.0,564.9 554.7,564.9 564.3,565.7 574.0,565.7 583.7,566.4 593.3,566.4 603.0,567.2 612.7,567.2 622.3,567.9 632.0,567.9 641.7,568.6 651.3,568.6 661.0,569.2 670.7,569.2 680.3,569.8 690.0,569.8"/>
+<text x="458.0" y="537.7096774193549" text-anchor="middle" font-size="15" font-weight="700" fill="#eb6834">乘 4（漲跌打平）：Catalan 數</text>
+<text x="361.33333333333337" y="679.6774193548388" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">乘 3：很快變少</text>
+<text x="410" y="802" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸是步數，縱軸是還沒降到比自己小的比例</text>
+</g>
+<g transform="translate(0 -26.0)">
+<rect x="10" y="862" width="800" height="240.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="886" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">Catalan 數只有在第 0、1、3、7、15、31 個是奇數</text>
+<rect x="85.0" y="930.0" width="38.0" height="42.0" fill="#eb6834" fill-opacity="0.9" rx="4"/>
+<text x="104" y="957" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">0</text>
+<rect x="126.0" y="930.0" width="38.0" height="42.0" fill="#eb6834" fill-opacity="0.9" rx="4"/>
+<text x="145" y="957" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1</text>
+<rect x="167.0" y="930.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="186" y="957" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">2</text>
+<rect x="208.0" y="930.0" width="38.0" height="42.0" fill="#eb6834" fill-opacity="0.9" rx="4"/>
+<text x="227" y="957" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">3</text>
+<rect x="249.0" y="930.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="268" y="957" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">4</text>
+<rect x="290.0" y="930.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="309" y="957" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">5</text>
+<rect x="331.0" y="930.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="350" y="957" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">6</text>
+<rect x="372.0" y="930.0" width="38.0" height="42.0" fill="#eb6834" fill-opacity="0.9" rx="4"/>
+<text x="391" y="957" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">7</text>
+<rect x="413.0" y="930.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="432" y="957" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">8</text>
+<rect x="454.0" y="930.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="473" y="957" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">9</text>
+<rect x="495.0" y="930.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="514" y="957" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">10</text>
+<rect x="536.0" y="930.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="555" y="957" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">11</text>
+<rect x="577.0" y="930.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="596" y="957" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">12</text>
+<rect x="618.0" y="930.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="637" y="957" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">13</text>
+<rect x="659.0" y="930.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="678" y="957" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">14</text>
+<rect x="700.0" y="930.0" width="38.0" height="42.0" fill="#eb6834" fill-opacity="0.9" rx="4"/>
+<text x="719" y="957" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">15</text>
+<rect x="85.0" y="988.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="104" y="1015" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">16</text>
+<rect x="126.0" y="988.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="145" y="1015" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">17</text>
+<rect x="167.0" y="988.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="186" y="1015" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">18</text>
+<rect x="208.0" y="988.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="227" y="1015" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">19</text>
+<rect x="249.0" y="988.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="268" y="1015" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">20</text>
+<rect x="290.0" y="988.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="309" y="1015" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">21</text>
+<rect x="331.0" y="988.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="350" y="1015" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">22</text>
+<rect x="372.0" y="988.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="391" y="1015" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">23</text>
+<rect x="413.0" y="988.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="432" y="1015" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">24</text>
+<rect x="454.0" y="988.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="473" y="1015" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">25</text>
+<rect x="495.0" y="988.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="514" y="1015" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">26</text>
+<rect x="536.0" y="988.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="555" y="1015" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">27</text>
+<rect x="577.0" y="988.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="596" y="1015" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">28</text>
+<rect x="618.0" y="988.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="637" y="1015" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">29</text>
+<rect x="659.0" y="988.0" width="38.0" height="42.0" fill="#e9eef5" fill-opacity="0.9" rx="4"/>
+<text x="678" y="1015" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">30</text>
+<rect x="700.0" y="988.0" width="38.0" height="42.0" fill="#eb6834" fill-opacity="0.9" rx="4"/>
+<text x="719" y="1015" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">31</text>
+<text x="410" y="1080" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">這些位置都是 2 的次方減 1，也就是 Mersenne 數</text>
+</g>
+<g transform="translate(0 -38.0)">
+<rect x="10" y="1128" width="800" height="394.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1152" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">2 的次方和 3 的次方只差 1：剛好對應三個最小的循環</text>
+<rect x="110.0" y="1190.0" width="190.0" height="60.0" fill="#eb6834" fill-opacity="0.1" rx="8" stroke="#eb6834" stroke-width="1.5"/>
+<text x="205.0" y="1226.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">2¹ 和 3¹</text>
+<line x1="312.0" y1="1220.0" x2="372.0" y2="1220.0" stroke="#6f6d68" stroke-width="3"/>
+<path d="M380.0 1220.0L368.1 1225.3L368.1 1214.7z" fill="#6f6d68"/>
+<rect x="392.0" y="1190.0" width="300.0" height="60.0" fill="#eb6834" fill-opacity="0.1" rx="8" stroke="#eb6834" stroke-width="1.5"/>
+<text x="542.0" y="1226.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">−1 → −1</text>
+<rect x="110.0" y="1274.0" width="190.0" height="60.0" fill="#1baf7a" fill-opacity="0.1" rx="8" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="205.0" y="1310.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">2² 和 3¹</text>
+<line x1="312.0" y1="1304.0" x2="372.0" y2="1304.0" stroke="#6f6d68" stroke-width="3"/>
+<path d="M380.0 1304.0L368.1 1309.3L368.1 1298.7z" fill="#6f6d68"/>
+<rect x="392.0" y="1274.0" width="300.0" height="60.0" fill="#1baf7a" fill-opacity="0.1" rx="8" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="542.0" y="1310.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">1 → 2 → 1</text>
+<rect x="110.0" y="1358.0" width="190.0" height="60.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="205.0" y="1394.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">2³ 和 3²</text>
+<line x1="312.0" y1="1388.0" x2="372.0" y2="1388.0" stroke="#6f6d68" stroke-width="3"/>
+<path d="M380.0 1388.0L368.1 1393.3L368.1 1382.7z" fill="#6f6d68"/>
+<rect x="392.0" y="1358.0" width="300.0" height="60.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="542.0" y="1394.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">−5 → −7 → −10 → −5</text>
+<text x="410" y="1474" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">下一個循環從 −17 開始，差 139</text>
+<text x="410" y="1500" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">奇數一次做完「乘 3 加 1、再除以 2」</text>
+</g>
 </svg>
