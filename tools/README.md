@@ -144,6 +144,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/zeta.py` 重算 [黎曼 zeta 函數](../docs/Zeta-Function.md) 的數字：級數、特殊值、Euler 乘積、質數定理、互質比例、前十個零點。需要 numpy、mpmath，約 1 秒；數字不符以非 0 結束。
 
+`python3 tools/basics/backprop.py` 重算 [反向傳播](../docs/Backpropagation.md) 與 [反向傳播與鏈式法則](../docs/Backpropagation-Chain-Rule.md) 的數字：小網路的梯度、自己寫的自動微分、RNN、二階導數、softmax 的溢位、SPSA、乘法順序與 20 層的梯度長度。需要 numpy、sympy，約 1 秒；數字不符以非 0 結束。
+
 `python3 tools/basics/jacobian.py` 重算 [雅可比矩陣](../docs/Matrix-Jacobian.md) 的數字：線性近似的誤差、極座標、鏈式法則、行列式與換元、密度變換、Hénon 映射、反函數。需要 numpy，約 1 秒；數字不符以非 0 結束。
 
 `python3 tools/basics/primes.py` 重算 [質數理論](../docs/Prime-Theory.md) 的數字：質數計數、特殊質數、RSA、Diffie–Hellman、橢圓曲線、Shor 的理想輸出。需要 numpy、sympy、mpmath（有 cryptography 會多檢查填充），約 5 秒；數字不符以非 0 結束。

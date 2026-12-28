@@ -1,74 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
-<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
-<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">多條路徑要相加</text>
-<text x="141.0" y="42.0" text-anchor="middle" font-size="6.2" font-weight="400" fill="#898781">u = 3w，輸出 = u² + 5u；u 同時進入兩個分支</text>
-<line x1="40.0" y1="100.0" x2="110.0" y2="100.0" stroke="#898781" stroke-width="1.0"/>
-<line x1="110.0" y1="100.0" x2="180.0" y2="70.0" stroke="#898781" stroke-width="1.0"/>
-<line x1="110.0" y1="100.0" x2="180.0" y2="130.0" stroke="#898781" stroke-width="1.0"/>
-<line x1="180.0" y1="70.0" x2="235.0" y2="100.0" stroke="#898781" stroke-width="1.0"/>
-<line x1="180.0" y1="130.0" x2="235.0" y2="100.0" stroke="#898781" stroke-width="1.0"/>
-<circle cx="40" cy="100" r="10" fill="white" stroke="#2a78d6" stroke-width="1.6"/>
-<text x="40.0" y="102.5" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">w</text>
-<circle cx="110" cy="100" r="10" fill="white" stroke="#2a78d6" stroke-width="1.6"/>
-<text x="110.0" y="102.5" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">u</text>
-<circle cx="180" cy="70" r="10" fill="white" stroke="#eb6834" stroke-width="1.6"/>
-<text x="180.0" y="72.5" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">u²</text>
-<circle cx="180" cy="130" r="10" fill="white" stroke="#7c56c8" stroke-width="1.6"/>
-<text x="180.0" y="132.5" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">5u</text>
-<circle cx="235" cy="100" r="10" fill="white" stroke="#0b0b0b" stroke-width="1.6"/>
-<text x="235.0" y="102.5" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">+</text>
-<text x="75.0" y="92.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#898781">×3</text>
-<text x="150.0" y="78.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">2u</text>
-<text x="150.0" y="128.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#7c56c8">5</text>
-<rect x="18" y="152" width="246" height="132" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
-<text x="141.0" y="166.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">d輸出/dw = (2u + 5) · 3</text>
-<text x="141.0" y="181.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#0b0b0b">w = 0.7 → u = 2.1 → (4.2 + 5)·3 = 27.6</text>
-<text x="141.0" y="196.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#0b0b0b">兩條路徑的貢獻相加：2u·3 與 5·3</text>
-<text x="141.0" y="214.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#1baf7a">已驗證：數值微分 27.600000003，解析值 27.6</text>
-<text x="141.0" y="232.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#898781">殘差連接與共用權重的梯度，也是各路徑相加（記憶）</text>
-<text x="141.0" y="248.0" text-anchor="middle" font-size="5.9" font-weight="700" fill="#d94040">這裡只驗證了一個兩分支的純量例子</text>
-<text x="141.0" y="262.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#d94040">沒有用真實殘差網路驗證</text>
-<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">乘法順序：反向 vs 前向</text>
-<text x="415.0" y="42.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">四個矩陣連乘，維度 40→30→20→10→1（隨機稠密矩陣）</text>
-<text x="300.0" y="70.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">反向：從輸出端乘（1×d 的列向量）</text>
-<rect x="300.0" y="76" width="5.8" height="14" fill="#1baf7a" opacity="0.85"/>
-<text x="309.8" y="87.0" text-anchor="start" font-size="6.4" font-weight="700" fill="#1baf7a">2,010</text>
-<text x="300.0" y="112.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">前向：從輸入端乘（40 個輸入方向）</text>
-<rect x="300.0" y="118" width="230.0" height="14" fill="#eb6834" opacity="0.85"/>
-<text x="476.0" y="129.0" text-anchor="start" font-size="6.4" font-weight="700" fill="white">80,400</text>
-<text x="415.0" y="156.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">比值 40 = 輸入個數 ÷ 輸出個數 (40 ÷ 1)</text>
-<rect x="290" y="166" width="250" height="118" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
-<text x="415.0" y="180.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">已驗證</text>
-<text x="298.0" y="195.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 兩種乘法順序的結果與整條鏈的乘積相同</text>
-<text x="298.0" y="208.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ 乘加次數：2,010 與 80,400（我數的）</text>
-<text x="298.0" y="226.0" text-anchor="start" font-size="5.9" font-weight="400" fill="#0b0b0b">輸出是純量時，反向每步只是向量乘矩陣</text>
-<text x="298.0" y="239.0" text-anchor="start" font-size="5.7" font-weight="400" fill="#898781">→ 與 Matrix-Jacobian.md §5 的前向／反向模式一致</text>
-<text x="415.0" y="262.0" text-anchor="middle" font-size="6.0" font-weight="700" fill="#d94040">稠密隨機矩陣，不是真實網路的 FLOPs</text>
-<text x="415.0" y="275.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">真實模型的量，文件 §4 的說法我沒有核對</text>
-<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">連乘結構：梯度逐層變化</text>
-<text x="684.0" y="42.0" text-anchor="middle" font-size="6.0" font-weight="400" fill="#898781">20 層、寬 32，δ 的長度（log₁₀，隨機種子 0）</text>
-<rect x="584" y="56" width="200" height="104" fill="none" stroke="#898781" stroke-width="0.7"/>
-<line x1="584.0" y1="153.1" x2="784.0" y2="153.1" stroke="#e6e6e6" stroke-width="0.6"/>
-<text x="581.0" y="155.1" text-anchor="end" font-size="5.2" font-weight="400" fill="#898781">-12</text>
-<line x1="584.0" y1="125.3" x2="784.0" y2="125.3" stroke="#e6e6e6" stroke-width="0.6"/>
-<text x="581.0" y="127.3" text-anchor="end" font-size="5.2" font-weight="400" fill="#898781">-8</text>
-<line x1="584.0" y1="97.6" x2="784.0" y2="97.6" stroke="#e6e6e6" stroke-width="0.6"/>
-<text x="581.0" y="99.6" text-anchor="end" font-size="5.2" font-weight="400" fill="#898781">-4</text>
-<line x1="584.0" y1="69.9" x2="784.0" y2="69.9" stroke="#e6e6e6" stroke-width="0.6"/>
-<text x="581.0" y="71.9" text-anchor="end" font-size="5.2" font-weight="400" fill="#898781">0</text>
-<polyline fill="none" stroke="#1baf7a" stroke-width="1.5" points="584.0,60.0 594.5,60.5 605.1,60.4 615.6,60.9 626.1,60.8 636.6,60.9 647.2,60.2 657.7,60.4 668.2,60.8 678.7,60.4 689.3,60.1 699.8,60.3 710.3,61.1 720.8,60.6 731.4,60.6 741.9,61.3 752.4,62.1 762.9,63.3 773.5,63.6 784.0,64.4"/>
-<polyline fill="none" stroke="#d94040" stroke-width="1.5" points="584.0,153.5 594.5,149.0 605.1,145.2 615.6,140.3 626.1,136.0 636.6,131.2 647.2,127.1 657.7,122.7 668.2,118.5 678.7,113.7 689.3,108.9 699.8,104.2 710.3,100.2 720.8,95.4 731.4,90.3 741.9,86.4 752.4,82.4 762.9,77.8 773.5,73.4 784.0,69.3"/>
-<text x="684.0" y="170.0" text-anchor="middle" font-size="5.4" font-weight="400" fill="#898781">層 1（輸入端）← … ← 層 20（輸出端）</text>
-<text x="588.0" y="149.6" text-anchor="start" font-size="6.0" font-weight="700" fill="#d94040">sigmoid</text>
-<text x="780.0" y="85.1" text-anchor="end" font-size="6.0" font-weight="700" fill="#1baf7a">ReLU（He 初始化）</text>
-<rect x="566" y="184" width="236" height="100" rx="4" fill="#7c56c8" opacity="0.07" stroke="#7c56c8" stroke-width="0.9"/>
-<text x="684.0" y="198.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#0b0b0b">已驗證（3 個種子）</text>
-<text x="574.0" y="212.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ sigmoid：層 1 與層 20 的 δ 比值約 7e-13</text>
-<text x="574.0" y="225.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ ReLU：比值在 0.15 到 4.3 之間</text>
-<text x="574.0" y="238.0" text-anchor="start" font-size="5.8" font-weight="400" fill="#0b0b0b">✓ ReLU 在 0 點：右斜率 1、左斜率 0（不可微）</text>
-<text x="684.0" y="256.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#0b0b0b">每一步乘 φ'(z) 與 Wᵀ：連乘才會衰減或放大</text>
-<text x="684.0" y="270.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#d94040">只試了這兩種激活與一種初始化，不代表一般情形</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1060" width="820" height="1060" font-family="system-ui,sans-serif">
+<rect width="820" height="1060" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="340" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">一個值走兩條路，兩條路的梯度要相加</text>
+<line x1="124.0" y1="170.0" x2="225.0" y2="170.0" stroke="#0b0b0b" stroke-width="3"/>
+<path d="M233.0 170.0L221.1 175.3L221.1 164.7z" fill="#0b0b0b"/>
+<line x1="302.1" y1="158.8" x2="427.5" y2="114.9" stroke="#eb6834" stroke-width="3"/>
+<path d="M435.1 112.2L425.6 121.1L422.1 111.1z" fill="#eb6834"/>
+<line x1="302.1" y1="181.2" x2="427.5" y2="225.1" stroke="#7c56c8" stroke-width="3"/>
+<path d="M435.1 227.8L422.1 228.9L425.6 218.9z" fill="#7c56c8"/>
+<line x1="502.3" y1="110.8" x2="637.3" y2="155.8" stroke="#eb6834" stroke-width="3"/>
+<path d="M644.9 158.3L632.0 159.6L635.3 149.5z" fill="#eb6834"/>
+<line x1="502.3" y1="229.2" x2="637.3" y2="184.2" stroke="#7c56c8" stroke-width="3"/>
+<path d="M644.9 181.7L635.3 190.5L632.0 180.4z" fill="#7c56c8"/>
+<circle cx="90" cy="170" r="32.0" fill="#2a78d6" fill-opacity="0.1" stroke="#2a78d6" stroke-width="2.5" />
+<text x="90" y="176" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">w</text>
+<circle cx="270" cy="170" r="32.0" fill="#2a78d6" fill-opacity="0.1" stroke="#2a78d6" stroke-width="2.5" />
+<text x="270" y="176" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">u</text>
+<circle cx="470" cy="100" r="32.0" fill="#2a78d6" fill-opacity="0.1" stroke="#2a78d6" stroke-width="2.5" />
+<text x="470" y="106" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">u²</text>
+<circle cx="470" cy="240" r="32.0" fill="#2a78d6" fill-opacity="0.1" stroke="#2a78d6" stroke-width="2.5" />
+<text x="470" y="246" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">5u</text>
+<circle cx="680" cy="170" r="32.0" fill="#2a78d6" fill-opacity="0.1" stroke="#2a78d6" stroke-width="2.5" />
+<text x="680" y="176" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">相加</text>
+<text x="180" y="158" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">× 3</text>
+<text x="350" y="112" text-anchor="middle" font-size="17" font-weight="700" fill="#eb6834">2u = 4.2</text>
+<text x="350" y="240" text-anchor="middle" font-size="17" font-weight="700" fill="#7c56c8">5</text>
+<text x="270" y="308" text-anchor="middle" font-size="16" font-weight="700" fill="#eb6834">上面 4.2 × 3 = 12.6</text>
+<text x="540" y="308" text-anchor="middle" font-size="16" font-weight="700" fill="#7c56c8">下面 5 × 3 = 15</text>
+<text x="410" y="338" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">合計 27.6（w = 0.7，u = 2.1）</text>
+<rect x="10" y="366" width="800" height="270" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="390" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">結果一樣，從輸出端乘起只要四十分之一的乘法</text>
+<text x="178" y="456.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">從輸出端乘起</text>
+<rect x="190.0" y="430.0" width="10.8" height="42.0" fill="#1baf7a" fill-opacity="0.9" rx="3"/>
+<text x="209.75" y="456.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">2,010 次</text>
+<text x="178" y="518.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">從輸入端乘起</text>
+<rect x="190.0" y="492.0" width="430.0" height="42.0" fill="#eb6834" fill-opacity="0.9" rx="3"/>
+<text x="629.0" y="518.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">80,400 次</text>
+<text x="410" y="586" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">寬度 40 → 30 → 20 → 10 → 1</text>
+<text x="410" y="612" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">隨機的滿矩陣，只數乘法</text>
+<rect x="10" y="652" width="800" height="380" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="676" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">一路連乘 20 層：sigmoid 的梯度幾乎不見了</text>
+<rect x="120" y="705" width="590" height="240" fill="white" stroke="#d0d0d0"/>
+<line x1="120.0" y1="736.0" x2="710.0" y2="736.0" stroke="#999" stroke-width="1"/>
+<text x="112" y="740.9677419354839" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">1</text>
+<line x1="120.0" y1="736.0" x2="710.0" y2="736.0" stroke="#eee" stroke-width="1"/>
+<text x="112" y="802.9032258064516" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0.0001</text>
+<line x1="120.0" y1="797.9" x2="710.0" y2="797.9" stroke="#eee" stroke-width="1"/>
+<text x="112" y="864.8387096774194" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">10⁻⁸</text>
+<line x1="120.0" y1="859.8" x2="710.0" y2="859.8" stroke="#eee" stroke-width="1"/>
+<text x="112" y="926.7741935483871" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">10⁻¹²</text>
+<line x1="120.0" y1="921.8" x2="710.0" y2="921.8" stroke="#eee" stroke-width="1"/>
+<polyline fill="none" stroke="#d94040" stroke-width="2.5" opacity="1" points="137.5,923.9 166.7,914.0 195.9,905.3 225.1,894.5 254.4,884.7 283.6,874.1 312.8,864.9 342.0,855.2 371.2,845.7 400.4,835.1 429.6,824.4 458.8,813.9 488.0,804.9 517.2,794.2 546.4,782.8 575.6,774.0 604.9,765.1 634.1,754.9 663.3,745.1 692.5,736.0"/>
+<polyline fill="none" stroke="#d94040" stroke-width="2.5" opacity="1" points="137.5,925.3 166.7,915.3 195.9,904.2 225.1,893.7 254.4,884.2 283.6,874.7 312.8,863.8 342.0,854.0 371.2,845.2 400.4,836.3 429.6,827.0 458.8,818.9 488.0,808.6 517.2,799.2 546.4,788.5 575.6,777.9 604.9,767.6 634.1,756.4 663.3,747.0 692.5,736.0"/>
+<polyline fill="none" stroke="#d94040" stroke-width="2.5" opacity="1" points="137.5,923.1 166.7,912.0 195.9,902.4 225.1,894.4 254.4,883.0 283.6,872.8 312.8,863.2 342.0,852.7 371.2,842.9 400.4,834.1 429.6,823.6 458.8,813.9 488.0,803.1 517.2,792.5 546.4,782.7 575.6,773.3 604.9,764.7 634.1,754.2 663.3,744.2 692.5,736.0"/>
+<polyline fill="none" stroke="#1baf7a" stroke-width="2.5" opacity="1" points="137.5,726.1 166.7,727.2 195.9,726.9 225.1,728.2 254.4,727.8 283.6,728.2 312.8,726.6 342.0,726.9 371.2,727.8 400.4,727.0 429.6,726.4 458.8,726.9 488.0,728.6 517.2,727.4 546.4,727.4 575.6,729.0 604.9,730.8 634.1,733.6 663.3,734.2 692.5,736.0"/>
+<polyline fill="none" stroke="#1baf7a" stroke-width="2.5" opacity="1" points="137.5,748.8 166.7,747.9 195.9,748.8 225.1,748.6 254.4,746.7 283.6,746.7 312.8,746.9 342.0,746.4 371.2,745.0 400.4,744.2 429.6,743.4 458.8,742.7 488.0,743.6 517.2,744.7 546.4,745.5 575.6,744.5 604.9,744.2 634.1,743.2 663.3,739.1 692.5,736.0"/>
+<polyline fill="none" stroke="#1baf7a" stroke-width="2.5" opacity="1" points="137.5,733.1 166.7,731.3 195.9,726.2 225.1,727.0 254.4,727.0 283.6,725.3 312.8,727.5 342.0,728.5 371.2,731.7 400.4,731.3 429.6,733.3 458.8,733.9 488.0,733.9 517.2,732.8 546.4,734.8 575.6,733.3 604.9,733.9 634.1,733.3 663.3,733.7 692.5,736.0"/>
+<text x="137.5247524752475" y="968" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<text x="254.35643564356434" y="968" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">5</text>
+<text x="400.39603960396033" y="968" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10</text>
+<text x="546.4356435643564" y="968" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">15</text>
+<text x="692.4752475247525" y="968" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">20</text>
+<text x="385.7920792079207" y="869.1290322580645" text-anchor="start" font-size="17" font-weight="700" fill="#d94040">sigmoid</text>
+<text x="341.98019801980195" y="765.3870967741935" text-anchor="middle" font-size="17" font-weight="700" fill="#1baf7a">ReLU 加 He 初始化</text>
+<text x="410" y="994" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">第幾層（20 是輸出端）；縱軸是 δ 的長度，和第 20 層比</text>
+<text x="410" y="1018" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">每種 3 條線是 3 個隨機種子，寬度 32</text>
 </svg>

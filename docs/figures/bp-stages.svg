@@ -1,101 +1,118 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
-<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
-<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">三件事：前向、反向、更新</text>
-<text x="141.0" y="42.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">傳播只是算東西；是否更新參數是另一件事</text>
-<rect x="24" y="54" width="234" height="32" rx="4" fill="#2a78d6" opacity="0.1" stroke="#2a78d6" stroke-width="0.9"/>
-<text x="32.0" y="68.0" text-anchor="start" font-size="7.0" font-weight="700" fill="#0b0b0b">前向傳播</text>
-<text x="32.0" y="80.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#898781">輸入 → 輸出、損失</text>
-<text x="141.0" y="93.0" text-anchor="middle" font-size="7" font-weight="700" fill="#898781">↓</text>
-<rect x="24" y="94" width="234" height="32" rx="4" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="0.9"/>
-<text x="32.0" y="108.0" text-anchor="start" font-size="7.0" font-weight="700" fill="#0b0b0b">反向傳播</text>
-<text x="32.0" y="120.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#898781">損失 → 梯度</text>
-<text x="141.0" y="133.0" text-anchor="middle" font-size="7" font-weight="700" fill="#898781">↓</text>
-<rect x="24" y="134" width="234" height="32" rx="4" fill="#7c56c8" opacity="0.1" stroke="#7c56c8" stroke-width="0.9"/>
-<text x="32.0" y="148.0" text-anchor="start" font-size="7.0" font-weight="700" fill="#0b0b0b">更新</text>
-<text x="32.0" y="160.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#898781">梯度 → 新參數</text>
-<rect x="18" y="178" width="246" height="106" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
-<text x="141.0" y="192.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">不同用途走的段落</text>
-<text x="26.0" y="208.0" text-anchor="start" font-size="6.1" font-weight="700" fill="#0b0b0b">推論、評估</text>
-<text x="112.0" y="208.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">只走前向</text>
-<text x="26.0" y="225.0" text-anchor="start" font-size="6.1" font-weight="700" fill="#0b0b0b">預訓練、微調</text>
-<text x="112.0" y="225.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">前向 → 反向 → 更新</text>
-<text x="26.0" y="242.0" text-anchor="start" font-size="6.1" font-weight="700" fill="#0b0b0b">對輸入求梯度</text>
-<text x="112.0" y="242.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">前向 → 反向（不更新權重）</text>
-<text x="26.0" y="259.0" text-anchor="start" font-size="6.1" font-weight="700" fill="#0b0b0b">零階法（SPSA）</text>
-<text x="112.0" y="259.0" text-anchor="start" font-size="6.0" font-weight="400" fill="#0b0b0b">只走前向（多次）</text>
-<text x="141.0" y="272.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">各項的驗證與記憶見中、右兩欄</text>
-<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">各種情況用到什麼</text>
-<text x="386.0" y="46.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#2a78d6">前向</text>
-<text x="428.0" y="46.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#eb6834">反向</text>
-<text x="476.0" y="46.0" text-anchor="middle" font-size="6.4" font-weight="700" fill="#7c56c8">更新權重</text>
-<text x="530.0" y="46.0" text-anchor="end" font-size="6.4" font-weight="700" fill="#898781">依據</text>
-<rect x="290" y="54" width="250" height="19" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
-<text x="296.0" y="67.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">預訓練</text>
-<text x="386.0" y="67.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">✓</text>
-<text x="428.0" y="67.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#eb6834">✓</text>
-<text x="476.0" y="67.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#7c56c8">✓</text>
-<text x="534.0" y="67.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#898781">記憶</text>
-<rect x="290" y="76" width="250" height="19" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
-<text x="296.0" y="89.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">微調（全參數）</text>
-<text x="386.0" y="89.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">✓</text>
-<text x="428.0" y="89.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#eb6834">✓</text>
-<text x="476.0" y="89.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#7c56c8">✓</text>
-<text x="534.0" y="89.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#898781">記憶</text>
-<rect x="290" y="98" width="250" height="19" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
-<text x="296.0" y="111.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">凍結部分、LoRA</text>
-<text x="386.0" y="111.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">✓</text>
-<text x="428.0" y="111.0" text-anchor="middle" font-size="5.8" font-weight="700" fill="#eb6834">部分</text>
-<text x="476.0" y="111.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#7c56c8">✓</text>
-<text x="534.0" y="111.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#898781">記憶</text>
-<rect x="290" y="120" width="250" height="19" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
-<text x="296.0" y="133.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">RLHF 等強化學習</text>
-<text x="386.0" y="133.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">✓</text>
-<text x="428.0" y="133.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#eb6834">✓</text>
-<text x="476.0" y="133.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#7c56c8">✓</text>
-<text x="534.0" y="133.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#898781">記憶</text>
-<rect x="290" y="142" width="250" height="19" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
-<text x="296.0" y="155.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">推論、部署、評估</text>
-<text x="386.0" y="155.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">✓</text>
-<text x="428.0" y="155.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#898781">—</text>
-<text x="476.0" y="155.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#898781">—</text>
-<text x="534.0" y="155.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#1baf7a">已驗證</text>
-<rect x="290" y="164" width="250" height="19" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
-<text x="296.0" y="177.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">上下文學習</text>
-<text x="386.0" y="177.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">✓</text>
-<text x="428.0" y="177.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#898781">—</text>
-<text x="476.0" y="177.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#898781">—</text>
-<text x="534.0" y="177.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#898781">記憶</text>
-<rect x="290" y="186" width="250" height="19" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
-<text x="296.0" y="199.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">對輸入求梯度</text>
-<text x="386.0" y="199.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">✓</text>
-<text x="428.0" y="199.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#eb6834">✓</text>
-<text x="476.0" y="199.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#898781">—</text>
-<text x="534.0" y="199.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#1baf7a">已驗證</text>
-<rect x="290" y="208" width="250" height="19" rx="4" fill="#898781" opacity="0.06" stroke="#898781" stroke-width="0.9"/>
-<text x="296.0" y="221.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#0b0b0b">零階訓練（SPSA）</text>
-<text x="386.0" y="221.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2a78d6">✓</text>
-<text x="428.0" y="221.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#898781">—</text>
-<text x="476.0" y="221.0" text-anchor="middle" font-size="6.8" font-weight="700" fill="#7c56c8">✓</text>
-<text x="534.0" y="221.0" text-anchor="end" font-size="5.8" font-weight="700" fill="#1baf7a">已驗證</text>
-<text x="415.0" y="236.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">最右欄「依據」：</text>
-<text x="415.0" y="248.0" text-anchor="middle" font-size="5.9" font-weight="700" fill="#0b0b0b">已驗證 = 小網路算過；記憶 = 我憑印象整理</text>
-<text x="415.0" y="262.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">「部分」：凍結的層不算自己的參數梯度，</text>
-<text x="415.0" y="274.0" text-anchor="middle" font-size="5.8" font-weight="400" fill="#898781">但梯度仍要經過後面的層傳回（記憶）</text>
-<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">小網路的驗證（2→3→1，ReLU）</text>
-<rect x="566" y="38" width="236" height="246" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
-<text x="574.0" y="56.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#0b0b0b">只做推論（無梯度）</text>
-<text x="574.0" y="70.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#2a78d6">輸出 −1.9，損失 4.205</text>
-<text x="574.0" y="96.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#0b0b0b">一步訓練（前向+反向，學習率 0.01）</text>
-<text x="574.0" y="110.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#2a78d6">損失 4.205 → 3.009</text>
-<text x="574.0" y="136.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#0b0b0b">對輸入求梯度（反向傳播）</text>
-<text x="574.0" y="150.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#2a78d6">∂𝓛/∂x = (2.9, 0)；與數值微分差 約 6×10⁻¹⁰</text>
-<text x="574.0" y="176.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#0b0b0b">沿輸入梯度符號走一步（FGSM 式）</text>
-<text x="574.0" y="190.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#2a78d6">損失 4.205 → 3.92；權重不變</text>
-<text x="574.0" y="216.0" text-anchor="start" font-size="6.0" font-weight="700" fill="#0b0b0b">SPSA：每樣本 2 次前向，2 萬樣本</text>
-<text x="574.0" y="230.0" text-anchor="start" font-size="6.2" font-weight="700" fill="#2a78d6">與真梯度餘弦 約 0.9995；共 4 萬次前向</text>
-<text x="684.0" y="256.0" text-anchor="middle" font-size="5.9" font-weight="400" fill="#0b0b0b">反向傳播是 1 次前向 + 1 次反向</text>
-<text x="684.0" y="270.0" text-anchor="middle" font-size="5.9" font-weight="700" fill="#d94040">玩具例子，不代表大模型的效率與做法</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1490" width="820" height="1490" font-family="system-ui,sans-serif">
+<rect width="820" height="1490" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="270" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">三件不同的事：算結果、算梯度、改參數</text>
+<rect x="55.0" y="90.0" width="205.0" height="90.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="157.5" y="132.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">前向傳播</text>
+<text x="157.5" y="156.0" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">輸入 → 損失</text>
+<line x1="264.0" y1="135.0" x2="292.0" y2="135.0" stroke="#6f6d68" stroke-width="2.5"/>
+<path d="M300.0 135.0L288.1 140.3L288.1 129.7z" fill="#6f6d68"/>
+<rect x="305.0" y="90.0" width="205.0" height="90.0" fill="#eb6834" fill-opacity="0.1" rx="8" stroke="#eb6834" stroke-width="1.5"/>
+<text x="407.5" y="132.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">反向傳播</text>
+<text x="407.5" y="156.0" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">損失 → 梯度</text>
+<line x1="514.0" y1="135.0" x2="542.0" y2="135.0" stroke="#6f6d68" stroke-width="2.5"/>
+<path d="M550.0 135.0L538.1 140.3L538.1 129.7z" fill="#6f6d68"/>
+<rect x="555.0" y="90.0" width="205.0" height="90.0" fill="#7c56c8" fill-opacity="0.1" rx="8" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="657.5" y="132.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">更新</text>
+<text x="657.5" y="156.0" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">梯度 → 新參數</text>
+<text x="410" y="236" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">反向傳播只負責算梯度，改參數的是優化器</text>
+<rect x="10" y="296" width="800" height="490" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="320" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">不同用途，用到的段落不同</text>
+<text x="420" y="362" text-anchor="middle" font-size="17" font-weight="700" fill="#2a78d6">前向</text>
+<text x="540" y="362" text-anchor="middle" font-size="17" font-weight="700" fill="#eb6834">反向</text>
+<text x="670" y="362" text-anchor="middle" font-size="17" font-weight="700" fill="#7c56c8">改參數</text>
+<line x1="60.0" y1="420.0" x2="760.0" y2="420.0" stroke="#eee" stroke-width="1.5"/>
+<text x="70" y="402" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">預訓練、微調</text>
+<rect x="378.0" y="380.0" width="84.0" height="32.0" fill="#2a78d6" fill-opacity="0.13" rx="6"/>
+<text x="420" y="402" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">有</text>
+<rect x="498.0" y="380.0" width="84.0" height="32.0" fill="#eb6834" fill-opacity="0.13" rx="6"/>
+<text x="540" y="402" text-anchor="middle" font-size="16" font-weight="700" fill="#eb6834">有</text>
+<rect x="628.0" y="380.0" width="84.0" height="32.0" fill="#7c56c8" fill-opacity="0.13" rx="6"/>
+<text x="670" y="402" text-anchor="middle" font-size="16" font-weight="700" fill="#7c56c8">有</text>
+<line x1="60.0" y1="468.0" x2="760.0" y2="468.0" stroke="#eee" stroke-width="1.5"/>
+<text x="70" y="450" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">LoRA、凍結部分層</text>
+<rect x="378.0" y="428.0" width="84.0" height="32.0" fill="#2a78d6" fill-opacity="0.13" rx="6"/>
+<text x="420" y="450" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">有</text>
+<rect x="498.0" y="428.0" width="84.0" height="32.0" fill="#eb6834" fill-opacity="0.13" rx="6"/>
+<text x="540" y="450" text-anchor="middle" font-size="16" font-weight="700" fill="#eb6834">部分</text>
+<rect x="628.0" y="428.0" width="84.0" height="32.0" fill="#7c56c8" fill-opacity="0.13" rx="6"/>
+<text x="670" y="450" text-anchor="middle" font-size="16" font-weight="700" fill="#7c56c8">有</text>
+<line x1="60.0" y1="516.0" x2="760.0" y2="516.0" stroke="#eee" stroke-width="1.5"/>
+<text x="70" y="498" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">RLHF</text>
+<rect x="378.0" y="476.0" width="84.0" height="32.0" fill="#2a78d6" fill-opacity="0.13" rx="6"/>
+<text x="420" y="498" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">有</text>
+<rect x="498.0" y="476.0" width="84.0" height="32.0" fill="#eb6834" fill-opacity="0.13" rx="6"/>
+<text x="540" y="498" text-anchor="middle" font-size="16" font-weight="700" fill="#eb6834">有</text>
+<rect x="628.0" y="476.0" width="84.0" height="32.0" fill="#7c56c8" fill-opacity="0.13" rx="6"/>
+<text x="670" y="498" text-anchor="middle" font-size="16" font-weight="700" fill="#7c56c8">有</text>
+<line x1="60.0" y1="564.0" x2="760.0" y2="564.0" stroke="#eee" stroke-width="1.5"/>
+<text x="70" y="546" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">推論、評估</text>
+<rect x="378.0" y="524.0" width="84.0" height="32.0" fill="#2a78d6" fill-opacity="0.13" rx="6"/>
+<text x="420" y="546" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">有</text>
+<text x="540" y="546" text-anchor="middle" font-size="16" font-weight="700" fill="#bbb">—</text>
+<text x="670" y="546" text-anchor="middle" font-size="16" font-weight="700" fill="#bbb">—</text>
+<line x1="60.0" y1="612.0" x2="760.0" y2="612.0" stroke="#eee" stroke-width="1.5"/>
+<text x="70" y="594" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">上下文學習</text>
+<rect x="378.0" y="572.0" width="84.0" height="32.0" fill="#2a78d6" fill-opacity="0.13" rx="6"/>
+<text x="420" y="594" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">有</text>
+<text x="540" y="594" text-anchor="middle" font-size="16" font-weight="700" fill="#bbb">—</text>
+<text x="670" y="594" text-anchor="middle" font-size="16" font-weight="700" fill="#bbb">—</text>
+<line x1="60.0" y1="660.0" x2="760.0" y2="660.0" stroke="#eee" stroke-width="1.5"/>
+<text x="70" y="642" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">對輸入求梯度</text>
+<rect x="378.0" y="620.0" width="84.0" height="32.0" fill="#2a78d6" fill-opacity="0.13" rx="6"/>
+<text x="420" y="642" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">有</text>
+<rect x="498.0" y="620.0" width="84.0" height="32.0" fill="#eb6834" fill-opacity="0.13" rx="6"/>
+<text x="540" y="642" text-anchor="middle" font-size="16" font-weight="700" fill="#eb6834">有</text>
+<text x="670" y="642" text-anchor="middle" font-size="16" font-weight="700" fill="#bbb">—</text>
+<line x1="60.0" y1="708.0" x2="760.0" y2="708.0" stroke="#eee" stroke-width="1.5"/>
+<text x="70" y="690" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">零階訓練（SPSA）</text>
+<rect x="378.0" y="668.0" width="84.0" height="32.0" fill="#2a78d6" fill-opacity="0.13" rx="6"/>
+<text x="420" y="690" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">很多次</text>
+<text x="540" y="690" text-anchor="middle" font-size="16" font-weight="700" fill="#bbb">—</text>
+<rect x="628.0" y="668.0" width="84.0" height="32.0" fill="#7c56c8" fill-opacity="0.13" rx="6"/>
+<text x="670" y="690" text-anchor="middle" font-size="16" font-weight="700" fill="#7c56c8">有</text>
+<text x="410" y="764" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">前三列和上下文學習是憑記憶；其他三列用小網路試過</text>
+<rect x="10" y="802" width="800" height="320" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="826" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">同樣是算梯度，可以改參數，也可以改輸入</text>
+<text x="168" y="887.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">原來</text>
+<rect x="180.0" y="865.0" width="373.8" height="34.0" fill="#6f6d68" fill-opacity="0.9" rx="3"/>
+<text x="562.7777777777778" y="887.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">損失 4.205</text>
+<text x="168" y="937.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">參數走一步</text>
+<rect x="180.0" y="915.0" width="267.5" height="34.0" fill="#1baf7a" fill-opacity="0.9" rx="3"/>
+<text x="456.5022222222222" y="937.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">3.009</text>
+<text x="168" y="987.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">輸入往下走</text>
+<rect x="180.0" y="965.0" width="348.4" height="34.0" fill="#2a78d6" fill-opacity="0.9" rx="3"/>
+<text x="537.4444444444445" y="987.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">3.92，參數沒動</text>
+<text x="168" y="1037.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">輸入往上走</text>
+<rect x="180.0" y="1015.0" width="400.0" height="34.0" fill="#d94040" fill-opacity="0.9" rx="3"/>
+<text x="589.0" y="1037.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">4.5，參數沒動</text>
+<text x="410" y="1095" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">往上走就是對抗樣本的想法：故意讓損失變大</text>
+<rect x="10" y="1138" width="800" height="340" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="1162" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">不做反向也能估梯度，只是要試很多次</text>
+<rect x="110" y="1190" width="600" height="190" fill="white" stroke="#d0d0d0"/>
+<line x1="135.0" y1="1190.0" x2="135.0" y2="1380.0" stroke="#999" stroke-width="1"/>
+<text x="102" y="1385.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<line x1="110.0" y1="1380.0" x2="710.0" y2="1380.0" stroke="#eee" stroke-width="1"/>
+<text x="102" y="1297.037037037037" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0.5</text>
+<line x1="110.0" y1="1292.0" x2="710.0" y2="1292.0" stroke="#eee" stroke-width="1"/>
+<text x="102" y="1209.0740740740741" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">1</text>
+<line x1="110.0" y1="1204.1" x2="710.0" y2="1204.1" stroke="#eee" stroke-width="1"/>
+<polyline fill="none" stroke="#7c56c8" stroke-width="3" opacity="1" points="135.0,1324.7 260.0,1243.8 385.0,1210.4 510.0,1204.9 672.6,1204.2"/>
+<circle cx="135.0" cy="1324.7" r="6" fill="#7c56c8" stroke="#7c56c8" stroke-width="1.5" opacity="1"/>
+<text x="135.0" y="1352.6738558396764" text-anchor="middle" font-size="15" font-weight="700" fill="#7c56c8">0.31</text>
+<text x="135.0" y="1402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1 次</text>
+<circle cx="260.0" cy="1243.8" r="6" fill="#7c56c8" stroke="#7c56c8" stroke-width="1.5" opacity="1"/>
+<text x="260.0" y="1271.8224812624137" text-anchor="middle" font-size="15" font-weight="700" fill="#7c56c8">0.77</text>
+<text x="260.0" y="1402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10 次</text>
+<circle cx="385.0" cy="1210.4" r="6" fill="#7c56c8" stroke="#7c56c8" stroke-width="1.5" opacity="1"/>
+<text x="385.0" y="1238.376978185167" text-anchor="middle" font-size="15" font-weight="700" fill="#7c56c8">0.96</text>
+<text x="385.0" y="1402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">100 次</text>
+<circle cx="510.0" cy="1204.9" r="6" fill="#7c56c8" stroke="#7c56c8" stroke-width="1.5" opacity="1"/>
+<text x="510.00000000000006" y="1232.9124694968782" text-anchor="middle" font-size="15" font-weight="700" fill="#7c56c8">0.995</text>
+<text x="510.00000000000006" y="1402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1,000 次</text>
+<circle cx="672.6" cy="1204.2" r="6" fill="#7c56c8" stroke="#7c56c8" stroke-width="1.5" opacity="1"/>
+<text x="672.6287494579977" y="1232.1535523591178" text-anchor="middle" font-size="15" font-weight="700" fill="#7c56c8">0.9995</text>
+<text x="672.6287494579977" y="1402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">20,000 次</text>
+<text x="410" y="1430" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">橫軸：隨機試幾次（每次 2 趟前向）；縱軸：和真梯度的方向多接近</text>
+<text x="410" y="1458" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">反向傳播只要 1 趟前向加 1 趟反向；只有 13 個參數的玩具例子</text>
 </svg>
