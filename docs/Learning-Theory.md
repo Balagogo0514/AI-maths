@@ -288,6 +288,6 @@ $$
 
 **記憶：** Hoeffding、Sauer 引理、VC 界的常數、PAC-Bayes 的公式。
 
-**沒有涵蓋：** 演算法穩定性、NTK 與平均場理論、縮放定律的理論（數值見 [深度學習演化史](Deep-Learning-History.md)）、線上學習與 bandit、領域泛化的方法、任何真實深度網路的訓練實驗。
+**沒有涵蓋：** 演算法穩定性、NTK 與平均場理論、縮放定律的理論（數值見 [深度學習演化史](Deep-Learning-History.md)）、線上學習（拉霸機問題見 [強化學習的數學 §1](Reinforcement-Learning.md#1-最簡單的情形三台拉霸機)）、領域泛化的方法、任何真實深度網路的訓練實驗。
 
 **相關筆記**：[統計推斷](Statistical-Inference.md)（多重比較、評測誤差）、[抽樣與變分推論](Sampling-Variational.md)、[凸優化](Convex-Optimization.md)（SVM、L1）、[梯度下降](Gradient-Descent.md)、[損失函數](Loss-Function.md)、[資訊論](Information-Theory.md)、[調和分析](Harmonic-Analysis.md)（先學低頻）、[深度學習演化史](Deep-Learning-History.md)。

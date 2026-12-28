@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 780" width="820" height="780" font-family="system-ui,sans-serif">
+<rect width="820" height="780" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="230" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">獎勵給錯：在終點旁邊來回，比到達更划算</text>
+<rect x="60.0" y="85.0" width="70.0" height="55.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="130.0" y="85.0" width="70.0" height="55.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="200.0" y="85.0" width="70.0" height="55.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="270.0" y="85.0" width="70.0" height="55.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="340.0" y="85.0" width="70.0" height="55.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="410.0" y="85.0" width="70.0" height="55.0" fill="#d5f0dc" fill-opacity="1" stroke="#c5ccd4"/>
+<text x="445" y="118" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">終點 +1</text>
+<circle cx="375.0" cy="112.0" r="9" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<line x1="360.0" y1="155.0" x2="310.0" y2="155.0" stroke="#d94040" stroke-width="2.5"/>
+<polygon points="310.0,155.0 321.0,150.0 321.0,160.0" fill="#d94040"/>
+<line x1="310.0" y1="170.0" x2="360.0" y2="170.0" stroke="#d94040" stroke-width="2.5"/>
+<polygon points="360.0,170.0 349.0,175.0 349.0,165.0" fill="#d94040"/>
+<text x="300" y="167" text-anchor="end" font-size="13" font-weight="400" fill="#d94040">退後 0，前進 +0.3</text>
+<text x="540" y="75" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">「靠近一步就給 0.3，</text>
+<text x="540" y="100" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">　退後不扣」</text>
+<text x="540" y="125" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68"></text>
+<text x="540" y="150" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">進終點：總共 1.30</text>
+<text x="540" y="175" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">來回繞：總共 2.92</text>
+<text x="270" y="215" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">改成退後也扣回來（位能差），最佳做法就不會變</text>
+<rect x="10" y="250" width="800" height="255" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="274" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">評分誤差是常態：越挑越好，但越來越慢</text>
+<rect x="60" y="295" width="480" height="160" fill="white" stroke="#d0d0d0"/>
+<line x1="60.0" y1="449.5" x2="540.0" y2="449.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="452.48275862068965" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="60.0" y1="421.9" x2="540.0" y2="421.9" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="424.8965517241379" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">1</text>
+<line x1="60.0" y1="394.3" x2="540.0" y2="394.3" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="397.3103448275862" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">2</text>
+<line x1="60.0" y1="366.7" x2="540.0" y2="366.7" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="369.7241379310345" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">3</text>
+<line x1="60.0" y1="339.1" x2="540.0" y2="339.1" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="342.1379310344828" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">4</text>
+<line x1="60.0" y1="311.6" x2="540.0" y2="311.6" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="314.55172413793105" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">5</text>
+<line x1="60.0" y1="449.5" x2="540.0" y2="449.5" stroke="#999" stroke-width="1"/>
+<polyline fill="none" stroke="#9aa4ae" stroke-width="3" opacity="1" points="60.0,448.5 62.4,447.3 64.8,446.2 67.2,445.1 69.6,443.9 72.1,442.8 74.5,441.7 76.9,440.5 79.3,439.4 81.7,438.3 84.1,437.1 86.5,436.0 88.9,434.8 91.4,433.7 93.8,432.6 96.2,431.4 98.6,430.3 101.0,429.2 103.4,428.0 105.8,426.9 108.2,425.7 110.7,424.6 113.1,423.5 115.5,422.3 117.9,421.2 120.3,420.1 122.7,418.9 125.1,417.8 127.5,416.7 129.9,415.5 132.4,414.4 134.8,413.2 137.2,412.1 139.6,411.0 142.0,410.1 144.4,409.2 146.8,408.3 149.2,407.5 151.7,406.6 154.1,405.8 156.5,404.9 158.9,404.1 161.3,403.2 163.7,402.3 166.1,401.5 168.5,400.6 171.0,399.8 173.4,398.9 175.8,398.1 178.2,397.2 180.6,396.3 183.0,395.5 185.4,394.6 187.8,393.8 190.3,392.9 192.7,392.1 195.1,391.2 197.5,390.3 199.9,389.5 202.3,388.6 204.7,387.8 207.1,386.9 209.5,386.1 212.0,385.2 214.4,384.3 216.8,383.5 219.2,382.6 221.6,381.9 224.0,381.2 226.4,380.6 228.8,379.9 231.3,379.2 233.7,378.6 236.1,377.9 238.5,377.2 240.9,376.5 243.3,375.9 245.7,375.2 248.1,374.5 250.6,373.9 253.0,373.2 255.4,372.5 257.8,371.9 260.2,371.2 262.6,370.5 265.0,369.9 267.4,369.2 269.8,368.5 272.3,367.8 274.7,367.2 277.1,366.5 279.5,365.8 281.9,365.2 284.3,364.5 286.7,363.8 289.1,363.2 291.6,362.5 294.0,361.8 296.4,361.2 298.8,360.5 301.2,359.9 303.6,359.3 306.0,358.7 308.4,358.2 310.9,357.6 313.3,357.0 315.7,356.5 318.1,355.9 320.5,355.3 322.9,354.7 325.3,354.2 327.7,353.6 330.2,353.0 332.6,352.5 335.0,351.9 337.4,351.3 339.8,350.8 342.2,350.2 344.6,349.6 347.0,349.1 349.4,348.5 351.9,347.9 354.3,347.3 356.7,346.8 359.1,346.2 361.5,345.6 363.9,345.1 366.3,344.5 368.7,343.9 371.2,343.4 373.6,342.8 376.0,342.2 378.4,341.6 380.8,341.1 383.2,340.6 385.6,340.1 388.0,339.6 390.5,339.1 392.9,338.6 395.3,338.1 397.7,337.6 400.1,337.1 402.5,336.6 404.9,336.1 407.3,335.6 409.7,335.1 412.2,334.6 414.6,334.1 417.0,333.6 419.4,333.1 421.8,332.6 424.2,332.1 426.6,331.5 429.0,331.0 431.5,330.5 433.9,330.0 436.3,329.5 438.7,329.0 441.1,328.5 443.5,328.0 445.9,327.5 448.3,327.0 450.8,326.5 453.2,326.0 455.6,325.5 458.0,325.0 460.4,324.5 462.8,324.1 465.2,323.6 467.6,323.2 470.1,322.7 472.5,322.3 474.9,321.8 477.3,321.4 479.7,320.9 482.1,320.4 484.5,320.0 486.9,319.5 489.3,319.1 491.8,318.6 494.2,318.2 496.6,317.7 499.0,317.3 501.4,316.8 503.8,316.4 506.2,315.9 508.6,315.5 511.1,315.0 513.5,314.6 515.9,314.1 518.3,313.7 520.7,313.2 523.1,312.8 525.5,312.3 527.9,311.9 530.4,311.4 532.8,311.0 535.2,310.5 537.6,310.1 540.0,309.6"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="3" opacity="1" points="60.0,448.6 140.0,429.4 220.0,414.9 300.0,404.4 380.0,394.1 460.0,385.4 540.0,379.4"/>
+<text x="60.0" y="475" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">1</text>
+<text x="140.0" y="475" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">4</text>
+<text x="220.0" y="475" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">16</text>
+<text x="300.0" y="475" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">64</text>
+<text x="380.0" y="475" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">256</text>
+<text x="460.0" y="475" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">1,024</text>
+<text x="540.0" y="475" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">4,096</text>
+<line x1="565.0" y1="320.0" x2="595.0" y2="320.0" stroke="#9aa4ae" stroke-width="3"/>
+<text x="605" y="325" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">評分器給的分數</text>
+<line x1="565.0" y1="348.0" x2="595.0" y2="348.0" stroke="#2a78d6" stroke-width="3"/>
+<text x="605" y="353" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">真正的品質</text>
+<text x="565" y="385" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">評分器說的一直上升，</text>
+<text x="565" y="409" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">實際只有一半</text>
+<text x="565" y="433" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68"></text>
+<text x="565" y="457" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">橫軸：從幾個回答裡挑</text>
+<rect x="10" y="515" width="800" height="255" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="539" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">評分誤差偶爾很離譜：挑過頭反而變差</text>
+<rect x="60" y="560" width="480" height="160" fill="white" stroke="#d0d0d0"/>
+<line x1="60.0" y1="714.5" x2="540.0" y2="714.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="717.4827586206897" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="60.0" y1="686.9" x2="540.0" y2="686.9" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="689.8965517241379" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">1</text>
+<line x1="60.0" y1="659.3" x2="540.0" y2="659.3" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="662.3103448275862" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">2</text>
+<line x1="60.0" y1="631.7" x2="540.0" y2="631.7" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="634.7241379310344" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">3</text>
+<line x1="60.0" y1="604.1" x2="540.0" y2="604.1" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="607.1379310344828" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">4</text>
+<line x1="60.0" y1="576.6" x2="540.0" y2="576.6" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="579.551724137931" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">5</text>
+<line x1="60.0" y1="714.5" x2="540.0" y2="714.5" stroke="#999" stroke-width="1"/>
+<polyline fill="none" stroke="#9aa4ae" stroke-width="3" opacity="1" points="60.0,713.7 62.4,712.3 64.8,710.8 67.2,709.4 69.6,708.0 72.1,706.5 74.5,705.1 76.9,703.6 79.3,702.2 81.7,700.7 84.1,699.3 86.5,697.9 88.9,696.4 91.4,695.0 93.8,693.5 96.2,692.1 98.6,690.7 101.0,689.2 103.4,687.8 105.8,686.3 108.2,684.9 110.7,683.4 113.1,682.0 115.5,680.6 117.9,679.1 120.3,677.7 122.7,676.2 125.1,674.8 127.5,673.4 129.9,671.9 132.4,670.5 134.8,669.0 137.2,667.6 139.6,666.1 142.0,664.6 144.4,663.1 146.8,661.6 149.2,660.1 151.7,658.6 154.1,657.0 156.5,655.5 158.9,654.0 161.3,652.5 163.7,650.9 166.1,649.4 168.5,647.9 171.0,646.4 173.4,644.9 175.8,643.3 178.2,641.8 180.6,640.3 183.0,638.8 185.4,637.3 187.8,635.7 190.3,634.2 192.7,632.7 195.1,631.2 197.5,629.7 199.9,628.1 202.3,626.6 204.7,625.1 207.1,623.6 209.5,622.0 212.0,620.5 214.4,619.0 216.8,617.5 219.2,616.0 221.6,613.6 224.0,610.8 226.4,608.0 228.8,605.3 231.3,602.5 233.7,599.7 236.1,596.9 238.5,594.2 240.9,591.4 243.3,588.6 245.7,585.8 248.1,583.0 250.6,580.3 253.0,577.5 255.4,574.7 257.8,571.9 260.2,569.2 262.6,566.4 265.0,563.6 267.4,560.8"/>
+<polyline fill="none" stroke="#d94040" stroke-width="3" opacity="1" points="60.0,714.0 140.0,698.9 220.0,694.9 300.0,701.3 380.0,707.5 460.0,711.5 540.0,713.4"/>
+<text x="60.0" y="740" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">1</text>
+<text x="140.0" y="740" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">4</text>
+<text x="220.0" y="740" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">16</text>
+<text x="300.0" y="740" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">64</text>
+<text x="380.0" y="740" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">256</text>
+<text x="460.0" y="740" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">1,024</text>
+<text x="540.0" y="740" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">4,096</text>
+<line x1="565.0" y1="585.0" x2="595.0" y2="585.0" stroke="#9aa4ae" stroke-width="3"/>
+<text x="605" y="590" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">評分器給的分數</text>
+<line x1="565.0" y1="613.0" x2="595.0" y2="613.0" stroke="#d94040" stroke-width="3"/>
+<text x="605" y="618" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">真正的品質</text>
+<text x="565" y="650" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">挑 16 個時最好（0.7），</text>
+<text x="565" y="674" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">挑 4096 個時回到 0：</text>
+<text x="565" y="698" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">選中的都是評錯的</text>
+</svg>

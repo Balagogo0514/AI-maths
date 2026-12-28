@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 760" width="820" height="760" font-family="system-ui,sans-serif">
+<rect width="820" height="760" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="365" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">知道規則時：越會打滑，最佳路線離懸崖越遠</text>
+<rect x="50.0" y="55.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="118.0" y="55.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="186.0" y="55.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="254.0" y="55.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="322.0" y="55.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="390.0" y="55.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="50.0" y="123.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="118.0" y="123.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="186.0" y="123.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="254.0" y="123.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="322.0" y="123.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="390.0" y="123.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="50.0" y="191.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="118.0" y="191.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="186.0" y="191.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="254.0" y="191.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="322.0" y="191.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="390.0" y="191.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="50.0" y="259.0" width="68.0" height="68.0" fill="#dcecff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="118.0" y="259.0" width="68.0" height="68.0" fill="#5a6470" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="186.0" y="259.0" width="68.0" height="68.0" fill="#5a6470" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="254.0" y="259.0" width="68.0" height="68.0" fill="#5a6470" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="322.0" y="259.0" width="68.0" height="68.0" fill="#5a6470" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="390.0" y="259.0" width="68.0" height="68.0" fill="#d5f0dc" fill-opacity="1" stroke="#c5ccd4"/>
+<text x="84.0" y="316.8" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">起點</text>
+<text x="424.0" y="316.8" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">終點</text>
+<text x="254" y="299.8" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">懸　崖（−100，回起點）</text>
+<line x1="92.0" y1="301.0" x2="92.0" y2="233.0" stroke="#d94040" stroke-width="4"/>
+<line x1="92.0" y1="233.0" x2="160.0" y2="233.0" stroke="#d94040" stroke-width="4"/>
+<line x1="160.0" y1="233.0" x2="228.0" y2="233.0" stroke="#d94040" stroke-width="4"/>
+<line x1="228.0" y1="233.0" x2="296.0" y2="233.0" stroke="#d94040" stroke-width="4"/>
+<line x1="296.0" y1="233.0" x2="364.0" y2="233.0" stroke="#d94040" stroke-width="4"/>
+<line x1="364.0" y1="233.0" x2="432.0" y2="233.0" stroke="#d94040" stroke-width="4"/>
+<line x1="432.0" y1="233.0" x2="432.0" y2="301.0" stroke="#d94040" stroke-width="4"/>
+<circle cx="432.0" cy="301.0" r="6" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<line x1="84.0" y1="293.0" x2="84.0" y2="225.0" stroke="#eb6834" stroke-width="4"/>
+<line x1="84.0" y1="225.0" x2="84.0" y2="157.0" stroke="#eb6834" stroke-width="4"/>
+<line x1="84.0" y1="157.0" x2="152.0" y2="157.0" stroke="#eb6834" stroke-width="4"/>
+<line x1="152.0" y1="157.0" x2="220.0" y2="157.0" stroke="#eb6834" stroke-width="4"/>
+<line x1="220.0" y1="157.0" x2="288.0" y2="157.0" stroke="#eb6834" stroke-width="4"/>
+<line x1="288.0" y1="157.0" x2="356.0" y2="157.0" stroke="#eb6834" stroke-width="4"/>
+<line x1="356.0" y1="157.0" x2="424.0" y2="157.0" stroke="#eb6834" stroke-width="4"/>
+<line x1="424.0" y1="157.0" x2="424.0" y2="225.0" stroke="#eb6834" stroke-width="4"/>
+<line x1="424.0" y1="225.0" x2="424.0" y2="293.0" stroke="#eb6834" stroke-width="4"/>
+<circle cx="424.0" cy="293.0" r="6" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<line x1="76.0" y1="285.0" x2="76.0" y2="217.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="76.0" y1="217.0" x2="76.0" y2="149.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="76.0" y1="149.0" x2="76.0" y2="81.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="76.0" y1="81.0" x2="144.0" y2="81.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="144.0" y1="81.0" x2="212.0" y2="81.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="212.0" y1="81.0" x2="280.0" y2="81.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="280.0" y1="81.0" x2="348.0" y2="81.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="348.0" y1="81.0" x2="416.0" y2="81.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="416.0" y1="81.0" x2="416.0" y2="149.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="416.0" y1="149.0" x2="416.0" y2="217.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="416.0" y1="217.0" x2="416.0" y2="285.0" stroke="#2a78d6" stroke-width="4"/>
+<circle cx="416.0" cy="285.0" r="6" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<line x1="500.0" y1="95.0" x2="530.0" y2="95.0" stroke="#d94040" stroke-width="3"/>
+<text x="540" y="100" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">不打滑：7 步</text>
+<line x1="500.0" y1="123.0" x2="530.0" y2="123.0" stroke="#eb6834" stroke-width="3"/>
+<text x="540" y="128" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">10% 打滑：9 步</text>
+<line x1="500.0" y1="151.0" x2="530.0" y2="151.0" stroke="#2a78d6" stroke-width="3"/>
+<text x="540" y="156" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">40% 打滑：11 步</text>
+<text x="500" y="205" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">每走一步 −1</text>
+<text x="500" y="230" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68"></text>
+<text x="500" y="255" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">路線不是畫好的，</text>
+<text x="500" y="280" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">是把每一格的價值算出來，</text>
+<text x="500" y="305" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">再往價值最高的方向走</text>
+<rect x="10" y="385" width="800" height="365" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="409" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">自己摸索時：兩種方法學到不同的路</text>
+<rect x="50.0" y="430.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="118.0" y="430.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="186.0" y="430.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="254.0" y="430.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="322.0" y="430.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="390.0" y="430.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="50.0" y="498.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="118.0" y="498.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="186.0" y="498.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="254.0" y="498.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="322.0" y="498.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="390.0" y="498.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="50.0" y="566.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="118.0" y="566.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="186.0" y="566.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="254.0" y="566.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="322.0" y="566.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="390.0" y="566.0" width="68.0" height="68.0" fill="#fff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="50.0" y="634.0" width="68.0" height="68.0" fill="#dcecff" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="118.0" y="634.0" width="68.0" height="68.0" fill="#5a6470" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="186.0" y="634.0" width="68.0" height="68.0" fill="#5a6470" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="254.0" y="634.0" width="68.0" height="68.0" fill="#5a6470" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="322.0" y="634.0" width="68.0" height="68.0" fill="#5a6470" fill-opacity="1" stroke="#c5ccd4"/>
+<rect x="390.0" y="634.0" width="68.0" height="68.0" fill="#d5f0dc" fill-opacity="1" stroke="#c5ccd4"/>
+<text x="84.0" y="691.8" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">起點</text>
+<text x="424.0" y="691.8" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">終點</text>
+<text x="254" y="674.8" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">懸　崖（−100，回起點）</text>
+<line x1="89.0" y1="673.0" x2="89.0" y2="605.0" stroke="#d94040" stroke-width="4"/>
+<line x1="89.0" y1="605.0" x2="157.0" y2="605.0" stroke="#d94040" stroke-width="4"/>
+<line x1="157.0" y1="605.0" x2="225.0" y2="605.0" stroke="#d94040" stroke-width="4"/>
+<line x1="225.0" y1="605.0" x2="293.0" y2="605.0" stroke="#d94040" stroke-width="4"/>
+<line x1="293.0" y1="605.0" x2="361.0" y2="605.0" stroke="#d94040" stroke-width="4"/>
+<line x1="361.0" y1="605.0" x2="429.0" y2="605.0" stroke="#d94040" stroke-width="4"/>
+<line x1="429.0" y1="605.0" x2="429.0" y2="673.0" stroke="#d94040" stroke-width="4"/>
+<circle cx="429.0" cy="673.0" r="6" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<line x1="79.0" y1="663.0" x2="79.0" y2="595.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="79.0" y1="595.0" x2="79.0" y2="527.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="79.0" y1="527.0" x2="79.0" y2="459.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="79.0" y1="459.0" x2="147.0" y2="459.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="147.0" y1="459.0" x2="215.0" y2="459.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="215.0" y1="459.0" x2="283.0" y2="459.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="283.0" y1="459.0" x2="351.0" y2="459.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="351.0" y1="459.0" x2="419.0" y2="459.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="419.0" y1="459.0" x2="419.0" y2="527.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="419.0" y1="527.0" x2="419.0" y2="595.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="419.0" y1="595.0" x2="419.0" y2="663.0" stroke="#2a78d6" stroke-width="4"/>
+<circle cx="419.0" cy="663.0" r="6" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<line x1="500.0" y1="470.0" x2="530.0" y2="470.0" stroke="#d94040" stroke-width="3"/>
+<text x="540" y="475" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">Q 學習：走崖邊</text>
+<line x1="500.0" y1="498.0" x2="530.0" y2="498.0" stroke="#2a78d6" stroke-width="3"/>
+<text x="540" y="503" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">SARSA：繞遠路</text>
+<text x="500" y="555" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">兩者都有 10% 的時候亂走</text>
+<text x="500" y="580" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68"></text>
+<text x="500" y="605" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">Q 學習假設以後不亂走，</text>
+<text x="500" y="630" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">路最短，訓練時常掉下去：</text>
+<text x="500" y="655" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">平均 −22.6 分</text>
+<text x="500" y="680" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">SARSA 把亂走算進去：</text>
+<text x="500" y="705" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">平均 −15.8 分</text>
+</svg>

@@ -703,6 +703,6 @@ cross entropy 對錯標資料可能相當敏感。當標註品質不佳時，可
 | §5 | Focal Loss 的 $\alpha$ 是固定值 | 正負樣本用不同的 $\alpha_t$ |
 | §6.2 | one-hot 的 $H(P)$「退化成常數」 | 就是 0 |
 
-**沒有涵蓋**：對比學習與排序損失、分割用的 Dice loss、強化學習的目標函數、學習理論（為什麼經驗風險能代表真實風險）。
+**沒有涵蓋**：對比學習與排序損失、分割用的 Dice loss。強化學習的目標函數見 [強化學習的數學](Reinforcement-Learning.md)；為什麼經驗風險能代表真實風險，見 [學習理論](Learning-Theory.md)。
 
 **相關筆記**：[熵](Entropy.md)、[資訊論](Information-Theory.md)（兩種方向的 KL）、[梯度下降](Gradient-Descent.md)、[激活函數](Activation-Function.md)。

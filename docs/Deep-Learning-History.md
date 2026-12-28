@@ -1195,7 +1195,7 @@ $$N_{\text{opt}} \propto C^{0.5}, \quad D_{\text{opt}} \propto C^{0.5}$$
 3. PPO 強化學習：用 RM 分數優化語言模型策略
 ```
 
-RLHF 解決了「模型能力強但行為不受控」的問題，開啟對話 AI 時代。
+RLHF 解決了「模型能力強但行為不受控」的問題，開啟對話 AI 時代。數學推導見 [強化學習的數學 §7](Reinforcement-Learning.md#7-語言模型偏好與對齊)。
 
 ### 7.4 Foundation Model 範式
 

@@ -126,6 +126,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/learning.py` 重算 [學習理論](../docs/Learning-Theory.md) 標「已驗證」的敘述：Hoeffding、挑選的代價、直線的分法數、Rademacher、偏差與變異、交叉驗證、隨機標籤、雙重下降、良性過擬合、最短解與最大間隔、分布改變。需要 numpy、scipy，約 6 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
+`python3 tools/basics/rl.py` 重算 [強化學習的數學](../docs/Reinforcement-Learning.md) 標「已驗證」的敘述：拉霸機的遺憾、懸崖格子的最佳路線、壓縮性、TD 與蒙地卡羅、Q 學習與 SARSA、高估、發散例子、策略梯度、基準線、獎勵塑形、KL 正則與 DPO、評分過度最佳化。需要 numpy、scipy，約 5 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
+
 `python3 tools/basics/shortest_path.py` 重算 [最短路徑](../docs/Shortest-Path.md) 標「已驗證」的敘述：Dijkstra、Bellman–Ford 與窮舉比對，A* 看過的格數、Johnson、對偶下界、Viterbi、換匯負循環、旅行推銷員、貪心走法的成績。只用 Python 標準庫，約 1 秒；數字不符以非 0 結束。各段共用同一串亂數，調換順序會改變數字。
 
 ### 流程圖（tools/mermaid/）
