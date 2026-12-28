@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 350" width="820" height="350" font-family="system-ui,sans-serif">
+<rect width="820" height="350" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">擴散模型取樣：要算網路幾次才夠準</text>
+<rect x="60" y="55" width="470" height="245" fill="white" stroke="#d0d0d0"/>
+<line x1="60.0" y1="285.6" x2="530.0" y2="285.6" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="288.5882352941176" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">-3</text>
+<line x1="60.0" y1="213.5" x2="530.0" y2="213.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="216.52941176470586" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">-2</text>
+<line x1="60.0" y1="141.5" x2="530.0" y2="141.5" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="144.47058823529412" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">-1</text>
+<line x1="60.0" y1="69.4" x2="530.0" y2="69.4" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="55" y="72.41176470588235" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="60.0" y1="69.4" x2="530.0" y2="69.4" stroke="#999" stroke-width="1"/>
+<text x="83.50000000000003" y="322" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">10</text>
+<text x="224.98409796207122" y="322" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">20</text>
+<text x="366.4681959241423" y="322" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">40</text>
+<text x="507.9522938862135" y="322" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">80</text>
+<polyline fill="none" stroke="#6f6d68" stroke-width="3" opacity="1" points="83.5,161.1 225.0,187.9 366.5,210.3 508.0,232.1"/>
+<circle cx="83.5" cy="161.1" r="4" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<circle cx="225.0" cy="187.9" r="4" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<circle cx="366.5" cy="210.3" r="4" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<circle cx="508.0" cy="232.1" r="4" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="3" opacity="1" points="83.5,149.1 225.0,169.1 366.5,189.5 508.0,210.5"/>
+<circle cx="83.5" cy="149.1" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="225.0" cy="169.1" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="366.5" cy="189.5" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="508.0" cy="210.5" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<polyline fill="none" stroke="#7c56c8" stroke-width="3" opacity="1" points="83.5,68.3 225.0,135.2 366.5,189.0 508.0,236.8"/>
+<circle cx="83.5" cy="68.3" r="4" fill="#7c56c8" stroke="#7c56c8" stroke-width="1.5" opacity="1"/>
+<circle cx="225.0" cy="135.2" r="4" fill="#7c56c8" stroke="#7c56c8" stroke-width="1.5" opacity="1"/>
+<circle cx="366.5" cy="189.0" r="4" fill="#7c56c8" stroke="#7c56c8" stroke-width="1.5" opacity="1"/>
+<circle cx="508.0" cy="236.8" r="4" fill="#7c56c8" stroke="#7c56c8" stroke-width="1.5" opacity="1"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="3" opacity="1" points="83.5,141.7 225.0,194.1 366.5,236.4 508.0,276.9"/>
+<circle cx="83.5" cy="141.7" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="225.0" cy="194.1" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="366.5" cy="236.4" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="508.0" cy="276.9" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<line x1="550.0" y1="90.0" x2="580.0" y2="90.0" stroke="#6f6d68" stroke-width="3"/>
+<text x="590" y="95" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">對 x 用歐拉，時間等分</text>
+<line x1="550.0" y1="118.0" x2="580.0" y2="118.0" stroke="#eb6834" stroke-width="3"/>
+<text x="590" y="123" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">DDIM，時間等分</text>
+<line x1="550.0" y1="146.0" x2="580.0" y2="146.0" stroke="#7c56c8" stroke-width="3"/>
+<text x="590" y="151" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">Heun，雜訊等比</text>
+<line x1="550.0" y1="174.0" x2="580.0" y2="174.0" stroke="#2a78d6" stroke-width="3"/>
+<text x="590" y="179" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">二階多步，雜訊等比</text>
+<text x="550" y="220" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">橫軸：算幾次網路</text>
+<text x="550" y="245" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">縱軸：誤差是 10 的幾次方</text>
+<text x="550" y="270" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68"></text>
+<text x="550" y="295" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">一維的玩具資料</text>
+</svg>
