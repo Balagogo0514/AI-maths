@@ -76,7 +76,7 @@ n = 7 :  7 → 22 → 11 → 34 → 17 → 52 → 26 → 13 → 40 → 20 → 10
 
 **$n=27$ 是經典的「驚嚇案例」**：只有兩位數，卻要 111 步才到 1，途中飆到 $9232 \approx 342n$。
 
-![n=27 的軌道與全停止時間散布](figures/collatz-orbit.svg)
+![27 走 111 步、最高衝到 9232；25 到 31 的步數差很多；1000 以內的步數大約跟著 ln n 增加](figures/collatz-orbit.svg)
 
 ---
 
@@ -146,7 +146,7 @@ $$
 
 **猜想的等價說法**：這棵反向樹涵蓋全部正整數。分支只在 $n \equiv 4 \pmod 6$ 時出現（約每 6 個數 1 個），樹很「稀疏」，但分支足夠多，經驗上看起來能覆蓋一切。
 
-![反向樹、隨機漂移模型與研究進展時間線](figures/collatz-structure.svg)
+![從 1 倒著長的樹；平均可以除以 2 兩次；27 的步數是平均的 3 倍；研究時間線](figures/collatz-structure.svg)
 
 ---
 
@@ -170,7 +170,7 @@ $$
 \text{全停止時間} \approx \frac{3}{\ln(4/3)} \ln n \approx 10.43 \ln n
 $$
 
-實測 $n \le 10^5$ 的平均值約為 $10.2 \ln n$，吻合良好（見上圖右）。
+實測 $n \le 10^5$ 的平均值約為 $10.2 \ln n$，吻合良好（見[第 2 節的圖](#2-動手算軌道與紀錄保持者)第三格；重算程式 [`tools/basics/collatz.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/collatz.py)）。
 
 **這個模型也解釋了推廣版本的差異**：對 $qn+1$（ $q$ 為奇數），漂移為 $\ln q - 2\ln 2 = \ln(q/4)$。
 
@@ -205,6 +205,7 @@ $$
 | 2019 | **Tao**：幾乎所有軌道達到「幾乎有界」的值 | 目前最強的「幾乎所有」結果 |
 | 2020 | Barina：驗證至 $2^{68} \approx 2.95\times10^{20}$ | 數值上無反例 |
 | 2023 | Hercher：非平凡循環長度提高至約 $2.2\times10^{11}$ 以上 | 排除更多短循環 |
+| 2025 | Barina：驗證至 $2^{71} \approx 2.36\times10^{21}$（搜尋，只讀摘要：[J. Supercomputing 2025](https://link.springer.com/article/10.1007/s11227-025-07337-0)） | 數值上無反例 |
 
 **Tao 2019 的內容**：令 $\text{Col}_{\min}(N) = \min_{k\ge0} f^k(N)$。對任意趨向無窮的函數 $g(N)$（即使增長得極慢），在**對數密度**意義下，幾乎所有 $N$ 都滿足 $\text{Col}_{\min}(N) < g(N)$。換句話說：幾乎所有軌道都會降到任意小——但「降到 1」仍沒有被證明，且「幾乎所有」仍容許密度為 0 的無限多個例外。
 
@@ -299,7 +300,7 @@ $$
 
 下圖是我自己計算的：對 $\mathrm{Re}\,z\in[-2.5,4.5]$、 $\mathrm{Im}\,z\in[-1.5,1.5]$ 的網格迭代 60 次，標出不逃逸（ $|\mathrm{Im}\,z|\le12$）的點。非逃逸點約占取樣的 12.0%，集中在實軸附近，呈現球狀分支與自相似結構（為 60 次迭代的數值結果，非嚴格定理）。 $0$ 是不動點， $1\leftrightarrow2$ 構成 2-循環。
 
-![Chamberland 延拓的複平面圖](figures/collatz-fractal.svg)
+![延伸到複數後不跑掉的點長成碎形；1 附近的放大圖；在整數上就是原來的規則](figures/collatz-fractal.svg)
 
 ### 8.6 外表相近的數列：Juggler 序列
 
@@ -314,7 +315,7 @@ $$
 
 起點 2–300 之中，峰值最大的是 193，達 271 位數。37 只走 17 步卻衝到 14 位數，與 $n=27$ 的「驚嚇案例」類似。
 
-![qn+r 家族、F2[x] 類比與 Juggler 序列](figures/collatz-variants.svg)
+![把 3 換成 5 或 7 大多會飛走；拿掉進位後變簡單；Juggler 數列從 37 出發；改動不同地方的結果](figures/collatz-variants.svg)
 
 ### 8.7 小結
 
@@ -355,7 +356,7 @@ collatz_steps(837799)  # 524
 
 - 對 $n$ 模 $2^k$ 的某個同餘類，前 $k$ 個「奇偶位元」固定， $k$ 步後 $f^k(n) = (3^a n + b)/2^k$，其中 $a$ 是這 $k$ 步裡的奇數步數。
 - 若 $3^a < 2^k$，則 $n$ 夠大時 $f^k(n) < n$，這個同餘類只需驗證到有限範圍；真正需要逐一驗證的只剩 $3^a > 2^k$ 的少數類別。
-- 配合已驗證範圍內「降到更小的數就停」，並以 GPU／分散式計算，把上限推到 $10^{20}$ 量級。
+- 配合已驗證範圍內「降到更小的數就停」，並以 GPU／分散式計算，把上限推到 $10^{21}$ 量級（ $2^{71}$，2025 年）。
 
 ---
 
@@ -402,7 +403,7 @@ $$
 \boxed{\;n \mapsto \begin{cases} n/2 \\ 3n+1 \end{cases}\;:\; \text{平均每個奇數步 } \ln n \text{ 下降 } 0.288\text{，所以幾乎一定落地——但「幾乎一定」不是「一定」。}\;}
 $$
 
-規則三行寫完，證明至今無人完成：**隨機模型說會收斂，Tao 證明了幾乎所有，驗證到 $10^{20}$ 沒反例，但最後一步仍然懸空。**
+規則三行寫完，證明至今無人完成：**隨機模型說會收斂，Tao 證明了幾乎所有，驗證到約 $2\times10^{21}$ 沒反例，但最後一步仍然懸空。**
 
 ---
 
@@ -415,5 +416,6 @@ $$
 - Krasikov, I. & Lagarias, J. C. (2003). *Bounds for the 3x+1 problem using difference inequalities*. Acta Arithmetica, 109, 237–258.
 - Tao, T. (2019). *Almost all orbits of the Collatz map attain almost bounded values*. arXiv:1909.03562.
 - Barina, D. (2021). *Convergence verification of the Collatz problem*. The Journal of Supercomputing, 77, 2681–2688.
+- Barina, D. (2025). *Improved verification limit for the convergence of the Collatz conjecture*. The Journal of Supercomputing.（搜尋，只讀摘要：[連結](https://link.springer.com/article/10.1007/s11227-025-07337-0)）
 - Hercher, C. (2023). *There are no Collatz m-cycles with m ≤ 91*. Journal of Integer Sequences, 26, Article 23.3.5.
 - Chamberland, M. (1996). *A continuous extension of the 3x+1 problem to the real line*. Dynamics and Stability of Systems, 11(3), 249–264.
