@@ -253,7 +253,7 @@ $$\text{Attention}(Q, K, V) = \text{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}\r
 
 $$\text{Var}(q \cdot k) = \sum_{i=1}^{d_k} \text{Var}(q_i k_i) = d_k \quad \Rightarrow \quad \text{std} = \sqrt{d_k}$$
 
-**③ Softmax → 注意力權重**： $A = \text{softmax}(\tilde{S}) \in \mathbb{R}^{n \times n}$，每行和為 1。
+**③ Softmax → 注意力權重**： $A = \text{softmax}(\tilde{S}) \in \mathbb{R}^{n \times n}$，每列和為 1。
 
 **④ 加權聚合**： $\text{Output} = AV$，每個位置的輸出是所有 Value 的加權混合。
 
@@ -615,10 +615,12 @@ LLaMA-3 8B 實際值： $d = 4096,\; d_{ff} = 14336$（ $= 3.5d$，比上式再�
 
 | 矩陣 | 詮釋 |
 |------|------|
-| $W_1$ 的每一行 | 鍵（key）：與輸入 $x$ 匹配 |
+| $W_1$ 的每一欄 | 鍵（key）：與輸入 $x$ 匹配 |
 | 激活後的稀疏向量 | 匹配強度（稀疏化） |
 | $W_2$ 的每一列 | 值（value）：儲存的知識片段 |
 | FFN 輸出 | 被激活的 value 加權和 |
+
+（列是橫的，欄是直的。這裡依上面 $xW_1$ 的寫法；若寫成本節開頭的 $W_1x$，列與欄就對調。）
 
 > 常見的說法是「事實知識偏向存在 FFN，搬運資訊靠 Attention」。這是有部分實驗支持的**假說**，兩者的分工並不乾淨。
 
@@ -730,7 +732,7 @@ $$g \leftarrow g \cdot \min\!\left(1,\; \frac{c}{\|g\|_2}\right), \quad c = 1.0$
 | 策略 | 原理 | 瓶頸 |
 |------|------|------|
 | DDP（Data Parallel） | 各 GPU 完整副本，All-Reduce 同步梯度 | 模型太大時 OOM |
-| Tensor Parallel（Megatron） | 矩陣按行/列分切到多 GPU | 通訊量大 |
+| Tensor Parallel（Megatron） | 矩陣按欄/列分切到多 GPU | 通訊量大 |
 | Pipeline Parallel | 層分段 + Micro-batching | Bubble overhead |
 | **ZeRO-3**（DeepSpeed） | 分片參數+梯度+優化器狀態，動態 All-Gather | 通訊增加 |
 
@@ -1115,7 +1117,7 @@ BF16 保留 FP32 的指數位元數（8 bit），動態範圍相同，不會像 
 | 並行策略 | 切分維度 | 適用場景 |
 |----------|----------|----------|
 | **資料並行（DDP）** | Batch | 模型能放入單張 GPU |
-| **張量並行（Megatron-LM）** | 矩陣列/行 | 單層參數超過單 GPU |
+| **張量並行（Megatron-LM）** | 矩陣列/欄 | 單層參數超過單 GPU |
 | **流水線並行** | 層 | 極大模型，層數多 |
 | **ZeRO（DeepSpeed）** | 優化器/梯度/參數 | 通用記憶體節省 |
 

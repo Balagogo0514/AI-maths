@@ -795,7 +795,7 @@ HBM → S = QKᵀ → HBM → P = softmax(S) → HBM → O = PV → HBM
 **關鍵技術：Tiling + Online Softmax**
 
 1. 將 Q/K/V **分塊（tiling）**，每塊能放進 SRAM（晶片上快取，~100× 快）
-2. 利用 Online Softmax 算法：不需要先看完整一行，分塊累積 max 和 normalizer
+2. 利用 Online Softmax 算法：不需要先看完整一列，分塊累積 max 和 normalizer
 3. 每塊計算完直接累加到輸出，不需要存完整 $n \times n$
 
 **複雜度對比**：
