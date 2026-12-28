@@ -1,76 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
-<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
-<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">Router：每層一個小線性層</text>
-<text x="141.0" y="42.0" text-anchor="middle" font-size="7.2" font-weight="400" fill="#898781">x → 分數 → 取 top-2 → softmax → 加權合併（算術）</text>
-<rect x="18" y="50" width="246" height="24" rx="4" fill="#2a78d6" opacity="0.08" stroke="#2a78d6" stroke-width="0.9"/>
-<text x="141.0" y="62.0" text-anchor="middle" font-size="6.9" font-weight="700" fill="#0b0b0b">分數 = x · W_r（W_r 是 d × E 的矩陣，d=4096、E=8）</text>
-<text x="141.0" y="72.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
-<line x1="26.0" y1="128.0" x2="222.0" y2="128.0" stroke="#898781" stroke-width="0.6"/>
-<rect x="30.0" y="122.29312752255213" width="20.0" height="5.706872477447879" fill="#898781" opacity="0.5"/>
-<text x="40.0" y="172.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">E1</text>
-<rect x="54.0" y="92.91672215819176" width="20.0" height="35.08327784180824" fill="#1baf7a" opacity="0.9"/>
-<text x="64.0" y="172.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">E2</text>
-<rect x="78.0" y="103.97332682062408" width="20.0" height="24.02667317937592" fill="#898781" opacity="0.5"/>
-<text x="88.0" y="172.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">E3</text>
-<rect x="102.0" y="113.23457294840587" width="20.0" height="14.765427051594129" fill="#898781" opacity="0.5"/>
-<text x="112.0" y="172.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">E4</text>
-<rect x="126.0" y="103.82223179185934" width="20.0" height="24.177768208140662" fill="#1baf7a" opacity="0.9"/>
-<text x="136.0" y="172.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">E5</text>
-<rect x="150.0" y="128" width="20.0" height="36.0" fill="#898781" opacity="0.5"/>
-<text x="160.0" y="172.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">E6</text>
-<rect x="174.0" y="109.75842838726047" width="20.0" height="18.24157161273953" fill="#898781" opacity="0.5"/>
-<text x="184.0" y="172.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">E7</text>
-<rect x="198.0" y="106.93491679275763" width="20.0" height="21.06508320724237" fill="#898781" opacity="0.5"/>
-<text x="208.0" y="172.0" text-anchor="middle" font-size="6.6" font-weight="700" fill="#0b0b0b">E8</text>
-<text x="141.0" y="88.0" text-anchor="middle" font-size="6.8" font-weight="400" fill="#898781">8 個專家的分數（綠色 = 被選中）</text>
-<text x="141.0" y="186.0" text-anchor="middle" font-size="7.0" font-weight="700" fill="#0b0b0b">選中 E2、E5；對這兩個分數做 softmax：</text>
-<text x="141.0" y="199.0" text-anchor="middle" font-size="7.0" font-weight="700" fill="#1baf7a">權重 0.892 與 0.108，加總 1（已驗證：單一例子）</text>
-<text x="141.0" y="212.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#898781">若先對全部 8 個做 softmax：這兩個只占 0.821，要另外重新正規化</text>
-<rect x="18" y="222" width="246" height="62" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
-<text x="141.0" y="236.0" text-anchor="middle" font-size="7.1" font-weight="700" fill="#0b0b0b">Router 參數：每層 32,768、32 層約 1.05 M</text>
-<text x="141.0" y="249.0" text-anchor="middle" font-size="7.1" font-weight="400" fill="#0b0b0b">占總參數 46.7B 的 0.0022%</text>
-<text x="141.0" y="262.0" text-anchor="middle" font-size="7.1" font-weight="400" fill="#0b0b0b">計算量占專家的 0.009%（每 token 每層）</text>
-<text x="141.0" y="275.0" text-anchor="middle" font-size="6.9" font-weight="700" fill="#d94040">小，但它的決定影響負載、通訊與 decode 讀取</text>
-<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">top-k 是離散選擇：梯度與翻轉</text>
-<text x="415.0" y="42.0" text-anchor="middle" font-size="7.3" font-weight="400" fill="#898781">同一個例子（已驗證：單一例子）</text>
-<rect x="290" y="52" width="250" height="56" rx="4" fill="#1baf7a" opacity="0.07" stroke="#1baf7a" stroke-width="0.9"/>
-<text x="415.0" y="66.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#0b0b0b">微調「未被選中」專家的分數 0.001</text>
-<text x="415.0" y="80.0" text-anchor="middle" font-size="7.4" font-weight="700" fill="#1baf7a">輸出變化：0.0（完全沒變）</text>
-<text x="415.0" y="94.0" text-anchor="middle" font-size="7.0" font-weight="400" fill="#898781">→ 沒被選中的專家，從 Router 得不到學習訊號</text>
-<rect x="290" y="116" width="250" height="56" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
-<text x="415.0" y="130.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#0b0b0b">微調「被選中」專家的分數 0.001</text>
-<text x="415.0" y="144.0" text-anchor="middle" font-size="7.4" font-weight="700" fill="#eb6834">輸出變化：約 1.8e-04</text>
-<text x="415.0" y="158.0" text-anchor="middle" font-size="7.0" font-weight="400" fill="#898781">→ 梯度只流向被選中的專家</text>
-<rect x="290" y="180" width="250" height="62" rx="4" fill="#d94040" opacity="0.06" stroke="#d94040" stroke-width="0.9"/>
-<text x="415.0" y="194.0" text-anchor="middle" font-size="7.2" font-weight="700" fill="#0b0b0b">第 2 名與第 3 名分數只差 0.029</text>
-<text x="415.0" y="207.0" text-anchor="middle" font-size="7.1" font-weight="400" fill="#0b0b0b">差距一超過 → 被選中的專家換人：</text>
-<text x="415.0" y="220.0" text-anchor="middle" font-size="7.4" font-weight="700" fill="#d94040">{E2, E5} → {E2, E3}</text>
-<text x="415.0" y="233.0" text-anchor="middle" font-size="6.7" font-weight="400" fill="#898781">選擇不連續，訓練可能不穩（記憶：常用輔助手段改善）</text>
-<text x="415.0" y="258.0" text-anchor="middle" font-size="6.8" font-weight="400" fill="#0b0b0b">路由的方式（記憶）：Token Choice、Expert Choice、</text>
-<text x="415.0" y="270.0" text-anchor="middle" font-size="6.8" font-weight="400" fill="#0b0b0b">雜湊路由、共享專家加路由專家</text>
-<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">Router 崩潰與負載平衡（玩具模擬）</text>
-<text x="684.0" y="42.0" text-anchor="middle" font-size="7.3" font-weight="400" fill="#898781">最常被用的專家占全部 token 的比例</text>
-<line x1="590.0" y1="156.0" x2="790.0" y2="156.0" stroke="#898781" stroke-width="0.8"/>
-<line x1="590.0" y1="56.0" x2="590.0" y2="156.0" stroke="#898781" stroke-width="0.8"/>
-<line x1="590.0" y1="143.5" x2="790.0" y2="143.5" stroke="#e0e0e0" stroke-width="0.6" stroke-dasharray="2,2"/>
-<text x="587.0" y="146.0" text-anchor="end" font-size="6.2" font-weight="400" fill="#898781">0.125</text>
-<line x1="590.0" y1="106.0" x2="790.0" y2="106.0" stroke="#e0e0e0" stroke-width="0.6" stroke-dasharray="2,2"/>
-<text x="587.0" y="108.5" text-anchor="end" font-size="6.2" font-weight="400" fill="#898781">0.5</text>
-<line x1="590.0" y1="56.0" x2="790.0" y2="56.0" stroke="#e0e0e0" stroke-width="0.6" stroke-dasharray="2,2"/>
-<text x="587.0" y="58.5" text-anchor="end" font-size="6.2" font-weight="400" fill="#898781">1</text>
-<polyline points="590.0,117.0 595.1,87.0 600.3,76.7 605.4,71.5 610.5,68.4 615.6,66.3 620.8,64.9 625.9,63.8 631.0,62.9 636.2,62.2 641.3,61.6 646.4,61.2 651.5,60.8 656.7,60.4 661.8,60.1 666.9,59.9 672.1,59.6 677.2,59.4 682.3,59.3 687.4,59.1 692.6,59.0 697.7,58.8 702.8,58.7 707.9,58.6 713.1,58.5 718.2,58.4 723.3,58.3 728.5,58.2 733.6,58.1 738.7,58.1 743.8,58.0 749.0,57.9 754.1,57.9 759.2,57.8 764.4,57.8 769.5,57.7 774.6,57.7 779.7,57.6 784.9,57.6 790.0,57.5" fill="none" stroke="#d94040" stroke-width="1.8"/>
-<polyline points="590.0,134.0 595.1,132.5 600.3,129.7 605.4,131.2 610.5,131.0 615.6,131.8 620.8,133.3 625.9,134.4 631.0,136.0 636.2,137.4 641.3,138.6 646.4,139.4 651.5,140.3 656.7,141.1 661.8,141.9 666.9,142.3 672.1,142.7 677.2,142.9 682.3,143.2 687.4,143.2 692.6,143.2 697.7,143.2 702.8,143.2 707.9,143.3 713.1,143.2 718.2,143.4 723.3,143.4 728.5,143.4 733.6,143.3 738.7,143.4 743.8,143.4 749.0,143.3 754.1,143.3 759.2,143.3 764.4,143.4 769.5,143.4 774.6,143.4 779.7,143.3 784.9,143.4 790.0,143.4" fill="none" stroke="#1baf7a" stroke-width="1.8"/>
-<text x="690.0" y="167.0" text-anchor="middle" font-size="6.4" font-weight="400" fill="#898781">訓練步數 →（4,000 步）</text>
-<text x="788.0" y="68.0" text-anchor="end" font-size="7.0" font-weight="700" fill="#d94040">沒有平衡：98%</text>
-<text x="788.0" y="150.0" text-anchor="end" font-size="7.0" font-weight="700" fill="#1baf7a">加負載偏置：12.6%</text>
-<rect x="566" y="184" width="236" height="100" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
-<text x="684.0" y="198.0" text-anchor="middle" font-size="6.9" font-weight="700" fill="#0b0b0b">回饋迴圈：用得多 → 變強 → 更常被選（記憶）</text>
-<text x="684.0" y="211.0" text-anchor="middle" font-size="6.6" font-weight="400" fill="#0b0b0b">輔助損失 E·Σ f·P：均勻 1.0、輕度偏斜 1.84、崩潰 8.0</text>
-<text x="684.0" y="224.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#898781">（Switch 風格；式子本身是記憶）</text>
-<text x="684.0" y="238.0" text-anchor="middle" font-size="6.7" font-weight="400" fill="#0b0b0b">手段：輔助損失、偏置調整、路由雜訊、容量上限</text>
-<text x="684.0" y="253.0" text-anchor="middle" font-size="6.7" font-weight="700" fill="#d94040">品質提升與偏置更新規則是我設計的假設，</text>
-<text x="684.0" y="265.0" text-anchor="middle" font-size="6.7" font-weight="700" fill="#d94040">不是真實模型的訓練動態</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 820" width="820" height="820" font-family="system-ui,sans-serif">
+<rect width="820" height="820" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">Router 替每個字打分數，挑最高的兩個專家</text>
+<rect x="90.0" y="177.3" width="52.0" height="12.7" fill="#c4c4bf" fill-opacity="0.9" rx="3"/>
+<text x="116" y="169.2929873889284" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">1.10</text>
+<text x="116" y="212" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">E1</text>
+<rect x="172.0" y="111.9" width="52.0" height="78.1" fill="#2a78d6" fill-opacity="0.9" rx="3"/>
+<text x="198" y="103.88301810925512" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">6.79</text>
+<text x="198" y="212" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">E2</text>
+<rect x="254.0" y="136.5" width="52.0" height="53.5" fill="#c4c4bf" fill-opacity="0.9" rx="3"/>
+<text x="280" y="128.50182910185518" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">4.65</text>
+<text x="280" y="212" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">E3</text>
+<rect x="336.0" y="157.1" width="52.0" height="32.9" fill="#c4c4bf" fill-opacity="0.9" rx="3"/>
+<text x="362" y="149.12306635658865" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">2.86</text>
+<text x="362" y="212" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">E4</text>
+<rect x="418.0" y="136.2" width="52.0" height="53.8" fill="#2a78d6" fill-opacity="0.9" rx="3"/>
+<text x="444" y="128.16539851862925" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">4.68</text>
+<text x="444" y="212" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">E5</text>
+<rect x="500.0" y="190.0" width="52.0" height="80.2" fill="#c4c4bf" fill-opacity="0.9" rx="3"/>
+<text x="526" y="288.15816996197384" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">-6.97</text>
+<text x="526" y="180" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">E6</text>
+<rect x="582.0" y="149.4" width="52.0" height="40.6" fill="#c4c4bf" fill-opacity="0.9" rx="3"/>
+<text x="608" y="141.38302784145853" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">3.53</text>
+<text x="608" y="212" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">E7</text>
+<rect x="664.0" y="143.1" width="52.0" height="46.9" fill="#c4c4bf" fill-opacity="0.9" rx="3"/>
+<text x="690" y="135.0961522225207" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">4.08</text>
+<text x="690" y="212" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">E8</text>
+<line x1="75.0" y1="190.0" x2="735.0" y2="190.0" stroke="#999" stroke-width="1"/>
+<text x="300" y="262" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">E2 占 0.892，E5 占 0.108</text>
+<text x="300" y="290" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">輸出就照這個比例混合</text>
+<rect x="10" y="320" width="800" height="170" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="344" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">分數只差一點，可能就換了專家</text>
+<rect x="80.0" y="374.0" width="130.0" height="46.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="80.0" y="374.0" width="130.0" height="46.0" fill="#2a78d6" fill-opacity="0.1" rx="8"/>
+<text x="145.0" y="402.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">E5  4.68</text>
+<rect x="225.0" y="374.0" width="130.0" height="46.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#c4c4bf" stroke-width="1.5"/>
+<rect x="225.0" y="374.0" width="130.0" height="46.0" fill="#c4c4bf" fill-opacity="0.1" rx="8"/>
+<text x="290.0" y="402.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">E3  4.65</text>
+<text x="217" y="446" text-anchor="middle" font-size="15" font-weight="700" fill="#2a78d6">選中 E5</text>
+<rect x="450.0" y="374.0" width="130.0" height="46.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#c4c4bf" stroke-width="1.5"/>
+<rect x="450.0" y="374.0" width="130.0" height="46.0" fill="#c4c4bf" fill-opacity="0.1" rx="8"/>
+<text x="515.0" y="402.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">E5  4.68</text>
+<rect x="595.0" y="374.0" width="130.0" height="46.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<rect x="595.0" y="374.0" width="130.0" height="46.0" fill="#2a78d6" fill-opacity="0.1" rx="8"/>
+<text x="660.0" y="402.0" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">E3  4.69</text>
+<text x="587" y="446" text-anchor="middle" font-size="15" font-weight="700" fill="#2a78d6">改選 E3</text>
+<line x1="365.0" y1="397.0" x2="440.0" y2="397.0" stroke="#0b0b0b" stroke-width="2"/>
+<polygon points="440.0,397.0 429.0,402.0 429.0,392.0" fill="#0b0b0b"/>
+<text x="410" y="474" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">沒被選中的專家這一步完全不參與，也就學不到東西</text>
+<rect x="10" y="500" width="800" height="310" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="524" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">放著不管，會越來越集中在同一個專家</text>
+<rect x="90" y="560" width="500" height="180" fill="white" stroke="#d0d0d0"/>
+<line x1="90.0" y1="560.0" x2="90.0" y2="740.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="90.0" y="753" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="215.0" y1="560.0" x2="215.0" y2="740.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="215.0" y="753" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">1000</text>
+<line x1="340.0" y1="560.0" x2="340.0" y2="740.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="340.0" y="753" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">2000</text>
+<line x1="465.0" y1="560.0" x2="465.0" y2="740.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="465.0" y="753" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">3000</text>
+<line x1="590.0" y1="560.0" x2="590.0" y2="740.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="590.0" y="753" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">4000</text>
+<line x1="90.0" y1="740.0" x2="590.0" y2="740.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="85" y="743.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0</text>
+<line x1="90.0" y1="650.0" x2="590.0" y2="650.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="85" y="653.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">0.5</text>
+<line x1="90.0" y1="560.0" x2="590.0" y2="560.0" stroke="#e6e6e6" stroke-width="0.8"/>
+<text x="85" y="563.0" text-anchor="end" font-size="10" font-weight="400" fill="#6f6d68">1</text>
+<polyline fill="none" stroke="#d94040" stroke-width="3" opacity="1" points="95.0,695.0 100.0,683.8 105.0,653.0 110.0,629.8 115.0,615.8 120.0,606.5 125.0,599.9 130.0,594.9 135.0,591.0 140.0,587.9 145.0,585.4 150.0,583.2 155.0,581.5 160.0,579.9 165.0,578.6 170.0,577.4 175.0,576.4 180.0,575.5 185.0,574.7 190.0,574.0 195.0,573.3 200.0,572.7 205.0,572.1 210.0,571.6 215.0,571.2 220.0,570.7 225.0,570.3 230.0,570.0 235.0,569.6 240.0,569.3 245.0,569.0 250.0,568.7 255.0,568.5 260.0,568.2 265.0,568.0 270.0,567.8 275.0,567.5 280.0,567.3 285.0,567.2 290.0,567.0 295.0,566.8 300.0,566.6 305.0,566.5 310.0,566.3 315.0,566.2 320.0,566.1 325.0,565.9 330.0,565.8 335.0,565.7 340.0,565.6 345.0,565.5 350.0,565.4 355.0,565.3 360.0,565.2 365.0,565.1 370.0,565.0 375.0,564.9 380.0,564.8 385.0,564.7 390.0,564.6 395.0,564.6 400.0,564.5 405.0,564.4 410.0,564.4 415.0,564.3 420.0,564.2 425.0,564.2 430.0,564.1 435.0,564.0 440.0,564.0 445.0,563.9 450.0,563.9 455.0,563.8 460.0,563.8 465.0,563.7 470.0,563.7 475.0,563.6 480.0,563.6 485.0,563.5 490.0,563.5 495.0,563.4 500.0,563.4 505.0,563.4 510.0,563.3 515.0,563.3 520.0,563.2 525.0,563.2 530.0,563.2 535.0,563.1 540.0,563.1 545.0,563.1 550.0,563.0 555.0,563.0 560.0,563.0 565.0,562.9 570.0,562.9 575.0,562.9 580.0,562.8 585.0,562.8 590.0,562.8"/>
+<polyline fill="none" stroke="#1baf7a" stroke-width="3" opacity="1" points="95.0,704.0 100.0,701.8 105.0,701.0 110.0,699.5 115.0,697.7 120.0,690.5 125.0,692.4 130.0,693.3 135.0,694.0 140.0,695.5 145.0,693.8 150.0,694.6 155.0,695.0 160.0,696.3 165.0,696.5 170.0,698.4 175.0,698.7 180.0,699.2 185.0,700.0 190.0,701.1 195.0,702.3 200.0,703.6 205.0,704.6 210.0,705.5 215.0,706.5 220.0,707.3 225.0,708.3 230.0,709.0 235.0,709.7 240.0,710.1 245.0,710.8 250.0,711.5 255.0,712.0 260.0,712.5 265.0,713.1 270.0,713.9 275.0,714.5 280.0,714.8 285.0,715.1 290.0,715.4 295.0,715.6 300.0,715.9 305.0,716.0 310.0,716.3 315.0,716.5 320.0,716.7 325.0,716.8 330.0,716.8 335.0,716.9 340.0,717.0 345.0,717.0 350.0,717.0 355.0,716.9 360.0,716.9 365.0,717.0 370.0,717.1 375.0,717.1 380.0,717.0 385.0,716.9 390.0,717.2 395.0,717.1 400.0,716.9 405.0,717.0 410.0,717.1 415.0,717.4 420.0,717.4 425.0,717.3 430.0,717.4 435.0,717.3 440.0,717.3 445.0,717.2 450.0,717.3 455.0,717.3 460.0,717.3 465.0,717.3 470.0,717.2 475.0,717.3 480.0,717.3 485.0,717.1 490.0,717.2 495.0,717.2 500.0,717.1 505.0,717.3 510.0,717.3 515.0,717.2 520.0,717.2 525.0,717.2 530.0,717.3 535.0,717.4 540.0,717.4 545.0,717.4 550.0,717.4 555.0,717.3 560.0,717.3 565.0,717.2 570.0,717.3 575.0,717.3 580.0,717.2 585.0,717.3 590.0,717.3"/>
+<text x="605" y="572" text-anchor="start" font-size="15" font-weight="700" fill="#d94040">沒有平衡：98%</text>
+<text x="605" y="726" text-anchor="start" font-size="15" font-weight="700" fill="#1baf7a">有平衡：12.6%</text>
+<text x="340" y="786" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">分配過幾個字（高度是最常用的專家占多少）</text>
 </svg>
