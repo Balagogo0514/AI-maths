@@ -34,7 +34,7 @@
 *圖：科赫雪花的四個迭代階段。每次迭代將每條邊的中間三分之一替換為等邊三角形的兩邊，邊數從 3 增至 3×4ⁿ，碎形維度為 log4/log3 ≈ 1.262。圖中的邊數與周長倍數由 [`tools/basics/redraw2.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw2.py) 算出（已驗證）；面積則趨近原三角形的 1.6 倍，第 3 次時是 1.55 倍。*
 
 **謝爾賓斯基三角形（Sierpiński Triangle）**：
-- 將等邊三角形三等分，移除中心的倒三角形
+- 取等邊三角形三邊的中點相連，分成 4 個一樣大的小三角形，移除中心的倒三角形
 - 對剩下三個小三角形重複上述步驟，無限遞迴
 
 ![謝爾賓斯基三角形從等邊三角形出發，經過 0 至 3 次迭代逐步挖去中間的倒三角形](figures/sierpinski-triangle.svg)

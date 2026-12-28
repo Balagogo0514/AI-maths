@@ -23,7 +23,7 @@
 <text x="120" y="206" text-anchor="start" font-size="12.5" font-weight="400" fill="#0b0b0b">(0, 11)</text>
 <text x="340" y="206" text-anchor="start" font-size="12.5" font-weight="700" fill="#12805a">(16, 4)</text>
 <text x="26" y="252" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">13G = (16, 4)。與「把 G 連加 13 次」的結果完全相同（已驗證）。</text>
-<text x="26" y="278" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">次數：2 個倍點加 2 個加點（左到右第一位不需要倍點），而不是 12 次加法。</text>
+<text x="26" y="278" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">次數：3 個倍點加 2 個加點（最左邊那一位不需要倍點），而不是 12 次加法。</text>
 <text x="26" y="304" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">一般地，k 有 n 位元時，約需 n 次倍點與平均 n/2 次加點；連加 k 次則要 k 次，n 很大時差別是天文數字。</text>
 <rect x="10" y="350" width="800" height="320" fill="white" rx="8" stroke="#e0e0e0"/>
 <text x="410" y="374" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 256 位元的純量乘法（secp256k1）</text>

@@ -50,7 +50,7 @@
 <text x="500" y="248" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">斜率 λ = (y₂ − y₁)/(x₂ − x₁)；倍點時 λ = (3x₁² + a)/(2y₁)</text>
 <text x="500" y="272" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">x₃ = λ² − x₁ − x₂，y₃ = λ(x₁ − x₃) − y₁</text>
 <text x="500" y="302" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">本例（浮點）：P = (−1, 2.449)，Q = (2, 3.873)</text>
-<text x="500" y="324" text-anchor="start" font-size="11.5" font-weight="700" fill="#12805a">P + Q = (-0.7749, 2.5563)，代回曲線的誤差 0</text>
+<text x="500" y="324" text-anchor="start" font-size="11.5" font-weight="700" fill="#12805a">P + Q = (-0.7749, -2.5563)，代回曲線的誤差 0</text>
 <rect x="10" y="390" width="800" height="400" fill="white" rx="8" stroke="#e0e0e0"/>
 <text x="410" y="414" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">② 有限體上：點散成格子，但仍是一個群（y² = x³ + 2x + 2 mod 17）</text>
 <rect x="50" y="440" width="340" height="340" fill="white" stroke="#d0d0d0"/>

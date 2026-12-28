@@ -7,7 +7,7 @@
 <line x1="410.0" y1="98.0" x2="410.0" y2="122.0" stroke="#6f6d68" stroke-width="1.5"/>
 <text x="424" y="115" text-anchor="start" font-size="12" font-weight="400" fill="#6f6d68">PH：對每個質因數取 n/ℓ 次方</text>
 <rect x="30" y="130" width="240" height="150" rx="5" fill="#6f6d68" opacity="0.1" stroke="#6f6d68" stroke-width="1"/>
-<text x="150" y="156" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">ℓ = 2, 3, 5, 7</text>
+<text x="150" y="156" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">ℓ = 2, 3, 5, 7, 11</text>
 <text x="150" y="178" text-anchor="middle" font-size="12" font-weight="400" fill="#6f6d68">階 ≤ 50 的小子群</text>
 <text x="150" y="214" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">直接暴力掃</text>
 <text x="150" y="242" text-anchor="middle" font-size="12" font-weight="400" fill="#0b0b0b">幾步就解完</text>

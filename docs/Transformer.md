@@ -216,10 +216,16 @@ $$
 Kaplan et al. 2020 的冪律：
 
 $$
-L(N, D) \propto \left(\frac{N_c}{N}\right)^{\alpha_N} + \left(\frac{D_c}{D}\right)^{\alpha_D}
+L(N) \approx \left(\frac{N_c}{N}\right)^{\alpha_N},\qquad L(D) \approx \left(\frac{D_c}{D}\right)^{\alpha_D}
 $$
 
-其中 $\alpha_N \approx 0.073$， $\alpha_D \approx 0.050$（OpenAI 原始估計）。
+其中 $\alpha_N \approx 0.076$， $\alpha_D \approx 0.095$（搜尋，只讀摘要：[課程筆記](https://cs.uwaterloo.ca/~k587pate/notes/scaling-laws-kaplan.html)），也就是只看其中一項時，參數變 10 倍損失約變 0.84 倍，資料變 10 倍約變 0.80 倍（由指數算出）。兩者一起變時，論文合併成（搜尋到的二手整理，只讀摘要，沒有對照[原論文](https://arxiv.org/abs/2001.08361)全文）：
+
+$$
+L(N, D) \approx \left[\left(\frac{N_c}{N}\right)^{\alpha_N/\alpha_D} + \frac{D_c}{D}\right]^{\alpha_D}
+$$
+
+> **更正**：舊版與舊圖寫 $\alpha_N \approx 0.073$、 $\alpha_D \approx 0.050$，並把兩項直接相加。0.050 其實是算力的指數（記憶），與[深度學習史](Deep-Learning-History.md)的寫法不一致，已改正。
 
 **Chinchilla（Hoffmann et al. 2022）**：最優訓練配比為
 

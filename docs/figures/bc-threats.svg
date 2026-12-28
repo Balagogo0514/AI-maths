@@ -69,15 +69,15 @@
 <line x1="18" y1="344" x2="802" y2="344" stroke="#eeeeee"/>
 <text x="26" y="362" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">共識（PoS）</text>
 <text x="150" y="362" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">長程攻擊、無利害關係</text>
-<text x="330" y="362" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">靠檢查點與懲罰機制對付</text>
-<rect x="740" y="349" width="52" height="19" rx="9" fill="#eb6834"/>
-<text x="766" y="363" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">記憶</text>
+<text x="330" y="362" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">靠檢查點與懲罰機制對付（玩具實驗見 §15.4）</text>
+<rect x="740" y="349" width="52" height="19" rx="9" fill="#1baf7a"/>
+<text x="766" y="363" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">已驗證</text>
 <line x1="18" y1="372" x2="802" y2="372" stroke="#eeeeee"/>
 <text x="26" y="390" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">網路</text>
 <text x="150" y="390" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">日蝕、BGP 劫持、Sybil、DDoS</text>
-<text x="330" y="390" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">針對節點之間的連線</text>
-<rect x="740" y="377" width="52" height="19" rx="9" fill="#eb6834"/>
-<text x="766" y="391" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">記憶</text>
+<text x="330" y="390" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">針對節點之間的連線（玩具實驗見 §15.5 到 §15.9）</text>
+<rect x="740" y="377" width="52" height="19" rx="9" fill="#1baf7a"/>
+<text x="766" y="391" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">已驗證</text>
 <line x1="18" y1="400" x2="802" y2="400" stroke="#eeeeee"/>
 <text x="26" y="418" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">密碼學</text>
 <text x="150" y="418" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">量子、弱亂數、nonce 重複</text>
@@ -162,7 +162,7 @@
 <text x="430" y="908" text-anchor="start" font-size="13" font-weight="700" fill="#0b0b0b">沒有涵蓋</text>
 <text x="430" y="934" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">各鏈實際遭遇的 51% 攻擊案例與金額</text>
 <text x="430" y="956" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">跨鏈橋事件、地址污染與三明治攻擊的現況統計</text>
-<text x="430" y="978" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">長程攻擊、日蝕與 BGP 劫持：沒有實驗</text>
+<text x="430" y="978" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">長程攻擊、網路攻擊的實驗不在這張圖，見 §15.4 起</text>
 <text x="430" y="1000" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">模擬是玩具模型，不是真實鏈的行為</text>
 <text x="430" y="1022" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">搜尋數字是二手資料；總額有兩個版本，</text>
 <text x="430" y="1044" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">我無法判定差異的原因</text>

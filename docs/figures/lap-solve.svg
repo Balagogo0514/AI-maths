@@ -26,7 +26,7 @@
 <text x="356" y="222" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">e^(−t)(cos 2t + ½ sin 2t)</text>
 <text x="666" y="222" text-anchor="start" font-size="12" font-weight="700" fill="#12805a">9.2e-13</text>
 <text x="26" y="262" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">每個方程：兩邊取 Laplace 變換，用 L{y′} = sY − y(0) 把導數換成代數，解出 Y(s)，再反變換。</text>
-<text x="26" y="286" text-anchor="start" font-size="11.5" font-weight="700" fill="#12805a">與數值積分在 t = 0.5、1、2、4 比較，最大誤差皆在 10⁻¹² 量級；下圖橫軸為 t，曲線是前四個方程的解。</text>
+<text x="26" y="286" text-anchor="start" font-size="11.5" font-weight="700" fill="#12805a">與數值積分在 t = 0.5、1、2、4 比較，最大誤差皆在 10⁻¹² 量級；下圖橫軸為 t，曲線是第 1、2、3、5 個方程的解。</text>
 <rect x="60" y="300" width="700" height="110" fill="white" stroke="#d0d0d0"/>
 <line x1="60.0" y1="300.0" x2="60.0" y2="410.0" stroke="#e6e6e6" stroke-width="0.8"/>
 <text x="60.0" y="423" text-anchor="middle" font-size="10" font-weight="400" fill="#6f6d68">0</text>
