@@ -108,7 +108,7 @@ $$(\mathbb{Z}/n\mathbb{Z})^\times\ \cong\ (\mathbb{Z}/p\mathbb{Z})^\times\times(
 
 ## 4. 離散對數：同構的反方向
 
-**同階的循環群彼此同構**。以 $(\mathbb{Z}/23\mathbb{Z})^\times$ 為例，它與加法群 $(\mathbb{Z}/22\mathbb{Z},+)$ 同構，對應就是 $x\mapsto5^x\bmod23$（已驗證，表見上方第一張圖）：
+**同階的循環群彼此同構**。以 $(\mathbb{Z}/23\mathbb{Z})^\times$ 為例，它與加法群 $(\mathbb{Z}/22\mathbb{Z},+)$ 同構，對應就是 $x\mapsto5^x\bmod23$（已驗證，對應表見 [§1 的圖](#1-密碼學用到的三種群)）：
 
 - **往右**（ $x\to5^x$）：連續平方，約 $\log_2x$ 次乘法，很快。
 - **往左**（ $5^x\to x$）：這就是**離散對數**，沒有已知的快速通法。
