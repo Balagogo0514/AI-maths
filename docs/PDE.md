@@ -69,7 +69,7 @@ $$\nabla^2 u = 0$$
 
 解稱為**調和函數（harmonic function）**，滿足均值性質：某點的值等於其任意球面上的平均值。
 
-**泊松方程（Poisson Equation）**為有源版本：
+**泊松方程（Poisson Equation）** 為有源版本：
 
 $$\nabla^2 u = f(x)$$
 
@@ -289,7 +289,7 @@ $\mathbf{L} = D - A$ 是**圖拉普拉斯矩陣**（ $D$：度數矩陣， $A$�
 
 解為 $H(t) = e^{-\mathbf{L}t} H(0)$， $K$ 層 GNN 對應時間步長為 $1/K$ 的離散熱擴散。
 
-- 層數多 → 熱擴散更充分 → **過平滑（over-smoothing）**問題
+- 層數多 → 熱擴散更充分 → **過平滑（over-smoothing）** 問題
 - 圖 Transformer 在頻域調控擴散，改善此問題
 
 ### 6.5 訓練動態：連續時間分析
