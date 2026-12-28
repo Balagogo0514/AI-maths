@@ -7,6 +7,8 @@
   4. 獨立公式（$$ 區塊）內有一行會中斷段落：整行只有 = 或 -（變成標題）、以「- 」「+ 」「* 」或「1. 」開頭（變成清單）、以 # 或 > 開頭
      （僅行首 =、+、- 後面緊接算式，例如「=\\sin x」「+b」，經 cmark-gfm 驗證不會中斷，不算問題）
   5. SVG 圖檔不是合法 XML（docs/figures/*.svg）
+  6. 表格被切斷或格數不符（以 | 開頭的連續行視為一張表；依 GFM 規則，只有 \\| 不算分隔，程式碼與公式裡的 | 也會切格）：
+     表格外的孤立列（中間插了空行或文字）、文字緊貼在表格下一行（會被吸進表格）、標題列與分隔線格數不同（整張表不成立）、某列格數與標題列不同
 """
 import re,sys,glob,os
 import xml.dom.minidom as minidom
@@ -20,7 +22,41 @@ n=0;cat=collections.Counter();info=collections.Counter()
 def rep(f,i,msg,line):
     global n;n+=1;cat[msg]+=1
     if not SUMMARY:print(f"{os.path.basename(f)}:{i}: {msg}: {line.strip()[:70]}")
+def cells(t):
+    t=re.sub(r'\\\|','',t.strip())
+    return len(re.sub(r'^\||\|$','',t).split('|'))
+SEP=re.compile(r'\|?\s*:?-+:?\s*(\|\s*:?-+:?\s*)*\|?\s*$')
+def tables(f):
+    """回報表格問題；回傳 (表格數, 表格列數)，不含分隔線，供和 cmark-gfm 比對"""
+    L=[];fence=disp=False
+    for line in open(f,encoding='utf8'):
+        t=re.sub(r'^[\s>]*','',line.rstrip('\n')).rstrip();code=t.startswith('```')
+        if code:fence=not fence
+        if not fence and t=='$$':disp=not disp
+        L.append(None if fence or disp or code or t=='$$' else t)   # None＝程式碼或獨立公式
+    L.append('');i=nt=nr=0
+    def bad(k,msg):
+        rep(f,k+1,msg,L[k])
+        if SUMMARY:print(f'  {os.path.basename(f)}:{k+1}: {msg}')
+    while i<len(L):
+        if not(L[i] and L[i][0]=='|'):i+=1;continue
+        j=i
+        while L[j] and L[j][0]=='|':j+=1
+        if j-i>=2 and SEP.match(L[i+1]):
+            c=cells(L[i])
+            if cells(L[i+1])!=c:bad(i,'表格標題列與分隔線格數不同')
+            else:
+                nt+=1;nr+=j-i-1
+                for k in range(i+2,j):
+                    if cells(L[k])!=c:bad(k,'表格某列格數與標題列不同')
+                if L[j] and not re.match(r'#{1,6}\s|[-+*]\s|\d{1,9}[.)]\s|<',L[j]):bad(j,'文字緊貼表格，會被當成表格的一列')
+        else:
+            for k in range(i,j):
+                if L[k].count('|')>=2 and L[k][-1]=='|':bad(k,'表格外的孤立列（表格被切斷）')
+        i=j
+    return nt,nr
 for f in files:
+    tables(f)
     fence=False;disp=False
     for i,line in enumerate(open(f,encoding='utf8'),1):
         if line.startswith('```'):fence=not fence
