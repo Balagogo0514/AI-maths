@@ -138,6 +138,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/llmmem.py` 重算 LLM 記憶體筆記：權重與 KV 的容量和讀取時間、訓練狀態、MoE、專家並行、Router、負載平衡、Expert Choice、共享與細粒度專家、輔助損失、容量因子、丟棄。需要 numpy，約 10 秒；數字不符以非 0 結束。
 
+`python3 tools/basics/graphs.py` 重算圖論筆記前半與平面圖各節：計數、一筆畫、Hall、著色、對偶、嵌入、環面、Kempe 鏈、色多項式、Tutte 多項式。需要 numpy、scipy、sympy、mpmath、networkx，約 20 秒；數字不符以非 0 結束。
+
 `python3 tools/basics/kvcache.py` 重算 KV Cache 筆記：cache 大小、分頁的浪費、前綴重用、批次排程、超長上下文、分塊 softmax。需要 numpy，不到 1 秒；數字不符以非 0 結束。
 
 `python3 tools/basics/shortest_path.py` 重算 [最短路徑](../docs/Shortest-Path.md) 標「已驗證」的敘述：Dijkstra、Bellman–Ford 與窮舉比對，A* 看過的格數、Johnson、對偶下界、Viterbi、換匯負循環、旅行推銷員、貪心走法的成績。只用 Python 標準庫，約 1 秒；數字不符以非 0 結束。各段共用同一串亂數，調換順序會改變數字。
