@@ -1,131 +1,128 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" font-family="system-ui,sans-serif">
-<rect width="820" height="300" fill="#fcfcfb" rx="10"/>
-<rect x="10" y="10" width="262" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="141.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">鏈式法則：J 相乘</text>
-<text x="141.0" y="42.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">x → f → z → g → y → L（純量損失）</text>
-<rect x="18" y="62" width="44" height="22" rx="5" fill="#2a78d6" opacity="0.12" stroke="#2a78d6" stroke-width="1"/>
-<text x="40.0" y="77.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#0b0b0b">x</text>
-<rect x="78" y="62" width="44" height="22" rx="5" fill="#2a78d6" opacity="0.12" stroke="#2a78d6" stroke-width="1"/>
-<text x="100.0" y="77.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#0b0b0b">z = f(x)</text>
-<rect x="148" y="62" width="44" height="22" rx="5" fill="#2a78d6" opacity="0.12" stroke="#2a78d6" stroke-width="1"/>
-<text x="170.0" y="77.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#0b0b0b">y = g(z)</text>
-<rect x="213" y="62" width="44" height="22" rx="5" fill="#2a78d6" opacity="0.12" stroke="#2a78d6" stroke-width="1"/>
-<text x="235.0" y="77.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#0b0b0b">L</text>
-<line x1="62.0" y1="73.0" x2="78.0" y2="73.0" stroke="#898781" stroke-width="1.2"/>
-<line x1="78.0" y1="73.0" x2="73.7" y2="75.6" stroke="#898781" stroke-width="1.2"/>
-<line x1="78.0" y1="73.0" x2="73.7" y2="70.4" stroke="#898781" stroke-width="1.2"/>
-<text x="70.0" y="59.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#898781">J_f</text>
-<line x1="122.0" y1="73.0" x2="148.0" y2="73.0" stroke="#898781" stroke-width="1.2"/>
-<line x1="148.0" y1="73.0" x2="143.7" y2="75.6" stroke="#898781" stroke-width="1.2"/>
-<line x1="148.0" y1="73.0" x2="143.7" y2="70.4" stroke="#898781" stroke-width="1.2"/>
-<text x="135.0" y="59.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#898781">J_g</text>
-<line x1="192.0" y1="73.0" x2="213.0" y2="73.0" stroke="#898781" stroke-width="1.2"/>
-<line x1="213.0" y1="73.0" x2="208.7" y2="75.6" stroke="#898781" stroke-width="1.2"/>
-<line x1="213.0" y1="73.0" x2="208.7" y2="70.4" stroke="#898781" stroke-width="1.2"/>
-<text x="202.5" y="59.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#898781">∇L</text>
-<text x="141.0" y="105.0" text-anchor="middle" font-size="7.8" font-weight="700" fill="#eb6834">前向模式（JVP）：u → J_f u → J_g (J_f u)</text>
-<line x1="40.0" y1="112.0" x2="235.0" y2="112.0" stroke="#eb6834" stroke-width="1.4"/>
-<line x1="235.0" y1="112.0" x2="230.7" y2="114.6" stroke="#eb6834" stroke-width="1.4"/>
-<line x1="235.0" y1="112.0" x2="230.7" y2="109.4" stroke="#eb6834" stroke-width="1.4"/>
-<text x="141.0" y="132.0" text-anchor="middle" font-size="7.8" font-weight="700" fill="#1baf7a">反向模式（VJP）：vᵀ → vᵀ J_g → (vᵀ J_g) J_f</text>
-<line x1="235.0" y1="139.0" x2="40.0" y2="139.0" stroke="#1baf7a" stroke-width="1.4"/>
-<line x1="40.0" y1="139.0" x2="44.3" y2="136.4" stroke="#1baf7a" stroke-width="1.4"/>
-<line x1="40.0" y1="139.0" x2="44.3" y2="141.6" stroke="#1baf7a" stroke-width="1.4"/>
-<rect x="18" y="150" width="246" height="134" rx="4" fill="#2a78d6" opacity="0.06" stroke="#2a78d6" stroke-width="0.9"/>
-<text x="141.0" y="165.0" text-anchor="middle" font-size="8" font-weight="700" fill="#0b0b0b">J_(g∘f) = J_g · J_f（已驗證：誤差 3.3×10⁻¹⁰）</text>
-<text x="141.0" y="180.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">兩個方向的乘法順序不同，結果相同，成本不同</text>
-<text x="141.0" y="195.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1baf7a">純量損失 L（m = 1）：一次反向傳播得到整個梯度</text>
-<text x="141.0" y="210.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">∇L = J_Lᵀ，J_L 是 1×n 的列向量</text>
-<text x="141.0" y="225.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">實作上不會寫出整個矩陣：</text>
-<text x="141.0" y="238.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#eb6834">4096 → 4096 的一層就有 4096² = 16,777,216 個元素</text>
-<text x="141.0" y="252.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">只需要「J 乘向量」或「向量乘 J」這兩種操作</text>
-<text x="141.0" y="266.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">自動微分（autograd）就是系統化地做這兩件事</text>
-<text x="141.0" y="278.0" text-anchor="start" font-size="6" font-weight="400" fill="#898781"></text>
-<rect x="282" y="10" width="266" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="415.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">一層 tanh：J = diag(1 − tanh²z)·W</text>
-<text x="415.0" y="42.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">f(x) = tanh(Wx + b)，n = 5，m = 3（隨機種子 1）</text>
-<text x="347.0" y="55.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">x1</text>
-<text x="381.0" y="55.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">x2</text>
-<text x="415.0" y="55.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">x3</text>
-<text x="449.0" y="55.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">x4</text>
-<text x="483.0" y="55.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">x5</text>
-<text x="325.0" y="73.0" text-anchor="end" font-size="7" font-weight="700" fill="#898781">f1</text>
-<rect x="330" y="58" width="32" height="22" fill="#2a78d6" opacity="0.77" rx="3"/>
-<text x="346.0" y="72.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">+1.04</text>
-<rect x="364" y="58" width="32" height="22" fill="#2a78d6" opacity="0.85" rx="3"/>
-<text x="380.0" y="72.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">+1.17</text>
-<rect x="398" y="58" width="32" height="22" fill="#2a78d6" opacity="0.18" rx="3"/>
-<text x="414.0" y="72.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">+0.05</text>
-<rect x="432" y="58" width="32" height="22" fill="#eb6834" opacity="0.52" rx="3"/>
-<text x="448.0" y="72.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">-0.62</text>
-<rect x="466" y="58" width="32" height="22" fill="#eb6834" opacity="0.68" rx="3"/>
-<text x="482.0" y="72.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">-0.88</text>
-<text x="325.0" y="97.0" text-anchor="end" font-size="7" font-weight="700" fill="#898781">f2</text>
-<rect x="330" y="82" width="32" height="22" fill="#2a78d6" opacity="0.16" rx="3"/>
-<text x="346.0" y="96.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">+0.01</text>
-<rect x="364" y="82" width="32" height="22" fill="#eb6834" opacity="0.36" rx="3"/>
-<text x="380.0" y="96.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">-0.35</text>
-<rect x="398" y="82" width="32" height="22" fill="#eb6834" opacity="0.44" rx="3"/>
-<text x="414.0" y="96.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">-0.49</text>
-<rect x="432" y="82" width="32" height="22" fill="#2a78d6" opacity="0.19" rx="3"/>
-<text x="448.0" y="96.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">+0.07</text>
-<rect x="466" y="82" width="32" height="22" fill="#2a78d6" opacity="0.18" rx="3"/>
-<text x="482.0" y="96.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">+0.05</text>
-<text x="325.0" y="121.0" text-anchor="end" font-size="7" font-weight="700" fill="#898781">f3</text>
-<rect x="330" y="106" width="32" height="22" fill="#2a78d6" opacity="0.24" rx="3"/>
-<text x="346.0" y="120.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">+0.15</text>
-<rect x="364" y="106" width="32" height="22" fill="#eb6834" opacity="0.30" rx="3"/>
-<text x="380.0" y="120.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">-0.25</text>
-<rect x="398" y="106" width="32" height="22" fill="#2a78d6" opacity="0.15" rx="3"/>
-<text x="414.0" y="120.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">+0.00</text>
-<rect x="432" y="106" width="32" height="22" fill="#eb6834" opacity="0.16" rx="3"/>
-<text x="448.0" y="120.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">-0.02</text>
-<rect x="466" y="106" width="32" height="22" fill="#eb6834" opacity="0.40" rx="3"/>
-<text x="482.0" y="120.0" text-anchor="middle" font-size="7" font-weight="700" fill="#0b0b0b">-0.42</text>
-<text x="415.0" y="138.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">藍：正　橘：負（J 的 3×5 個元素）</text>
-<rect x="290" y="150" width="250" height="134" rx="4" fill="#eb6834" opacity="0.07" stroke="#eb6834" stroke-width="0.9"/>
-<text x="415.0" y="165.0" text-anchor="middle" font-size="8" font-weight="700" fill="#0b0b0b">⟨v, J u⟩ = ⟨Jᵀ v, u⟩（JVP 與 VJP 的對偶）</text>
-<text x="415.0" y="180.0" text-anchor="middle" font-size="7.8" font-weight="700" fill="#2a78d6">⟨v, J u⟩ = 0.414471556</text>
-<text x="415.0" y="193.0" text-anchor="middle" font-size="7.8" font-weight="700" fill="#2a78d6">⟨Jᵀ v, u⟩ = 0.414471556</text>
-<text x="415.0" y="208.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1baf7a">解析 J 與中央差分的最大誤差 1.4×10⁻¹⁰（已驗證）</text>
-<text x="415.0" y="223.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">tanh 層的 J = 對角矩陣 diag(1 − tanh² z) 乘 W</text>
-<text x="415.0" y="237.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">對角矩陣乘法只是逐元素縮放，不需要建出矩陣</text>
-<text x="415.0" y="251.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">→ 反向傳播逐層乘上 diag(…)·Wᵀ</text>
-<text x="415.0" y="265.0" text-anchor="middle" font-size="7" font-weight="400" fill="#898781">這是 Backpropagation.md 的核心（記憶：標準做法）</text>
-<rect x="558" y="10" width="252" height="280" fill="white" rx="8" stroke="#e0e0e0" stroke-width="1"/>
-<text x="684.0" y="27" text-anchor="middle" font-size="11" font-weight="700" fill="#0b0b0b">算出整個雅可比矩陣要幾次？</text>
-<text x="684.0" y="42.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">f: ℝⁿ → ℝᵐ（每次傳播的成本約為一次前向）</text>
-<line x1="596.0" y1="150.0" x2="796.0" y2="150.0" stroke="#898781" stroke-width="0.8"/>
-<line x1="596.0" y1="150.0" x2="596.0" y2="58.0" stroke="#898781" stroke-width="0.8"/>
-<line x1="593.0" y1="150.0" x2="796.0" y2="150.0" stroke="#eee" stroke-width="0.6"/>
-<text x="590.0" y="153.0" text-anchor="end" font-size="7" font-weight="400" fill="#898781">1</text>
-<line x1="593.0" y1="122.3" x2="796.0" y2="122.3" stroke="#eee" stroke-width="0.6"/>
-<text x="590.0" y="125.3" text-anchor="end" font-size="7" font-weight="400" fill="#898781">10^1</text>
-<line x1="593.0" y1="94.6" x2="796.0" y2="94.6" stroke="#eee" stroke-width="0.6"/>
-<text x="590.0" y="97.6" text-anchor="end" font-size="7" font-weight="400" fill="#898781">10^2</text>
-<line x1="593.0" y1="66.9" x2="796.0" y2="66.9" stroke="#eee" stroke-width="0.6"/>
-<text x="590.0" y="69.9" text-anchor="end" font-size="7" font-weight="400" fill="#898781">10^3</text>
-<rect x="616" y="66.9" width="22" height="83.1" fill="#eb6834" opacity="0.85"/>
-<rect x="640" y="150.0" width="22" height="0.0" fill="#1baf7a" opacity="0.85"/>
-<text x="627.0" y="64.9" text-anchor="middle" font-size="7" font-weight="700" fill="#eb6834">1000</text>
-<text x="651.0" y="148.0" text-anchor="middle" font-size="7" font-weight="700" fill="#1baf7a">1</text>
-<text x="639.0" y="160.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#898781">n=1000, m=1</text>
-<rect x="681" y="122.3" width="22" height="27.7" fill="#eb6834" opacity="0.85"/>
-<rect x="705" y="122.3" width="22" height="27.7" fill="#1baf7a" opacity="0.85"/>
-<text x="692.0" y="120.3" text-anchor="middle" font-size="7" font-weight="700" fill="#eb6834">10</text>
-<text x="716.0" y="120.3" text-anchor="middle" font-size="7" font-weight="700" fill="#1baf7a">10</text>
-<text x="704.0" y="160.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#898781">n=10, m=10</text>
-<rect x="746" y="150.0" width="22" height="0.0" fill="#eb6834" opacity="0.85"/>
-<rect x="770" y="66.9" width="22" height="83.1" fill="#1baf7a" opacity="0.85"/>
-<text x="757.0" y="148.0" text-anchor="middle" font-size="7" font-weight="700" fill="#eb6834">1</text>
-<text x="781.0" y="64.9" text-anchor="middle" font-size="7" font-weight="700" fill="#1baf7a">1000</text>
-<text x="769.0" y="160.0" text-anchor="middle" font-size="6.5" font-weight="400" fill="#898781">n=1, m=1000</text>
-<text x="599.0" y="56.0" text-anchor="start" font-size="7" font-weight="700" fill="#0b0b0b">橘：前向模式（n 次 JVP）　綠：反向模式（m 次 VJP）</text>
-<rect x="566" y="176" width="236" height="108" rx="4" fill="#7c56c8" opacity="0.06" stroke="#7c56c8" stroke-width="0.9"/>
-<text x="684.0" y="191.0" text-anchor="middle" font-size="7.8" font-weight="700" fill="#0b0b0b">完整的 J 要 min(n, m) 次傳播（挑成本低的模式）</text>
-<text x="684.0" y="205.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1baf7a">輸出少、輸入多（損失函數 m = 1）→ 反向模式</text>
-<text x="684.0" y="218.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#eb6834">輸入少、輸出多（n = 1）→ 前向模式</text>
-<text x="684.0" y="233.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">神經網路訓練幾乎都是 m = 1，所以用反向傳播</text>
-<text x="684.0" y="247.0" text-anchor="middle" font-size="7.5" font-weight="700" fill="#d94040">成本比較是依標準做法推算（記憶），沒有實測</text>
-<text x="684.0" y="261.0" text-anchor="middle" font-size="7.5" font-weight="400" fill="#898781">實測的是上面的恆等式與誤差</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1390" width="820" height="1390" font-family="system-ui,sans-serif">
+<rect width="820" height="1390" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">同一串矩陣，可以從兩頭開始乘</text>
+<rect x="50.0" y="115.0" width="135.0" height="58.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="117.5" y="150.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">輸入 x</text>
+<rect x="245.0" y="115.0" width="135.0" height="58.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="312.5" y="150.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">中間 z</text>
+<rect x="440.0" y="115.0" width="135.0" height="58.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="507.5" y="150.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">輸出 y</text>
+<rect x="635.0" y="115.0" width="135.0" height="58.0" fill="#d94040" fill-opacity="0.1" rx="8" stroke="#d94040" stroke-width="1.5"/>
+<text x="702.5" y="150.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">損失 L</text>
+<line x1="188.0" y1="144.0" x2="233.0" y2="144.0" stroke="#6f6d68" stroke-width="2.5"/>
+<path d="M241.0 144.0L229.1 149.3L229.1 138.7z" fill="#6f6d68"/>
+<line x1="383.0" y1="144.0" x2="428.0" y2="144.0" stroke="#6f6d68" stroke-width="2.5"/>
+<path d="M436.0 144.0L424.1 149.3L424.1 138.7z" fill="#6f6d68"/>
+<line x1="578.0" y1="144.0" x2="623.0" y2="144.0" stroke="#6f6d68" stroke-width="2.5"/>
+<path d="M631.0 144.0L619.1 149.3L619.1 138.7z" fill="#6f6d68"/>
+<line x1="60.0" y1="92.0" x2="752.0" y2="92.0" stroke="#eb6834" stroke-width="3"/>
+<path d="M760.0 92.0L748.1 97.3L748.1 86.7z" fill="#eb6834"/>
+<text x="410" y="80" text-anchor="middle" font-size="16" font-weight="700" fill="#eb6834">前向模式：從輸入開始，一次推一個輸入方向</text>
+<line x1="760.0" y1="200.0" x2="68.0" y2="200.0" stroke="#1baf7a" stroke-width="3"/>
+<path d="M60.0 200.0L71.9 194.7L71.9 205.3z" fill="#1baf7a"/>
+<text x="410" y="228" text-anchor="middle" font-size="16" font-weight="700" fill="#1baf7a">反向模式：從輸出開始，一次拉回一個輸出方向</text>
+<text x="410" y="280" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">結果一樣，要做幾次卻差很多</text>
+<rect x="10" y="326" width="800" height="330" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="350" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">要拿到整個 J：輸出少就用反向，輸入少就用前向</text>
+<text x="250" y="419" text-anchor="end" font-size="15" font-weight="400" fill="#0b0b0b">1,000 個輸入、1 個輸出</text>
+<rect x="265.0" y="385.0" width="402.0" height="24.0" fill="#eb6834" fill-opacity="0.9" rx="3"/>
+<text x="675.0" y="403" text-anchor="start" font-size="15" font-weight="700" fill="#0b0b0b">1,000 次</text>
+<rect x="265.0" y="413.0" width="12.0" height="24.0" fill="#1baf7a" fill-opacity="0.9" rx="3"/>
+<text x="285.0" y="431" text-anchor="start" font-size="15" font-weight="700" fill="#0b0b0b">1 次</text>
+<text x="250" y="499" text-anchor="end" font-size="15" font-weight="400" fill="#0b0b0b">10 個輸入、10 個輸出</text>
+<rect x="265.0" y="465.0" width="142.0" height="24.0" fill="#eb6834" fill-opacity="0.9" rx="3"/>
+<text x="415.0" y="483" text-anchor="start" font-size="15" font-weight="700" fill="#0b0b0b">10 次</text>
+<rect x="265.0" y="493.0" width="142.0" height="24.0" fill="#1baf7a" fill-opacity="0.9" rx="3"/>
+<text x="415.0" y="511" text-anchor="start" font-size="15" font-weight="700" fill="#0b0b0b">10 次</text>
+<text x="250" y="579" text-anchor="end" font-size="15" font-weight="400" fill="#0b0b0b">1 個輸入、1,000 個輸出</text>
+<rect x="265.0" y="545.0" width="12.0" height="24.0" fill="#eb6834" fill-opacity="0.9" rx="3"/>
+<text x="285.0" y="563" text-anchor="start" font-size="15" font-weight="700" fill="#0b0b0b">1 次</text>
+<rect x="265.0" y="573.0" width="402.0" height="24.0" fill="#1baf7a" fill-opacity="0.9" rx="3"/>
+<text x="675.0" y="591" text-anchor="start" font-size="15" font-weight="700" fill="#0b0b0b">1,000 次</text>
+<rect x="200.0" y="622.0" width="14.0" height="14.0" fill="#eb6834" fill-opacity="0.9" rx="3"/>
+<text x="220" y="634" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">前向模式</text>
+<rect x="320.0" y="622.0" width="14.0" height="14.0" fill="#1baf7a" fill-opacity="0.9" rx="3"/>
+<text x="340" y="634" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">反向模式</text>
+<text x="440" y="634" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">對數刻度；訓練網路是第一種</text>
+<rect x="10" y="672" width="800" height="270" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="696" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">三個矩陣連乘：從損失那頭開始，乘法少 500 倍</text>
+<text x="178" y="760.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">從輸出端乘起</text>
+<rect x="190.0" y="735.0" width="2.0" height="40.0" fill="#1baf7a" fill-opacity="0.9" rx="3"/>
+<text x="201" y="760.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">200 萬次</text>
+<text x="178" y="820.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">從輸入端乘起</text>
+<rect x="190.0" y="795.0" width="400.0" height="40.0" fill="#eb6834" fill-opacity="0.9" rx="3"/>
+<text x="599.0" y="820.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">10 億 100 萬次</text>
+<text x="410" y="885" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">寬度 1,000 → 1,000 → 1,000 → 1，輸出是一個損失</text>
+<text x="410" y="914" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">只數乘法次數，不是計時</text>
+<rect x="10" y="958" width="800" height="410" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="982" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">一層 tanh 的 J：把權重的每一列乘上一個 0 到 1 的倍率</text>
+<rect x="40.0" y="1060.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.30541145161234823" rx="3"/>
+<text x="64" y="1095" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.35</text>
+<rect x="92.0" y="1060.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.6159103299577987" rx="3"/>
+<text x="116" y="1095" text-anchor="middle" font-size="14" font-weight="400" fill="#fff">0.82</text>
+<rect x="144.0" y="1060.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.29553156284149124" rx="3"/>
+<text x="168" y="1095" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.33</text>
+<rect x="196.0" y="1060.0" width="49.0" height="58.0" fill="#eb6834" fill-opacity="0.9299999999999999" rx="3"/>
+<text x="220" y="1095" text-anchor="middle" font-size="14" font-weight="400" fill="#fff">−1.30</text>
+<rect x="248.0" y="1060.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.6705292684634285" rx="3"/>
+<text x="272" y="1095" text-anchor="middle" font-size="14" font-weight="400" fill="#fff">0.91</text>
+<rect x="40.0" y="1122.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.37115319111746387" rx="3"/>
+<text x="64" y="1157" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.45</text>
+<rect x="92.0" y="1122.0" width="49.0" height="58.0" fill="#eb6834" fill-opacity="0.43023421501819875" rx="3"/>
+<text x="116" y="1157" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">−0.54</text>
+<rect x="144.0" y="1122.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.4590412826538062" rx="3"/>
+<text x="168" y="1157" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.58</text>
+<rect x="196.0" y="1122.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.31779673645109774" rx="3"/>
+<text x="220" y="1157" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.36</text>
+<rect x="248.0" y="1122.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.2718514635792629" rx="3"/>
+<text x="272" y="1157" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.29</text>
+<rect x="40.0" y="1184.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.0985387492257434" rx="3"/>
+<text x="64" y="1219" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.03</text>
+<rect x="92.0" y="1184.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.43660013032231315" rx="3"/>
+<text x="116" y="1219" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.55</text>
+<rect x="144.0" y="1184.0" width="49.0" height="58.0" fill="#eb6834" fill-opacity="0.5603610483600235" rx="3"/>
+<text x="168" y="1219" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">−0.74</text>
+<rect x="196.0" y="1184.0" width="49.0" height="58.0" fill="#eb6834" fill-opacity="0.18625997572343247" rx="3"/>
+<text x="220" y="1219" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">−0.16</text>
+<rect x="248.0" y="1184.0" width="49.0" height="58.0" fill="#eb6834" fill-opacity="0.394468128510833" rx="3"/>
+<text x="272" y="1219" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">−0.48</text>
+<rect x="520.0" y="1060.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.11088869145269667" rx="3"/>
+<text x="544" y="1095" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.05</text>
+<rect x="572.0" y="1060.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.15343712446716035" rx="3"/>
+<text x="596" y="1095" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.11</text>
+<rect x="624.0" y="1060.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.10953482573892277" rx="3"/>
+<text x="648" y="1095" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.05</text>
+<rect x="676.0" y="1060.0" width="49.0" height="58.0" fill="#eb6834" fill-opacity="0.1964776125923936" rx="3"/>
+<text x="700" y="1095" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">−0.18</text>
+<rect x="728.0" y="1060.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.16092169336065038" rx="3"/>
+<text x="752" y="1095" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.12</text>
+<rect x="520.0" y="1122.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.36742283349247473" rx="3"/>
+<text x="544" y="1157" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.44</text>
+<rect x="572.0" y="1122.0" width="49.0" height="58.0" fill="#eb6834" fill-opacity="0.4257468904262518" rx="3"/>
+<text x="596" y="1157" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">−0.53</text>
+<rect x="624.0" y="1122.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.4541848717262583" rx="3"/>
+<text x="648" y="1157" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.57</text>
+<rect x="676.0" y="1122.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.31475000058805164" rx="3"/>
+<text x="700" y="1157" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.36</text>
+<rect x="728.0" y="1122.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.269393394796704" rx="3"/>
+<text x="752" y="1157" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.29</text>
+<rect x="520.0" y="1184.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.08731756135714404" rx="3"/>
+<text x="544" y="1219" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.01</text>
+<rect x="572.0" y="1184.0" width="49.0" height="58.0" fill="#2a78d6" fill-opacity="0.22075616978385698" rx="3"/>
+<text x="596" y="1219" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">0.22</text>
+<rect x="624.0" y="1184.0" width="49.0" height="58.0" fill="#eb6834" fill-opacity="0.2696067206128116" rx="3"/>
+<text x="648" y="1219" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">−0.29</text>
+<rect x="676.0" y="1184.0" width="49.0" height="58.0" fill="#eb6834" fill-opacity="0.121942629607671" rx="3"/>
+<text x="700" y="1219" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">−0.06</text>
+<rect x="728.0" y="1184.0" width="49.0" height="58.0" fill="#eb6834" fill-opacity="0.20412594815452015" rx="3"/>
+<text x="752" y="1219" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">−0.19</text>
+<text x="170" y="1040" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">權重 W</text>
+<text x="650" y="1040" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">J</text>
+<text x="410" y="1040" text-anchor="middle" font-size="17" font-weight="700" fill="#7c56c8">倍率</text>
+<text x="410" y="1096" text-anchor="middle" font-size="18" font-weight="700" fill="#7c56c8">× 0.137</text>
+<text x="410" y="1158" text-anchor="middle" font-size="18" font-weight="700" fill="#7c56c8">× 0.987</text>
+<text x="410" y="1220" text-anchor="middle" font-size="18" font-weight="700" fill="#7c56c8">× 0.395</text>
+<text x="410" y="1290" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">第一列縮到只剩 14%：tanh 到了平坦的地方，梯度就很難傳回去</text>
+<text x="410" y="1320" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">藍是正、橘是負；5 個輸入、3 個輸出，固定種子的隨機權重</text>
 </svg>
