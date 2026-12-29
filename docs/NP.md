@@ -24,13 +24,13 @@ NP 問題是計算複雜度理論的核心議題，也是 AI 領域反覆遇到�
 P 是能在多項式時間內被決定性演算法解出的決策問題所成的集合：
 
 $$
-\mathrm{P} = \{L : L \text{ is decidable by a deterministic polynomial-time algorithm}\}
+\mathrm{P} = \lbrace L : L \text{ is decidable by a deterministic polynomial-time algorithm}\rbrace
 $$
 
 NP 是給定答案（證書）後，能在多項式時間內驗證的決策問題所成的集合：
 
 $$
-\mathrm{NP} = \{L : \text{membership in } L \text{ can be verified in polynomial time given a certificate}\}
+\mathrm{NP} = \lbrace L : \text{membership in } L \text{ can be verified in polynomial time given a certificate}\rbrace
 $$
 
 > NP 是 Nondeterministic Polynomial time 的縮寫，**不是**「Non-Polynomial」。
@@ -164,11 +164,11 @@ x1 —— ¬x1        x2 —— ¬x2
 ```
 
 **第 3 步：連接邊**。把每個子句節點連到同名的變數文字節點：
-$(c{:}x_1)\!-\!x_1$、 $(c{:}x_2)\!-\!x_2$、 $(c{:}\lnot x_2)\!-\!\lnot x_2$。
+$(c{:}x_1)\negthinspace-\negthinspace x_1$、 $(c{:}x_2)\negthinspace-\negthinspace x_2$、 $(c{:}\lnot x_2)\negthinspace-\negthinspace\lnot x_2$。
 
 **第 4 步：目標大小** $k = n + 2m = 2 + 2 = 4$。
 
-**對應關係**：取滿足賦值 $x_1=\text{T},\, x_2=\text{T}$。覆蓋這樣選：
+**對應關係**：取滿足賦值 $x_1=\text{T},\thinspace x_2=\text{T}$。覆蓋這樣選：
 - 每個變數邊選「為真的那個文字」：選 $x_1$、 $x_2$（共 $n=2$ 個）。
 - 每個三角形選「非見證文字的另外兩個」：子句被 $x_1$ 見證，故三角形選 $(c{:}x_2),(c{:}\lnot x_2)$（共 $2m=2$ 個）。
 
@@ -195,13 +195,13 @@ $(c{:}x_1)\!-\!x_1$、 $(c{:}x_2)\!-\!x_2$、 $(c{:}\lnot x_2)\!-\!\lnot x_2$。
 
 | 路徑 | 長度計算 | 總長 |
 |---|---|---|
-| $A\!\to\!B\!\to\!C\!\to\!D\!\to\!A$ | $10+35+30+20$ | $95$ |
-| $A\!\to\!B\!\to\!D\!\to\!C\!\to\!A$ | $10+25+30+15$ | $80$ ✅ |
-| $A\!\to\!C\!\to\!B\!\to\!D\!\to\!A$ | $15+35+25+20$ | $95$ |
+| $A\negthinspace\to\negthinspace B\negthinspace\to\negthinspace C\negthinspace\to\negthinspace D\negthinspace\to\negthinspace A$ | $10+35+30+20$ | $95$ |
+| $A\negthinspace\to\negthinspace B\negthinspace\to\negthinspace D\negthinspace\to\negthinspace C\negthinspace\to\negthinspace A$ | $10+25+30+15$ | $80$ ✅ |
+| $A\negthinspace\to\negthinspace C\negthinspace\to\negthinspace B\negthinspace\to\negthinspace D\negthinspace\to\negthinspace A$ | $15+35+25+20$ | $95$ |
 
 最短為 $80$。四城市只有 $3$ 條，但 $n$ 城市有 $(n-1)!/2$ 條： $n=10$ 已超過 $18$ 萬條， $n=20$ 超過 $10^{16}$ 條。
 
-**驗證**：決策版問「是否存在長度 $\le 85$ 的環遊？」。給定證書 $A\!\to\!B\!\to\!D\!\to\!C\!\to\!A$，只要把四段加起來得 $80 \le 85$—— $O(n)$ 完成。又是「驗證便宜、求解貴」。
+**驗證**：決策版問「是否存在長度 $\le 85$ 的環遊？」。給定證書 $A\negthinspace\to\negthinspace B\negthinspace\to\negthinspace D\negthinspace\to\negthinspace C\negthinspace\to\negthinspace A$，只要把四段加起來得 $80 \le 85$—— $O(n)$ 完成。又是「驗證便宜、求解貴」。
 
 ![四城市的三種環路，總長 95、80、95；城市數 5、10、15、20 的環路數是 12、約 18 萬、約 436 億、約 6×10 的 16 次方](figures/np-tsp.svg)
 
@@ -209,9 +209,9 @@ $(c{:}x_1)\!-\!x_1$、 $(c{:}x_2)\!-\!x_2$、 $(c{:}\lnot x_2)\!-\!\lnot x_2$。
 
 ### 2.4 逐步演練：子集和（Subset Sum）
 
-給定集合 $S = \{3, 34, 4, 12, 5, 2\}$，目標 $T = 9$。問：有沒有子集加起來等於 $9$？
+給定集合 $S = \lbrace3, 34, 4, 12, 5, 2\rbrace$，目標 $T = 9$。問：有沒有子集加起來等於 $9$？
 
-**驗證**：有人給證書 $\{4, 5\}$。計算 $4+5=9$ ✅，一次加法就確認。
+**驗證**：有人給證書 $\lbrace4, 5\rbrace$。計算 $4+5=9$ ✅，一次加法就確認。
 
 **求解（窮舉）**：最壞要檢查 $2^6 = 64$ 個子集。逐步縮小搜尋：
 
@@ -222,7 +222,7 @@ $(c{:}x_1)\!-\!x_1$、 $(c{:}x_2)\!-\!x_2$、 $(c{:}\lnot x_2)\!-\!\lnot x_2$。
   ...
 ```
 
-存在解（ $\{4,5\}$ 或 $\{3,4,2\}$）。注意：若把每個數字放大（例如都 $\times 10^9$），窮舉的「子集數」不變，但這也說明為何子集和是**弱 NP-complete**——存在對「數值大小」為多項式、對「位元長度」為指數的動態規劃 $O(nT)$ 演算法。
+存在解（ $\lbrace4,5\rbrace$ 或 $\lbrace3,4,2\rbrace$）。注意：若把每個數字放大（例如都 $\times 10^9$），窮舉的「子集數」不變，但這也說明為何子集和是**弱 NP-complete**——存在對「數值大小」為多項式、對「位元長度」為指數的動態規劃 $O(nT)$ 演算法。
 
 ![動態規劃表：加入 5 時第一次湊到 9；數字放大 1000 倍後，表格從 60 格變成 54,006 格](figures/np-subset-sum.svg)
 
@@ -300,7 +300,7 @@ NP-hard 描述的是**最壞**輸入。真實資料往往有結構，因此：
 
 ![隨機 3-SAT 的分支次數在每個變數約 4.6 個子句時最高，兩邊都低；有解的比例在同一帶從 100% 掉到 0](figures/np-phase.svg)
 
-*圖：80 個變數的隨機 3-SAT，每點 100 題，用最基本的分支搜尋（沒有子句學習）。最難的地方分支次數中位數約 220，兩邊約 30，全部都遠少於 $2^{80}\approx10^{24}$；這批題目裡最多的一次是 811（已驗證，求解程式另用 300 個小公式與窮舉核對）。難題集中在「有解」變「無解」的交界，文獻上的位置約是每個變數 4.27 個子句（記憶）。隨機題目不等於工業題目，也不等於最壞情況。*
+<i>圖：80 個變數的隨機 3-SAT，每點 100 題，用最基本的分支搜尋（沒有子句學習）。最難的地方分支次數中位數約 220，兩邊約 30，全部都遠少於 $2^{80}\approx10^{24}$；這批題目裡最多的一次是 811（已驗證，求解程式另用 300 個小公式與窮舉核對）。難題集中在「有解」變「無解」的交界，文獻上的位置約是每個變數 4.27 個子句（記憶）。隨機題目不等於工業題目，也不等於最壞情況。</i>
 
 近似比定義為：
 
@@ -342,7 +342,7 @@ $7/8$ 不難達到：每個子句有三個不同變數時，隨機賦值只有 $
 策略梯度（REINFORCE）目標：
 
 $$
-\nabla_\theta J(\theta) = \mathbb{E}_{\pi_\theta}\!\left[ \big(L(\pi) - b\big)\, \nabla_\theta \log \pi_\theta(\pi \mid s) \right]
+\nabla_\theta J(\theta) = \mathbb{E}_ {\pi_\theta}\negthinspace\left[ \big(L(\pi) - b\big)\thinspace \nabla_\theta \log \pi_\theta(\pi \mid s) \right]
 $$
 
 其中 $L(\pi)$ 為路徑長度， $b$ 為基線（baseline），用來降低方差。這條式子是「平均路徑長度」的梯度，所以更新時要往**反方向**走（讓長度變短）；如果 $J$ 定義成獎勵（負的長度），整條式子要再加一個負號。
@@ -410,7 +410,7 @@ $$
 
 常見策略：
 
-- Best-of-$N$ 取樣，搭配驗證器挑選。
+- Best-of-$`N`$ 取樣，搭配驗證器挑選。
 - 樹搜尋（如 MCTS）搭配價值模型。
 - 自我一致性（self-consistency）。
 
@@ -418,7 +418,7 @@ $$
 
 ![單次成功率 1% 時，搭配檢查器試 10、100、500 次的成功率是 9.6%、63.4%、99.3%](figures/np-best-of-n.svg)
 
-*圖：單次成功率 $p$、試 $N$ 次，至少對一次的機率是 $1-(1-p)^N$（已驗證算術）。這裡假設每次獨立、檢查器不會錯；真實模型的錯誤常常彼此相關，實際會比較差。問題變大時 $p$ 也可能急速變小，所以這不會讓 NP-hard 變簡單。*
+<i>圖：單次成功率 $p$、試 $N$ 次，至少對一次的機率是 $1-(1-p)^N$（已驗證算術）。這裡假設每次獨立、檢查器不會錯；真實模型的錯誤常常彼此相關，實際會比較差。問題變大時 $p$ 也可能急速變小，所以這不會讓 NP-hard 變簡單。</i>
 
 ## 9. 量子計算
 
@@ -451,15 +451,15 @@ P ≠ NP 只說「NP-complete 問題沒有多項式時間演算法」，沒有�
 
 **指數時間假設（ETH, Impagliazzo–Paturi, 1999）**：3-SAT 沒有次指數時間演算法。
 
-也就是存在常數 $\delta > 0$，使 3-SAT 無法在 $O(2^{\delta n})$ 時間內求解：
+也就是存在常數 $\delta \gt 0$，使 3-SAT 無法在 $O(2^{\delta n})$ 時間內求解：
 
 $$
-\mathrm{ETH}:\quad \exists\, \delta > 0,\ \text{3-SAT cannot be solved in time } O(2^{\delta n})
+\mathrm{ETH}:\quad \exists\thinspace \delta \gt 0,\ \text{3-SAT cannot be solved in time } O(2^{\delta n})
 $$
 
 等價地說，3-SAT 不在 $2^{o(n)}$ 時間內可解。其中 $n$ 為變數個數。
 
-**強指數時間假設（SETH）**：對任意 $\varepsilon > 0$，存在 $k$ 使得 $k$-SAT 無法在 $O((2-\varepsilon)^n)$ 時間內求解。換言之，窮舉搜尋 $2^n$ 在 SAT 上基本上無法大幅改進。
+**強指數時間假設（SETH）**：對任意 $\varepsilon \gt 0$，存在 $k$ 使得 $k$-SAT 無法在 $O((2-\varepsilon)^n)$ 時間內求解。換言之，窮舉搜尋 $2^n$ 在 SAT 上基本上無法大幅改進。
 
 ### 11.2 與 P vs NP 的關係
 
@@ -479,7 +479,7 @@ SETH  ⟹  ETH  ⟹  P ≠ NP
 
 ![P≠NP 只排除多項式時間，ETH 再排除 2 的根號 n 次方，SETH 再排除適用所有 k-SAT 的 1.9 的 n 次方](figures/np-eth-ladder.svg)
 
-*圖：「沒有表態」是指從這個假設推不出來，不是說這種演算法存在。最右欄問的是：有沒有一種演算法，對每個 $k$ 的 $k$-SAT 都只要約 $1.9^n$ 步。*
+<i>圖：「沒有表態」是指從這個假設推不出來，不是說這種演算法存在。最右欄問的是：有沒有一種演算法，對每個 $k$ 的 $k$-SAT 都只要約 $1.9^n$ 步。</i>
 
 ### 11.3 推翻 ETH 代表什麼
 
@@ -526,7 +526,7 @@ SETH 則推出多項式時間問題的二次下界：
 
 | 項目 | 報導的內容 | 狀態 |
 |---|---|---|
-| 宣稱者 | OpenAI 與 Anthropic 各一篇預印本。報導中的標題：OpenAI 為 *The Exponential Time Hypothesis is False*；Anthropic 為 *A $2^{o(n)}$ Time Algorithm for 3-SAT*，署名為 Claude | 二手；日期與細節各來源不一（約 10 月中至下旬） |
+| 宣稱者 | OpenAI 與 Anthropic 各一篇預印本。報導中的標題：OpenAI 為 *The Exponential Time Hypothesis is False*；Anthropic 為 <i>A $2^{o(n)}$ Time Algorithm for 3-SAT</i>，署名為 Claude | 二手；日期與細節各來源不一（約 10 月中至下旬） |
 | 結果 | 3-SAT（ $n$ 個變數、 $O(n)$ 個子句）有次指數時間演算法；報導的界約為 $2^{O(n/\sqrt{\log n})}$，OpenAI 的確定性版本寫作 $2^{O(n\log\log n/\sqrt{\log n})}$ | 各來源寫法不一，我沒有核對 |
 | 形式化 | 報導稱兩者都附 Lean 形式化；有一則說 Anthropic 的形式化由 AI 撰寫、只經其他 AI 實例審查 | 二手。Lean 只檢查證明內部有效，不保證形式化的命題與原意一致 |
 | 獨立驗證（10 月時） | 我當時找到的結果中沒有數學家或複雜度研究社群的確認。有一篇分析說「獨立審查進行中」，但同篇說它只是照單全收、並未評估正確性 | **尚未獨立驗證** |
@@ -577,7 +577,7 @@ SETH 則推出多項式時間問題的二次下界：
 
 ![複雜度成長曲線：對數尺度下 n³、2^√n、2^(n/2)、2ⁿ 隨輸入規模 n 的增長](figures/complexity-growth.svg)
 
-*圖：複雜度成長（縱軸為步數，對數尺度）。在對數軸上，指數函數（ $2^{n/2}$、 $2^n$）是直線，多項式 $n^3$ 與次指數 $2^{\sqrt n}$ 則彎向平緩。注意 $n=100$ 時 $2^n$ 已達約 $10^{30}$，而 $n^3$ 僅 $10^6$——這道鴻溝就是 NP-hard 問題「窮舉不可行」的根源。*
+<i>圖：複雜度成長（縱軸為步數，對數尺度）。在對數軸上，指數函數（ $2^{n/2}$、 $2^n$）是直線，多項式 $n^3$ 與次指數 $2^{\sqrt n}$ 則彎向平緩。注意 $n=100$ 時 $2^n$ 已達約 $10^{30}$，而 $n^3$ 僅 $10^6$——這道鴻溝就是 NP-hard 問題「窮舉不可行」的根源。</i>
 
 ## 12. 實務決策指南
 
@@ -620,7 +620,7 @@ SETH 則推出多項式時間問題的二次下界：
 - AI 的訓練、規劃、推論、驗證，都會遇到 NP-hard 問題，但**最壞情況不等於實務情況**。
 - AI 目前最有效的角色，是提供**啟發式與搜尋引導**，並與傳統 solver 混合使用。
 - Transformer 單次前向傳播的表達能力有限，推理能力來自**額外的計算步數與搜尋**。
-- NP 的「驗證便宜」性質，是 RLVR 與 Best-of-$N$ 等方法能夠成功的結構基礎。
+- NP 的「驗證便宜」性質，是 RLVR 與 Best-of-$`N`$ 等方法能夠成功的結構基礎。
 - ETH 比 P ≠ NP 更強（SETH ⇒ ETH ⇒ P ≠ NP）；推翻 ETH 不等於證明 P = NP。
 - P vs NP 仍是開放問題，AI 並未提供證明。
 

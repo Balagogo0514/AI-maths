@@ -49,7 +49,7 @@
 
 ![正三角形的六種對稱：不動、轉 120 度、轉 240 度，以及三種翻轉](figures/group-triangle.svg)
 
-*圖：號碼標的是角原本的身分，紫色虛線是翻轉軸，旋轉用逆時針。六個動作剛好對應三個角的全部 6 種排列（已驗證）； $r$、 $s$ 的寫法見 3.1。*
+<i>圖：號碼標的是角原本的身分，紫色虛線是翻轉軸，旋轉用逆時針。六個動作剛好對應三個角的全部 6 種排列（已驗證）； $r$、 $s$ 的寫法見 3.1。</i>
 
 把這些性質抽象化，就得到**群**的定義。
 
@@ -111,20 +111,20 @@ $b = be = b(ac) = (ba)c = ec = c$。
 | $SL_n(\mathbb{R})$ | 矩陣乘法 | $\infty$ | $n \ge 2$ 時否 | 行列式為 1 |
 | $S_n$ | 函數合成 | $n!$ | $n \ge 3$ 時否 | 對稱群（置換群） |
 | $D_n$ | 函數合成 | $2n$ | $n \ge 3$ 時否 | 正 $n$ 邊形的二面體群 |
-| $Q_8$ | — | 8 | 否 | 四元數群 $\{\pm1, \pm i, \pm j, \pm k\}$ |
+| $Q_8$ | — | 8 | 否 | 四元數群 $\lbrace\pm1, \pm i, \pm j, \pm k\rbrace$ |
 | Klein 四元群 $V_4$ | — | 4 | 是 | $\mathbb{Z}_2 \times \mathbb{Z}_2$ |
 
 ### 3.1 二面體群 $D_n$
 
 正 $n$ 邊形的對稱群。設 $r$ 為旋轉 $360^\circ/n$， $s$ 為某一條軸的翻轉，則
 
-$$D_n = \langle r, s \mid r^n = s^2 = e,\ srs = r^{-1} \rangle = \{e, r, \dots, r^{n-1}, s, sr, \dots, sr^{n-1}\}.$$
+$$D_n = \langle r, s \mid r^n = s^2 = e,\ srs = r^{-1} \rangle = \lbrace e, r, \dots, r^{n-1}, s, sr, \dots, sr^{n-1}\rbrace.$$
 
 第 1 節的正三角形對稱群即為 $D_3$，階為 6。
 
 ![D₃ 與 Z₆ 的乘法表：前者不對稱，後者沿對角線對稱](figures/group-cayley.svg)
 
-*圖：同樣是 6 個元素，結構卻不同。 $D_3$ 有 18 格換了順序就不一樣，例如 $rs=sr^2$ 而不是 $sr$（已驗證）；每列每欄各出現一次，正是 2.2 的消去律。*
+<i>圖：同樣是 6 個元素，結構卻不同。 $D_3$ 有 18 格換了順序就不一樣，例如 $rs=sr^2$ 而不是 $sr$（已驗證）；每列每欄各出現一次，正是 2.2 的消去律。</i>
 
 ### 3.2 小階群的分類
 
@@ -152,7 +152,7 @@ $G$ 的子集 $H$ 若對 $G$ 的運算本身也構成群，稱為 $G$ 的**子�
 
 對 $g \in G$，
 
-$$\langle g \rangle = \{ g^k : k \in \mathbb{Z} \}$$
+$$\langle g \rangle = \lbrace g^k : k \in \mathbb{Z} \rbrace$$
 
 稱為由 $g$ 生成的**循環子群**。若 $G = \langle g \rangle$，則 $G$ 為**循環群**， $g$ 為其**生成元**。
 
@@ -166,9 +166,9 @@ $$\langle g \rangle = \{ g^k : k \in \mathbb{Z} \}$$
 
 ### 4.3 其他重要子群
 
-- **中心**　$Z(G) = \{ z \in G : zg = gz,\ \forall g \in G \}$，為 $G$ 的交換（正規）子群。
-- **中心化子**　$C_G(a) = \{ g \in G : ga = ag \}$。
-- **正規化子**　$N_G(H) = \{ g \in G : gHg^{-1} = H \}$。
+- **中心**　$Z(G) = \lbrace z \in G : zg = gz,\ \forall g \in G \rbrace$，為 $G$ 的交換（正規）子群。
+- **中心化子**　$C_G(a) = \lbrace g \in G : ga = ag \rbrace$。
+- **正規化子**　$N_G(H) = \lbrace g \in G : gHg^{-1} = H \rbrace$。
 
 ---
 
@@ -178,8 +178,8 @@ $$\langle g \rangle = \{ g^k : k \in \mathbb{Z} \}$$
 
 設 $H \le G$，對 $g \in G$：
 
-- **左陪集** $gH = \{ gh : h \in H \}$
-- **右陪集** $Hg = \{ hg : h \in H \}$
+- **左陪集** $gH = \lbrace gh : h \in H \rbrace$
+- **右陪集** $Hg = \lbrace hg : h \in H \rbrace$
 
 **性質**
 
@@ -191,7 +191,7 @@ $H$ 在 $G$ 中不同左陪集的個數稱為 **指數（index）**，記為 $[G
 
 ![Z₁₂ 被切成四個大小為 3 的陪集；D₃ 對 {e, s} 的左右陪集不同，對旋轉子群則相同](figures/group-cosets.svg)
 
-*圖：上半是交換群，左右陪集沒有差別。下半是 $D_3$：對 $\{e,s\}$ 左右不同，對旋轉子群 $\{e,r,r^2\}$ 左右相同，後者就是第 6 節的正規子群（已驗證）。*
+<i>圖：上半是交換群，左右陪集沒有差別。下半是 $D_3$：對 $\lbrace e,s\rbrace$ 左右不同，對旋轉子群 $\lbrace e,r,r^2\rbrace$ 左右相同，後者就是第 6 節的正規子群（已驗證）。</i>
 
 ### 5.2 拉格朗日定理
 
@@ -201,7 +201,7 @@ $$|G| = [G : H] \cdot |H|.$$
 
 特別地，子群的階整除群的階。
 
-**證明**　$G$ 被分成 $[G:H]$ 個互不相交的左陪集，每個含 $|H|$ 個元素，故 $|G| = [G:H]\,|H|$。 $\blacksquare$
+**證明**　$G$ 被分成 $[G:H]$ 個互不相交的左陪集，每個含 $|H|$ 個元素，故 $|G| = [G:H]\thinspace|H|$。 $\blacksquare$
 
 ### 5.3 推論
 
@@ -237,7 +237,7 @@ $$gNg^{-1} = N \quad(\text{等價地：} gN = Ng).$$
 
 ### 6.2 商群
 
-設 $N \trianglelefteq G$。在陪集集合 $G/N = \{ gN : g \in G \}$ 上定義
+設 $N \trianglelefteq G$。在陪集集合 $G/N = \lbrace gN : g \in G \rbrace$ 上定義
 
 $$(aN)(bN) = (ab)N,$$
 
@@ -259,16 +259,16 @@ $$(aN)(bN) = (ab)N,$$
 
 映射 $\varphi : G \to H$ 若滿足 $\varphi(ab) = \varphi(a)\varphi(b)$，稱為**群同態**。此時自動有 $\varphi(e_G) = e_H$、 $\varphi(a^{-1}) = \varphi(a)^{-1}$。
 
-- **核**： $\ker \varphi = \{ g \in G : \varphi(g) = e_H \}$，為 $G$ 的正規子群。
+- **核**： $\ker \varphi = \lbrace g \in G : \varphi(g) = e_H \rbrace$，為 $G$ 的正規子群。
 - **像**： $\mathrm{im} \varphi = \varphi(G)$，為 $H$ 的子群。
-- $\varphi$ 為單射 $\iff \ker\varphi = \{e\}$。
+- $\varphi$ 為單射 $\iff \ker\varphi = \lbrace e\rbrace$。
 - 雙射同態稱為**同構**，記為 $G \cong H$，表示兩群在結構上「完全相同」。
 
 ### 7.2 同構定理
 
 **第一同構定理**　設 $\varphi : G \to H$ 為群同態，則
 
-$$G / \ker\varphi \;\cong\; \mathrm{im}\varphi.$$
+$$G / \ker\varphi \mkern5mu\cong\mkern5mu \mathrm{im}\varphi.$$
 
 **第二同構定理**　設 $H \le G$、 $N \trianglelefteq G$，則 $HN \le G$， $H \cap N \trianglelefteq H$，且
 
@@ -276,7 +276,7 @@ $$H / (H \cap N) \cong HN / N.$$
 
 **第三同構定理**　設 $N \trianglelefteq G$、 $K \trianglelefteq G$ 且 $N \subseteq K$，則 $K/N \trianglelefteq G/N$，且
 
-$$(G/N)\,/\,(K/N) \cong G/K.$$
+$$(G/N)\thinspace/\thinspace(K/N) \cong G/K.$$
 
 **對應定理**　$G/N$ 的子群與 $G$ 中包含 $N$ 的子群一一對應，且正規性保持。
 
@@ -285,14 +285,14 @@ $$(G/N)\,/\,(K/N) \cong G/K.$$
 | 同態 $\varphi$ | 核 | 像 | 結論 |
 |----------------|-----|-----|------|
 | $\det : GL_n(\mathbb{R}) \to \mathbb{R}^\times$ | $SL_n(\mathbb{R})$ | $\mathbb{R}^\times$ | $GL_n / SL_n \cong \mathbb{R}^\times$ |
-| $\mathrm{sgn} : S_n \to \{\pm 1\}$ | $A_n$ | $\{\pm1\}$ | $S_n / A_n \cong \mathbb{Z}_2$ |
+| $\mathrm{sgn} : S_n \to \lbrace\pm 1\rbrace$ | $A_n$ | $\lbrace\pm1\rbrace$ | $S_n / A_n \cong \mathbb{Z}_2$ |
 | $\mathbb{Z} \to \mathbb{Z}_n,\ k \mapsto k \bmod n$ | $n\mathbb{Z}$ | $\mathbb{Z}_n$ | $\mathbb{Z}/n\mathbb{Z} \cong \mathbb{Z}_n$ |
-| $\exp : (\mathbb{R}, +) \to (\mathbb{R}_{>0}, \cdot)$ | $\{0\}$ | $\mathbb{R}_{>0}$ | 同構 |
+| $\exp : (\mathbb{R}, +) \to (\mathbb{R}_ {\gt0}, \cdot)$ | $\lbrace0\rbrace$ | $\mathbb{R}_ {\gt0}$ | 同構 |
 | $\mathbb{R} \to S^1,\ t \mapsto e^{2\pi i t}$ | $\mathbb{Z}$ | $S^1$ | $\mathbb{R}/\mathbb{Z} \cong S^1$ |
 
 ![12 小時的鐘取除以 4 的餘數，變成 4 小時的鐘，同色的三個點變成一點](figures/group-quotient.svg)
 
-*圖：同態 $\mathbb{Z}_{12}\to\mathbb{Z}_4$、 $k\mapsto k\bmod 4$。核是 $\{0,4,8\}$，把每個陪集捏成一點就得到像，所以 $\mathbb{Z}_{12}/\{0,4,8\}\cong\mathbb{Z}_4$（已驗證）。*
+<i>圖：同態 $\mathbb{Z}_ {12}\to\mathbb{Z}_ 4$、 $k\mapsto k\bmod 4$。核是 $\lbrace0,4,8\rbrace$，把每個陪集捏成一點就得到像，所以 $\mathbb{Z}_ {12}/\lbrace0,4,8\rbrace\cong\mathbb{Z}_ 4$（已驗證）。</i>
 
 ---
 
@@ -300,13 +300,13 @@ $$(G/N)\,/\,(K/N) \cong G/K.$$
 
 ### 8.1 對稱群 $S_n$
 
-集合 $\{1, 2, \dots, n\}$ 上所有雙射（置換）構成的群，運算為函數合成， $|S_n| = n!$。
+集合 $\lbrace1, 2, \dots, n\rbrace$ 上所有雙射（置換）構成的群，運算為函數合成， $|S_n| = n!$。
 
 ### 8.2 循環表示法
 
 每個置換可唯一（除順序外）分解為**互不相交的輪換**（cycle）之積。例如
 
-$$\sigma = \begin{pmatrix} 1&2&3&4&5&6 \\ 3&1&2&5&4&6 \end{pmatrix} = (1\ 3\ 2)(4\ 5).$$
+$$\sigma = \begin{pmatrix} 1&2&3&4&5&6 \cr 3&1&2&5&4&6 \end{pmatrix} = (1\ 3\ 2)(4\ 5).$$
 
 - 互不相交的輪換可交換。
 - 輪換型為 $(c_1, c_2, \dots, c_k)$ 的置換，其階為 $\mathrm{lcm}(c_1, \dots, c_k)$。上例階為 $\mathrm{lcm}(3,2) = 6$。
@@ -320,14 +320,14 @@ $$\sigma = \begin{pmatrix} 1&2&3&4&5&6 \\ 3&1&2&5&4&6 \end{pmatrix} = (1\ 3\ 2)(
 
 - 每個輪換可寫成**對換**（2-輪換）之積： $(a_1\ a_2 \cdots a_k) = (a_1\ a_k)\cdots(a_1\ a_3)(a_1\ a_2)$。
 - 置換寫成對換之積時，對換個數的**奇偶性**唯一。偶數個為**偶置換**，否則為**奇置換**。
-- **符號同態** $\mathrm{sgn} : S_n \to \{\pm 1\}$。
+- **符號同態** $\mathrm{sgn} : S_n \to \lbrace\pm 1\rbrace$。
 - **交代群** $A_n = \ker(\mathrm{sgn})$，為所有偶置換， $|A_n| = n!/2$（ $n \ge 2$）。
 
 ### 8.4 凱萊定理
 
 **定理 8.1（Cayley）**　每個群 $G$ 都同構於某個對稱群的子群。特別地， $n$ 階群嵌入 $S_n$。
 
-**證明概要**　對 $g \in G$ 定義左乘映射 $\lambda_g : G \to G,\ x \mapsto gx$，它是 $G$ 上的置換。映射 $g \mapsto \lambda_g$ 為單射群同態，故 $G \cong \{\lambda_g\} \le \mathrm{Sym}(G)$。 $\blacksquare$
+**證明概要**　對 $g \in G$ 定義左乘映射 $\lambda_g : G \to G,\ x \mapsto gx$，它是 $G$ 上的置換。映射 $g \mapsto \lambda_g$ 為單射群同態，故 $G \cong \lbrace\lambda_g\rbrace \le \mathrm{Sym}(G)$。 $\blacksquare$
 
 > 意義：「抽象群」與「置換群」在表達力上等價——研究所有群，等同於研究置換群的子群。
 
@@ -346,9 +346,9 @@ $$\sigma = \begin{pmatrix} 1&2&3&4&5&6 \\ 3&1&2&5&4&6 \end{pmatrix} = (1\ 3\ 2)(
 
 ### 9.2 軌道與穩定子
 
-- **軌道**　$\mathrm{Orb}(x) = G \cdot x = \{ g \cdot x : g \in G \}$。不同軌道構成 $X$ 的一個劃分。
-- **穩定子**　$\mathrm{Stab}(x) = G_x = \{ g \in G : g \cdot x = x \} \le G$。
-- **固定點集**　$\mathrm{Fix}(g) = \{ x \in X : g \cdot x = x \}$。
+- **軌道**　$\mathrm{Orb}(x) = G \cdot x = \lbrace g \cdot x : g \in G \rbrace$。不同軌道構成 $X$ 的一個劃分。
+- **穩定子**　$\mathrm{Stab}(x) = G_x = \lbrace g \in G : g \cdot x = x \rbrace \le G$。
+- **固定點集**　$\mathrm{Fix}(g) = \lbrace x \in X : g \cdot x = x \rbrace$。
 
 **定理 9.1（軌道—穩定子定理）**
 
@@ -362,7 +362,7 @@ $$|G| = |Z(G)| + \sum_{i=1}^{k} [G : C_G(x_i)].$$
 
 **推論**
 
-- **$p$-群的中心非平凡**：若 $|G| = p^n\ (n \ge 1)$，則 $Z(G) \ne \{e\}$。
+- **$p$-群的中心非平凡**：若 $|G| = p^n\ (n \ge 1)$，則 $Z(G) \ne \lbrace e\rbrace$。
 - 階為 $p^2$ 的群必為交換群（ $\cong \mathbb{Z}_{p^2}$ 或 $\mathbb{Z}_p \times \mathbb{Z}_p$）。
 
 ### 9.4 柯西定理
@@ -377,7 +377,7 @@ $$|X / G| = \frac{1}{|G|} \sum_{g \in G} |\mathrm{Fix}(g)|.$$
 
 **例：3 顆珠子、2 種顏色的項鍊（只允許旋轉）**
 
-群 $C_3 = \{e, r, r^2\}$ 作用於 $2^3 = 8$ 種塗色：
+群 $C_3 = \lbrace e, r, r^2\rbrace$ 作用於 $2^3 = 8$ 種塗色：
 
 | 元素 | $\lvert\mathrm{Fix}\rvert$ | 原因 |
 |------|------|------|
@@ -413,11 +413,11 @@ $|G| = 15 = 3 \cdot 5$。
 - $n_3 \mid 5$ 且 $n_3 \equiv 1 \pmod 3$，得 $n_3 = 1$。
 - $n_5 \mid 3$ 且 $n_5 \equiv 1 \pmod 5$，得 $n_5 = 1$。
 
-故 3 階子群 $P$ 與 5 階子群 $Q$ 皆正規，且 $P \cap Q = \{e\}$， $G \cong P \times Q \cong \mathbb{Z}_3 \times \mathbb{Z}_5 \cong \mathbb{Z}_{15}$。
+故 3 階子群 $P$ 與 5 階子群 $Q$ 皆正規，且 $P \cap Q = \lbrace e\rbrace$， $G \cong P \times Q \cong \mathbb{Z}_ 3 \times \mathbb{Z}_ 5 \cong \mathbb{Z}_ {15}$。
 
 ### 例： $pq$ 階群的簡單性
 
-任何 $pq$ 階群都不是單群。若 $p < q$： $n_q \mid p$ 且 $n_q \equiv 1 \pmod q$，只能 $n_q = 1$，所以 $q$ 階的 Sylow 子群正規。若 $p = q$：階為 $p^2$ 的群是交換群（第 9.3 節），任何 $p$ 階子群都正規。
+任何 $pq$ 階群都不是單群。若 $p \lt q$： $n_q \mid p$ 且 $n_q \equiv 1 \pmod q$，只能 $n_q = 1$，所以 $q$ 階的 Sylow 子群正規。若 $p = q$：階為 $p^2$ 的群是交換群（第 9.3 節），任何 $p$ 階子群都正規。
 
 ---
 
@@ -427,19 +427,19 @@ $|G| = 15 = 3 \cdot 5$。
 
 群 $G, H$ 的**直積** $G \times H$ 以分量方式運算： $(g_1, h_1)(g_2, h_2) = (g_1g_2,\ h_1h_2)$。 $|G \times H| = |G||H|$。
 
-**中國剩餘定理（群論版）**　$\mathbb{Z}_m \times \mathbb{Z}_n \cong \mathbb{Z}_{mn} \iff \gcd(m, n) = 1$。
+**中國剩餘定理（群論版）**　$\mathbb{Z}_ m \times \mathbb{Z}_ n \cong \mathbb{Z}_ {mn} \iff \gcd(m, n) = 1$。
 
-**內直積判定**　若 $H, K \trianglelefteq G$， $H \cap K = \{e\}$，且 $G = HK$，則 $G \cong H \times K$。
+**內直積判定**　若 $H, K \trianglelefteq G$， $H \cap K = \lbrace e\rbrace$，且 $G = HK$，則 $G \cong H \times K$。
 
 ### 11.2 有限生成交換群基本定理
 
 **定理 11.1**　每個有限生成交換群都同構於
 
-$$\mathbb{Z}^r \times \mathbb{Z}_{n_1} \times \mathbb{Z}_{n_2} \times \cdots \times \mathbb{Z}_{n_k},\qquad n_1 \mid n_2 \mid \cdots \mid n_k \ (\text{不變因子形式}),$$
+$$\mathbb{Z}^r \times \mathbb{Z}_ {n_1} \times \mathbb{Z}_ {n_2} \times \cdots \times \mathbb{Z}_ {n_k},\qquad n_1 \mid n_2 \mid \cdots \mid n_k \ (\text{不變因子形式}),$$
 
 或等價地寫成**初等因子形式**
 
-$$\mathbb{Z}^r \times \mathbb{Z}_{p_1^{e_1}} \times \cdots \times \mathbb{Z}_{p_s^{e_s}},$$
+$$\mathbb{Z}^r \times \mathbb{Z}_ {p_1^{e_1}} \times \cdots \times \mathbb{Z}_ {p_s^{e_s}},$$
 
 其中 $r \ge 0$ 為**秩**，每個 $n_i \ge 2$，且表示法唯一。
 
@@ -447,8 +447,8 @@ $$\mathbb{Z}^r \times \mathbb{Z}_{p_1^{e_1}} \times \cdots \times \mathbb{Z}_{p_
 
 **例：12 階交換群**　$12 = 2^2 \cdot 3$。
 
-- $2^2$ 的分拆： $\{2\}$、 $\{1, 1\}$ → $\mathbb{Z}_4$、 $\mathbb{Z}_2^2$
-- $3^1$ 的分拆： $\{1\}$ → $\mathbb{Z}_3$
+- $2^2$ 的分拆： $\lbrace2\rbrace$、 $\lbrace1, 1\rbrace$ → $\mathbb{Z}_4$、 $\mathbb{Z}_2^2$
+- $3^1$ 的分拆： $\lbrace1\rbrace$ → $\mathbb{Z}_3$
 
 故共 2 種： $\mathbb{Z}_{12}$（ $\cong \mathbb{Z}_4 \times \mathbb{Z}_3$）與 $\mathbb{Z}_2 \times \mathbb{Z}_6$（ $\cong \mathbb{Z}_2^2 \times \mathbb{Z}_3$）。
 
@@ -458,11 +458,11 @@ $$\mathbb{Z}^r \times \mathbb{Z}_{p_1^{e_1}} \times \cdots \times \mathbb{Z}_{p_
 
 ### 12.1 單群
 
-**單群**是只有平凡正規子群 $\{e\}$ 與自身的非平凡群。單群之於群，類似質數之於整數。
+**單群**是只有平凡正規子群 $\lbrace e\rbrace$ 與自身的非平凡群。單群之於群，類似質數之於整數。
 
 **若爾當—赫爾德定理（Jordan–Hölder）**　每個有限群都有一條**合成列**
 
-$$\{e\} = G_0 \trianglelefteq G_1 \trianglelefteq \cdots \trianglelefteq G_n = G,$$
+$$\lbrace e\rbrace = G_0 \trianglelefteq G_1 \trianglelefteq \cdots \trianglelefteq G_n = G,$$
 
 使每個因子 $G_{i+1}/G_i$ 為單群，且這些**合成因子**（在不計順序與同構下）由 $G$ 唯一決定。
 
@@ -477,7 +477,7 @@ $$\{e\} = G_0 \trianglelefteq G_1 \trianglelefteq \cdots \trianglelefteq G_n = G
 
 ### 12.2 可解群
 
-若存在正規列 $\{e\} = G_0 \trianglelefteq G_1 \trianglelefteq \cdots \trianglelefteq G_n = G$，使每個因子 $G_{i+1}/G_i$ 皆為**交換群**，則稱 $G$ 為**可解群**。
+若存在正規列 $\lbrace e\rbrace = G_0 \trianglelefteq G_1 \trianglelefteq \cdots \trianglelefteq G_n = G$，使每個因子 $G_{i+1}/G_i$ 皆為**交換群**，則稱 $G$ 為**可解群**。
 
 - 所有交換群、所有 $p$-群皆可解。
 - $S_3$、 $S_4$ 可解； $S_n\ (n \ge 5)$ **不可解**（因 $A_n$ 為非交換單群）。
@@ -486,7 +486,7 @@ $$\{e\} = G_0 \trianglelefteq G_1 \trianglelefteq \cdots \trianglelefteq G_n = G
 
 ![S₃ 拆成 6、3、1，S₄ 拆成 24、12、4、1，S₅ 拆到 60 就卡住](figures/group-solvable.svg)
 
-*圖：每一步換成「換位子群」，也就是由所有 $aba^{-1}b^{-1}$ 生成的子群；兩層之間的商一定是交換群。 $S_3$、 $S_4$ 能一路拆到 1， $S_5$ 停在 $A_5$，再拆還是 60（已驗證）。*
+<i>圖：每一步換成「換位子群」，也就是由所有 $aba^{-1}b^{-1}$ 生成的子群；兩層之間的商一定是交換群。 $S_3$、 $S_4$ 能一路拆到 1， $S_5$ 停在 $A_5$，再拆還是 60（已驗證）。</i>
 
 ### 12.3 與方程式可解性的關係
 
@@ -535,7 +535,7 @@ $$
 - **等變性（equivariance）**：存在 $G$ 在輸出空間上的作用（表示 $\rho$），使得
 
 $$
-f(g \cdot x) = \rho(g)\, f(x)
+f(g \cdot x) = \rho(g)\thinspace f(x)
 $$
 
 輸入變換，輸出以**對應方式**跟著變換。適合分割、偵測、生成：影像平移，分割遮罩也平移。
@@ -559,7 +559,7 @@ $$
 卷積神經網路（CNN）是最早的群等變模型。影像的平移群 $(\mathbb{Z}^2, +)$ 作用在像素座標上，卷積運算
 
 $$
-(f * \psi)(x) = \sum_{y} f(y)\,\psi(x - y)
+(f \ast \psi)(x) = \sum_{y} f(y)\thinspace\psi(x - y)
 $$
 
 天生對平移等變：先平移輸入再卷積，等於先卷積再平移。CNN 的**權重共享**（同一濾波器滑過全圖）本質上就是對平移群做參數綁定——這正是群作用下「同一軌道上的點用同一套參數」的體現。
@@ -571,7 +571,7 @@ $$
 Cohen 與 Welling（2016）把卷積從平移群推廣到更大的離散群 $G$（如加上 90° 旋轉與翻轉的 $p4$、 $p4m$ 壁紙群，見第 13 節的 17 種平面群）。**群卷積**定義為在群上的積分／求和：
 
 $$
-(f \star \psi)(g) = \sum_{h \in G} f(h)\,\psi(g^{-1} h)
+(f \star \psi)(g) = \sum_{h \in G} f(h)\thinspace\psi(g^{-1} h)
 $$
 
 這對整個群 $G$ 等變。直覺：濾波器不只平移，還在所有旋轉／翻轉的「拷貝」上比對，於是旋轉後的特徵也能被同一組權重偵測到。
@@ -583,7 +583,7 @@ $$
 - **集合（DeepSets）**：要求對 $S_n$ 不變。在適當條件下，置換不變函數都可寫成
 
 $$
-f(\{x_1, \dots, x_n\}) = \rho\!\left( \sum_{i=1}^{n} \phi(x_i) \right)
+f(\lbrace x_1, \dots, x_n\rbrace) = \rho\negthinspace\left( \sum_{i=1}^{n} \phi(x_i) \right)
 $$
 
 先對每個元素做 $\phi$，求和（置換不變），再做 $\rho$。條件很重要：要求 $\phi$、 $\rho$ 連續時， $\phi$ 的輸出維度大致要不小於集合的最大元素個數（搜尋：[Wagstaff et al. 2019](https://arxiv.org/abs/1901.09006)）。
@@ -707,7 +707,7 @@ Bronstein 等人提出的**幾何深度學習**（Geometric Deep Learning）用�
 
 5. 證明：指數為 2 的子群必為正規子群。
 6. 證明： $A_4$ 沒有 6 階子群。
-7. 使用第一同構定理證明： $\mathbb{C}^\times / S^1 \cong \mathbb{R}_{>0}$。
+7. 使用第一同構定理證明： $\mathbb{C}^\times / S^1 \cong \mathbb{R}_{\gt0}$。
 8. 使用 Sylow 定理證明：30 階群必有正規的 Sylow 子群。
 9. 使用 Burnside 引理計算：用 3 種顏色為正方形四個頂點著色，允許旋轉，有多少種不同著色？（答案： $(81 + 3 + 9 + 3)/4 = 24$）
 

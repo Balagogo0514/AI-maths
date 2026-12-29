@@ -27,7 +27,7 @@ $$
 其意義是：在時間 $t$，位置 $\mathbf{r}$ 附近的體積元 $d^3r$、速度 $\mathbf{v}$ 附近的速度元 $d^3v$ 內，粒子數目約為
 
 $$
-dN = f(\mathbf{r}, \mathbf{v}, t)\, d^3r\, d^3v
+dN = f(\mathbf{r}, \mathbf{v}, t)\thinspace d^3r\thinspace d^3v
 $$
 
 $(\mathbf{r}, \mathbf{v})$ 六個變數張成的空間稱為**相空間**（phase space）。 $f$ 不是機率密度本身，而是相空間中的**粒子數密度**；只要除以總粒子數即可得到機率密度。
@@ -35,26 +35,26 @@ $(\mathbf{r}, \mathbf{v})$ 六個變數張成的空間稱為**相空間**（phas
 宏觀量都可以由 $f$ 的**速度矩**（moments）得到，例如：
 
 $$
-n(\mathbf{r},t)=\int f\, d^3v \qquad \text{(數密度)}
+n(\mathbf{r},t)=\int f\thinspace d^3v \qquad \text{(數密度)}
 $$
 
 $$
-\mathbf{u}(\mathbf{r},t)=\frac{1}{n}\int \mathbf{v}\, f\, d^3v \qquad \text{(平均速度)}
+\mathbf{u}(\mathbf{r},t)=\frac{1}{n}\int \mathbf{v}\thinspace f\thinspace d^3v \qquad \text{(平均速度)}
 $$
 
 $$
-T(\mathbf{r},t) \propto \frac{1}{n}\int |\mathbf{v}-\mathbf{u}|^2 f\, d^3v \qquad \text{(溫度)}
+T(\mathbf{r},t) \propto \frac{1}{n}\int |\mathbf{v}-\mathbf{u}|^2 f\thinspace d^3v \qquad \text{(溫度)}
 $$
 
 也就是說，一旦知道 $f$ 隨時間怎麼變化，就能推出密度、流速、溫度等一切我們關心的宏觀物理量。波茲曼方程，就是在寫 $f$ 的演化方程。
 
 ![一條速度分布：面積 2 是密度，中心 1.5 是流速，寬度平方 1 是溫度](figures/boltz-moments.svg)
 
-*圖：一維的例子，粒子質量與 $k_B$ 都取成 1（已驗證）。*
+<i>圖：一維的例子，粒子質量與 $k_B$ 都取成 1（已驗證）。</i>
 
 ![波茲曼分布：不同溫度（T=0.5、1.0、2.0）下各能階的占據機率](figures/boltzmann-dist.svg)
 
-*圖：波茲曼分布 $P(E_i)\propto e^{-E_i/kT}$。低溫（藍色）時粒子集中在低能階，機率分布峰值突出；高溫（綠色）時各能階機率趨於均勻，系統更無序（熵更高）。*
+<i>圖：波茲曼分布 $P(E_i)\propto e^{-E_i/kT}$。低溫（藍色）時粒子集中在低能階，機率分布峰值突出；高溫（綠色）時各能階機率趨於均勻，系統更無序（熵更高）。</i>
 
 ## 3. 方程的推導思路
 
@@ -84,7 +84,7 @@ $$
 
 ![相空間的一小塊：自由飛行後變斜但面積仍是 1；有阻力時縮成 0.549](figures/boltz-phase.svg)
 
-*圖：同一小塊粒子經過時間 3。自由飛行時面積不變；有阻力時縮小，所以密度放大 $1/0.549\approx1.82$ 倍（已驗證）。*
+<i>圖：同一小塊粒子經過時間 3。自由飛行時面積不變；有阻力時縮小，所以密度放大 $1/0.549\approx1.82$ 倍（已驗證）。</i>
 
 ### 3.2 加入碰撞：完整的波茲曼方程
 
@@ -110,7 +110,7 @@ $$
 對最常見的稀薄氣體（雙體彈性碰撞），碰撞項寫成一個積分：
 
 $$
-\left(\frac{\partial f}{\partial t}\right)_{\text{coll}}=\int_{\mathbb{R}^3}\int_{4\pi}\big(f'f_1'-f f_1\big)\,|\mathbf{v}-\mathbf{v}_1|\,\sigma(\Omega)\,d\Omega\,d^3v_1
+\left(\frac{\partial f}{\partial t}\right)_ {\text{coll}}=\int_{\mathbb{R}^3}\int_{4\pi}\big(f'f_1'-f f_1\big)\thinspace|\mathbf{v}-\mathbf{v}_ 1|\thinspace\sigma(\Omega)\thinspace d\Omega\thinspace d^3v_1
 $$
 
 符號說明：
@@ -124,7 +124,7 @@ $$
 
 ![碰撞前後的兩個速度都在同一個圓上，圓心是平均速度](figures/boltz-collision.svg)
 
-*圖：兩個質量相同的粒子，畫成二維。動量守恆讓圓心不動，動能守恆讓半徑不變，碰撞只決定轉到哪個角度（已驗證）。三維時這個圓變成球面，就是積分裡的 $d\Omega$。*
+<i>圖：兩個質量相同的粒子，畫成二維。動量守恆讓圓心不動，動能守恆讓半徑不變，碰撞只決定轉到哪個角度（已驗證）。三維時這個圓變成球面，就是積分裡的 $d\Omega$。</i>
 
 ### 4.2 分子混沌假設
 
@@ -137,7 +137,7 @@ $$
 彈性碰撞會守恆質量、動量、動能，因此下列量在碰撞前後不變，稱為**碰撞不變量**：
 
 $$
-\psi(\mathbf{v}) \in \{\,1,\; \mathbf{v},\; |\mathbf{v}|^2\,\}
+\psi(\mathbf{v}) \in \lbrace\thinspace1,\mkern5mu \mathbf{v},\mkern5mu |\mathbf{v}|^2\thinspace\rbrace
 $$
 
 這些不變量滿足
@@ -153,7 +153,7 @@ $$
 波茲曼定義了一個量
 
 $$
-H(t)=\int f\ln f\, d^3r\, d^3v
+H(t)=\int f\ln f\thinspace d^3r\thinspace d^3v
 $$
 
 並證明：只要 $f$ 滿足波茲曼方程，而且沒有熵從邊界流進流出（例如封閉容器），就必有
@@ -205,7 +205,7 @@ $$
 可以證明，滿足此條件的解一定是下面的形式（ $n$、 $\mathbf u$、 $T$ 可以隨地點和時間不同；全部都固定時才是整體平衡）：
 
 $$
-f_{\text{eq}}(\mathbf{v}) = n\left(\frac{m}{2\pi k_B T}\right)^{3/2}\exp\!\left(-\frac{m|\mathbf{v}-\mathbf{u}|^2}{2 k_B T}\right)
+f_{\text{eq}}(\mathbf{v}) = n\left(\frac{m}{2\pi k_B T}\right)^{3/2}\exp\negthinspace\left(-\frac{m|\mathbf{v}-\mathbf{u}|^2}{2 k_B T}\right)
 $$
 
 這就是**馬克士威－波茲曼速度分布**。推導的關鍵在於：碰撞項為零若且唯若被積函數本身為零，即
@@ -220,11 +220,11 @@ $$
 \ln f = a + \mathbf{b}\cdot\mathbf{v} + c|\mathbf{v}|^2
 $$
 
-把這個形式代回去、要求分布可歸一化（ $c<0$）並代入密度、平均速度、溫度的定義，就會湊出上面的高斯型分布。這條推導路徑正是波茲曼方程與統計力學中「正則分布」概念的交會點（見第 9 節）。
+把這個形式代回去、要求分布可歸一化（ $c\lt0$）並代入密度、平均速度、溫度的定義，就會湊出上面的高斯型分布。這條推導路徑正是波茲曼方程與統計力學中「正則分布」概念的交會點（見第 9 節）。
 
 ![氮氣 300 K、氮氣 1,000 K、氦氣 300 K 的速率分布，最常見的速率是 422、770、1,116 公尺／秒](figures/boltz-maxwell.svg)
 
-*圖：上式換算成速率的分布，最常見的速率是 $\sqrt{2k_BT/m}$（已驗證）。*
+<i>圖：上式換算成速率的分布，最常見的速率是 $\sqrt{2k_BT/m}$（已驗證）。</i>
 
 ## 7. 從波茲曼方程推導流體方程
 
@@ -245,7 +245,7 @@ $$
 完整的碰撞積分計算成本很高，因此實務上（尤其是數值模擬）常用一個簡化模型，稱為 **BGK 模型**（Bhatnagar–Gross–Krook, 1954）：
 
 $$
-\left(\frac{\partial f}{\partial t}\right)_{\text{coll}} \approx -\frac{f-f_{\text{eq}}}{\tau}
+\left(\frac{\partial f}{\partial t}\right)_ {\text{coll}} \approx -\frac{f-f_{\text{eq}}}{\tau}
 $$
 
 其中 $\tau$ 是**弛豫時間**（relaxation time）， $f_{\text{eq}}$ 是第 6 節的局部馬克士威－波茲曼分布。
@@ -254,7 +254,7 @@ $$
 
 ![兩團速度分布，過了 τ 差距剩 37%，過了 3τ 剩 5%，趨近一個高斯](figures/boltz-bgk.svg)
 
-*圖：空間均勻、只看速度的一維例子，差距照 $e^{-t/\tau}$ 縮小（已驗證）。平衡分布必須和一開始有相同的粒子數、動量與能量，所以比原本的每一團都寬。*
+<i>圖：空間均勻、只看速度的一維例子，差距照 $e^{-t/\tau}$ 縮小（已驗證）。平衡分布必須和一開始有相同的粒子數、動量與能量，所以比原本的每一團都寬。</i>
 
 ## 9. 波茲曼方程 vs. 波茲曼分布：常見混淆
 
@@ -270,7 +270,7 @@ $$
 **波茲曼分布**（Boltzmann distribution）來自正則系綜（canonical ensemble）理論：一個與大熱庫達成熱平衡的系統，處於微觀狀態 $i$（能量 $E_i$）的機率為
 
 $$
-P_i=\frac{1}{Z}\exp\!\left(-\frac{E_i}{k_BT}\right), \qquad Z=\sum_j \exp\!\left(-\frac{E_j}{k_BT}\right)
+P_i=\frac{1}{Z}\exp\negthinspace\left(-\frac{E_i}{k_BT}\right), \qquad Z=\sum_j \exp\negthinspace\left(-\frac{E_j}{k_BT}\right)
 $$
 
 其中 $Z$ 稱為**配分函數**（partition function）。第 6 節推出的馬克士威－波茲曼速度分布，其實就是把「能量」換成動能 $E=\tfrac12 m|\mathbf{v}|^2$ 之後波茲曼分布的一個具體例子。也就是說：**波茲曼分布是平衡態統計力學的結果，波茲曼方程是通往平衡態的動力學過程**——兩者一脈相承，但描述的是不同層次的問題。
@@ -315,14 +315,14 @@ $$
 波茲曼機是一種以能量函數定義聯合機率分布的隨機神經網路：
 
 $$
-P(\mathbf{s})=\frac{1}{Z}\exp\!\left(-\frac{E(\mathbf{s})}{T}\right)
+P(\mathbf{s})=\frac{1}{Z}\exp\negthinspace\left(-\frac{E(\mathbf{s})}{T}\right)
 $$
 
 其中 $\mathbf{s}$ 是神經元的（二元）狀態、 $E(\mathbf{s})$ 是仿照 Ising 模型定義的能量函數。這正是波茲曼分布在網路狀態空間上的直接套用；訓練過程（如對比散度演算法）本質上就是在調整能量函數的參數，讓模型分布逼近資料分布。**受限波茲曼機**（RBM）是深度學習早期（尤其是深度信念網路 DBN）重要的建構模塊。
 
 ![三個神經元的波茲曼機：八種狀態的能量與機率，能量最低的 110 占 36.8%](figures/boltz-machine.svg)
 
-*圖：三個神經元、溫度 1，八種狀態全部列出（已驗證）。神經元一多，狀態數每多一個就加倍， $Z$ 很快就算不出來，所以訓練要靠抽樣。*
+<i>圖：三個神經元、溫度 1，八種狀態全部列出（已驗證）。神經元一多，狀態數每多一個就加倍， $Z$ 很快就算不出來，所以訓練要靠抽樣。</i>
 
 ### 11.3 模擬退火
 

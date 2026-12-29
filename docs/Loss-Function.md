@@ -20,10 +20,10 @@
 設訓練資料為
 
 $$
-\{(x_i, y_i)\}_{i=1}^N
+\lbrace(x_i, y_i)\rbrace_{i=1}^N
 $$
 
-模型參數為 $\theta$，模型輸出為 $\hat{y}_i = f_\theta(x_i)$。單筆樣本的損失可寫成：
+模型參數為 $\theta$，模型輸出為 $\hat{y}_ i = f_\theta(x_i)$。單筆樣本的損失可寫成：
 
 $$
 \ell(\hat{y}_i, y_i)
@@ -75,7 +75,7 @@ $$
 
 ![損失函數比較：MSE、交叉熵、Hinge，以真實標籤 y=1 為例，橫軸為預測值 ŷ](figures/loss-comparison.svg)
 
-*圖：三種損失函數在真實標籤 $y=1$ 下隨預測值 $\hat{y}$ 的變化。交叉熵在 $\hat{y}\to 0$ 時懲罰最劇烈（對數趨向無限大），對低信心預測有強驅動力；MSE 則相對平滑；Hinge 在 $\hat{y}\ge 1$ 後損失直接歸零。*
+<i>圖：三種損失函數在真實標籤 $y=1$ 下隨預測值 $\hat{y}$ 的變化。交叉熵在 $\hat{y}\to 0$ 時懲罰最劇烈（對數趨向無限大），對低信心預測有強驅動力；MSE 則相對平滑；Hinge 在 $\hat{y}\ge 1$ 後損失直接歸零。</i>
 
 ## 3. 常見回歸損失函數
 
@@ -151,8 +151,8 @@ Huber Loss 是 MSE 與 MAE 的折衷。公式如下：
 $$
 \ell_\delta(r)=
 \begin{cases}
-\frac{1}{2}r^2, & |r|\le\delta \\
-\delta(|r|-\frac{1}{2}\delta), & |r|>\delta
+\frac{1}{2}r^2, & |r|\le\delta \cr
+\delta(|r|-\frac{1}{2}\delta), & |r|\gt\delta
 \end{cases}
 $$
 
@@ -183,7 +183,7 @@ $$
 
 ![MSE、MAE、Huber 的損失與梯度；離群值越大，MSE 的最佳猜測被拉得越遠，MAE 與 Huber 維持在 3](figures/loss-regression.svg)
 
-*圖：上兩格是損失與梯度（Huber 取 $\delta=1$）。下格把離群值從 5 加大到 100：MSE 的最佳猜測從 3 變成 22，另外兩種一直是 3（已驗證）。*
+<i>圖：上兩格是損失與梯度（Huber 取 $\delta=1$）。下格把離群值從 5 加大到 100：MSE 的最佳猜測從 3 變成 22，另外兩種一直是 3（已驗證）。</i>
 
 ## 4. 常見分類損失函數
 
@@ -191,7 +191,7 @@ $$
 
 ### 4.1 Binary Cross Entropy, BCE
 
-二元分類中，若真實標籤 $y \in \{0,1\}$，模型輸出正類機率 $p$，則 BCE 為：
+二元分類中，若真實標籤 $y \in \lbrace0,1\rbrace$，模型輸出正類機率 $p$，則 BCE 為：
 
 $$
 \text{BCE}(y,p) = -\big(y\log p + (1-y)\log(1-p)\big)
@@ -213,7 +213,7 @@ $$
 
 ![正確答案是 1 時，交叉熵在錯得離譜處仍有接近 1 的梯度，sigmoid 加 MSE 則幾乎為 0；訓練步數 15 對 70](figures/loss-bce-gradient.svg)
 
-*圖：同樣從 $z=-4$ 出發、步長 1，正確類別的機率到 0.9，交叉熵要 15 步，sigmoid 加 MSE 要 70 步（已驗證；只有一筆資料的小實驗）。*
+<i>圖：同樣從 $z=-4$ 出發、步長 1，正確類別的機率到 0.9，交叉熵要 15 步，sigmoid 加 MSE 要 70 步（已驗證；只有一筆資料的小實驗）。</i>
 
 ### 4.2 BCEWithLogitsLoss 的重要性
 
@@ -283,7 +283,7 @@ $$
 
 ![10 類分類多做一次 softmax：損失停在 1.461，曲線也變平](figures/loss-double-softmax.svg)
 
-*圖：假設其餘 9 類平分剩下的機率。藍線是正確用法 $-\log p$；橘線是先 softmax 再丟進 `CrossEntropyLoss`。（已驗證）*
+<i>圖：假設其餘 9 類平分剩下的機率。藍線是正確用法 $-\log p$；橘線是先 softmax 再丟進 `CrossEntropyLoss`。（已驗證）</i>
 
 | 類別數 $C$ | 2 | 10 | 1,000 |
 |---|---|---|---|
@@ -354,7 +354,7 @@ $$
 
 ![Focal Loss 的曲線隨 γ 變大而壓低簡單樣本；一萬題簡單、十題難的例子中，簡單題占總損失的比例從 86.2% 降到 0.1%](figures/loss-focal.svg)
 
-*圖：下格假設有 10,000 個簡單樣本（ $p_t=0.99$）和 10 個難樣本（ $p_t=0.2$）。用交叉熵時，簡單樣本占總損失的 86.2%； $\gamma=2$ 時只剩 0.1%（已驗證；不含 $\alpha$）。*
+<i>圖：下格假設有 10,000 個簡單樣本（ $p_t=0.99$）和 10 個難樣本（ $p_t=0.2$）。用交叉熵時，簡單樣本占總損失的 86.2%； $\gamma=2$ 時只剩 0.1%（已驗證；不含 $\alpha$）。</i>
 
 適用情境：
 
@@ -372,7 +372,7 @@ $$
 KL Divergence 常用來衡量兩個分布之間的差異。若真實分布為 $P$，模型分布為 $Q$，則：
 
 $$
-D_{KL}(P\|Q)=\sum_i P(i)\log\frac{P(i)}{Q(i)}
+D_{KL}(P\Vert Q)=\sum_i P(i)\log\frac{P(i)}{Q(i)}
 $$
 
 直覺上，它在回答的是：
@@ -392,7 +392,7 @@ $$
 
 需要注意：
 
-- $D_{KL}(P\|Q)$ 與 $D_{KL}(Q\|P)$ 不對稱
+- $D_{KL}(P\Vert Q)$ 與 $D_{KL}(Q\Vert P)$ 不對稱
 - 它不是距離（distance），因為不滿足對稱性
 
 ### 6.1 一個二分類的數值例子
@@ -412,14 +412,14 @@ $$
 則
 
 $$
-D_{KL}(P\|Q)
+D_{KL}(P\Vert Q)
 = 0.9\log\frac{0.9}{0.6} + 0.1\log\frac{0.1}{0.4}
 $$
 
 若使用自然對數，則近似為：
 
 $$
-D_{KL}(P\|Q) \approx 0.2263
+D_{KL}(P\Vert Q) \approx 0.2263
 $$
 
 這表示模型分布 $Q$ 和真實分布 $P$ 仍有明顯差距。若模型改成預測：
@@ -433,24 +433,24 @@ $$
 也要注意：
 
 $$
-D_{KL}(P\|Q) \neq D_{KL}(Q\|P)
+D_{KL}(P\Vert Q) \neq D_{KL}(Q\Vert P)
 $$
 
-以第一組數字為例，反過來算 $D_{KL}(Q\|P)\approx0.3112$，不是 0.2263（已驗證）。所以 `KL Divergence` 是方向敏感的量，不能把它當成一般對稱距離來理解。
+以第一組數字為例，反過來算 $D_{KL}(Q\Vert P)\approx0.3112$，不是 0.2263（已驗證）。所以 `KL Divergence` 是方向敏感的量，不能把它當成一般對稱距離來理解。
 
 ### 6.2 Cross Entropy 與 KL Divergence 的關係
 
 交叉熵、熵與 KL divergence 之間有一個非常重要的關係：
 
 $$
-H(P,Q)=H(P)+D_{KL}(P\|Q)
+H(P,Q)=H(P)+D_{KL}(P\Vert Q)
 $$
 
 其中：
 
 - $H(P,Q)$ 是模型分布 $Q$ 相對於真實分布 $P$ 的 cross entropy
 - $H(P)$ 是真實分布自身的不確定性
-- $D_{KL}(P\|Q)$ 是模型與真實分布的差距
+- $D_{KL}(P\Vert Q)$ 是模型與真實分布的差距
 
 對固定資料分布 $P$ 而言， $H(P)$ 是常數，所以最小化 cross entropy，本質上等價於最小化模型分布 $Q$ 與真實分布 $P$ 的 KL divergence。
 
@@ -634,7 +634,7 @@ $$
 
 ![手算 sigmoid 再取 log，32 位元在 z 約 16.7 就變成無限大；直接算 softmax 則在約 88.8 出錯](figures/loss-stability.svg)
 
-*圖：手算 $-\log(1-\sigma(z))$，32 位元在 $z\approx16.7$、64 位元在 $z\approx36.8$ 變成無限大；直接用 $e^{z}$ 算 softmax，分別在 88.8 與 709.8 溢位（已驗證）。更低精度的訓練格式會更早出問題（推論，沒有測）。*
+<i>圖：手算 $-\log(1-\sigma(z))$，32 位元在 $z\approx16.7$、64 位元在 $z\approx36.8$ 變成無限大；直接用 $e^{z}$ 算 softmax，分別在 88.8 與 709.8 溢位（已驗證）。更低精度的訓練格式會更早出問題（推論，沒有測）。</i>
 
 ## 11. 損失函數與評估指標不一定相同
 

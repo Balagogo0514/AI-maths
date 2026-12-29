@@ -42,7 +42,7 @@ Transformer（Vaswani et al. 2017，*Attention Is All You Need*）是現代大�
 - **可見範圍**：Encoder 的注意力矩陣 100% 非零；Decoder 的 self-attention 只有 56.25% 非零，正好是 $n(n+1)/2n^2=36/64$，上三角最大值為 0。
 - **未來對過去的影響**：把位置 5 到 7 的輸入加雜訊，Encoder 位置 0 到 4 的輸出全部改變（最大差 0.65 到 1.30），Decoder 位置 0 到 4 的輸出完全不變（差 0.0），位置 5 到 7 才改變（2.18、2.82、2.54）。這就是「因果」的具體意思。
 - **Cross-Attention**：矩陣形狀 $8\times6$（8 個目標位置看 6 個來源位置），100% 非零；只改來源第 0 個 token，Decoder 的 8 個位置輸出全都改變（差 0.12 到 2.54）。
-- **參數量**：Encoder 層 $12.0\,d^2$，有 Cross-Attn 的 Decoder 層 $16.0\,d^2$，沒有 Cross-Attn 的 Decoder 層 $12.0\,d^2$。多出的 $4d^2$ 就是 Cross-Attention 的 $W_Q,W_K,W_V,W_O$。
+- **參數量**：Encoder 層 $12.0\thinspace d^2$，有 Cross-Attn 的 Decoder 層 $16.0\thinspace d^2$，沒有 Cross-Attn 的 Decoder 層 $12.0\thinspace d^2$。多出的 $4d^2$ 就是 Cross-Attention 的 $W_Q,W_K,W_V,W_O$。
 - **平行與逐步等價**：用 KV Cache 一個 token 一個 token 生成，與一次平行算完的結果最大差 $2.0\times10^{-15}$；Cross-Attention 的 K、V 只在 Encoder 輸出後算一次，之後每步重用。KV Cache 的細節見 [`KV-Cache.md` §6.3](KV-Cache.md#63-cross-attention)。
 - **打分矩陣格數**（序列長 $T=512$、來源長 100）：Encoder self 262144 格，Decoder 因果實際用到 131328 格，Cross 51200 格。這是格數，不是時間或記憶體。
 
@@ -55,7 +55,7 @@ Transformer（Vaswani et al. 2017，*Attention Is All You Need*）是現代大�
 一句話：**Cross-Attention 與 Self-Attention 是同一個運算，差別只在 K、V 從哪裡來。** Self 的 Q、K、V 都來自同一個序列 $X$；Cross 的 Q 來自 $X$，K、V 來自另一個序列 $Y$（公式與定義為記憶）：
 
 $$
-\mathrm{softmax}\!\left(\frac{QK^\top}{\sqrt{d_h}}\right)V,\qquad Q=XW_Q,\ K=YW_K,\ V=YW_V .
+\mathrm{softmax}\negthinspace\left(\frac{QK^\top}{\sqrt{d_h}}\right)V,\qquad Q=XW_Q,\ K=YW_K,\ V=YW_V .
 $$
 
 $Y=X$ 時就是 Self-Attention。下面的數字是我用單層玩具模型檢查的結果（已驗證）：
@@ -98,7 +98,7 @@ $$
 **LayerNorm**：對一個 token 的全部 $d$ 個維度計算均值與方差並標準化：
 
 $$
-\text{LN}(x) = \frac{x - \mu}{\sigma + \varepsilon} \cdot \gamma + \beta, \quad \mu = \frac{1}{d}\sum x_i,\; \sigma^2 = \frac{1}{d}\sum (x_i - \mu)^2
+\text{LN}(x) = \frac{x - \mu}{\sigma + \varepsilon} \cdot \gamma + \beta, \quad \mu = \frac{1}{d}\sum x_i,\mkern5mu \sigma^2 = \frac{1}{d}\sum (x_i - \mu)^2
 $$
 
 **RMSNorm**（LLaMA、Qwen 採用）：去掉均值計算，只除以均方根：
@@ -122,13 +122,13 @@ $$
 每個 Attention 層後面都跟一個 FFN，負責**逐 token 的非線性變換**（Attention 負責跨 token 聚合）：
 
 $$
-\text{Standard FFN}(x) = \text{ReLU}(xW_1 + b_1)\,W_2 + b_2, \quad d_\text{ff} = 4 \times d_\text{model}
+\text{Standard FFN}(x) = \text{ReLU}(xW_1 + b_1)\thinspace W_2 + b_2, \quad d_\text{ff} = 4 \times d_\text{model}
 $$
 
 **SwiGLU**（LLaMA、PaLM、Qwen，現代主流）：
 
 $$
-\text{SwiGLU}(x) = \big(\text{Swish}(xW_1) \odot xW_2\big)\,W_3
+\text{SwiGLU}(x) = \big(\text{Swish}(xW_1) \odot xW_2\big)\thinspace W_3
 $$
 
 $$
@@ -181,9 +181,9 @@ $$
 
 **激活函數的選擇（已驗證，預激活取高斯、 $2\times10^{6}$ 個樣本）**：
 
-- **稀疏性**：ReLU 有 $50.0\%$ 的輸出恰好為 0；GELU 沒有任何一個恰好為 0（但約 $2\%$ 落在 $|a|<0.01$ 內）。
+- **稀疏性**：ReLU 有 $50.0\text{%}$ 的輸出恰好為 0；GELU 沒有任何一個恰好為 0（但約 $2\text{%}$ 落在 $|a|\lt0.01$ 內）。
 - **重尾**：峰度（高斯為 3）：GELU 約 $6.1$，SwiGLU（ $\mathrm{SiLU}(z)\cdot w$）約 $21.9$；最大值 GELU $5.0$、SwiGLU $13.8$。閘控的乘積讓分佈更重尾，與「GLU 類 LLM 有激活尖峰、使量化更難」的說法方向一致（論文題目為 *Mitigating Quantization Errors Due to Activation Spikes in GLU-Based LLMs*，我只看到題目，沒有讀內容）。
-- **參數占比（已驗證算術）**： $d=4096$、多頭注意力（不含 GQA 與嵌入層）：注意力 $4d^2=67{,}108{,}864$，標準 FFN $8d^2=134{,}217{,}728$（占區塊 $66.7\%$）；11,008 維的 SwiGLU FFN 約占 $66.8\%$。使用 GQA 時注意力占比更小，例子見上面的「參數比例」。
+- **參數占比（已驗證算術）**： $d=4096$、多頭注意力（不含 GQA 與嵌入層）：注意力 $4d^2=67{,}108{,}864$，標準 FFN $8d^2=134{,}217{,}728$（占區塊 $66.7\text{%}$）；11,008 維的 SwiGLU FFN 約占 $66.8\text{%}$。使用 GQA 時注意力占比更小，例子見上面的「參數比例」。
 
 **替換 softmax：線性注意力（已驗證）**：softmax 注意力就是對 $\exp(q\cdot k/\sqrt{d})$ 做歸一化（已驗證兩者相同）。若換成特徵映射 $\varphi(x)=\mathrm{elu}(x)+1$，就能用結合律改變乘法順序： $(\varphi(Q)\varphi(K)^{T})V$ 與 $\varphi(Q)\big(\varphi(K)^{T}V\big)$ 結果相同（差異約 $2\times10^{-16}$）， $n=64$、 $d=16$ 時乘加次數從 $n^2d=65{,}536$ 降到 $nd^2=16{,}384$。代價是品質與表示能力的取捨，這部分是記憶，我沒有驗證。
 
@@ -196,7 +196,7 @@ $$
 以 GPT-2 small（ $L=12$， $d=768$， $H=12$， $d_\text{ff}=3072$， $V=50257$）為例：
 
 $$
-\underbrace{V \times d}_{\text{Token Emb}} + \underbrace{n_\text{ctx} \times d}_{\text{Pos Emb}} + L \times \underbrace{\left(3d^2 + d^2 + 2d \cdot d_\text{ff}\right)}_{\text{每層 Attn+FFN}}
+\underbrace{V \times d}_ {\text{Token Emb}} + \underbrace{n_\text{ctx} \times d}_ {\text{Pos Emb}} + L \times \underbrace{\left(3d^2 + d^2 + 2d \cdot d_\text{ff}\right)}_ {\text{每層 Attn+FFN}}
 $$
 
 $$
@@ -230,7 +230,7 @@ $$
 **Chinchilla（Hoffmann et al. 2022）**：最優訓練配比為
 
 $$
-D^* = 20N \quad \text{（token 數應為參數量的 20 倍）}
+D^{\ast} = 20N \quad \text{（token 數應為參數量的 20 倍）}
 $$
 
 LLaMA-3 8B 以 15 兆 tokens 訓練（大幅超出 Chinchilla 最優），
@@ -256,7 +256,7 @@ LLaMA-3 8B 以 15 兆 tokens 訓練（大幅超出 Chinchilla 最優），
 現代超大模型以 **稀疏 MoE** 取代標準 FFN，解耦參數量與計算量：
 
 $$
-\text{MoE}(x) = \sum_{i=1}^{K} g_i(x) \cdot \text{Expert}_i(x), \quad g_i(x) = \text{softmax}\!\left(\text{top-K}(xW_g)\right)_i
+\text{MoE}(x) = \sum_{i=1}^{K} g_i(x) \cdot \text{Expert}_i(x), \quad g_i(x) = \text{softmax}\negthinspace\left(\text{top-K}(xW_g)\right)_i
 $$
 
 每個 token 只激活 $K$ 個（通常 $K=2$ 或 $K=8$）Expert FFN，其餘 $N-K$ 個不計算。
@@ -333,7 +333,7 @@ h_[CLS], h₁, h₂, …, hₙ
 隨機遮蔽 **15%** token，要求模型還原：
 
 $$
-\mathcal{L}_\text{MLM} = -\sum_{i \in \text{masked}} \log P(x_i \mid \tilde{x})
+\mathcal{L}_ \text{MLM} = -\sum_{i \in \text{masked}} \log P(x_i \mid \tilde{x})
 $$
 
 遮蔽策略（15% 中）：
@@ -470,7 +470,7 @@ GPT 相比原始 Transformer 的改動：
 ### 9.3 預訓練目標：Causal Language Modeling
 
 $$
-\mathcal{L}_\text{CLM} = -\sum_{t=1}^{T} \log P(x_t \mid x_1, \ldots, x_{t-1};\, \theta)
+\mathcal{L}_ \text{CLM} = -\sum_{t=1}^{T} \log P(x_t \mid x_1, \ldots, x_{t-1};\thinspace \theta)
 $$
 
 每個位置都參與損失（不像 MLM 只算 15%），**資料效率更高**。
@@ -581,7 +581,7 @@ OpenAI 未公開架構，已知與推測：
 **GPT 的每格機率能相乘，BERT 的不行**：
 
 $$
-P(x)=\prod_t P(x_t\mid x_{<t}),\qquad P(x)\neq\prod_t P(x_t\mid x_{\neq t})\ \text{(in general)} .
+P(x)=\prod_t P(x_t\mid x_{\lt t}),\qquad P(x)\neq\prod_t P(x_t\mid x_{\neq t})\ \text{(in general)} .
 $$
 
 用 3 個符號、長度 6 的馬可夫鏈，精確列舉全部 729 個序列（已驗證）：
@@ -628,7 +628,7 @@ Attention 計算量與序列長度成**平方**關係，序列翻倍計算量翻
 Mamba 源於控制理論的線性時不變系統：
 
 $$
-h'(t) = A\,h(t) + B\,x(t), \qquad y(t) = C\,h(t)
+h'(t) = A\thinspace h(t) + B\thinspace x(t), \qquad y(t) = C\thinspace h(t)
 $$
 
 - $x(t)$：輸入， $h(t)$：隱狀態（有限大小的「記憶」）， $y(t)$：輸出
@@ -641,7 +641,7 @@ $$
 $$
 
 $$
-h_t = \bar{A}\,h_{t-1} + \bar{B}\,x_t, \qquad y_t = C\,h_t
+h_t = \bar{A}\thinspace h_{t-1} + \bar{B}\thinspace x_t, \qquad y_t = C\thinspace h_t
 $$
 
 ### 10.3 Mamba 的核心創新：Selective SSM（S6）
@@ -678,8 +678,8 @@ Mamba 同一組參數，訓練與推理用不同模式：
 
 | | Transformer | Mamba |
 |---|---|---|
-| 訓練複雜度 | $O(n^2 d)$ | $O(n\,d)$ |
-| 推理每步成本 | $O(n\,d)$（讀 KV Cache）| $O(d)$（固定隱狀態）|
+| 訓練複雜度 | $O(n^2 d)$ | $O(n\thinspace d)$ |
+| 推理每步成本 | $O(n\thinspace d)$（讀 KV Cache）| $O(d)$（固定隱狀態）|
 | 推理記憶體 | $O(n)$（KV 隨長度增長）| $O(1)$（固定大小）|
 | 長序列推理速度 | 線性下降 | 恆定 |
 | 精確長程查詢 | ✓（Attention 直接存取）| △（壓縮後可能遺失）|
@@ -799,7 +799,7 @@ CNN 的 kernel 和 RNN 的 $W_h$ 是靜態的。
 **Attention 是廣義的 CNN**：
 
 $$
-\text{CNN：} \quad y_t = \sum_k \underbrace{w_k}_{\text{固定權重}} \cdot x_{t-k}
+\text{CNN：} \quad y_t = \sum_k \underbrace{w_k}_ {\text{固定權重}} \cdot x_{t-k}
 $$
 
 $$
@@ -884,7 +884,7 @@ Transformer 天然支援序列對序列的 Cross-Attention，這正是文生圖�
 
 $$
 \text{Cross-Attn}(Q_{\text{image}}, K_{\text{text}}, V_{\text{text}})
-= \text{softmax}\!\left(\frac{Q_{\text{image}} K_{\text{text}}^\top}{\sqrt{d_k}}\right) V_{\text{text}}
+= \text{softmax}\negthinspace\left(\frac{Q_{\text{image}} K_{\text{text}}^\top}{\sqrt{d_k}}\right) V_{\text{text}}
 $$
 
 | 角色 | 來源 | 作用 |
@@ -975,7 +975,7 @@ OpenAI Sora（2024）被認為是將 DiT 推廣到影片：
 ## 13. 一句話記憶
 
 $$
-\text{Transformer Block} = \underbrace{x + \text{Attn}(\text{Norm}(x))}_{\text{跨 token 聚合資訊}} + \underbrace{x + \text{FFN}(\text{Norm}(x))}_{\text{逐 token 非線性變換}}
+\text{Transformer Block} = \underbrace{x + \text{Attn}(\text{Norm}(x))}_ {\text{跨 token 聚合資訊}} + \underbrace{x + \text{FFN}(\text{Norm}(x))}_ {\text{逐 token 非線性變換}}
 $$
 
 **深度**帶來表達能力，**寬度**帶來記憶容量，**MoE** 解耦兩者，

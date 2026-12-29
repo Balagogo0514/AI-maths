@@ -35,7 +35,7 @@ Laplacian 衡量函數在某點的值與其周圍平均值之差，是 PDE 理�
 
 $$\frac{\partial u}{\partial t} = \alpha \nabla^2 u$$
 
-$u(x,t)$：溫度； $\alpha > 0$：熱擴散率。描述熱能從高溫向低溫**擴散**的過程。
+$u(x,t)$：溫度； $\alpha \gt 0$：熱擴散率。描述熱能從高溫向低溫**擴散**的過程。
 
 ![熱方程：溫度隨時間變平，細的波消得比較快](figures/heat-equation.svg)
 
@@ -45,7 +45,7 @@ $u(x,t)$：溫度； $\alpha > 0$：熱擴散率。描述熱能從高溫向低�
 - 初始溫度分布 $u(x,0) = f(x)$ 隨時間「磨平」
 - 解可用格林函數（高斯核）表示：
 
-$$u(x,t) = \frac{1}{\sqrt{4\pi\alpha t}} \int_{-\infty}^{\infty} f(\xi)\, e^{-\frac{(x-\xi)^2}{4\alpha t}} d\xi$$
+$$u(x,t) = \frac{1}{\sqrt{4\pi\alpha t}} \int_{-\infty}^{\infty} f(\xi)\thinspace e^{-\frac{(x-\xi)^2}{4\alpha t}} d\xi$$
 
 此積分本質上是 $f$ 與高斯函數的**卷積**（convolution）。
 
@@ -57,7 +57,7 @@ $c$：波速。描述弦振動、聲波、電磁波的傳播。
 
 **d'Alembert 解**（一維）：
 
-$$u(x,t) = \frac{1}{2}\left[f(x+ct) + f(x-ct)\right] + \frac{1}{2c}\int_{x-ct}^{x+ct} g(\xi)\,d\xi$$
+$$u(x,t) = \frac{1}{2}\left[f(x+ct) + f(x-ct)\right] + \frac{1}{2c}\int_{x-ct}^{x+ct} g(\xi)\thinspace d\xi$$
 
 初始位移 $f(x)$ 分裂為向左、向右各走一半的波包。
 
@@ -91,13 +91,13 @@ $\mathbf{v}$：流速； $p$：壓力； $\mu$：黏滯係數； $\rho$：密度
 
 | 類型 | 條件 | 典型方程 | 物理意義 |
 |---|---|---|---|
-| **橢圓型** | $\Delta < 0$ | 拉普拉斯方程 | 穩態、平衡 |
+| **橢圓型** | $\Delta \lt 0$ | 拉普拉斯方程 | 穩態、平衡 |
 | **拋物型** | $\Delta = 0$ | 熱方程 | 擴散、平滑 |
-| **雙曲型** | $\Delta > 0$ | 波方程 | 振盪、傳播 |
+| **雙曲型** | $\Delta \gt 0$ | 波方程 | 振盪、傳播 |
 
 ![三類 PDE：橢圓型的穩定溫度、拋物型的擴散、雙曲型的波分成兩半往兩邊跑](figures/pde-types.svg)
 
-*圖：上，方形板的上邊固定 1 度、其餘三邊 0 度，正中央恰好 0.25。中， $u_t=u_{xx}$ 的點源解在三個時刻的樣子。下， $u_{tt}=u_{xx}$，起初靜止的一個鼓包。都是數值算出來的（已驗證， [`tools/basics/redraw3.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw3.py)）。*
+<i>圖：上，方形板的上邊固定 1 度、其餘三邊 0 度，正中央恰好 0.25。中， $u_t=u_{xx}$ 的點源解在三個時刻的樣子。下， $u_{tt}=u_{xx}$，起初靜止的一個鼓包。都是數值算出來的（已驗證， [`tools/basics/redraw3.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw3.py)）。</i>
 
 三種類型對應完全不同的初邊值條件設置與解的正則性。
 
@@ -121,7 +121,7 @@ $$u(x,t) = \sum_{n=1}^{\infty} c_n X_n(x) e^{-\alpha\lambda_n t}$$
 
 對空間做傅立葉變換 $\hat{u}(k,t) = \mathcal{F}[u](k,t)$，熱方程變為：
 
-$$\frac{\partial \hat{u}}{\partial t} = -\alpha k^2 \hat{u} \implies \hat{u}(k,t) = \hat{u}(k,0)\,e^{-\alpha k^2 t}$$
+$$\frac{\partial \hat{u}}{\partial t} = -\alpha k^2 \hat{u} \implies \hat{u}(k,t) = \hat{u}(k,0)\thinspace e^{-\alpha k^2 t}$$
 
 逆變換還原 $u(x,t)$。高頻分量 $k^2$ 大，衰減更快 → 熱方程平滑初始條件的機制。
 
@@ -129,7 +129,7 @@ $$\frac{\partial \hat{u}}{\partial t} = -\alpha k^2 \hat{u} \implies \hat{u}(k,t
 
 格林函數 $G(x, x'; t)$ 是點源 $\delta(x-x')$ 在 $t=0$ 的解，一般解為：
 
-$$u(x,t) = \int G(x,x';t)\,f(x')\,dx'$$
+$$u(x,t) = \int G(x,x';t)\thinspace f(x')\thinspace dx'$$
 
 熱方程的格林函數是高斯核 $G = \frac{1}{\sqrt{4\pi\alpha t}} e^{-|x-x'|^2/(4\alpha t)}$。
 
@@ -140,7 +140,7 @@ $$\frac{\partial^2 u}{\partial x^2} \approx \frac{u_{i+1} - 2u_i + u_{i-1}}{(\De
 
 **有限元素法（FEM）**：將解空間投影至有限維子空間，弱形式：
 
-$$\int \nabla u \cdot \nabla v\, dx = \int fv\, dx \quad \forall v \in V_h$$
+$$\int \nabla u \cdot \nabla v\thinspace dx = \int fv\thinspace dx \quad \forall v \in V_h$$
 
 **譜方法**：以 Fourier 或 Chebyshev 多項式展開，高精度、高計算量。
 
@@ -153,7 +153,7 @@ $$\int \nabla u \cdot \nabla v\, dx = \int fv\, dx \quad \forall v \in V_h$$
 **時間就是變異數。** §4.3 的點源解是平均 0、變異數 $2\alpha t$ 的高斯：
 
 $$
-G_t(x)=\frac{1}{\sqrt{4\pi\alpha t}}\,e^{-x^2/(4\alpha t)} .
+G_t(x)=\frac{1}{\sqrt{4\pi\alpha t}}\thinspace e^{-x^2/(4\alpha t)} .
 $$
 
 用符號計算確認它滿足 $u_t=\alpha u_{xx}$、總量永遠是 1、變異數是 $2\alpha t$（已驗證）。寬度按 $\sqrt t$ 成長，所以擴散越來越慢：要擴散 2 倍遠，得等 4 倍久。
@@ -205,7 +205,7 @@ $$
 
 **隨機微分方程（SDE）**（Itô 形式）：
 
-$$dx = f(x,t)\,dt + g(t)\,dW_t$$
+$$dx = f(x,t)\thinspace dt + g(t)\thinspace dW_t$$
 
 其中 $dW_t$ 是維納過程（Brownian motion）的增量， $g(t)$ 控制噪聲強度。維納過程的定義、路徑為什麼處處沒有切線，以及 Itô 積分的由來，見 [布朗運動](Brownian-Motion.md)。
 
@@ -220,7 +220,7 @@ $$\frac{\partial p}{\partial t} = -\frac{\partial}{\partial x}[f(x,t)p] + \frac{
 
 上圖取 $f=0$、 $g=1$，方程是 $\partial_t p=\frac12\partial_x^2p$，從原點出發的解是變異數為 $t$ 的常態分布：
 
-$$p(x,t)=\frac{1}{\sqrt{2\pi t}}\,e^{-x^2/2t}$$
+$$p(x,t)=\frac{1}{\sqrt{2\pi t}}\thinspace e^{-x^2/2t}$$
 
 **已驗證**（ [`tools/basics/redraw2.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw2.py)）：20 萬個粒子的模擬在 $t=0.1$、0.5、1.5 的變異數是 0.1、0.5、1.5。
 
@@ -236,13 +236,13 @@ Stable Diffusion、DDPM 的理論基礎是**隨機熱方程**。
 
 **前向過程**（加噪）：
 
-$$dx = -\frac{\beta(t)}{2}x\,dt + \sqrt{\beta(t)}\,dW_t$$
+$$dx = -\frac{\beta(t)}{2}x\thinspace dt + \sqrt{\beta(t)}\thinspace dW_t$$
 
 隨 $t \to T$， $x$ 收斂至標準高斯 $\mathcal{N}(0, I)$。機率密度滿足 Fokker-Planck 方程（拋物型 PDE）。
 
 **逆向過程**（去噪）：Anderson（1982）證明逆向過程同樣是 SDE：
 
-$$dx = \left[-\frac{\beta(t)}{2}x - \beta(t)\nabla_x \log p_t(x)\right]dt + \sqrt{\beta(t)}\,d\bar{W}_t$$
+$$dx = \left[-\frac{\beta(t)}{2}x - \beta(t)\nabla_x \log p_t(x)\right]dt + \sqrt{\beta(t)}\thinspace d\bar{W}_t$$
 
 其中 $\nabla_x \log p_t(x)$ 是 **score function**，由神經網路學習近似。生成圖片 = 求解逆向 SDE。
 
@@ -260,9 +260,9 @@ $$dx = \left[-\frac{\beta(t)}{2}x - \beta(t)\nabla_x \log p_t(x)\right]dt + \sqr
 
 用神經網路 $u_\theta(x,t)$ 近似 PDE 的解，損失函數同時包含：
 
-$$\mathcal{L} = \underbrace{\lambda_1 \mathcal{L}_{\text{PDE}}}_{\text{內部殘差}} + \underbrace{\lambda_2 \mathcal{L}_{\text{BC}}}_{\text{邊界條件}} + \underbrace{\lambda_3 \mathcal{L}_{\text{data}}}_{\text{量測數據}}$$
+$$\mathcal{L} = \underbrace{\lambda_1 \mathcal{L}_ {\text{PDE}}}_ {\text{內部殘差}} + \underbrace{\lambda_2 \mathcal{L}_ {\text{BC}}}_ {\text{邊界條件}} + \underbrace{\lambda_3 \mathcal{L}_ {\text{data}}}_ {\text{量測數據}}$$
 
-$$\mathcal{L}_{\text{PDE}} = \frac{1}{N}\sum_{i=1}^N \left|\mathcal{N}[u_\theta](x_i,t_i)\right|^2$$
+$$\mathcal{L}_ {\text{PDE}} = \frac{1}{N}\sum_{i=1}^N \left|\mathcal{N}[u_\theta](x_i,t_i)\right|^2$$
 
 $\mathcal{N}[\cdot]$ 是 PDE 算子（例如 $\partial_t u - \alpha \nabla^2 u$），利用自動微分計算偏導數。
 
@@ -298,7 +298,7 @@ $\mathbf{L} = D - A$ 是**圖拉普拉斯矩陣**（ $D$：度數矩陣， $A$�
 
 SGD 在小步長 $\eta$ 極限下可建模為 SDE：
 
-$$d\theta = -\nabla\mathcal{L}(\theta)\,dt + \sqrt{\eta \cdot \text{Cov}[\nabla\mathcal{L}]}\,dW_t$$
+$$d\theta = -\nabla\mathcal{L}(\theta)\thinspace dt + \sqrt{\eta \cdot \text{Cov}[\nabla\mathcal{L}]}\thinspace dW_t$$
 
 參數分布 $\rho(\theta, t)$ 的演化由 Fokker-Planck 方程描述，分析：
 

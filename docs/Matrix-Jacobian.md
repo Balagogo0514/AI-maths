@@ -43,8 +43,8 @@
 $$
 J=\frac{\partial\mathbf{f}}{\partial\mathbf{x}}=
 \begin{pmatrix}
-\frac{\partial f_1}{\partial x_1} & \cdots & \frac{\partial f_1}{\partial x_n}\\
-\vdots & \ddots & \vdots\\
+\frac{\partial f_1}{\partial x_1} & \cdots & \frac{\partial f_1}{\partial x_n}\cr
+\vdots & \ddots & \vdots\cr
 \frac{\partial f_m}{\partial x_1} & \cdots & \frac{\partial f_m}{\partial x_n}
 \end{pmatrix}
 $$
@@ -52,8 +52,8 @@ $$
 **輸出是列、輸入是欄。** 例： $f(x,y)=(x^2y,\ 5x+\sin y)$，則
 
 $$
-J=\begin{pmatrix}2xy & x^2\\ 5 & \cos y\end{pmatrix},\qquad
-J(1,2)=\begin{pmatrix}4 & 1\\ 5 & -0.416\end{pmatrix}
+J=\begin{pmatrix}2xy & x^2\cr 5 & \cos y\end{pmatrix},\qquad
+J(1,2)=\begin{pmatrix}4 & 1\cr 5 & -0.416\end{pmatrix}
 $$
 
 $J$ 依賴所在的點：不同的點，矩陣不同。
@@ -67,7 +67,7 @@ $J$ 依賴所在的點：不同的點，矩陣不同。
 在點 $\mathbf{x}_0$ 附近，
 
 $$
-\mathbf{f}(\mathbf{x}_0+\Delta\mathbf{x})\approx\mathbf{f}(\mathbf{x}_0)+J\,\Delta\mathbf{x}
+\mathbf{f}(\mathbf{x}_0+\Delta\mathbf{x})\approx\mathbf{f}(\mathbf{x}_0)+J\thinspace\Delta\mathbf{x}
 $$
 
 也就是說， $J$ 描述「輸入往各個方向微小移動時，輸出怎麼變」。幾何上， $J$ 的第 $j$ 欄是「把第 $j$ 個輸入軸方向的單位小段送到哪裡」；一個小方塊被送成一個小平行四邊形。
@@ -91,12 +91,12 @@ $\Delta\mathbf{x}$ 縮小 10 倍，誤差縮小 100 倍，誤差與 $\lvert\Delt
 極座標轉直角座標： $x=r\cos\theta$， $y=r\sin\theta$。輸入 $(r,\theta)$，輸出 $(x,y)$：
 
 $$
-J=\begin{pmatrix}\cos\theta & -r\sin\theta\\ \sin\theta & r\cos\theta\end{pmatrix},\qquad \det J=r
+J=\begin{pmatrix}\cos\theta & -r\sin\theta\cr \sin\theta & r\cos\theta\end{pmatrix},\qquad \det J=r
 $$
 
 - 第 1 欄 $(\cos\theta,\sin\theta)$ 是「沿 $r$ 增加方向」的單位向量，長度 1。
 - 第 2 欄 $(-r\sin\theta,\ r\cos\theta)$ 是「沿 $\theta$ 增加方向」，長度 $r$，與第 1 欄垂直。
-- 兩條邊垂直，所以小格近似為矩形，面積是 $1\times r\times\Delta r\,\Delta\theta=r\,\Delta r\,\Delta\theta$。
+- 兩條邊垂直，所以小格近似為矩形，面積是 $1\times r\times\Delta r\thinspace\Delta\theta=r\thinspace\Delta r\thinspace\Delta\theta$。
 
 **驗證（已驗證）**：我在 200 個隨機點 $(r,\theta)$ 比較解析的 $J$ 與中央差分（ $h=10^{-6}$），最大誤差小於 $10^{-9}$； $\det J=r\cos^2\theta+r\sin^2\theta=r$ 精確成立。
 
@@ -116,7 +116,7 @@ $$
 若 $\mathbf{z}=\mathbf{f}(\mathbf{x})$， $\mathbf{y}=\mathbf{g}(\mathbf{z})$，則複合函數的雅可比矩陣是
 
 $$
-J_{g\circ f}(\mathbf{x})=J_g(\mathbf{z})\,J_f(\mathbf{x})
+J_{g\circ f}(\mathbf{x})=J_g(\mathbf{z})\thinspace J_f(\mathbf{x})
 $$
 
 **驗證（已驗證）**：取 $g(u,v)=(u+v,\ uv)$ 與上面的 $f$，在 $(1,2)$ 處， $J_gJ_f$ 與 $g\circ f$ 的中央差分雅可比矩陣最大差小於 $10^{-8}$。
@@ -128,7 +128,7 @@ $$
 | 前向模式（JVP） | $u\mapsto Ju$，把一個輸入方向往前推 | $J$ 的一個線性組合欄（ $m$ 維向量） |
 | 反向模式（VJP） | $v\mapsto v^\top J$，把一個輸出方向往回拉 | $J$ 的一個線性組合列（ $n$ 維向量） |
 
-兩者互為轉置： $\langle v,Ju\rangle=\langle J^\top v,u\rangle$。我用一層 $\tanh$ 網路 $f(\mathbf{x})=\tanh(W\mathbf{x}+\mathbf{b})$（ $n=5$， $m=3$，隨機種子 1）驗證，兩邊都是 $0.196838799$（已驗證）。這一層的雅可比矩陣有簡單的形式 $J=\mathrm{diag}(1-\tanh^2 z)\,W$，也就是把 $W$ 的每一列乘上一個 0 到 1 之間的倍率（這個例子是 0.137、0.987、0.395），與中央差分的最大誤差小於 $10^{-9}$（已驗證）。
+兩者互為轉置： $\langle v,Ju\rangle=\langle J^\top v,u\rangle$。我用一層 $\tanh$ 網路 $f(\mathbf{x})=\tanh(W\mathbf{x}+\mathbf{b})$（ $n=5$， $m=3$，隨機種子 1）驗證，兩邊都是 $0.196838799$（已驗證）。這一層的雅可比矩陣有簡單的形式 $J=\mathrm{diag}(1-\tanh^2 z)\thinspace W$，也就是把 $W$ 的每一列乘上一個 0 到 1 之間的倍率（這個例子是 0.137、0.987、0.395），與中央差分的最大誤差小於 $10^{-9}$（已驗證）。
 
 **為什麼訓練神經網路用反向傳播**：要得到整個 $J$，前向模式需要 $n$ 次 JVP，反向模式需要 $m$ 次 VJP；挑次數少的。損失函數是純量（ $m=1$），所以反向傳播一次就得到整個梯度。用乘法次數看得更清楚：三個矩陣連乘，寬度是 $1000\to1000\to1000\to1$，從輸出端乘起只要 $2\times10^6$ 次乘法，從輸入端乘起要 $1.001\times10^9$ 次，差 500 倍（已驗證：算術，沒有計時）。
 
@@ -149,12 +149,12 @@ $$
 **換元積分**：若 $\mathbf{y}=\varphi(\mathbf{x})$ 是一對一的，
 
 $$
-\int f(\mathbf{y})\,d\mathbf{y}=\int f(\varphi(\mathbf{x}))\,\lvert\det J_\varphi(\mathbf{x})\rvert\,d\mathbf{x}
+\int f(\mathbf{y})\thinspace d\mathbf{y}=\int f(\varphi(\mathbf{x}))\thinspace\lvert\det J_\varphi(\mathbf{x})\rvert\thinspace d\mathbf{x}
 $$
 
 **驗證（已驗證）**：
 
-- 單位圓的面積。用極座標， $\iint r\,dr\,d\theta$；我用中央差分算 $\lvert\det J\rvert$，在 $400\times400$ 的格點上做中點積分，得到 $3.14159265$，與 $\pi$ 相同（到小數第 8 位）。
+- 單位圓的面積。用極座標， $\iint r\thinspace dr\thinspace d\theta$；我用中央差分算 $\lvert\det J\rvert$，在 $400\times400$ 的格點上做中點積分，得到 $3.14159265$，與 $\pi$ 相同（到小數第 8 位）。
 - 單位正方形在矩陣 $A$ 下的像（ $A$ 的兩列是 $(2,\ 1)$ 與 $(0.5,\ 1.5)$），是平行四邊形，面積 $2.5=\det A$。
 - 符號與零：交換矩陣（兩列是 $(0,\ 1)$ 與 $(1,\ 0)$）的 $\det=-1$，鞋帶公式算出的有向面積也是 $-1$（方向被翻轉）；奇異矩陣（兩列是 $(1,\ 2)$ 與 $(0.5,\ 1)$）的 $\det=0$，單位正方形被壓成線段，面積 $0$。
 
@@ -167,12 +167,12 @@ $$
 機率密度也要乘上雅可比行列式。若 $\mathbf{Y}=\mathbf{f}(\mathbf{X})$， $\mathbf{f}$ 可逆，則
 
 $$
-p_Y(\mathbf{y})=p_X\left(\mathbf{f}^{-1}(\mathbf{y})\right)\,\lvert\det J_{f^{-1}}(\mathbf{y})\rvert
+p_Y(\mathbf{y})=p_X\left(\mathbf{f}^{-1}(\mathbf{y})\right)\thinspace\lvert\det J_{f^{-1}}(\mathbf{y})\rvert
 $$
 
-**例（已驗證）**：二維標準常態 $(X,Y)$ 改用極座標，因為 $\det J=r$，半徑的密度是 $r\,e^{-r^2/2}$，平均值是 $\sqrt{\pi/2}=1.2533$。我取 $4\times10^5$ 個樣本，平均半徑是 $1.2538$。
+**例（已驗證）**：二維標準常態 $(X,Y)$ 改用極座標，因為 $\det J=r$，半徑的密度是 $r\thinspace e^{-r^2/2}$，平均值是 $\sqrt{\pi/2}=1.2533$。我取 $4\times10^5$ 個樣本，平均半徑是 $1.2538$。
 
-**一維例（已驗證）**： $X\sim N(0,1)$， $Y=e^X$， $dy/dx=y$，所以 $p_Y(y)=p_X(\ln y)/y$。區間 $X\in[-0.5,1]$ 的機率是 $0.532807$，對應區間 $Y\in[e^{-0.5},e]$ 用數值積分得 $0.532807$，兩者相差小於 $10^{-8}$； $\int p_Y\,dy=1$（誤差小於 $10^{-6}$）。二維例子的直方圖與理論密度的最大差是 $0.0056$（每格寬 $0.167$）。
+**一維例（已驗證）**： $X\sim N(0,1)$， $Y=e^X$， $dy/dx=y$，所以 $p_Y(y)=p_X(\ln y)/y$。區間 $X\in[-0.5,1]$ 的機率是 $0.532807$，對應區間 $Y\in[e^{-0.5},e]$ 用數值積分得 $0.532807$，兩者相差小於 $10^{-8}$； $\int p_Y\thinspace dy=1$（誤差小於 $10^{-6}$）。二維例子的直方圖與理論密度的最大差是 $0.0056$（每格寬 $0.167$）。
 
 **正規化流（normalizing flow）**（記憶）：用一連串可逆的變換把簡單的分布（如標準常態）變成複雜的分布，對數密度是
 
@@ -188,17 +188,17 @@ $$
 
 ## 8. 動力系統：穩定性與線性化
 
-映射 $\mathbf{x}_{t+1}=F(\mathbf{x}_t)$ 在不動點 $\mathbf{x}^*$ 附近，行為由 $J=\partial F/\partial\mathbf{x}$ 的特徵值決定：
+映射 $\mathbf{x}_{t+1}=F(\mathbf{x}_t)$ 在不動點 $\mathbf{x}^{\ast}$ 附近，行為由 $J=\partial F/\partial\mathbf{x}$ 的特徵值決定：
 
-- 所有特徵值 $\lvert\lambda\rvert<1$：不動點吸引（穩定）。
-- 有任何特徵值 $\lvert\lambda\rvert>1$：不動點不穩定。全部大於 1 才是往外排斥；有大有小是鞍點，某些方向靠近、其餘方向跑掉。
+- 所有特徵值 $\lvert\lambda\rvert\lt1$：不動點吸引（穩定）。
+- 有任何特徵值 $\lvert\lambda\rvert\gt1$：不動點不穩定。全部大於 1 才是往外排斥；有大有小是鞍點，某些方向靠近、其餘方向跑掉。
 - 有特徵值剛好 $\lvert\lambda\rvert=1$ 而其餘都小於 1：只看 $J$ 判斷不出來，要看高階項（記憶）。
 - $\lvert\det J\rvert=\lvert\lambda_1\lambda_2\rvert$ 是每步的面積縮放倍率。
 
 **例：Hénon 映射**（已驗證）： $x'=1-ax^2+y$， $y'=bx$，取 $a=1.4$， $b=0.3$，雅可比矩陣是
 
 $$
-J=\begin{pmatrix}-2ax&1\\b&0\end{pmatrix}
+J=\begin{pmatrix}-2ax&1\cr b&0\end{pmatrix}
 $$
 
 結果：
@@ -212,7 +212,7 @@ $$
 
 一個特徵值在單位圓內、一個在外，所以不動點是鞍點，不穩定；每步面積縮成 $0.3$ 倍，所以吸引子的面積是 0。面積是 0 不代表就是碎形（一條普通曲線的面積也是 0）；它是碎形是另外的已知結果（記憶）。
 
-**一維的特例：Collatz**。Collatz 映射 $T$ 在實數軸上的導數就是 $1\times1$ 的雅可比矩陣：偶數分支的斜率是 $\frac12$，奇數分支是 $\frac32$。長度 $k$、含 $s$ 個奇數步的循環，其乘數 $\lambda=3^s/2^k$ 就是 $T^k$ 在週期點的導數。五個已知的整數循環是 $\frac12,\ \frac32,\ \frac34,\ \frac98,\ \frac{2187}{2048}$， $\lvert\lambda\rvert<1$ 的吸引，其餘排斥（已驗證，見 [`Collatz-Functions.md` §3.19](Collatz-Functions.md#319-selberg-跡公式)）。
+**一維的特例：Collatz**。Collatz 映射 $T$ 在實數軸上的導數就是 $1\times1$ 的雅可比矩陣：偶數分支的斜率是 $\frac12$，奇數分支是 $\frac32$。長度 $k$、含 $s$ 個奇數步的循環，其乘數 $\lambda=3^s/2^k$ 就是 $T^k$ 在週期點的導數。五個已知的整數循環是 $\frac12,\ \frac32,\ \frac34,\ \frac98,\ \frac{2187}{2048}$， $\lvert\lambda\rvert\lt1$ 的吸引，其餘排斥（已驗證，見 [`Collatz-Functions.md` §3.19](Collatz-Functions.md#319-selberg-跡公式)）。
 
 ![Hénon 映射的不動點與拉開、收攏的方向；特徵值的三種情況；Collatz 循環的乘數](figures/jacobian-dynamics.svg)
 

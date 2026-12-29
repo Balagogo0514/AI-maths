@@ -32,13 +32,13 @@ $$\min_{P\ge 0}\ \sum_{ij}P_{ij}C_{ij},\qquad \sum_j P_{ij}=a_i,\quad \sum_i P_{
 
 ## 3. 加上熵
 
-直接解線性規劃較慢，而且最佳解會隨成本突然跳動，不好微分。改成加一項熵，鼓勵分散（ $\varepsilon>0$ 控制強度）：
+直接解線性規劃較慢，而且最佳解會隨成本突然跳動，不好微分。改成加一項熵，鼓勵分散（ $\varepsilon\gt0$ 控制強度）：
 
 $$\min_P\ \sum_{ij}P_{ij}C_{ij}+\varepsilon\sum_{ij}P_{ij}\log P_{ij}$$
 
 限制條件不變。對每個 $P_{ij}$ 微分，並用 $f_i$、 $g_j$ 當列與欄限制的乘數，得到 $C_{ij}+\varepsilon(\log P_{ij}+1)-f_i-g_j=0$，所以解一定長這樣：
 
-$$P_{ij}=u_i\,K_{ij}\,v_j,\qquad K_{ij}=e^{-C_{ij}/\varepsilon}$$
+$$P_{ij}=u_i\thinspace K_{ij}\thinspace v_j,\qquad K_{ij}=e^{-C_{ij}/\varepsilon}$$
 
 目標函數嚴格凸，所以最佳解只有一個，記為 $P^{\ast}$。原本 $n\times m$ 個未知數，現在只剩 $u$ 和 $v$。
 
@@ -66,7 +66,7 @@ $$P_{ij}=u_i\,K_{ij}\,v_j,\qquad K_{ij}=e^{-C_{ij}/\varepsilon}$$
 
 ## 5. 為什麼會收斂
 
-設目前的矩陣是 $P$，列總和是 $r_i$，修正列之後是 $P'_{ij}=P_{ij}\,a_i/r_i$。因為 $P^{\ast}$ 的列總和是 $a_i$：
+設目前的矩陣是 $P$，列總和是 $r_i$，修正列之後是 $P'_ {ij}=P_{ij}\thinspace a_i/r_i$。因為 $P^{\ast}$ 的列總和是 $a_i$：
 
 $$KL(P^{\ast}\Vert P)-KL(P^{\ast}\Vert P')=\sum_{ij}P^{\ast}_{ij}\log\frac{a_i}{r_i}=\sum_i a_i\log\frac{a_i}{r_i}=KL(a\Vert r)$$
 
@@ -119,8 +119,8 @@ $$\sum_i a_if_i+\sum_j b_jg_j-\varepsilon\sum_{ij}e^{(f_i+g_j-C_{ij})/\varepsilo
 
 **最佳值一定相等（強對偶）。** 設 $a$、 $b$ 都是正數，用 §3 的解 $P^{\ast}$ 就能證明：
 
-1. $P^{\ast}_{ij}\le 1$，所以 $f_i+g_j-C_{ij}=\varepsilon\log P^{\ast}_{ij}\le 0$，價格合法。
-2. 這組價格的收入是 $\sum_{ij}P^{\ast}_{ij}(f_i+g_j)=\sum_{ij}P^{\ast}_{ij}C_{ij}-\varepsilon H$，其中 $H$ 是 $P^{\ast}$ 的熵，不超過 $\log(nm)$。
+1. $P^{\ast}_ {ij}\le 1$，所以 $f_i+g_j-C_{ij}=\varepsilon\log P^{\ast}_ {ij}\le 0$，價格合法。
+2. 這組價格的收入是 $\sum_{ij}P^{\ast}_ {ij}(f_i+g_j)=\sum_{ij}P^{\ast}_ {ij}C_{ij}-\varepsilon H$，其中 $H$ 是 $P^{\ast}$ 的熵，不超過 $\log(nm)$。
 3. 運送成本不會低於最低成本，所以收入至少是「最低成本 $-\ \varepsilon\log(nm)$」，又不會超過最低成本。讓 $\varepsilon\to0$，兩邊就相等。
 
 **不用知道答案，也能知道離答案多遠。** 平均分配的 $n\times n$ 問題中，每次修正欄之後 $P_{ij}\le 1/n$，所以價格的總收入再加 $\varepsilon\log n$ 仍是合法的下界。100 組 $6\times6$ 的問題，跑 300 輪後和真正的最低成本比較（已驗證）：

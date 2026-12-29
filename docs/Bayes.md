@@ -57,7 +57,7 @@ $$
 
 ![貝氏定理 Venn 圖：事件 A 與 B 的交集 A∩B 即為條件機率的分子](figures/bayes-venn.svg)
 
-*圖：Venn 圖示意。 $P(A|B)$ 的分子是 $P(A\cap B)$（交集面積），分母是 $P(B)$（B 的全部面積）——也就是「在 B 確定發生的前提下，A 也發生的比例」。*
+<i>圖：Venn 圖示意。 $P(A|B)$ 的分子是 $P(A\cap B)$（交集面積），分母是 $P(B)$（B 的全部面積）——也就是「在 B 確定發生的前提下，A 也發生的比例」。</i>
 
 ![一個正方形代表所有信，深色是含有 free 的信，其中垃圾郵件佔 0.14、正常郵件佔 0.11](figures/bayes-spam-area.svg)
 
@@ -70,13 +70,13 @@ $$
 條件機率的定義是：
 
 $$
-P(A \mid B) = \frac{P(A \cap B)}{P(B)}, \qquad P(B) > 0
+P(A \mid B) = \frac{P(A \cap B)}{P(B)}, \qquad P(B) \gt 0
 $$
 
 同理，
 
 $$
-P(B \mid A) = \frac{P(A \cap B)}{P(A)}, \qquad P(A) > 0
+P(B \mid A) = \frac{P(A \cap B)}{P(A)}, \qquad P(A) \gt 0
 $$
 
 把第二式改寫為：

@@ -63,7 +63,7 @@ $$
 
 ## 3. 可測函數與「幾乎處處」
 
-若對每個實數 $t$，集合 $\lbrace x : f(x)>t\rbrace$ 都可測，就稱 $f$ 是**可測函數**。連續函數可測；可測函數的和、積、逐點極限也都可測（記憶）。最後一條是關鍵：**取極限不會跑出可測函數的範圍**，這正是 Riemann 可積函數做不到的。
+若對每個實數 $t$，集合 $\lbrace x : f(x)\gt t\rbrace$ 都可測，就稱 $f$ 是**可測函數**。連續函數可測；可測函數的和、積、逐點極限也都可測（記憶）。最後一條是關鍵：**取極限不會跑出可測函數的範圍**，這正是 Riemann 可積函數做不到的。
 
 某個性質只在測度 0 的集合上不成立，就說它**幾乎處處**（almost everywhere，a.e.）成立。Dirichlet 函數幾乎處處等於 0，所以在積分的眼中它就是 0。
 
@@ -71,19 +71,19 @@ $$
 
 ### 4.1 定義
 
-1. **簡單函數**：只取有限個值， $s=\sum_i a_i\mathbf 1_{A_i}$（ $a_i\ge0$），定義 $\int s\,dm=\sum_i a_i\,m(A_i)$。
-2. **非負可測函數**：取所有不超過 $f$ 的簡單函數，積分的上確界就是 $\int f\,dm$，允許是 $\infty$。
-3. **一般函數**：拆成正部與負部 $f=f^+-f^-$；兩邊的積分都有限時稱 $f$ **可積**，等價於 $\int\lvert f\rvert\,dm<\infty$。
+1. **簡單函數**：只取有限個值， $s=\sum_i a_i\mathbf 1_{A_i}$（ $a_i\ge0$），定義 $\int s\thinspace dm=\sum_i a_i\thinspace m(A_i)$。
+2. **非負可測函數**：取所有不超過 $f$ 的簡單函數，積分的上確界就是 $\int f\thinspace dm$，允許是 $\infty$。
+3. **一般函數**：拆成正部與負部 $f=f^+-f^-$；兩邊的積分都有限時稱 $f$ **可積**，等價於 $\int\lvert f\rvert\thinspace dm\lt\infty$。
 
 對非負的 $f$，它等於把每個高度「超過的地方」加起來（分層公式，記憶）：
 
 $$
-\int f\,dm=\int_0^\infty m(\lbrace f>t\rbrace)\,dt .
+\int f\thinspace dm=\int_0^\infty m(\lbrace f\gt t\rbrace)\thinspace dt .
 $$
 
 ![Riemann 切 x 軸、Lebesgue 切 y 軸，與可積性的對照](figures/ra-integral.svg)
 
-以 $f(x)=x^2$ 在 $[0,1]$ 為例， $m(\lbrace f>t\rbrace)=1-\sqrt t$。兩種切法都趨近 $1/3$（已驗證）：
+以 $f(x)=x^2$ 在 $[0,1]$ 為例， $m(\lbrace f\gt t\rbrace)=1-\sqrt t$。兩種切法都趨近 $1/3$（已驗證）：
 
 | 切的份數 | Riemann 下和（切 $x$） | Lebesgue（切 $y$） |
 |---|---|---|
@@ -105,7 +105,7 @@ Thomae 函數 $f(p/q)=1/q$（最簡分數）、無理數取 0，在每個有理�
 問題是下式何時成立：
 
 $$
-\lim_{n\to\infty}\int f_n\,dm=\int\lim_{n\to\infty}f_n\,dm .
+\lim_{n\to\infty}\int f_n\thinspace dm=\int\lim_{n\to\infty}f_n\thinspace dm .
 $$
 
 | 函數列（在 $(0,1)$ 上） | 逐點極限 | 積分 | 能交換嗎 |
@@ -121,7 +121,7 @@ $$
 三個標準工具（定理為記憶）：
 
 - **單調收斂定理**： $0\le f_1\le f_2\le\cdots$ 時一定可以交換（允許 $\infty$）。表中第三列就是例子。
-- **Fatou 引理**： $f_n\ge0$ 時 $\int\liminf f_n\le\liminf\int f_n$。尖刺的例子是 $0<1$：面積可能在極限中流失，但不會憑空增加。
+- **Fatou 引理**： $f_n\ge0$ 時 $\int\liminf f_n\le\liminf\int f_n$。尖刺的例子是 $0\lt1$：面積可能在極限中流失，但不會憑空增加。
 - **控制收斂定理**： $f_n\to f$ 幾乎處處成立，且存在**可積**的 $g$ 使 $\lvert f_n\rvert\le g$，就可以交換。
 
 $x^n$ 被 $g=1$ 罩住。尖刺罩不住：能罩住前 $N$ 個尖刺的最小函數，在 $(1/(N+1),1)$ 上的積分就是
@@ -158,13 +158,13 @@ $$
 在單位正方形上積分，先 $y$ 後 $x$ 得 $\pi/4$，先 $x$ 後 $y$ 得 $-\pi/4$（已驗證）。
 
 - **Tonelli**： $F\ge0$ 時，順序可以隨便換（允許 $\infty$）。
-- **Fubini**： $\iint\lvert F\rvert<\infty$ 時，順序可以換。
+- **Fubini**： $\iint\lvert F\rvert\lt\infty$ 時，順序可以換。
 
-這裡 $\lvert F\rvert$ 不可積：換成極座標，在 $\delta<r<1$ 的四分之一圓環上，積分是 $\ln(1/\delta)$（已驗證），隨 $\delta\to0$ 發散。實用的步驟是先用 Tonelli 對 $\lvert F\rvert$ 檢查，通過了再用 Fubini（定理為記憶）。
+這裡 $\lvert F\rvert$ 不可積：換成極座標，在 $\delta\lt r\lt1$ 的四分之一圓環上，積分是 $\ln(1/\delta)$（已驗證），隨 $\delta\to0$ 發散。實用的步驟是先用 Tonelli 對 $\lvert F\rvert$ 檢查，通過了再用 Fubini（定理為記憶）。
 
 ## 8. $L^p$ 空間
 
-$1\le p<\infty$ 時，令 $\lVert f\rVert_p=\bigl(\int\lvert f\rvert^p\,dm\bigr)^{1/p}$，有限者組成 $L^p$，幾乎處處相等的函數視為同一個。**Riesz–Fischer 定理**說 $L^p$ 是完備的（記憶）； $p=2$ 時它有內積，就是希爾伯特空間。
+$1\le p\lt\infty$ 時，令 $\lVert f\rVert_p=\bigl(\int\lvert f\rvert^p\thinspace dm\bigr)^{1/p}$，有限者組成 $L^p$，幾乎處處相等的函數視為同一個。**Riesz–Fischer 定理**說 $L^p$ 是完備的（記憶）； $p=2$ 時它有內積，就是希爾伯特空間。
 
 **為什麼要用 Lebesgue 積分才完備**：令 $g_m$ 是胖 Cantor 集第 $m$ 步剩下部分的指示函數。每個 $g_m$ 都是階梯函數，Riemann 可積；相鄰兩步的 $L^2$ 距離平方就是該步挖掉的長度，第 1→2 步是 0.125，第 11→12 步是 0.00012（已驗證），是柯西序列。它的極限是胖 Cantor 集的指示函數，不是 Riemann 可積，而且改動一個零測集也救不回來（後半句為記憶）。只收 Riemann 可積函數，這裡就是一個洞。
 
@@ -179,8 +179,8 @@ $1\le p<\infty$ 時，令 $\lVert f\rVert_p=\bigl(\int\lvert f\rvert^p\,dm\bigr)
 
 ## 9. 微分與積分互為逆運算嗎
 
-- **Lebesgue 微分定理**： $f$ 可積時， $F(x)=\int_a^x f\,dm$ 幾乎處處可微，且 $F'=f$ 幾乎處處成立（記憶）。
-- **反方向會出事**：Cantor 函數（魔鬼階梯）連續、遞增，從 0 升到 1；它在每個被挖掉的區間上是常數，而那些區間的總長是 1，所以導數幾乎處處是 0。於是 $\int_0^1F'\,dm=0\ne1=F(1)-F(0)$。
+- **Lebesgue 微分定理**： $f$ 可積時， $F(x)=\int_a^x f\thinspace dm$ 幾乎處處可微，且 $F'=f$ 幾乎處處成立（記憶）。
+- **反方向會出事**：Cantor 函數（魔鬼階梯）連續、遞增，從 0 升到 1；它在每個被挖掉的區間上是常數，而那些區間的總長是 1，所以導數幾乎處處是 0。於是 $\int_0^1F'\thinspace dm=0\ne1=F(1)-F(0)$。
 - **修正**：牛頓–萊布尼茲公式成立的正確條件是 $F$ **絕對連續**，不是「連續且幾乎處處可微」（記憶）。
 
 第 20 步時，Cantor 函數的全部上升 1，都擠在總長 0.0003 的 $2^{20}$ 段裡（已驗證）。
@@ -206,7 +206,7 @@ $1\le p<\infty$ 時，令 $\lVert f\rVert_p=\bigl(\int\lvert f\rvert^p\,dm\bigr)
 |---|---|
 | 空間、可測集、測度 | 樣本空間、事件、機率 |
 | 可測函數 $f$ | 隨機變數 $X$ |
-| 積分 $\int f\,dm$ | 期望值 $E[X]$ |
+| 積分 $\int f\thinspace dm$ | 期望值 $E[X]$ |
 | 幾乎處處 | 幾乎必然（機率 1） |
 | 依測度收斂 | 依機率收斂 |
 
@@ -217,7 +217,7 @@ $1\le p<\infty$ 時，令 $\lVert f\rVert_p=\bigl(\int\lvert f\rvert^p\,dm\bigr)
 **一個公式同時處理離散與連續。** $X\ge0$ 時，§4.1 的分層公式就是
 
 $$
-E[X]=\int_0^\infty P(X>t)\,dt .
+E[X]=\int_0^\infty P(X\gt t)\thinspace dt .
 $$
 
 - **混合型**：壽命是平均 1 的指數分布，但只觀察到時間 1。它在 $t=1$ 有單點機率 $e^{-1}$，其餘部分有密度；上式直接給出 $1-e^{-1}\approx0.632$，與分段計算相同（已驗證）。

@@ -18,17 +18,17 @@
 $$
 x=
 \begin{pmatrix}
-x_1 \\
-x_2 \\
-\vdots \\
+x_1 \cr
+x_2 \cr
+\vdots \cr
 x_n
 \end{pmatrix},
 \qquad
 y=
 \begin{pmatrix}
-y_1 \\
-y_2 \\
-\vdots \\
+y_1 \cr
+y_2 \cr
+\vdots \cr
 y_n
 \end{pmatrix}
 $$
@@ -47,9 +47,9 @@ $$
 $$
 xy^\top
 = \begin{pmatrix}
-x_1 \\
-x_2 \\
-\vdots \\
+x_1 \cr
+x_2 \cr
+\vdots \cr
 x_n
 \end{pmatrix}
 \begin{pmatrix}
@@ -62,9 +62,9 @@ $$
 $$
 xy^\top=
 \begin{pmatrix}
-x_1y_1 & x_1y_2 & \cdots & x_1y_n \\
-x_2y_1 & x_2y_2 & \cdots & x_2y_n \\
-\vdots & \vdots & \ddots & \vdots \\
+x_1y_1 & x_1y_2 & \cdots & x_1y_n \cr
+x_2y_1 & x_2y_2 & \cdots & x_2y_n \cr
+\vdots & \vdots & \ddots & \vdots \cr
 x_ny_1 & x_ny_2 & \cdots & x_ny_n
 \end{pmatrix}
 $$
@@ -93,9 +93,9 @@ $$
 $$
 x=
 \begin{pmatrix}
-x_1 \\
-x_2 \\
-\vdots \\
+x_1 \cr
+x_2 \cr
+\vdots \cr
 x_m
 \end{pmatrix}
 $$
@@ -127,13 +127,13 @@ $$
 $$
 x=
 \begin{pmatrix}
-1 \\
+1 \cr
 2
 \end{pmatrix},
 \qquad
 y=
 \begin{pmatrix}
-3 \\
+3 \cr
 4
 \end{pmatrix}
 $$
@@ -149,14 +149,14 @@ $$
 $$
 xy^\top=
 \begin{pmatrix}
-1 \\
+1 \cr
 2
 \end{pmatrix}
 \begin{pmatrix}
 3 & 4
 \end{pmatrix}
 = \begin{pmatrix}
-3 & 4 \\
+3 & 4 \cr
 6 & 8
 \end{pmatrix}
 $$
@@ -180,16 +180,16 @@ $$
 在歐氏空間中，內積也可以寫成
 
 $$
-x^\top y = \|x\|\,\|y\|\cos\theta
+x^\top y = \Vert x\Vert\thinspace\Vert y\Vert\cos\theta
 $$
 
 其中 $\theta$ 是兩個向量之間的夾角。
 
 因此：
 
-- 若 $x^\top y > 0$，表示夾角小於 $90^\circ$，方向大致一致
+- 若 $x^\top y \gt 0$，表示夾角小於 $90^\circ$，方向大致一致
 - 若 $x^\top y = 0$，表示兩向量正交
-- 若 $x^\top y < 0$，表示夾角大於 $90^\circ$，方向相反成分較強
+- 若 $x^\top y \lt 0$，表示夾角大於 $90^\circ$，方向相反成分較強
 
 所以內積不是單純的乘法，而是一種衡量「方向一致程度」的量。
 
@@ -205,11 +205,11 @@ $$
 
 ### 3.3 投影觀點
 
-若要把 `x` 投影到 `y` 的方向上，投影向量和內積有直接關係（帶正負號的投影長度是 $x^\top y/\|y\|$）：
+若要把 `x` 投影到 `y` 的方向上，投影向量和內積有直接關係（帶正負號的投影長度是 $x^\top y/\Vert y\Vert$）：
 
 $$
 \text{proj}_{y}(x)
-= \frac{x^\top y}{\|y\|^2}y
+= \frac{x^\top y}{\Vert y\Vert^2}y
 $$
 
 這說明內積會抽出 `x` 在 `y` 方向上的有效成分。
@@ -226,7 +226,7 @@ $$
 若再做長度正規化，就得到 cosine similarity：
 
 $$
-\cos\theta=\frac{x^\top y}{\|x\|\|y\|}
+\cos\theta=\frac{x^\top y}{\Vert x\Vert\Vert y\Vert}
 $$
 
 這在 embedding 相似度、文件檢索與推薦系統中非常常見。
@@ -258,8 +258,8 @@ $$
 $$
 xy^\top=
 \begin{pmatrix}
-\vert & \vert &  & \vert \\
-y_1x & y_2x & \cdots & y_nx \\
+\vert & \vert &  & \vert \cr
+y_1x & y_2x & \cdots & y_nx \cr
 \vert & \vert &  & \vert
 \end{pmatrix}
 $$
@@ -372,7 +372,7 @@ $$
 
 ![矩陣線性變換示例：原始方格與經過 2×2 矩陣 A=[[1.5,0.5],[0.3,1.2]] 後的變形方格對比](figures/matrix-transform.svg)
 
-*圖：上為原始正交方格，下為經矩陣 $A$ 變換後的平行四邊形方格。基底向量 $\mathbf{e}_1$（橘）變為 $A$ 的第一欄， $\mathbf{e}_2$（藍綠）變為第二欄；原始單位正方形變成平行四邊形，面積縮放倍數等於 $|\det A|$。*
+<i>圖：上為原始正交方格，下為經矩陣 $A$ 變換後的平行四邊形方格。基底向量 $\mathbf{e}_1$（橘）變為 $A$ 的第一欄， $\mathbf{e}_2$（藍綠）變為第二欄；原始單位正方形變成平行四邊形，面積縮放倍數等於 $|\det A|$。</i>
 
 矩陣乘法其實同時包含內積與外積兩種觀點。
 
@@ -387,7 +387,7 @@ $$
 則乘積 `AB` 的第 `i,j` 個元素為
 
 $$
-(AB)_{ij} = \sum_{k=1}^n A_{ik}B_{kj}
+(AB)_ {ij} = \sum_{k=1}^n A_{ik}B_{kj}
 $$
 
 這就是：
@@ -446,7 +446,7 @@ $$
 或
 
 $$
-\frac{q^\top d}{\|q\|\|d\|}
+\frac{q^\top d}{\Vert q\Vert\Vert d\Vert}
 $$
 
 這時我們只想得到一個分數，用來排序候選項，因此內積非常合適。
@@ -588,12 +588,12 @@ $$
 
 $$
 \begin{pmatrix}
-1 \\
+1 \cr
 0
 \end{pmatrix},
 \qquad
 \begin{pmatrix}
-0 \\
+0 \cr
 1
 \end{pmatrix}
 $$
@@ -605,16 +605,16 @@ $$
 $$
 c_1
 \begin{pmatrix}
-1 \\
+1 \cr
 0
 \end{pmatrix} +
 c_2
 \begin{pmatrix}
-0 \\
+0 \cr
 1
 \end{pmatrix}
 = \begin{pmatrix}
-0 \\
+0 \cr
 0
 \end{pmatrix}
 $$
@@ -631,12 +631,12 @@ $$
 
 $$
 \begin{pmatrix}
-1 \\
+1 \cr
 2
 \end{pmatrix},
 \qquad
 \begin{pmatrix}
-2 \\
+2 \cr
 4
 \end{pmatrix}
 $$
@@ -648,15 +648,15 @@ $$
 $$
 2
 \begin{pmatrix}
-1 \\
+1 \cr
 2
 \end{pmatrix} -
 \begin{pmatrix}
-2 \\
+2 \cr
 4
 \end{pmatrix}
 = \begin{pmatrix}
-0 \\
+0 \cr
 0
 \end{pmatrix}
 $$
@@ -691,8 +691,8 @@ $$
 
 $$
 \begin{cases}
-x+y+z=6 \\
-2x-y+z=3 \\
+x+y+z=6 \cr
+2x-y+z=3 \cr
 x+2y-z=2
 \end{cases}
 $$
@@ -777,8 +777,8 @@ pivot 很重要，因為它告訴我們：
 $$
 \left[
 \begin{array}{ccc|c}
-1 & 1 & 1 & 6 \\
-2 & -1 & 1 & 3 \\
+1 & 1 & 1 & 6 \cr
+2 & -1 & 1 & 3 \cr
 1 & 2 & -1 & 2
 \end{array}
 \right]
@@ -796,8 +796,8 @@ $$
 $$
 \left[
 \begin{array}{ccc|c}
-1 & 1 & 1 & 6 \\
-0 & -3 & -1 & -9 \\
+1 & 1 & 1 & 6 \cr
+0 & -3 & -1 & -9 \cr
 0 & 1 & -2 & -4
 \end{array}
 \right]
@@ -808,8 +808,8 @@ $$
 $$
 \left[
 \begin{array}{ccc|c}
-1 & 1 & 1 & 6 \\
-0 & 1 & -2 & -4 \\
+1 & 1 & 1 & 6 \cr
+0 & 1 & -2 & -4 \cr
 0 & -3 & -1 & -9
 \end{array}
 \right]
@@ -826,8 +826,8 @@ $$
 $$
 \left[
 \begin{array}{ccc|c}
-1 & 1 & 1 & 6 \\
-0 & 1 & -2 & -4 \\
+1 & 1 & 1 & 6 \cr
+0 & 1 & -2 & -4 \cr
 0 & 0 & -7 & -21
 \end{array}
 \right]
@@ -872,8 +872,8 @@ $$
 $$
 A=
 \begin{pmatrix}
-\vert & \vert &  & \vert \\
-v_1 & v_2 & \cdots & v_n \\
+\vert & \vert &  & \vert \cr
+v_1 & v_2 & \cdots & v_n \cr
 \vert & \vert &  & \vert
 \end{pmatrix}
 $$
@@ -896,12 +896,12 @@ $$
 $$
 A=
 \begin{pmatrix}
-1 & 2 \\
+1 & 2 \cr
 2 & 4
 \end{pmatrix}
 \quad \longrightarrow \quad
 \begin{pmatrix}
-1 & 2 \\
+1 & 2 \cr
 0 & 0
 \end{pmatrix}
 $$
@@ -1182,7 +1182,7 @@ $$
 $$
 A=
 \begin{pmatrix}
-a & b \\
+a & b \cr
 c & d
 \end{pmatrix}
 $$
@@ -1202,8 +1202,8 @@ $$
 $$
 A=
 \begin{pmatrix}
-a & b & c \\
-d & e & f \\
+a & b & c \cr
+d & e & f \cr
 g & h & i
 \end{pmatrix}
 $$
@@ -1271,9 +1271,9 @@ $$
 $$
 U=
 \begin{pmatrix}
-u_{11} & * & \cdots & * \\
-0 & u_{22} & \cdots & * \\
-\vdots & \vdots & \ddots & \vdots \\
+u_{11} & \ast & \cdots & \ast \cr
+0 & u_{22} & \cdots & \ast \cr
+\vdots & \vdots & \ddots & \vdots \cr
 0 & 0 & \cdots & u_{nn}
 \end{pmatrix}
 $$
@@ -1303,8 +1303,8 @@ $$
 若矩陣 $A$ 代表一個線性變換，那麼：
 
 - $|\det(A)|$ 表示面積或體積被放大多少倍
-- $\det(A) > 0$ 表示方向沒有翻轉
-- $\det(A) < 0$ 表示方向翻轉了
+- $\det(A) \gt 0$ 表示方向沒有翻轉
+- $\det(A) \lt 0$ 表示方向翻轉了
 - $\det(A) = 0$ 表示空間被壓扁到更低維，資訊遺失
 
 例如在二維平面中，一個單位正方形經過矩陣 $A$ 作用後，會變成一個平行四邊形，而它的面積就是
@@ -1400,7 +1400,7 @@ $$
 
 | 矩陣 | 行列式 | 條件數 | 實際情況 |
 |---|---|---|---|
-| $0.1\,I$（100 維） | $10^{-100}$ | 1 | 非常好解，只是整體縮小 |
+| $0.1\thinspace I$（100 維） | $10^{-100}$ | 1 | 非常好解，只是整體縮小 |
 | 對角線 $10^{8},10^{-8}$ | 1 | $10^{16}$ | 幾乎不可逆 |
 
 要衡量接近程度，用 [奇異值分解 §5](SVD.md#5-重要指標) 的條件數。
@@ -1553,7 +1553,7 @@ $$
 A_k=\sum_{r=1}^{k}\sigma_r u_r v_r^\top
 $$
 
-這是矩陣的 rank-$k$ 近似。  
+這是矩陣的 rank-$`k`$ 近似。  
 它保留最重要的結構，丟掉較小的細節與噪聲。
 
 這也是為什麼 SVD 和低秩近似幾乎總是一起出現：  

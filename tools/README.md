@@ -37,13 +37,13 @@ bash tools/check/run.sh        # 第一次會自動 npm install（mathjax-full�
 | `check/linkify.py` | 把文字參考 `` `X.md` §N.M `` 轉成可點連結；不加參數是乾跑（理想結果為「改動檔案 {}」），加 `apply` 才寫回；內建「移除連結後文字必須完全相同」的安全檢查 |
 | `check/lint.py` | 檢查 GitHub 上容易渲染失敗的寫法：`\operatorname`、`\text{}` 內有中文（僅提示）、非 ASCII 字元後緊接 `$`、獨立公式行首為 `=`/`+`/`-`、表格被切斷或格數不符，以及 SVG 是否為合法 XML；`python3 tools/check/lint.py docs/X.md` 只查該筆記與它引用的圖，新筆記應為 0 |
 | `check/blocks.py` | 用 GitHub 的 Markdown 解析器 cmark-gfm（`pip install cmarkgfm`）檢查每個 `$$` 獨立公式是否整段留在同一個段落或清單項目裡，沒有被切成標題、清單、引用；只驗證區塊結構，不含之後的數學式渲染 |
-| `check/shot.js` | 把 SVG 截成 PNG 目視檢查（需全域 playwright：`NODE_PATH=$(npm root -g) node tools/check/shot.js <絕對路徑.svg> out.png 840 <高>`） |
-| `figlib.py` | 圖示函式庫（寬 820 的垂直堆疊 SVG：`F`、`Plot`、色彩常數）；在產生腳本裡 `from figlib import *`（需 numpy），輸出到 `docs/figures/` |
+| `check/shot.js` | 把 SVG 截成 PNG 目視檢查（需全域 playwright：`NODE_PATH=$(npm root -g) node tools/check/shot.js \lt 絕對路徑.svg\gt out.png 840 \lt 高\gt`） |
+| `figlib.py` | 圖示函式庫（寬 820 的垂直堆疊 SVG：`F`、`Plot`、色彩常數）；在產生腳本裡 `from figlib import \ast`（需 numpy），輸出到 `docs/figures/` |
 
 `run.sh` 的結果：MathJax 與連結任何一項失敗就以非 0 結束；`lint.py` 在全庫模式只列統計。截至 2026-12，全庫 `lint.py` 為 0 個問題，新筆記請單獨跑 `lint.py docs/X.md`，應維持 0。幾件相關問題的處理結果：
 
-- **6 張 SVG 不是合法 XML**（文字裡的裸 `&`、`<`，與重複的 `font-family` 屬性）：已修好，現在全部合法。
-- **獨立公式行首為 `=`/`+`/`-`**：用 cmark-gfm 驗證，1222 個 `$$` 區塊沒有任何一個被切開，是誤報；`lint.py` 現在只檢查真正會中斷段落的寫法（整行只有 `=` 或 `-`、以「- 」「+ 」開頭等），全庫 0 處。
+- \ast\ast6 張 SVG 不是合法 XML\ast\ast（文字裡的裸 `&`、`\lt`，與重複的 `font-family` 屬性）：已修好，現在全部合法。
+- \ast\ast 獨立公式行首為 `=`/`+`/`-`\ast\ast：用 cmark-gfm 驗證，1222 個 `$$` 區塊沒有任何一個被切開，是誤報；`lint.py` 現在只檢查真正會中斷段落的寫法（整行只有 `=` 或 `-`、以「- 」「+ 」開頭等），全庫 0 處。
 - **表格被切斷**：在表格中間插入空行或文字，後面的列會掉到表外，其他檢查都抓不到，所以由 `lint.py` 檢查；連同文字緊貼表格、格數不符一起查，全庫模式也會印出檔名與行號。
 - **`\text{中文}`**（約 148 處）：用 mathjax-full 以 SVG 輸出實測，`\sqrt{\text{最大質因數}}`、`\underbrace{x+y}_{\text{總和}}` 等都能正常渲染並顯示中文（本站與 Artifact 用的就是這個引擎）；GitHub 上是否有問題沒有辦法在這裡驗證，所以只當「提示」、不批次修改。
 
@@ -153,7 +153,7 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/losses.py` 重算 [損失函數](../docs/Loss-Function.md) 圖中的數字：離群值對最佳猜測的影響、交叉熵與 MSE 的梯度和步數、溢位門檻、Focal Loss 的占比、交叉熵拆成熵加 KL、label smoothing 的最低點、損失與準確率不一致的例子。只需要 numpy，不到 1 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
-`python3 tools/basics/series.py` 重算 [泰勒展開](../docs/Taylor.md) 與 [傅立葉級數](../docs/Fourier-Series.md) 圖中的數字：各階誤差與拉格朗日上限、$e^{-20}$ 的捨入誤差、正交性、Gibbs 過衝、能量占比、Dirichlet kernel。只需要 numpy，約 1 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
+`python3 tools/basics/series.py` 重算 [泰勒展開](../docs/Taylor.md) 與 [傅立葉級數](../docs/Fourier-Series.md) 圖中的數字：各階誤差與拉格朗日上限、 $e^{-20}$ 的捨入誤差、正交性、Gibbs 過衝、能量占比、Dirichlet kernel。只需要 numpy，約 1 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
 `python3 tools/basics/convex.py` 重算 [凸優化](../docs/Convex-Optimization.md) 標「已驗證」的敘述：凸性抽樣、步長門檻、四種方法的步數、最壞例子與下界、重球法繞圈、牛頓法、LASSO、注水與線性規劃的影子價格、對偶間隙、SVM、SGD 的誤差地板、Adam 反例、鞍點。需要 numpy、scipy，約 3 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 

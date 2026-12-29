@@ -141,7 +141,7 @@ $$
 w\leftarrow w+\alpha(\gamma\cdot2w-w)=\big(1+\alpha(2\gamma-1)\big)w.
 $$
 
-$\gamma>\frac12$ 時，括號大於 1， $w$ 就**發散**。∎ 已驗證： $\alpha=0.1$、從 1 出發走 100 步， $\gamma=0.4$ 時是 0.13， $\gamma=0.9$ 時是 **2,200**。
+$\gamma\gt\frac12$ 時，括號大於 1， $w$ 就**發散**。∎ 已驗證： $\alpha=0.1$、從 1 出發走 100 步， $\gamma=0.4$ 時是 0.13， $\gamma=0.9$ 時是 **2,200**。
 
 三個成分是：**函數近似、自舉、離策略**，Sutton 與 Barto 稱為**致命三角**（搜尋：[Sutton 的投影片](https://web.stanford.edu/class/cme241/lecture_slides/rich_sutton_slides/26-offpolicy.pdf)）。三者同時出現時沒有保證，但也不是一定發散。DQN 用延遲更新的目標網路等技巧來緩和（記憶）。
 

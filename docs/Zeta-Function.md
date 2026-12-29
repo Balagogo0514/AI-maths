@@ -26,7 +26,7 @@ zeta 函數 $\zeta(s)$ 是把所有正整數的 $s$ 次方倒數加起來的函�
 - 這個級數在 $s$ 的實部大於 1 時收斂； $s=1$ 是調和級數，會發散。
 - 它有一個奇妙的性質：左邊只用整數，右邊只用質數（Euler 乘積），兩邊相等。這就是整數與質數之間的橋。
 - 原級數只在實部大於 1 時有意義，但 $\zeta(s)$ 這個名字指的是它延拓後的整個函數；它的零點決定質數的分布，黎曼猜想就是談這些零點。
-- Euler 乘積讓質數進入 ζ，但質數定理還需要延拓與「 $\mathrm{Re}\,s=1$ 上沒有零點」，不是乘積自己就能得到（§3.4）。
+- Euler 乘積讓質數進入 ζ，但質數定理還需要延拓與「 $\mathrm{Re}\thinspace s=1$ 上沒有零點」，不是乘積自己就能得到（§3.4）。
 - 「 $1+2+3+\cdots=-1/12$」是常見誤解：那是延拓後 $\zeta(-1)$ 的值，不是發散級數的和。
 
 ---
@@ -88,7 +88,7 @@ $s=1$ 時就是 $\sum 1/n$，發散，但像對數一樣緩慢：
 ## 3. Euler 乘積：整數與質數的橋
 
 $$
-\zeta(s)=\prod_{p\ \text{prime}}\frac{1}{1-p^{-s}}\qquad(\mathrm{Re}\,s>1)
+\zeta(s)=\prod_{p\ \text{prime}}\frac{1}{1-p^{-s}}\qquad(\mathrm{Re}\thinspace s\gt1)
 $$
 
 左邊只用整數，右邊只用質數。這來自算術基本定理：每個整數有唯一的質因數分解（記憶）。
@@ -133,7 +133,7 @@ $$
 
 ### 3.4 Euler 乘積與質數定理
 
-Euler 乘積把整數的級數變成質數的乘積，讓質數的資訊進入 ζ 函數；質數定理（PNT）則要用延拓後的 ζ 函數，加上 $\mathrm{Re}\,s=1$ 上沒有零點才能證出來。Euler 乘積是起點，但單靠它不夠，因為它只在 $\mathrm{Re}\,s>1$ 收斂，而質數定理要一路走到 $\mathrm{Re}\,s=1$ 的邊界。
+Euler 乘積把整數的級數變成質數的乘積，讓質數的資訊進入 ζ 函數；質數定理（PNT）則要用延拓後的 ζ 函數，加上 $\mathrm{Re}\thinspace s=1$ 上沒有零點才能證出來。Euler 乘積是起點，但單靠它不夠，因為它只在 $\mathrm{Re}\thinspace s\gt1$ 收斂，而質數定理要一路走到 $\mathrm{Re}\thinspace s=1$ 的邊界。
 
 ![從 Euler 乘積到質數定理的五步；三種比值走向 1；質數倒數和沒有上限；質數定理與黎曼猜想的要求](figures/zf-pnt.svg)
 
@@ -141,14 +141,14 @@ Euler 乘積把整數的級數變成質數的乘積，讓質數的資訊進入 �
 
 | 步驟 | 內容 |
 |---|---|
-| ① Euler 乘積 | $\zeta(s)=\prod_p(1-p^{-s})^{-1}$（ $\mathrm{Re}\,s>1$） |
+| ① Euler 乘積 | $\zeta(s)=\prod_p(1-p^{-s})^{-1}$（ $\mathrm{Re}\thinspace s\gt1$） |
 | ② 取對數導數 | $-\dfrac{\zeta'(s)}{\zeta(s)}=\sum_{n\ge1}\dfrac{\Lambda(n)}{n^{s}}$，其中 $\Lambda(p^k)=\ln p$，其他為 0 |
 | ③ Chebyshev 函數 | $\psi(x)=\sum_{n\le x}\Lambda(n)$，PNT 等價於 $\psi(x)\sim x$ |
 | ④ 用複積分取回 $\psi(x)$ | 把 $-\zeta'/\zeta$ 乘上 $x^s/s$ 沿一條直線積分（Perron 公式） |
 | ⑤ 往左移動積分線 | 越過 $s=1$ 的極點得到主項 $x$；剩下的誤差由零點決定 |
-| ⑥ 關鍵 | 需要 ζ 在 $\mathrm{Re}\,s=1$ 上沒有零點，才能保證誤差是 $o(x)$（Hadamard 與 de la Vallée Poussin，1896） |
+| ⑥ 關鍵 | 需要 ζ 在 $\mathrm{Re}\thinspace s=1$ 上沒有零點，才能保證誤差是 $o(x)$（Hadamard 與 de la Vallée Poussin，1896） |
 
-Euler 乘積只做了前兩步：它讓 ζ 與質數連結，但後面幾步（移動積分線、極點、零點）都需要 ζ 延拓到 $\mathrm{Re}\,s\le1$。
+Euler 乘積只做了前兩步：它讓 ζ 與質數連結，但後面幾步（移動積分線、極點、零點）都需要 ζ 延拓到 $\mathrm{Re}\thinspace s\le1$。
 
 **驗證一：Euler 乘積確實把質數放進 ζ（已驗證）**
 
@@ -190,19 +190,19 @@ Euler 乘積只做了前兩步：它讓 ζ 與質數連結，但後面幾步（�
 
 （ $M=0.2615\ldots$ 是 Mertens 常數，我用的是記憶中的值； $\gamma=0.5772\ldots$。）兩組估計隨 $x$ 增大吻合得越來越好。這些只用到 $s=1$ 附近的行為，不需要零點。另外 $(s-1)\zeta(s)\to1$： $s-1=0.1,0.01,0.001$ 時分別為 1.058445、1.005779、1.000577（已驗證），這就是 ζ 在 $s=1$ 的簡單極點，也是 $\psi(x)$ 主項 $x$ 的來源。
 
-但這些都不是質數定理：它們只告訴我們 $\sum1/p$ 發散、質數很多，卻沒有說 $\pi(x)\sim x/\ln x$。要證明這個，必須知道 ζ 在 $\mathrm{Re}\,s=1$ 的行為。
+但這些都不是質數定理：它們只告訴我們 $\sum1/p$ 發散、質數很多，卻沒有說 $\pi(x)\sim x/\ln x$。要證明這個，必須知道 ζ 在 $\mathrm{Re}\thinspace s=1$ 的行為。
 
-**關鍵缺口： $\mathrm{Re}\,s=1$ 上沒有零點**
+**關鍵缺口： $\mathrm{Re}\thinspace s=1$ 上沒有零點**
 
-PNT 等價於「 $\zeta(1+it)\neq0$ 對所有實數 $t$ 成立」（記憶：標準結果）。這需要兩件事：ζ 延拓到 $\mathrm{Re}\,s=1$（Euler 乘積在邊界上失效，要用延拓）；以及證明這條線上沒有零點（de la Vallée Poussin 的方法，記憶）。我在 $t\in[0.5,100]$ 取 4000 個點， $|\zeta(1+it)|$ 的最小值是 0.3261（在 $t\approx14.11$，見 [`Analytic-Continuation.md` §5.8](Analytic-Continuation.md#58-與黎曼猜想的關係)，已驗證）；離 0 很遠，與「這條線上無零點」一致，但這只是取樣，不是證明。
+PNT 等價於「 $\zeta(1+it)\neq0$ 對所有實數 $t$ 成立」（記憶：標準結果）。這需要兩件事：ζ 延拓到 $\mathrm{Re}\thinspace s=1$（Euler 乘積在邊界上失效，要用延拓）；以及證明這條線上沒有零點（de la Vallée Poussin 的方法，記憶）。我在 $t\in[0.5,100]$ 取 4000 個點， $|\zeta(1+it)|$ 的最小值是 0.3261（在 $t\approx14.11$，見 [`Analytic-Continuation.md` §5.8](Analytic-Continuation.md#58-與黎曼猜想的關係)，已驗證）；離 0 很遠，與「這條線上無零點」一致，但這只是取樣，不是證明。
 
 **與黎曼猜想的關係**
 
 | 結論 | 需要什麼 | 誤差項（記憶） |
 |---|---|---|
-| 質數定理 $\psi(x)\sim x$ | $\mathrm{Re}\,s=1$ 上沒有零點 | $o(x)$ |
-| 更精確的誤差 | 零點離 $\mathrm{Re}\,s=1$ 有多遠 | 與零點位置有關 |
-| 黎曼猜想 | 所有非平凡零點的 $\mathrm{Re}\,s=\frac12$ | $\psi(x)-x=O(\sqrt{x}\log^2x)$ |
+| 質數定理 $\psi(x)\sim x$ | $\mathrm{Re}\thinspace s=1$ 上沒有零點 | $o(x)$ |
+| 更精確的誤差 | 零點離 $\mathrm{Re}\thinspace s=1$ 有多遠 | 與零點位置有關 |
+| 黎曼猜想 | 所有非平凡零點的 $\mathrm{Re}\thinspace s=\frac12$ | $\psi(x)-x=O(\sqrt{x}\log^2x)$ |
 
 PNT 只要求零點不在最右邊的線上；黎曼猜想要求它們全在中間那條線上，這是強得多的陳述。
 
@@ -210,11 +210,11 @@ PNT 只要求零點不在最右邊的線上；黎曼猜想要求它們全在中�
 
 | 說法 | 實際 |
 |---|---|
-| 「Euler 乘積就證明了質數定理」 | 它只在 $\mathrm{Re}\,s>1$ 收斂；PNT 要用延拓與 $\mathrm{Re}\,s=1$ 上無零點 |
-| 「PNT 要用黎曼猜想」 | 不需要；只要 $\mathrm{Re}\,s=1$ 無零點；黎曼猜想給的是更好的誤差 |
+| 「Euler 乘積就證明了質數定理」 | 它只在 $\mathrm{Re}\thinspace s\gt1$ 收斂；PNT 要用延拓與 $\mathrm{Re}\thinspace s=1$ 上無零點 |
+| 「PNT 要用黎曼猜想」 | 不需要；只要 $\mathrm{Re}\thinspace s=1$ 無零點；黎曼猜想給的是更好的誤差 |
 | 「 $\pi(x)\approx x/\ln x$ 很準」 | $10^6$ 時偏差約 8%； $\mathrm{li}(x)$ 準得多（已驗證） |
 
-未涵蓋：Perron 公式、移動積分線、de la Vallée Poussin 的證明、PNT 與「 $\mathrm{Re}\,s=1$ 無零點」的等價性，都是記憶中的標準結果，沒有核對證明；數值驗證只到 $10^7$，不是證明；Mertens 常數與 Chebyshev 的界用的是記憶中的值；沒有討論基本證明（Erdős–Selberg，不用複分析）、Tauberian 方法（Wiener–Ikehara）、Dirichlet 定理與算術級數中的質數。
+未涵蓋：Perron 公式、移動積分線、de la Vallée Poussin 的證明、PNT 與「 $\mathrm{Re}\thinspace s=1$ 無零點」的等價性，都是記憶中的標準結果，沒有核對證明；數值驗證只到 $10^7$，不是證明；Mertens 常數與 Chebyshev 的界用的是記憶中的值；沒有討論基本證明（Erdős–Selberg，不用複分析）、Tauberian 方法（Wiener–Ikehara）、Dirichlet 定理與算術級數中的質數。
 
 ---
 
@@ -262,7 +262,7 @@ $$
 ### 5.2 零點（已驗證）
 
 - **平凡零點**：負偶數 $-2,-4,-6,\dots$（記憶；我驗證了 $\zeta(-2)=0$）。
-- **非平凡零點**：在臨界帶 $0<\mathrm{Re}\,s<1$ 內。前 10 個的虛部（實部都是 0.5，已驗證 $|\zeta|<10^{-15}$）：
+- **非平凡零點**：在臨界帶 $0\lt\mathrm{Re}\thinspace s\lt1$ 內。前 10 個的虛部（實部都是 0.5，已驗證 $|\zeta|\lt10^{-15}$）：
 
 | 序號 | 虛部 | 序號 | 虛部 |
 |---|---|---|---|
@@ -284,7 +284,7 @@ $$
 
 以下都是記憶中的標準結果，沒有在這裡核對：
 
-- 它的零點控制質數分布的誤差，質數定理與 ζ 在 $\mathrm{Re}\,s=1$ 上無零點有關。
+- 它的零點控制質數分布的誤差，質數定理與 ζ 在 $\mathrm{Re}\thinspace s=1$ 上無零點有關。
 - 它是 L 函數家族的原型，延伸到 Dirichlet L 函數與數論中更廣的對象。
 - 在物理中，ζ 正則化被用來處理發散的和，例如 Casimir 效應。
 
@@ -310,14 +310,14 @@ $$
 | 特殊值 | $\zeta(2)=\pi^2/6$、 $\zeta(4)=\pi^4/90$ 等偶數點與 $\pi$ 的冪有關 |
 | Euler 乘積 | 整數的和 = 質數的乘積，實部大於 1 |
 | 應用 | 互質機率與無平方因子比例都是 $6/\pi^2$ |
-| 與質數定理 | Euler 乘積讓質數進入 ζ，但 PNT 還需要延拓與 $\mathrm{Re}\,s=1$ 上無零點（§3.4） |
+| 與質數定理 | Euler 乘積讓質數進入 ζ，但 PNT 還需要延拓與 $\mathrm{Re}\thinspace s=1$ 上無零點（§3.4） |
 | 延拓 | 整個複平面，只有 $s=1$ 一個極點（記憶）； $\zeta(-1)=-1/12$ 是延拓值 |
 | 零點 | 平凡（負偶數）與非平凡（臨界帶）；黎曼猜想談後者 |
 
 **本文的驗證範圍**
 
 - **已驗證**：級數部分和逼近 $\zeta(2),\zeta(3)$；調和級數與 $\ln N+\gamma$；偶數點與 $\pi$ 冪的等式；Euler 乘積在 $s=2,3$ 的數值逼近與 5-smooth 數的小範圍驗證；互質比例與無平方因子比例的數值；延拓後的值 $\zeta(0),\zeta(-1),\zeta(-3),\zeta(-2)$；前 10 個零點與臨界線上的取樣。這些都是數值，不是證明； $-\zeta'/\zeta=\sum\Lambda(n)n^{-s}$ 在 $s=2$ 的數值； $\pi(x)$、 $\psi(x)$、 $\mathrm{li}(x)$ 到 $10^7$ 的數值；Mertens 型估計與 $(s-1)\zeta(s)\to1$ 的數值。
-- **記憶（未驗證）**：收斂條件、 $s=1$ 是唯一極點、延拓到整個平面、Euler 乘積的證明、 $\zeta(3)$ 無理數、偶數點的 Bernoulli 數公式、互質機率的推導、零點與質數定理的關係、Casimir 效應；質數定理的邏輯鏈（Perron 公式、移動積分線）、PNT 與 $\mathrm{Re}\,s=1$ 無零點的等價、Chebyshev 的界、Mertens 常數、Euler 的無窮多質數論證。
+- **記憶（未驗證）**：收斂條件、 $s=1$ 是唯一極點、延拓到整個平面、Euler 乘積的證明、 $\zeta(3)$ 無理數、偶數點的 Bernoulli 數公式、互質機率的推導、零點與質數定理的關係、Casimir 效應；質數定理的邏輯鏈（Perron 公式、移動積分線）、PNT 與 $\mathrm{Re}\thinspace s=1$ 無零點的等價、Chebyshev 的界、Mertens 常數、Euler 的無窮多質數論證。
 - **未涵蓋**：Hurwitz zeta、Dirichlet L 函數、多重 zeta 值，以及 zeta 函數在物理中的細節；質數定理的基本證明（Erdős–Selberg）、Tauberian 方法、算術級數中的質數。
 
 **相關筆記**：[`Riemann-Hypothesis.md`](Riemann-Hypothesis.md)（零點與黎曼猜想）、[`Analytic-Continuation.md`](Analytic-Continuation.md)（延拓、函數方程式、與黎曼猜想的關係）、[`Prime-Theory.md`](Prime-Theory.md)（質數的性質）、[`Harmonic-Analysis.md`](Harmonic-Analysis.md)、[`Taylor.md`](Taylor.md)。

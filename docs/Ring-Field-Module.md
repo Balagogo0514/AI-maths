@@ -66,16 +66,16 @@
 
 | 嚴格包含 | 屬於前者但不屬於後者的例子 |
 |----------|----------------------------|
-| 半群 $\supsetneq$ 么半群 | $(2\mathbb{Z}_{>0}, +)$：正偶數，沒有單位元 $0$ |
+| 半群 $\supsetneq$ 么半群 | $(2\mathbb{Z}_{\gt0}, +)$：正偶數，沒有單位元 $0$ |
 | 么半群 $\supsetneq$ 群 | $(\mathbb{N}, +)$、 $(\mathbb{Z}, \cdot)$：缺反元素 |
 | 群 $\supsetneq$ 阿貝爾群 | $S_3$、 $GL_2(\mathbb{R})$、 $D_n$（ $n\ge3$） |
-| 阿貝爾群 $\supsetneq$ 循環群 | $\mathbb{Z}_2 \times \mathbb{Z}_2$、 $(\mathbb{Z}_{12}^\times, \cdot)$、 $(\mathbb{Q}, +)$ |
+| 阿貝爾群 $\supsetneq$ 循環群 | $\mathbb{Z}_ 2 \times \mathbb{Z}_ 2$、 $(\mathbb{Z}_ {12}^\times, \cdot)$、 $(\mathbb{Q}, +)$ |
 | 環 $\supsetneq$ 含單位元環 | $2\mathbb{Z}$（偶數環，無單位元） |
 | 含單位元環 $\supsetneq$ 交換環 | $M_2(\mathbb{R})$、 $\mathbb{H}$ |
 | 交換環 $\supsetneq$ 整環 | $\mathbb{Z}_{12}$、 $\mathbb{Z}_6$（有零因子） |
 | 整環 $\supsetneq$ UFD | $\mathbb{Z}[\sqrt{-5}]$ |
 | UFD $\supsetneq$ PID | $\mathbb{Z}[x]$、 $\mathbb{Q}[x,y]$ |
-| PID $\supsetneq$ 歐氏整環 | $\mathbb{Z}\!\left[\tfrac{1+\sqrt{-19}}{2}\right]$ |
+| PID $\supsetneq$ 歐氏整環 | $\mathbb{Z}\negthinspace\left[\tfrac{1+\sqrt{-19}}{2}\right]$ |
 | 歐氏整環 $\supsetneq$ 域 | $\mathbb{Z}$、 $\mathbb{Q}[x]$ |
 | 除環 $\supsetneq$ 域 | $\mathbb{H}$（四元數） |
 
@@ -111,7 +111,7 @@
 | 循環群 | $\mathbb{Z}_{12}$、 $\mathbb{Z}$、 $\mathbb{Z}_p$ | — |
 | 交換但不循環 | $V_4$、 $\mathbb{Z}_2\times\mathbb{Z}_6$、 $(\mathbb{Q},+)$ | 沒有單一生成元 |
 | 冪零但不交換 | $D_4$、 $Q_8$（皆為 2-群） | 乘法不交換 |
-| 可解但不冪零 | $S_3$、 $A_4$、 $S_4$ | 中心平凡，上中心列停在 $\{e\}$ |
+| 可解但不冪零 | $S_3$、 $A_4$、 $S_4$ | 中心平凡，上中心列停在 $\lbrace e\rbrace$ |
 | 不可解 | $A_5$、 $S_5$、 $A_n$（ $n\ge5$） | $A_n$ 是非交換單群 |
 
 - **有限單群中可解者只有 $\mathbb{Z}_p$**；其餘都不可解。
@@ -125,7 +125,7 @@
 | 群 $G$ | 特徵子群（如 $Z(G)$、 $[G,G]$） $\subset$ 正規子群 $\subset$ 子群 $\subset G$ | 正規子群 | 群同態的核 |
 | 環 $R$（交換含 $1$） | 極大理想 $\subset$ 素理想 $\subset$ 根理想 $\subset$ 理想 $\subset$ 加法子群 $\subset R$ | 理想 | 環同態的核 |
 | 模 $M$ | 子模 $\subset$ 子群 $\subset M$ | **任何子模** | 模同態的核 |
-| 域 $F$ | 只有 $\{0\}$ 與 $F$（理想只有兩個） | — | 域同態必為單射 |
+| 域 $F$ | 只有 $\lbrace0\rbrace$ 與 $F$（理想只有兩個） | — | 域同態必為單射 |
 
 **三個「核」的統一觀點**
 
@@ -141,7 +141,7 @@
 
 ![N、Z、Q、R、C、H 與 Z[√2]、Z[i] 等的包含關係](figures/group-number-systems.svg)
 
-**有限域的包含鏈**（以特徵 2 為例，即 $\mathbb{F}_{2^d} \subseteq \mathbb{F}_{2^{12}} \iff d \mid 12$）：
+**有限域的包含鏈**（以特徵 2 為例，即 $\mathbb{F}_ {2^d} \subseteq \mathbb{F}_ {2^{12}} \iff d \mid 12$）：
 
 ![特徵 2 的有限域 F_2 到 F_4096 的包含關係](figures/group-finite-field-chain.svg)
 
@@ -201,7 +201,7 @@
 
 - $0 \cdot a = a \cdot 0 = 0$。
 - $(-a)b = a(-b) = -(ab)$。
-- 若 $1 = 0$ 則 $R = \{0\}$（零環）。
+- 若 $1 = 0$ 則 $R = \lbrace0\rbrace$（零環）。
 
 ### 2.3 特殊元素
 
@@ -242,13 +242,13 @@
 
 > **理想之於環，如同正規子群之於群**：理想正是讓商結構能夠良定義的子集。
 
-- 由 $a$ 生成的**主理想**： $(a) = \{ ra : r \in R \}$（交換含單位元環）。
-- 由 $a_1, \dots, a_k$ 生成的理想： $(a_1, \dots, a_k) = \{ r_1a_1 + \cdots + r_ka_k \}$。
+- 由 $a$ 生成的**主理想**： $(a) = \lbrace ra : r \in R \rbrace$（交換含單位元環）。
+- 由 $a_1, \dots, a_k$ 生成的理想： $(a_1, \dots, a_k) = \lbrace r_1a_1 + \cdots + r_ka_k \rbrace$。
 - 在 $\mathbb{Z}$ 中，每個理想都是 $(n) = n\mathbb{Z}$。
 
 ### 3.2 商環
 
-對理想 $I \subseteq R$， $R/I = \{ a + I \}$ 以
+對理想 $I \subseteq R$， $R/I = \lbrace a + I \rbrace$ 以
 $(a + I) + (b + I) = (a+b) + I$、 $(a + I)(b + I) = ab + I$ 構成環，稱為**商環**。
 
 例： $\mathbb{Z}/n\mathbb{Z}$、 $\mathbb{R}[x]/(x^2 + 1) \cong \mathbb{C}$。
@@ -285,7 +285,7 @@ $(a + I) + (b + I) = (a+b) + I$、 $(a + I)(b + I) = ab + I$ 構成環，稱為*
 | **整環（ID）** | 交換、含 $1 \ne 0$、**無零因子** |
 | **UFD** | 整環，且每個非零非單位元素可**唯一**分解為不可約元之積（至單位與次序） |
 | **PID** | 整環，且每個理想都是**主理想** |
-| **歐氏整環（ED）** | 整環，且存在「帶餘除法」：有函數 $N : R\setminus\{0\} \to \mathbb{N}$，使 $a = qb + r$， $r = 0$ 或 $N(r) < N(b)$ |
+| **歐氏整環（ED）** | 整環，且存在「帶餘除法」：有函數 $N : R\setminus\lbrace0\rbrace \to \mathbb{N}$，使 $a = qb + r$， $r = 0$ 或 $N(r) \lt N(b)$ |
 | **域** | 交換環，且每個非零元可逆 |
 
 ### 4.2 每一層的「分界例子」
@@ -293,7 +293,7 @@ $(a + I) + (b + I) = (a+b) + I$、 $(a + I)(b + I) = ab + I$ 構成環，稱為*
 | 環 | 屬於 | 不屬於 | 說明 |
 |----|------|--------|------|
 | $\mathbb{Z},\ F[x],\ \mathbb{Z}[i]$ | 歐氏整環 | 域 | 有帶餘除法，但 $2$、 $x$ 不可逆 |
-| $\mathbb{Z}\!\left[\tfrac{1+\sqrt{-19}}{2}\right]$ | PID | 歐氏整環 | 著名的「PID 而非 ED」例子 |
+| $\mathbb{Z}\negthinspace\left[\tfrac{1+\sqrt{-19}}{2}\right]$ | PID | 歐氏整環 | 著名的「PID 而非 ED」例子 |
 | $\mathbb{Z}[x],\ F[x, y]$ | UFD | PID | 例如理想 $(2, x) \subset \mathbb{Z}[x]$ 不是主理想 |
 | $\mathbb{Z}[\sqrt{-5}]$ | 整環 | UFD | $6 = 2 \cdot 3 = (1+\sqrt{-5})(1-\sqrt{-5})$，兩種不可約分解 |
 | $\mathbb{Z}/6\mathbb{Z}$ | 交換環 | 整環 | $2 \cdot 3 = 0$，有零因子 |
@@ -314,7 +314,7 @@ $(a + I) + (b + I) = (a+b) + I$、 $(a + I)(b + I) = ab + I$ 構成環，稱為*
 
 **域** $F$ 是含單位元 $1 \ne 0$ 的交換環，且每個非零元素都有乘法反元素。等價地：
 
-> $(F, +)$ 是交換群， $(F\setminus\{0\}, \cdot)$ 也是交換群，且乘法對加法有分配律。
+> $(F, +)$ 是交換群， $(F\setminus\lbrace0\rbrace, \cdot)$ 也是交換群，且乘法對加法有分配律。
 
 - **除環**（斜域）：只要求每個非零元可逆，不要求乘法交換。例：四元數 $\mathbb{H}$。
 - **Wedderburn 小定理**：**有限**除環必為域。
@@ -325,11 +325,11 @@ $(a + I) + (b + I) = (a+b) + I$、 $(a + I)(b + I) = ab + I$ 構成環，稱為*
 |--------|--------|-----|
 | 乘法反元素 | 不一定有 | 非零元皆有 |
 | 零因子 | 可能有 | **一定沒有** |
-| 理想 | 可能很多 | 只有 $\{0\}$ 與 $F$ |
+| 理想 | 可能很多 | 只有 $\lbrace0\rbrace$ 與 $F$ |
 | 能否做除法 | 否 | 可（除以非零元） |
-| $R^\times$ | 單位群，通常很小 | $F^\times = F \setminus \{0\}$ |
+| $R^\times$ | 單位群，通常很小 | $F^\times = F \setminus \lbrace0\rbrace$ |
 
-**判定**：交換含單位元環 $R$ 是域 $\iff$ $R$ 的理想只有 $\{0\}$ 與 $R$ $\iff$ $\{0\}$ 是極大理想。
+**判定**：交換含單位元環 $R$ 是域 $\iff$ $R$ 的理想只有 $\lbrace0\rbrace$ 與 $R$ $\iff$ $\lbrace0\rbrace$ 是極大理想。
 
 ### 5.3 常見的域
 
@@ -338,7 +338,7 @@ $(a + I) + (b + I) = (a+b) + I$、 $(a + I)(b + I) = ab + I$ 構成環，稱為*
 | $\mathbb{Q},\ \mathbb{R},\ \mathbb{C}$ | $0$ | 數域 |
 | $\mathbb{F}_p = \mathbb{Z}/p\mathbb{Z}$（ $p$ 質數） | $p$ | 最小的有限域 |
 | $\mathbb{F}_{p^n}$ | $p$ | 有限域，階為 $p^n$ |
-| $\mathbb{Q}(\sqrt{2})$ | $0$ | $\{ a + b\sqrt{2} : a, b \in \mathbb{Q} \}$ |
+| $\mathbb{Q}(\sqrt{2})$ | $0$ | $\lbrace a + b\sqrt{2} : a, b \in \mathbb{Q} \rbrace$ |
 | $F(x)$（有理函數域） | 同 $F$ | $F[x]$ 的分式域 |
 | $\mathbb{Q}[x]/(f)$（ $f$ 在 $\mathbb{Q}$ 上不可約） | $0$ | 代數擴張 |
 
@@ -357,7 +357,7 @@ $\mathrm{char} F$ = 使 $\underbrace{1 + \cdots + 1}_{n} = 0$ 的最小正整數
 1. 有限域的元素個數必為 $q = p^n$（ $p$ 為質數）。
 2. 對每個質冪 $q = p^n$，恰存在**一個**（至同構） $q$ 元域，記為 $\mathbb{F}_q$ 或 $\mathrm{GF}(q)$。
 3. $\mathbb{F}_q^\times$ 為 $q - 1$ 階**循環群**。
-4. $\mathbb{F}_{p^m} \subseteq \mathbb{F}_{p^n} \iff m \mid n$。
+4. $\mathbb{F}_ {p^m} \subseteq \mathbb{F}_ {p^n} \iff m \mid n$。
 
 > 注意： $\mathbb{Z}/4\mathbb{Z}$ **不是**域（ $2 \cdot 2 = 0$）；4 元域 $\mathbb{F}_4$ 要用 $\mathbb{F}_2[x]/(x^2 + x + 1)$ 構造。
 
@@ -417,7 +417,7 @@ $$\rho : R \longrightarrow \mathrm{End}(M)$$
 
 ### 6.5 生成、自由與扭
 
-- **生成集**： $M = \langle S \rangle = \{ \sum r_i s_i \}$。有限生成者稱為**有限生成模**。
+- **生成集**： $M = \langle S \rangle = \lbrace \sum r_i s_i \rbrace$。有限生成者稱為**有限生成模**。
 - **基與自由模**：若 $M$ 有一組線性獨立的生成集，則 $M \cong R^n$，稱為**自由模**。
 - **扭元（torsion element）**：存在非零 $r$ 使 $rm = 0$。全體扭元構成**扭子模**（ $R$ 為整環時）。
 - 沒有非零扭元的模稱為**無扭模**。
@@ -447,7 +447,7 @@ $$\rho : R \longrightarrow \mathrm{End}(M)$$
 
 **定理 7.1**　設 $R$ 為 PID，則每個**有限生成** $R$-模 $M$ 同構於
 
-$$M \;\cong\; R^r \;\oplus\; R/(d_1) \;\oplus\; R/(d_2) \;\oplus\; \cdots \;\oplus\; R/(d_k),\qquad d_1 \mid d_2 \mid \cdots \mid d_k,$$
+$$M \mkern5mu\cong\mkern5mu R^r \mkern5mu\oplus\mkern5mu R/(d_1) \mkern5mu\oplus\mkern5mu R/(d_2) \mkern5mu\oplus\mkern5mu \cdots \mkern5mu\oplus\mkern5mu R/(d_k),\qquad d_1 \mid d_2 \mid \cdots \mid d_k,$$
 
 其中 $r \ge 0$（秩）與不變因子 $d_i$（非零、非單位）（至單位倍數）由 $M$ 唯一決定。
 
@@ -455,13 +455,13 @@ $$M \;\cong\; R^r \;\oplus\; R/(d_1) \;\oplus\; R/(d_2) \;\oplus\; \cdots \;\opl
 
 ### 7.1 $R = \mathbb{Z}$：有限生成交換群基本定理
 
-$\mathbb{Z}$-模即交換群，因此有限生成交換群 $\cong \mathbb{Z}^r \oplus \mathbb{Z}_{d_1} \oplus \cdots \oplus \mathbb{Z}_{d_k}$（見[群論 §11](Group-Theory.md#11-直積與有限生成交換群)）。
+$\mathbb{Z}$-模即交換群，因此有限生成交換群 $\cong \mathbb{Z}^r \oplus \mathbb{Z}_ {d_1} \oplus \cdots \oplus \mathbb{Z}_ {d_k}$（見[群論 §11](Group-Theory.md#11-直積與有限生成交換群)）。
 
 ### 7.2 $R = F[x]$：若爾當標準型與有理標準型
 
 設 $V$ 為有限維 $F$-向量空間， $T : V \to V$ 為線性算子，則 $V$ 成為 $F[x]$-模，且 $V$ 為有限生成的扭模：
 
-$$V \;\cong\; F[x]/(f_1) \oplus \cdots \oplus F[x]/(f_k),\qquad f_1 \mid f_2 \mid \cdots \mid f_k.$$
+$$V \mkern5mu\cong\mkern5mu F[x]/(f_1) \oplus \cdots \oplus F[x]/(f_k),\qquad f_1 \mid f_2 \mid \cdots \mid f_k.$$
 
 - $f_k$ 就是 $T$ 的**最小多項式**， $f_1 f_2 \cdots f_k$ 是**特徵多項式**。
 - 若 $F$ 為代數閉域（如 $\mathbb{C}$），則再分解為 $F[x]/((x - \lambda)^m)$，即得**若爾當標準型**。
@@ -566,7 +566,7 @@ $$V \;\cong\; F[x]/(f_1) \oplus \cdots \oplus F[x]/(f_k),\qquad f_1 \mid f_2 \mi
 
 ### 挑戰
 
-10. 把矩陣 $A = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}$ 視為 $\mathbb{R}^2$ 上的線性算子，寫出 $\mathbb{R}^2$ 作為 $\mathbb{R}[x]$-模的結構（答案： $\mathbb{R}[x]/(x^2+1)$），並與 $\mathbb{C}[x]$ 上的結構比較。
+10. 把矩陣 $`A = \begin{pmatrix} 0 & 1 \\ -1 & 0 \end{pmatrix}`$ 視為 $\mathbb{R}^2$ 上的線性算子，寫出 $\mathbb{R}^2$ 作為 $\mathbb{R}[x]$-模的結構（答案： $\mathbb{R}[x]/(x^2+1)$），並與 $\mathbb{C}[x]$ 上的結構比較。
 11. 證明：交換含單位元環的每個真理想都含於某個極大理想內（提示：Zorn 引理）。
 12. 設 $G = \mathbb{Z}_2$， $k = \mathbb{Q}$。計算群環 $\mathbb{Q}[G]$ 的結構，並證明 $\mathbb{Q}[G] \cong \mathbb{Q} \times \mathbb{Q}$。
 

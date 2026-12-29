@@ -15,10 +15,10 @@ $$\boxed{A = U \Sigma V^\top}$$
 | 矩陣 | 大小 | 性質 | 意義 |
 |------|------|------|------|
 | $U$ | $m \times m$ | 正交： $U^\top U = I$ | **左奇異向量**（輸出空間的旋轉，可能含鏡射） |
-| $\Sigma$ | $m \times n$ | 對角， $\sigma_1 \geq \cdots \geq \sigma_r > 0$ | **奇異值**（各方向的縮放量） |
+| $\Sigma$ | $m \times n$ | 對角， $\sigma_1 \geq \cdots \geq \sigma_r \gt 0$ | **奇異值**（各方向的縮放量） |
 | $V$ | $n \times n$ | 正交： $V^\top V = I$ | **右奇異向量**（輸入空間的旋轉，可能含鏡射） |
 
-其中 $r = \text{rank}(A)$，奇異值按降序排列： $\sigma_1 \geq \sigma_2 \geq \cdots \geq \sigma_r > 0$。
+其中 $r = \text{rank}(A)$，奇異值按降序排列： $\sigma_1 \geq \sigma_2 \geq \cdots \geq \sigma_r \gt 0$。
 
 ---
 
@@ -32,7 +32,7 @@ $$x \xrightarrow{V^\top} \text{旋轉} \xrightarrow{\Sigma} \text{各軸縮放} 
 
 ![SVD 幾何直覺：單位圓先轉、再沿軸拉、再轉，變成橢圓](figures/svd-geometry.svg)
 
-*圖： $A=\begin{pmatrix}2&1\\0&1\end{pmatrix}$， $\sigma_1=2.288$、 $\sigma_2=0.874$，相乘等於 $\lvert\det A\rvert=2$（已驗證， [`tools/basics/redraw3.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw3.py)）。這個例子的 $U$、 $V$ 都是純旋轉；行列式為負的矩陣，其中一步要多一次鏡射。*
+<i>圖： $`A=\begin{pmatrix}2&1\\0&1\end{pmatrix}`$， $\sigma_1=2.288$、 $\sigma_2=0.874$，相乘等於 $\lvert\det A\rvert=2$（已驗證， [`tools/basics/redraw3.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw3.py)）。這個例子的 $U$、 $V$ 都是純旋轉；行列式為負的矩陣，其中一步要多一次鏡射。</i>
 
 **關鍵洞見**： $v_1$ 是「輸入空間中被拉伸最多的方向」， $v_2$ 是「與 $v_1$ 垂直的方向裡被拉伸最多的」，依此類推； $U$ 的欄向量 $u_i$ 是「輸出空間中被拉伸到的方向」，拉伸倍率為 $\sigma_i$。
 
@@ -63,15 +63,15 @@ $$A^\top A = V \Sigma^\top \Sigma V^\top \quad \Rightarrow \quad \sigma_i = \sqr
 
 將 SVD 展開為秩-1 矩陣之和：
 
-$$A = \sum_{i=1}^{r} \sigma_i \, u_i v_i^\top$$
+$$A = \sum_{i=1}^{r} \sigma_i \thinspace u_i v_i^\top$$
 
-截取前 $k$ 項，得到**最佳秩-$k$ 近似**：
+截取前 $k$ 項，得到**最佳秩-$`k`$ 近似**：
 
-$$A_k = \sum_{i=1}^{k} \sigma_i \, u_i v_i^\top = U_k \Sigma_k V_k^\top$$
+$$A_k = \sum_{i=1}^{k} \sigma_i \thinspace u_i v_i^\top = U_k \Sigma_k V_k^\top$$
 
 **Eckart-Young 定理（1936）**：在所有秩不超過 $k$ 的矩陣中， $A_k$ 使 Frobenius 範數誤差最小：
 
-$$A_k = \arg\min_{\text{rank}(B)\leq k} \|A - B\|_F, \quad \|A - A_k\|_F = \sqrt{\sigma_{k+1}^2 + \cdots + \sigma_r^2}$$
+$$A_k = \arg\min_{\text{rank}(B)\leq k} \Vert A - B\Vert_F, \quad \Vert A - A_k\Vert_F = \sqrt{\sigma_{k+1}^2 + \cdots + \sigma_r^2}$$
 
 換成譜範數， $A_k$ 也是最佳的，誤差是 $\sigma_{k+1}$。（已驗證：100 個隨機 $8\times6$ 矩陣取 $k=2$，誤差公式相符；用交替最小平方直接找秩 2 的矩陣，沒有一次比 $A_k$ 更好。）
 
@@ -87,9 +87,9 @@ $$A_k = \arg\min_{\text{rank}(B)\leq k} \|A - B\|_F, \quad \|A - A_k\|_F = \sqrt
 
 | 指標 | 公式 | 意義 |
 |------|------|------|
-| **秩** | $r = \#\{\sigma_i > 0\}$ | 線性獨立的欄數 |
-| **Frobenius 範數** | $\|A\|_F = \sqrt{\sum_i \sigma_i^2}$ | 所有元素平方和的根 |
-| **譜範數** | $\|A\|_2 = \sigma_1$ | 最大拉伸量 |
+| **秩** | $r = \text{#}\lbrace\sigma_i \gt 0\rbrace$ | 線性獨立的欄數 |
+| **Frobenius 範數** | $\Vert A\Vert_F = \sqrt{\sum_i \sigma_i^2}$ | 所有元素平方和的根 |
+| **譜範數** | $\Vert A\Vert_2 = \sigma_1$ | 最大拉伸量 |
 | **條件數** | $\kappa(A) = \sigma_1 / \sigma_r$ | 數值穩定性；越大越病態 |
 | **偽逆** | $A^+ = V \Sigma^+ U^\top$ | 最小範數最小二乘解 |
 
@@ -99,11 +99,11 @@ $$A_k = \arg\min_{\text{rank}(B)\leq k} \|A - B\|_F, \quad \|A - A_k\|_F = \sqrt
 
 ## 6. 偽逆與最小二乘
 
-求解超定系統 $Ax \approx b$（ $m > n$，方程比未知數多）的最小二乘解：
+求解超定系統 $Ax \approx b$（ $m \gt n$，方程比未知數多）的最小二乘解：
 
-$$x^* = A^+ b = V \Sigma^+ U^\top b, \quad \Sigma^+_{ii} = \begin{cases} 1/\sigma_i & \sigma_i > 0 \\ 0 & \text{otherwise} \end{cases}$$
+$$x^{\ast} = A^+ b = V \Sigma^+ U^\top b, \quad \Sigma^+_{ii} = \begin{cases} 1/\sigma_i & \sigma_i \gt 0 \cr 0 & \text{otherwise} \end{cases}$$
 
-這等價於 $\min_x \|Ax - b\|_2$，數值穩定性遠優於直接求法方程 $(A^\top A)x = A^\top b$（後者條件數為 $\kappa^2$，已驗證）。
+這等價於 $\min_x \Vert Ax - b\Vert_2$，數值穩定性遠優於直接求法方程 $(A^\top A)x = A^\top b$（後者條件數為 $\kappa^2$，已驗證）。
 
 ---
 
@@ -119,7 +119,7 @@ $$X = U \Sigma V^\top \quad \Rightarrow \quad \text{主成分方向} = V \text{ 
 
 **變異數解釋比**（explained variance ratio）：
 
-$$\text{EVR}_k = \frac{\sum_{i=1}^k \sigma_i^2}{\sum_{i=1}^r \sigma_i^2}$$
+$$\text{EVR}_ k = \frac{\sum_{i=1}^k \sigma_i^2}{\sum_{i=1}^r \sigma_i^2}$$
 
 ### 7.2 推薦系統（矩陣分解）
 
@@ -133,7 +133,7 @@ $$\text{EVR}_k = \frac{\sum_{i=1}^k \sigma_i^2}{\sum_{i=1}^r \sigma_i^2}$$
 
 預訓練大模型的**權重更新量**可用低秩矩陣近似：
 
-$$W = W_0 + \Delta W, \quad \Delta W = B A, \quad B \in \mathbb{R}^{d \times r},\; A \in \mathbb{R}^{r \times k},\; r \ll \min(d,k)$$
+$$W = W_0 + \Delta W, \quad \Delta W = B A, \quad B \in \mathbb{R}^{d \times r},\mkern5mu A \in \mathbb{R}^{r \times k},\mkern5mu r \ll \min(d,k)$$
 
 假設 $\Delta W$ 本質上是低秩的，只訓練 $A, B$ 兩個小矩陣，可凍結 $W_0$，訓練參數量從 $dk$ 降至 $r(d+k)$。例如 $4096\times4096$ 的權重取 $r=8$，只需訓練原來的 0.39%（已驗證）。這是開放權重模型常見的微調方法。
 

@@ -27,7 +27,7 @@ Laplace 變換把時間函數 $f(t)$ 變成複數變數 $s$ 的函數 $F(s)$。�
 
 - Fourier 變換把函數拆成不同頻率的正弦波；Laplace 變換多拆一個維度：把函數先乘上衰減因子 $e^{-\sigma t}$，再拆。
 - 這個衰減因子讓「會爆炸」的函數（例如 $e^{t}$）也能被處理，只要 $\sigma$ 夠大。
-- 微分變成乘以 $s$： $\mathcal{L}\{f'\}=sF(s)-f(0)$，所以微分方程變成代數方程，初始條件自動帶進來。
+- 微分變成乘以 $s$： $\mathcal{L}\lbrace f'\rbrace=sF(s)-f(0)$，所以微分方程變成代數方程，初始條件自動帶進來。
 - $F(s)$ 的**極點**位置（複平面上的點）決定函數隨時間怎麼變：左半平面衰減、虛軸上等幅振盪、右半平面增長。
 - 把 $s$ 限制在虛軸上，就回到 Fourier 變換（前提是虛軸在收斂區域內）。
 
@@ -38,22 +38,22 @@ Laplace 變換把時間函數 $f(t)$ 變成複數變數 $s$ 的函數 $F(s)$。�
 **單邊 Laplace 變換**：
 
 $$
-\mathcal{L}\{f\}(s)=F(s)=\int_0^\infty f(t)\,e^{-st}\,dt,\qquad s=\sigma+i\omega .
+\mathcal{L}\lbrace f\rbrace(s)=F(s)=\int_0^\infty f(t)\thinspace e^{-st}\thinspace dt,\qquad s=\sigma+i\omega .
 $$
 
-**Fourier 變換**： $\displaystyle\hat f(\omega)=\int_{-\infty}^{\infty}f(t)\,e^{-i\omega t}\,dt$。
+**Fourier 變換**： $\displaystyle\hat f(\omega)=\int_{-\infty}^{\infty}f(t)\thinspace e^{-i\omega t}\thinspace dt$。
 
 **關係**：
 
 - $F(\sigma+i\omega)$ 就是 $f(t)e^{-\sigma t}$（在 $t\ge0$ 上）的 Fourier 變換：先乘衰減因子，再做 Fourier。
-- 若 $f(t)=0$（ $t<0$）且虛軸在收斂區域內，則 $\hat f(\omega)=F(i\omega)$。
+- 若 $f(t)=0$（ $t\lt0$）且虛軸在收斂區域內，則 $\hat f(\omega)=F(i\omega)$。
 
 ![收斂區域、增長函數與衰減因子、因果函數的 Fourier 變換就是虛軸上的 Laplace 變換](figures/lap-roc.svg)
 
 | | Fourier 變換 | Laplace 變換 |
 |---|---|---|
 | 變數 | 實頻率 $\omega$ | 複數 $s=\sigma+i\omega$ |
-| 能處理的函數 | 要求可積（或廣義函數） | 可以指數增長，只要 $\mathrm{Re}\,s$ 夠大 |
+| 能處理的函數 | 要求可積（或廣義函數） | 可以指數增長，只要 $\mathrm{Re}\thinspace s$ 夠大 |
 | 初始條件 | 沒有自然的位置 | 微分性質自帶初值 |
 | 收斂 | 在實軸上 | 在一個右半平面（單邊）或一條帶狀區域（雙邊）內 |
 | 常用於 | 穩態頻率分析、訊號 | 暫態與微分方程、控制系統 |
@@ -64,8 +64,8 @@ $$
 
 Laplace 積分只在 $s$ 的某個區域內收斂，叫**收斂區域**（region of convergence, ROC）。
 
-- $f=e^{-t}u(t)$（ $u$ 是單位階躍函數）： $\mathcal{L}=\dfrac{1}{s+1}$，收斂區域是 $\mathrm{Re}\,s>-1$，**虛軸在區域內**，所以 Fourier 變換存在。
-- $f=e^{t}u(t)$： $\mathcal{L}=\dfrac{1}{s-1}$，收斂區域是 $\mathrm{Re}\,s>1$，**虛軸在區域外**，所以 Fourier 變換不存在。
+- $f=e^{-t}u(t)$（ $u$ 是單位階躍函數）： $\mathcal{L}=\dfrac{1}{s+1}$，收斂區域是 $\mathrm{Re}\thinspace s\gt-1$，**虛軸在區域內**，所以 Fourier 變換存在。
+- $f=e^{t}u(t)$： $\mathcal{L}=\dfrac{1}{s-1}$，收斂區域是 $\mathrm{Re}\thinspace s\gt1$，**虛軸在區域外**，所以 Fourier 變換不存在。
 
 **數值檢查（已驗證）**： $f=e^{t}u(t)$ 在 $\omega=1$ 的截斷積分 $\bigl|\int_0^Te^{t}e^{-it}dt\bigr|$： $T=5,10,15,20$ 時是 $1.0\times10^{2}$、 $1.6\times10^{4}$、 $2.3\times10^{6}$、 $3.4\times10^{8}$，持續暴增。乘上衰減因子 $e^{-\sigma t}$ 後（ $\sigma=2$ 或 $1.5$）： $(\sigma,\omega)=(2,0)$、 $(2,3)$、 $(1.5,-2)$ 的結果是 $1$、 $0.1-0.3i$、 $0.117647+0.470588i$，與 $1/(s-1)$ 一致。
 
@@ -75,7 +75,7 @@ Laplace 積分只在 $s$ 的某個區域內收斂，叫**收斂區域**（region
 
 **數值檢查（已驗證）**： $f=e^{-2t}u(t)$， $\mathcal{L}=\dfrac{1}{s+2}$。直接積分得到的 Fourier 變換，與 $\dfrac{1}{i\omega+2}$ 在 $\omega=0,1,3,10$ 的最大差距是 $10^{-14}$（例如 $\omega=1$ 都是 $0.4-0.2i$）。
 
-**雙邊 Laplace 變換**（積分從 $-\infty$ 開始）： $e^{-|t|}$ 的雙邊 Laplace 變換是 $\dfrac{2}{1-s^2}$，收斂區域是帶狀 $-1<\mathrm{Re}\,s<1$。虛軸在帶內， $s=i\omega$ 就是 Fourier 變換 $\dfrac{2}{1+\omega^2}$。
+**雙邊 Laplace 變換**（積分從 $-\infty$ 開始）： $e^{-|t|}$ 的雙邊 Laplace 變換是 $\dfrac{2}{1-s^2}$，收斂區域是帶狀 $-1\lt\mathrm{Re}\thinspace s\lt1$。虛軸在帶內， $s=i\omega$ 就是 Fourier 變換 $\dfrac{2}{1+\omega^2}$。
 
 **數值檢查（已驗證）**： $\omega=0,1,3$ 時 Fourier 變換為 $2$、 $1$、 $0.2$，與公式吻合到 8 位小數； $s=0.5$（帶內）用積分得 $2.66666666$，公式 $2.66666667$； $s=1.5$（帶外）截到 $T=5,10,15$ 得 $2.3\times10^{1}$、 $3.0\times10^{2}$、 $3.6\times10^{3}$，發散。
 
@@ -89,21 +89,21 @@ $F(s)$ 的極點決定 $f(t)$ 的長期行為。極點 $s=\sigma_0\pm i\omega_0$
 
 | 極點位置 | 時間響應 | 例 |
 |---|---|---|
-| 左半平面（ $\sigma_0<0$） | 衰減 | $e^{-0.5t}\cos2t$ |
+| 左半平面（ $\sigma_0\lt0$） | 衰減 | $e^{-0.5t}\cos2t$ |
 | 虛軸（ $\sigma_0=0$） | 等幅振盪 | $\cos2t$ |
-| 右半平面（ $\sigma_0>0$） | 增長 | $e^{0.3t}\cos2t$ |
+| 右半平面（ $\sigma_0\gt0$） | 增長 | $e^{0.3t}\cos2t$ |
 
-**數值檢查（已驗證）**： $\mathcal{L}\{e^{\sigma_0t}\cos2t\}=\dfrac{s-\sigma_0}{(s-\sigma_0)^2+4}$，在 $s=3$： $\sigma_0=-0.5$ 時數值 $0.21538462$、公式 $0.21538462$； $\sigma_0=0.3$ 時數值 $0.23914969$、公式 $0.23914969$。
+**數值檢查（已驗證）**： $\mathcal{L}\lbrace e^{\sigma_0t}\cos2t\rbrace=\dfrac{s-\sigma_0}{(s-\sigma_0)^2+4}$，在 $s=3$： $\sigma_0=-0.5$ 時數值 $0.21538462$、公式 $0.21538462$； $\sigma_0=0.3$ 時數值 $0.23914969$、公式 $0.23914969$。
 
-**極點在虛軸上**： $f=\cos2t\,u(t)$， $\mathcal{L}=\dfrac{s}{s^2+4}$，極點在 $\pm2i$。 $|\mathcal{L}(\sigma+2i)|$ 在 $\sigma=0.1,0.01,0.001$ 是 $5.00$、 $50.00$、 $500.00$，剛好是 $1/(2\sigma)$（已驗證），往虛軸逼近時發散。這對應 Fourier 變換裡的 $\delta$ 函數，所以不能直接把 $s=i\omega$ 代進去。
+**極點在虛軸上**： $f=\cos2t\thinspace u(t)$， $\mathcal{L}=\dfrac{s}{s^2+4}$，極點在 $\pm2i$。 $|\mathcal{L}(\sigma+2i)|$ 在 $\sigma=0.1,0.01,0.001$ 是 $5.00$、 $50.00$、 $500.00$，剛好是 $1/(2\sigma)$（已驗證），往虛軸逼近時發散。這對應 Fourier 變換裡的 $\delta$ 函數，所以不能直接把 $s=i\omega$ 代進去。
 
 ---
 
 ## 5. 微分性質與解微分方程
 
-**微分性質**： $\mathcal{L}\{f'\}(s)=sF(s)-f(0)$；二階： $\mathcal{L}\{f''\}=s^2F(s)-sf(0)-f'(0)$。
+**微分性質**： $\mathcal{L}\lbrace f'\rbrace(s)=sF(s)-f(0)$；二階： $\mathcal{L}\lbrace f''\rbrace=s^2F(s)-sf(0)-f'(0)$。
 
-**數值檢查（已驗證）**： $f=\sin t$、 $s=2$： $\mathcal{L}\{f'\}=0.40000000$， $sF(s)-f(0)=0.40000000$。
+**數值檢查（已驗證）**： $f=\sin t$、 $s=2$： $\mathcal{L}\lbrace f'\rbrace=0.40000000$， $sF(s)-f(0)=0.40000000$。
 
 **解法**：兩邊取 Laplace 變換，把導數換成 $s$ 的代數式，解出 $Y(s)$，再反變換。
 
@@ -125,13 +125,13 @@ $F(s)$ 的極點決定 $f(t)$ 的長期行為。極點 $s=\sigma_0\pm i\omega_0$
 
 ## 6. 卷積與常用變換對
 
-**卷積定理**： $\mathcal{L}\{f*g\}=F(s)\,G(s)$。
+**卷積定理**： $\mathcal{L}\lbrace f\ast g\rbrace=F(s)\thinspace G(s)$。
 
-**數值檢查（已驗證）**： $f=e^{-t}$、 $g=e^{-2t}$， $(f*g)(t)=e^{-t}-e^{-2t}$， $s=1$： $\mathcal{L}\{f*g\}=0.16666667$， $F(1)G(1)=\dfrac12\cdot\dfrac13=0.16666667$。
+**數值檢查（已驗證）**： $f=e^{-t}$、 $g=e^{-2t}$， $(f\ast g)(t)=e^{-t}-e^{-2t}$， $s=1$： $\mathcal{L}\lbrace f\ast g\rbrace=0.16666667$， $F(1)G(1)=\dfrac12\cdot\dfrac13=0.16666667$。
 
 **常用變換對**（ $s=3$ 的數值與公式，10 組差距都在 $10^{-16}$ 量級，已驗證）：
 
-| $f(t)$（ $t\ge0$） | $\mathcal{L}\{f\}(s)$ | 數值（ $s=3$） |
+| $f(t)$（ $t\ge0$） | $\mathcal{L}\lbrace f\rbrace(s)$ | 數值（ $s=3$） |
 |---|---|---|
 | $1$ | $\dfrac1s$ | $0.33333333$ |
 | $t$ | $\dfrac{1}{s^2}$ | $0.11111111$ |
@@ -151,7 +151,7 @@ $F(s)$ 的極點決定 $f(t)$ 的長期行為。極點 $s=\sigma_0\pm i\omega_0$
 **Bromwich 積分**（記憶）：沿一條落在收斂區域內的垂直線，
 
 $$
-f(t)=\frac{1}{2\pi i}\int_{c-i\infty}^{c+i\infty}F(s)\,e^{st}\,ds .
+f(t)=\frac{1}{2\pi i}\int_{c-i\infty}^{c+i\infty}F(s)\thinspace e^{st}\thinspace ds .
 $$
 
 這是複平面上的一條積分線，可以用留數定理（[`Complex-Analysis.md` §6](Complex-Analysis.md#6-留數定理與實數積分)）把它封成閉曲線來算。Fourier 反變換就是 $c=0$ 的特例。
@@ -177,7 +177,7 @@ $$
 |---|---|
 | 「Laplace 變換就是 Fourier 變換換個名字」 | Fourier 只看虛軸；Laplace 用整個右半平面，能處理增長函數（§2） |
 | 「把 $s=i\omega$ 代進去就是 Fourier 變換」 | 要虛軸在收斂區域內；極點在虛軸上時 Fourier 變換含 $\delta$ 函數（§4） |
-| 「Laplace 變換只能處理 $t\ge0$」 | 單邊版是；雙邊版可處理 $t<0$，但收斂區域變成帶狀（§3） |
+| 「Laplace 變換只能處理 $t\ge0$」 | 單邊版是；雙邊版可處理 $t\lt0$，但收斂區域變成帶狀（§3） |
 | 「極點只是代數上的奇異點」 | 極點的位置直接決定時間響應的增長或衰減（§4） |
 | 「Laplace 變換與拉普拉斯方程是同一件事」 | 名稱同源，內容不同；前者是積分變換，後者是 $\Delta u=0$ |
 
@@ -188,10 +188,10 @@ $$
 | 主題 | 要點 |
 |---|---|
 | 定義與關係 | $F(\sigma+i\omega)$ 是 $f(t)e^{-\sigma t}$ 的 Fourier 變換；因果且虛軸在收斂區域內時， $\hat f(\omega)=F(i\omega)$（已驗證） |
-| 收斂區域 | $e^{-t}u(t)$ 為 $\mathrm{Re}\,s>-1$、 $e^{t}u(t)$ 為 $\mathrm{Re}\,s>1$；截斷積分 $T=20$ 達 $3.4\times10^{8}$（已驗證） |
+| 收斂區域 | $e^{-t}u(t)$ 為 $\mathrm{Re}\thinspace s\gt-1$、 $e^{t}u(t)$ 為 $\mathrm{Re}\thinspace s\gt1$；截斷積分 $T=20$ 達 $3.4\times10^{8}$（已驗證） |
 | 極點 | 左半平面衰減、虛軸等幅、右半平面增長；虛軸上的極點使 $\lvert F\rvert\approx1/(2\sigma)$（已驗證） |
 | 微分方程 | 5 個方程與數值解吻合在 $10^{-12}$ 量級（已驗證） |
-| 卷積與變換對 | $\mathcal{L}\{f*g\}=FG$；10 個變換對在 $s=3$ 吻合（已驗證） |
+| 卷積與變換對 | $\mathcal{L}\lbrace f\ast g\rbrace=FG$；10 個變換對在 $s=3$ 吻合（已驗證） |
 | 反變換 | Bromwich 積分截到 $W=50000$ 誤差 $1.9\times10^{-7}$（已驗證） |
 
 **本文的驗證範圍**

@@ -6,9 +6,9 @@
 
 ## 1. 核心思想：分解與重建
 
-任何信號 $f$ 可分解為基底函數 $\{\phi_i\}$ 的線性組合（投影）：
+任何信號 $f$ 可分解為基底函數 $\lbrace\phi_i\rbrace$ 的線性組合（投影）：
 
-$$f = \sum_i \langle f, \phi_i \rangle \, \phi_i$$
+$$f = \sum_i \langle f, \phi_i \rangle \thinspace \phi_i$$
 
 這條式子要求基底是**標準正交**的（彼此垂直、長度為 1）。傅立葉變換的 $e^{i\xi x}$ 是例外：頻率連續，求和要換成積分，而且它本身的能量無限大，不是 $L^2$ 裡的向量。
 
@@ -31,7 +31,7 @@ $$f = \sum_i \langle f, \phi_i \rangle \, \phi_i$$
 
 $f: [-\pi,\pi] \to \mathbb{R}$ 展開：
 
-$$f(x) = \sum_{n=-\infty}^{\infty} c_n \, e^{inx}, \quad c_n = \frac{1}{2\pi}\int_{-\pi}^{\pi} f(x) \, e^{-inx} \, dx$$
+$$f(x) = \sum_{n=-\infty}^{\infty} c_n \thinspace e^{inx}, \quad c_n = \frac{1}{2\pi}\int_{-\pi}^{\pi} f(x) \thinspace e^{-inx} \thinspace dx$$
 
 $c_n$ 是 $f$ 在頻率 $n$ 的「投影量」， $|c_n|^2$ 是該頻率的功率。
 
@@ -39,7 +39,7 @@ $c_n$ 是 $f$ 在頻率 $n$ 的「投影量」， $|c_n|^2$ 是該頻率的功�
 
 ### 2.2 傅立葉變換（非周期函數）
 
-$$\hat{f}(\xi) = \int_{-\infty}^{\infty} f(x) \, e^{-2\pi i \xi x} \, dx, \quad f(x) = \int_{-\infty}^{\infty} \hat{f}(\xi) \, e^{2\pi i \xi x} \, d\xi$$
+$$\hat{f}(\xi) = \int_{-\infty}^{\infty} f(x) \thinspace e^{-2\pi i \xi x} \thinspace dx, \quad f(x) = \int_{-\infty}^{\infty} \hat{f}(\xi) \thinspace e^{2\pi i \xi x} \thinspace d\xi$$
 
 $\hat{f}(\xi)$ 是**頻域表示**： $|\hat{f}(\xi)|^2$ 是頻率 $\xi$ 的功率密度（功率譜）。
 
@@ -47,7 +47,7 @@ $\hat{f}(\xi)$ 是**頻域表示**： $|\hat{f}(\xi)|^2$ 是頻率 $\xi$ 的功�
 
 $N$ 個樣本的 DFT：
 
-$$X_k = \sum_{n=0}^{N-1} x_n \, e^{-2\pi i kn/N}, \quad k=0,\ldots,N-1$$
+$$X_k = \sum_{n=0}^{N-1} x_n \thinspace e^{-2\pi i kn/N}, \quad k=0,\ldots,N-1$$
 
 **FFT（快速傅立葉變換）**：Cooley-Tukey 演算法利用 $W_N^{kn}$ 的對稱性，將 $O(N^2)$ 降至 $O(N \log N)$，是 20 世紀十大演算法之一。
 
@@ -67,13 +67,13 @@ x_rec = np.fft.ifft(X)   # 逆變換重建（應與 x 相同）
 
 ### 3.1 Parseval 定理（能量守恆）
 
-$$\int_{-\infty}^{\infty} |f(x)|^2 \, dx = \int_{-\infty}^{\infty} |\hat{f}(\xi)|^2 \, d\xi$$
+$$\int_{-\infty}^{\infty} |f(x)|^2 \thinspace dx = \int_{-\infty}^{\infty} |\hat{f}(\xi)|^2 \thinspace d\xi$$
 
 時域總能量 = 頻域總能量。傅立葉變換是 $L^2(\mathbb{R})$ 空間的**等距同構**（Hilbert 空間的酉算子）。
 
 ### 3.2 卷積定理
 
-$$\widehat{f * g}(\xi) = \hat{f}(\xi) \cdot \hat{g}(\xi)$$
+$$\widehat{f \ast g}(\xi) = \hat{f}(\xi) \cdot \hat{g}(\xi)$$
 
 **時域卷積 = 頻域點乘**。這是 FFT 加速卷積（ $O(N\log N)$）的理論基礎。兩個實作上的提醒：
 
@@ -92,7 +92,7 @@ $$\Delta x \cdot \Delta \xi \geq \frac{1}{4\pi}$$
 
 若信號最高頻率為 $f_{\max}$，採樣率需滿足：
 
-$$f_s > 2 f_{\max} \quad \text{（ } 2f_{\max} \text{ 稱為 Nyquist 率）}$$
+$$f_s \gt 2 f_{\max} \quad \text{（ } 2f_{\max} \text{ 稱為 Nyquist 率）}$$
 
 **剛好等於 2 倍不夠**：3 Hz 的正弦波用 6 Hz 取樣，每次都取在過零點，全部是 0（已驗證）。相關名詞「Nyquist 頻率」指的是 $f_s/2$，不要和 Nyquist 率混用。
 
@@ -106,7 +106,7 @@ $$f_s > 2 f_{\max} \quad \text{（ } 2f_{\max} \text{ 稱為 Nyquist 率）}$$
 
 傅立葉變換告訴「有哪些頻率」，但不告訴「何時出現」。STFT 加滑動窗函數 $w$：
 
-$$\text{STFT}(t, \xi) = \int_{-\infty}^{\infty} f(\tau) \, w(\tau - t) \, e^{-2\pi i \xi \tau} \, d\tau$$
+$$\text{STFT}(t, \xi) = \int_{-\infty}^{\infty} f(\tau) \thinspace w(\tau - t) \thinspace e^{-2\pi i \xi \tau} \thinspace d\tau$$
 
 輸出是二維**頻譜圖**（spectrogram） $|\text{STFT}(t,\xi)|^2$，橫軸時間、縱軸頻率。
 
@@ -118,7 +118,7 @@ $$\text{STFT}(t, \xi) = \int_{-\infty}^{\infty} f(\tau) \, w(\tau - t) \, e^{-2\
 
 小波解決 STFT「窗大小固定」的問題：**高頻用短窗（時間精確），低頻用長窗（頻率精確）**：
 
-$$W_\psi f(a, b) = \frac{1}{\sqrt{|a|}} \int_{-\infty}^{\infty} f(t) \, \overline{\psi\!\left(\frac{t-b}{a}\right)} \, dt$$
+$$W_\psi f(a, b) = \frac{1}{\sqrt{|a|}} \int_{-\infty}^{\infty} f(t) \thinspace \overline{\psi\negthinspace\left(\frac{t-b}{a}\right)} \thinspace dt$$
 
 - $a$：**尺度**（大 = 低頻，對應長窗）
 - $b$：**平移**（時間位置）
@@ -144,11 +144,11 @@ $$\hat{f} = U^\top f, \quad f = U\hat{f}$$
 
 **圖卷積（頻域定義）**：
 
-$$g *_G f = U \, \hat{g}(\Lambda) \, U^\top f$$
+$$g \ast_G f = U \thinspace \hat{g}(\Lambda) \thinspace U^\top f$$
 
 **ChebNet**：用 Chebyshev 多項式 $T_k(\tilde{L})$ 近似 $\hat{g}(\Lambda)$，避免完整特徵分解（ $O(n^3) \to O(|\mathcal{E}|k)$）。**GCN** 從 $k=1$ 出發，再做兩個簡化：把兩個係數綁成一個，並替每個節點加上自環（ $\tilde A=A+I$， $\tilde D$ 是它的度數矩陣）：
 
-$$H^{(l+1)} = \sigma\!\left(\tilde{D}^{-1/2}\tilde{A}\tilde{D}^{-1/2} H^{(l)} W^{(l)}\right)$$
+$$H^{(l+1)} = \sigma\negthinspace\left(\tilde{D}^{-1/2}\tilde{A}\tilde{D}^{-1/2} H^{(l)} W^{(l)}\right)$$
 
 中間那個矩陣的特徵值全部落在 $(-1,1]$，最大值 1 對應最平滑的信號（40 個節點的隨機圖，已驗證）。每乘一次，不平滑的成分就縮小一些，所以 GCN 是**低通濾波器**；疊太多層，節點特徵會變得太像，稱為過度平滑（over-smoothing）。
 
@@ -158,13 +158,13 @@ $$H^{(l+1)} = \sigma\!\left(\tilde{D}^{-1/2}\tilde{A}\tilde{D}^{-1/2} H^{(l)} W^
 
 球面 $S^2$ 上的調和分析基底：
 
-$$Y_l^m(\theta,\phi) = \sqrt{\frac{(2l+1)(l-|m|)!}{4\pi(l+|m|)!}} \, P_l^{|m|}(\cos\theta) \, e^{im\phi}$$
+$$Y_l^m(\theta,\phi) = \sqrt{\frac{(2l+1)(l-|m|)!}{4\pi(l+|m|)!}} \thinspace P_l^{|m|}(\cos\theta) \thinspace e^{im\phi}$$
 
 $l$：**次數**（頻率）， $m$：**階數**（方位）。球諧函數是**球面拉普拉斯算子的特徵函數**：
 
-$$\Delta_{S^2}Y_l^m=-l(l+1)\,Y_l^m$$
+$$\Delta_{S^2}Y_l^m=-l(l+1)\thinspace Y_l^m$$
 
-例如 $Y_3^2$ 的特徵值是 $-12$（已驗證）。它和拉普拉斯方程的關係是： $r^l\,Y_l^m$ 才滿足 $\nabla^2f=0$。（不同書的正負號慣例可能差一個 $(-1)^m$。）應用於：
+例如 $Y_3^2$ 的特徵值是 $-12$（已驗證）。它和拉普拉斯方程的關係是： $r^l\thinspace Y_l^m$ 才滿足 $\nabla^2f=0$。（不同書的正負號慣例可能差一個 $(-1)^m$。）應用於：
 - 量子力學：原子軌道（ $s, p, d, f$ 殼層對應 $l=0,1,2,3$）
 - 3D 形狀分析與等變網路（SE(3)-Transformer）
 - 全球大氣模型、球面 CNN
@@ -177,7 +177,7 @@ $$\Delta_{S^2}Y_l^m=-l(l+1)\,Y_l^m$$
 
 神經網路訓練時傾向**先學低頻、後學高頻**（Rahaman et al., 2019）。下式只是幫助想像的示意，實際上沒有一刀切的頻率上限：
 
-$$f_\theta(x) \approx \sum_{|\xi| \leq k_t} \hat{f}(\xi) \, e^{2\pi i \xi x} \quad \text{（訓練步驟 } t \text{ 時的頻率截斷近似）}$$
+$$f_\theta(x) \approx \sum_{|\xi| \leq k_t} \hat{f}(\xi) \thinspace e^{2\pi i \xi x} \quad \text{（訓練步驟 } t \text{ 時的頻率截斷近似）}$$
 
 **含義**：
 - 是深度網路泛化良好的**可能原因之一**（高頻噪聲較晚才被學到），不是完整解釋
@@ -203,7 +203,7 @@ $$f_\theta(x) \approx \sum_{|\xi| \leq k_t} \hat{f}(\xi) \, e^{2\pi i \xi x} \qu
 
 **Transformer 正弦位置編碼**：
 
-$$PE_{pos,2i} = \sin\!\left(\frac{pos}{10000^{2i/d}}\right), \quad PE_{pos,2i+1} = \cos\!\left(\frac{pos}{10000^{2i/d}}\right)$$
+$$PE_{pos,2i} = \sin\negthinspace\left(\frac{pos}{10000^{2i/d}}\right), \quad PE_{pos,2i+1} = \cos\negthinspace\left(\frac{pos}{10000^{2i/d}}\right)$$
 
 不同維度對應不同頻率，使模型能以各尺度感知相對位置。**RoPE**（旋轉位置編碼）用同樣的一組頻率，但改成旋轉 Query 與 Key，LLaMA 等開放模型採用。GPT-4 的架構沒有公開，無從得知。
 
@@ -211,7 +211,7 @@ $$PE_{pos,2i} = \sin\!\left(\frac{pos}{10000^{2i/d}}\right), \quad PE_{pos,2i+1}
 
 DCT（離散餘弦變換，傅立葉的實數版本）：
 
-$$X_k = \sum_{n=0}^{N-1} x_n \cos\!\left(\frac{\pi k(2n+1)}{2N}\right)$$
+$$X_k = \sum_{n=0}^{N-1} x_n \cos\negthinspace\left(\frac{\pi k(2n+1)}{2N}\right)$$
 
 JPEG 對每個 $8\times8$ 圖塊做 2D DCT，對低頻係數（人眼敏感）高精度保留，對高頻係數（人眼不敏感）量化截斷，實現有損壓縮。
 
@@ -247,13 +247,13 @@ JPEG 對每個 $8\times8$ 圖塊做 2D DCT，對低頻係數（人眼敏感）�
 
 **傅立葉限制猜想（Restriction Conjecture）**： $L^p$ 函數的傅立葉變換限制在球面上，對哪些 $p,q$ 有 $L^q$ 估計？（不是所有指數都成立，猜想說的就是確切範圍。）
 
-$$\left\|\hat{f}\big|_{S^{n-1}}\right\|_{L^q(S^{n-1})} \leq C \|f\|_{L^p(\mathbb{R}^n)}$$
+$$\left\Vert\hat{f}\big|_ {S^{n-1}}\right\Vert_{L^q(S^{n-1})} \leq C \Vert f\Vert_{L^p(\mathbb{R}^n)}$$
 
-**連結**：限制猜想蘊含掛谷猜想。分析傅立葉積分時，能量沿**細長管子**（tube）傳播，管子的方向分布正是掛谷集的幾何——若掛谷集可以很「細」（維度 $< n$），就意味著振盪積分可以病態集中，破壞諸多重要估計式。
+**連結**：限制猜想蘊含掛谷猜想。分析傅立葉積分時，能量沿**細長管子**（tube）傳播，管子的方向分布正是掛谷集的幾何——若掛谷集可以很「細」（維度 $\lt n$），就意味著振盪積分可以病態集中，破壞諸多重要估計式。
 
 **解耦定理（Decoupling Theorem，Bourgain & Demeter 2015）**：
 
-$$\left\|\sum_\tau f_\tau\right\|_{L^p}^2 \lesssim_\varepsilon \delta^{-\varepsilon} \sum_\tau \|f_\tau\|_{L^p}^2$$
+$$\left\Vert\sum_\tau f_\tau\right\Vert_{L^p}^2 \lesssim_\varepsilon \delta^{-\varepsilon} \sum_\tau \Vert f_\tau\Vert_{L^p}^2$$
 
 （對拋物面， $2\le p\le\frac{2(n+1)}{n-1}$；記憶。）它帶來了環面上 Strichartz 估計（PDE）的結果，其後 Bourgain、Demeter 與 Guth 再用它的曲線版本證出 Vinogradov 均值定理的主猜想（數論）。它沒有解決掛谷猜想；核心正是控制不同方向振盪函數的「干涉」。
 
@@ -286,7 +286,7 @@ Larry Guth 寫了綜述 [The Kakeya conjecture, after Wang and Zahl](https://arx
 | Parseval 定理 | 時頻能量守恆；傅立葉為 $L^2$ 酉算子 |
 | 卷積定理 | 時域卷積 = 頻域點乘；FFT 加速卷積的基礎 |
 | 不確定性原理 | $\Delta x \cdot \Delta\xi \geq 1/(4\pi)$；時頻不可兼得 |
-| Nyquist 定理 | 採樣率需 $> 2f_{\max}$；違反則混疊 |
+| Nyquist 定理 | 採樣率需 $\gt 2f_{\max}$；違反則混疊 |
 | STFT | 滑動窗傅立葉；固定時頻解析度 |
 | 小波 | 多尺度分析；高頻短窗/低頻長窗 |
 | 圖傅立葉 | 拉普拉斯特徵向量為基底；GCN 的頻域根基 |
