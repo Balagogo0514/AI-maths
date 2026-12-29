@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 1160" width="820" height="1160" font-family="system-ui,sans-serif">
+<rect width="820" height="1160" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="436.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">每一項先變大，再被階乘壓到 0</text>
+<rect x="130" y="60" width="540" height="310" fill="white" stroke="#d0d0d0"/>
+<line x1="130.0" y1="184.0" x2="670.0" y2="184.0" stroke="#999" stroke-width="1"/>
+<text x="122" y="96.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">10³</text>
+<line x1="130.0" y1="91.0" x2="670.0" y2="91.0" stroke="#eee" stroke-width="1"/>
+<text x="122" y="189.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">1</text>
+<line x1="130.0" y1="184.0" x2="670.0" y2="184.0" stroke="#eee" stroke-width="1"/>
+<text x="122" y="282.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">10⁻³</text>
+<line x1="130.0" y1="277.0" x2="670.0" y2="277.0" stroke="#eee" stroke-width="1"/>
+<text x="122" y="375.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">10⁻⁶</text>
+<line x1="130.0" y1="370.0" x2="670.0" y2="370.0" stroke="#eee" stroke-width="1"/>
+<text x="130.0" y="394" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="214.375" y="394" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">5</text>
+<text x="298.75" y="394" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10</text>
+<text x="383.125" y="394" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">15</text>
+<text x="467.5" y="394" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">20</text>
+<text x="551.875" y="394" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">25</text>
+<text x="636.25" y="394" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">30</text>
+<polyline fill="none" stroke="#1baf7a" stroke-width="3.2" opacity="1" points="130.0,184.0 146.9,184.0 163.8,193.3 180.6,208.1 197.5,226.8 214.4,248.5 231.2,272.6 248.1,298.8 265.0,326.8 281.9,356.4"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="3.2" opacity="1" points="130.0,184.0 146.9,162.3 163.8,150.0 180.6,143.1 197.5,140.1 214.4,140.1 231.2,142.6 248.1,147.1 265.0,153.4 281.9,161.3 298.8,170.7 315.6,181.3 332.5,193.1 349.4,205.9 366.2,219.8 383.1,234.6 400.0,250.3 416.9,266.7 433.8,284.0 450.6,301.9 467.5,320.6 484.4,339.9 501.2,359.9"/>
+<circle cx="197.5" cy="140.1" r="6" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<polyline fill="none" stroke="#d94040" stroke-width="3.2" opacity="1" points="130.0,184.0 146.9,153.0 163.8,131.3 180.6,115.1 197.5,102.8 214.4,93.5 231.2,86.6 248.1,81.8 265.0,78.8 281.9,77.4 298.8,77.4 315.6,78.6 332.5,81.1 349.4,84.6 366.2,89.2 383.1,94.6 400.0,100.9 416.9,108.1 433.8,116.0 450.6,124.6 467.5,134.0 484.4,144.0 501.2,154.6 518.1,165.8 535.0,177.6 551.9,189.9 568.8,202.8 585.6,216.1 602.5,230.0 619.4,244.3 636.2,259.1 653.1,274.4 670.0,290.0"/>
+<circle cx="281.9" cy="77.4" r="6" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<rect x="690.0" y="128.0" width="14.0" height="14.0" fill="#1baf7a" fill-opacity="0.9" rx="3"/>
+<text x="710" y="140" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">x = 1</text>
+<rect x="690.0" y="164.0" width="14.0" height="14.0" fill="#eb6834" fill-opacity="0.9" rx="3"/>
+<text x="710" y="176" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">x = 5</text>
+<rect x="690.0" y="200.0" width="14.0" height="14.0" fill="#d94040" fill-opacity="0.9" rx="3"/>
+<text x="710" y="212" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">x = 10</text>
+<text x="410" y="424" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸是第幾次方，縱軸是那一項的大小；圓點是最大的一項</text>
+</g>
+<g transform="translate(0 -40.0)">
+<rect x="10" y="500" width="800" height="260.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="524" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">要加到幾次方，誤差才小於 0.01</text>
+<text x="158" y="591.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">x = 1</text>
+<rect x="170.0" y="570.0" width="57.9" height="32.0" fill="#1baf7a" fill-opacity="0.9" rx="3"/>
+<text x="236.9310344827586" y="591.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">4 次方</text>
+<text x="158" y="641.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">x = 5</text>
+<rect x="170.0" y="620.0" width="231.7" height="32.0" fill="#eb6834" fill-opacity="0.9" rx="3"/>
+<text x="410.7241379310345" y="641.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">16 次方</text>
+<text x="158" y="691.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">x = 10</text>
+<rect x="170.0" y="670.0" width="420.0" height="32.0" fill="#d94040" fill-opacity="0.9" rx="3"/>
+<text x="599.0" y="691.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">29 次方</text>
+<text x="410" y="738" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">都會收斂，但離展開點越遠要加越多項</text>
+</g>
+<g transform="translate(0 -56.0)">
+<rect x="10" y="790" width="800" height="412.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="814" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">為什麼 sin 只剩奇次項、cos 只剩偶次項</text>
+<rect x="178.0" y="866.0" width="104.0" height="48.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="230.0" y="896.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">sin x</text>
+<line x1="292.7" y1="907.7" x2="326.6" y2="941.5" stroke="#6f6d68" stroke-width="3"/>
+<path d="M332.3 947.2L320.1 942.6L327.6 935.1z" fill="#6f6d68"/>
+<rect x="298.0" y="986.0" width="104.0" height="48.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="350.0" y="1016.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">cos x</text>
+<line x1="332.3" y1="1072.7" x2="298.5" y2="1106.6" stroke="#6f6d68" stroke-width="3"/>
+<path d="M292.8 1112.3L297.4 1100.1L304.9 1107.6z" fill="#6f6d68"/>
+<rect x="178.0" y="1106.0" width="104.0" height="48.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="230.0" y="1136.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">−sin x</text>
+<line x1="167.3" y1="1112.3" x2="133.4" y2="1078.5" stroke="#6f6d68" stroke-width="3"/>
+<path d="M127.7 1072.8L139.9 1077.4L132.4 1084.9z" fill="#6f6d68"/>
+<rect x="58.0" y="986.0" width="104.0" height="48.0" fill="#2a78d6" fill-opacity="0.1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="110.0" y="1016.0" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">−cos x</text>
+<line x1="127.7" y1="947.3" x2="161.5" y2="913.4" stroke="#6f6d68" stroke-width="3"/>
+<path d="M167.2 907.7L162.6 919.9L155.1 912.4z" fill="#6f6d68"/>
+<text x="230" y="1016" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">一直微分</text>
+<text x="560" y="880" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">代入 x = 0 的值</text>
+<text x="480" y="914" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">第幾次微分</text>
+<text x="585" y="914" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">sin</text>
+<text x="680" y="914" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">cos</text>
+<text x="480" y="946" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">0</text>
+<rect x="553.0" y="925.0" width="64.0" height="29.0" fill="#6f6d68" fill-opacity="0.1" rx="4"/>
+<text x="585" y="946" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">0</text>
+<rect x="648.0" y="925.0" width="64.0" height="29.0" fill="#1baf7a" fill-opacity="0.22" rx="4"/>
+<text x="680" y="946" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">1</text>
+<text x="480" y="982" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">1</text>
+<rect x="553.0" y="961.0" width="64.0" height="29.0" fill="#1baf7a" fill-opacity="0.22" rx="4"/>
+<text x="585" y="982" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="648.0" y="961.0" width="64.0" height="29.0" fill="#6f6d68" fill-opacity="0.1" rx="4"/>
+<text x="680" y="982" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">0</text>
+<text x="480" y="1018" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">2</text>
+<rect x="553.0" y="997.0" width="64.0" height="29.0" fill="#6f6d68" fill-opacity="0.1" rx="4"/>
+<text x="585" y="1018" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">0</text>
+<rect x="648.0" y="997.0" width="64.0" height="29.0" fill="#d94040" fill-opacity="0.22" rx="4"/>
+<text x="680" y="1018" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">−1</text>
+<text x="480" y="1054" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">3</text>
+<rect x="553.0" y="1033.0" width="64.0" height="29.0" fill="#d94040" fill-opacity="0.22" rx="4"/>
+<text x="585" y="1054" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">−1</text>
+<rect x="648.0" y="1033.0" width="64.0" height="29.0" fill="#6f6d68" fill-opacity="0.1" rx="4"/>
+<text x="680" y="1054" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">0</text>
+<text x="480" y="1090" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">4</text>
+<rect x="553.0" y="1069.0" width="64.0" height="29.0" fill="#6f6d68" fill-opacity="0.1" rx="4"/>
+<text x="585" y="1090" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">0</text>
+<rect x="648.0" y="1069.0" width="64.0" height="29.0" fill="#1baf7a" fill-opacity="0.22" rx="4"/>
+<text x="680" y="1090" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">1</text>
+<text x="480" y="1126" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">5</text>
+<rect x="553.0" y="1105.0" width="64.0" height="29.0" fill="#1baf7a" fill-opacity="0.22" rx="4"/>
+<text x="585" y="1126" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="648.0" y="1105.0" width="64.0" height="29.0" fill="#6f6d68" fill-opacity="0.1" rx="4"/>
+<text x="680" y="1126" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">0</text>
+<text x="410" y="1180" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">是 0 的那幾次方就消失了，剩下的正負輪流</text>
+</g>
+</svg>

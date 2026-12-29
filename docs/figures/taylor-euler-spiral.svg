@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 482" width="820" height="482" font-family="system-ui,sans-serif">
+<rect width="820" height="482" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="458.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">把 e^(iπ) 一項一項加：每加一項就轉 90 度</text>
+<line x1="60.0" y1="265.0" x2="520.0" y2="265.0" stroke="#ccc" stroke-width="1.4"/>
+<line x1="330.0" y1="66.0" x2="330.0" y2="410.0" stroke="#ccc" stroke-width="1.4"/>
+<circle cx="330" cy="265" r="54.0" fill="#6f6d68" fill-opacity="0" stroke="#6f6d68" stroke-width="1.5" stroke-dasharray="5 4" />
+<line x1="330.0" y1="265.0" x2="370.0" y2="265.0" stroke="#2a78d6" stroke-width="3.5"/>
+<path d="M378.0 265.0L366.1 270.3L366.1 259.7z" fill="#2a78d6"/>
+<line x1="384.0" y1="265.0" x2="384.0" y2="109.4" stroke="#eb6834" stroke-width="3.5"/>
+<path d="M384.0 101.4L389.3 113.2L378.7 113.2z" fill="#eb6834"/>
+<line x1="384.0" y1="95.4" x2="131.5" y2="95.4" stroke="#1baf7a" stroke-width="3.5"/>
+<path d="M123.5 95.4L135.4 90.1L135.4 100.7z" fill="#1baf7a"/>
+<line x1="117.5" y1="95.4" x2="117.5" y2="360.4" stroke="#7c56c8" stroke-width="3.5"/>
+<path d="M117.5 368.4L112.2 356.5L122.8 356.5z" fill="#7c56c8"/>
+<line x1="117.5" y1="374.4" x2="322.7" y2="374.4" stroke="#2a78d6" stroke-width="3.5"/>
+<path d="M330.7 374.4L318.8 379.7L318.8 369.1z" fill="#2a78d6"/>
+<line x1="336.7" y1="374.4" x2="336.7" y2="250.7" stroke="#eb6834" stroke-width="3.5"/>
+<path d="M336.7 242.7L342.0 254.6L331.4 254.6z" fill="#eb6834"/>
+<line x1="336.7" y1="236.7" x2="278.6" y2="236.7" stroke="#1baf7a" stroke-width="3.5"/>
+<path d="M270.6 236.7L282.5 231.4L282.5 242.0z" fill="#1baf7a"/>
+<line x1="264.6" y1="236.7" x2="264.6" y2="255.1" stroke="#7c56c8" stroke-width="3.5"/>
+<path d="M264.6 263.1L259.3 251.2L269.9 251.2z" fill="#7c56c8"/>
+<text x="349.0" y="291.0" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">1</text>
+<text x="398.0" y="125.17699835307559" text-anchor="start" font-size="16" font-weight="700" fill="#eb6834">iπ</text>
+<text x="250.76034058529365" y="83.35399670615118" text-anchor="middle" font-size="16" font-weight="700" fill="#1baf7a">−π²/2</text>
+<text x="103.52068117058732" y="239.88224176750035" text-anchor="end" font-size="16" font-weight="700" fill="#7c56c8">−iπ³/6</text>
+<text x="227.10590858384006" y="398.4104868288495" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">π⁴/24</text>
+<circle cx="276.0" cy="265.0" r="8" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="262" y="291" text-anchor="end" font-size="16" font-weight="700" fill="#d94040">終點 −1</text>
+<text x="560" y="120" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">離 −1 還有多遠</text>
+<text x="560" y="154" text-anchor="start" font-size="16" font-weight="400" fill="#6f6d68">加 4 項：3.57</text>
+<text x="560" y="186" text-anchor="start" font-size="16" font-weight="400" fill="#6f6d68">加 8 項：0.22</text>
+<text x="560" y="218" text-anchor="start" font-size="16" font-weight="400" fill="#6f6d68">加 12 項：0.0019</text>
+<text x="560" y="280" text-anchor="start" font-size="15" font-weight="700" fill="#2a78d6">橫走的項加成 cos π</text>
+<text x="560" y="308" text-anchor="start" font-size="15" font-weight="700" fill="#eb6834">直走的項加成 sin π</text>
+<text x="410" y="446" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">乘一次 i 就是轉 90 度，所以橫直輪流走</text>
+</g>
+</svg>
