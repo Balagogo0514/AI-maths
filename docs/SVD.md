@@ -2,7 +2,7 @@
 
 奇異值分解是線性代數最核心的分解定理：**任何矩陣**（無論形狀、是否可逆）都能分解為三個幾何意義清晰的矩陣之積。PCA、推薦系統、LoRA 微調、最小二乘法……幾乎所有資料分析與 AI 方法的底層都能找到它的身影。
 
-> 標示「（已驗證）」者，是我用程式 [`tools/basics/check.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check.py) 算過的結果（隨機例子與數值計算，不是證明）；「搜尋」為查過來源、只讀搜尋摘要；其餘未標示的是標準說法，依記憶整理。更正紀錄與沒有涵蓋的部分見文末。
+> 標示「（已驗證）」者，是我用程式 [`tools/basics/check.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check.py) 算過的結果（隨機例子與數值計算，不是證明；§3 到 §7 新增的六張圖用 [`tools/basics/svd_figs.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/svd_figs.py)）；「搜尋」為查過來源、只讀搜尋摘要；其餘未標示的是標準說法，依記憶整理。更正紀錄與沒有涵蓋的部分見文末。
 
 > 用詞：本文的**欄**指 column（直的），與 [矩陣筆記](Matrix.md) 相同；台灣教科書常叫「行」。
 
@@ -49,6 +49,10 @@ $$A^\top A = V \Sigma^\top \Sigma V^\top \quad \Rightarrow \quad \sigma_i = \sqr
 
 兩邊的特徵向量不能各自任選：選定 $v_i$ 之後， $u_i$ 就由 $u_i = Av_i/\sigma_i$ 決定，否則正負號會對不上。
 
+![往不同方向輸入，長度變成幾倍：奇異向量在最高點與最低點，特徵向量不是](figures/svd-stretch.svg)
+
+<i>圖：和 §2 同一個 $A$。奇異向量剛好是拉伸最多與最少的方向，倍率就是奇異值；特徵向量（方形）是「方向不變」的那兩個，倍率 2 和 1，既不是最大也不是最小（已驗證）。</i>
+
 **為何 SVD 比特徵分解更通用？**
 
 | | 特徵分解 $A = Q\Lambda Q^{-1}$ | SVD $A = U\Sigma V^\top$ |
@@ -64,6 +68,10 @@ $$A^\top A = V \Sigma^\top \Sigma V^\top \quad \Rightarrow \quad \sigma_i = \sqr
 將 SVD 展開為秩-1 矩陣之和：
 
 $$A = \sum_{i=1}^{r} \sigma_i \thinspace u_i v_i^\top$$
+
+![字母 T 等於兩層秩 1 的圖相加](figures/svd-layers.svg)
+
+<i>圖：7×7 的字母 T 只有兩個不是 0 的奇異值，所以兩層相加就完全還原。每一層的每一列都是同一排數字的倍數，單獨一層畫不出 T（已驗證）。</i>
 
 截取前 $k$ 項，得到**最佳秩-$`k`$ 近似**：
 
@@ -95,6 +103,10 @@ $$A_k = \arg\min_{\text{rank}(B)\leq k} \Vert A - B\Vert_F, \quad \Vert A - A_k\
 
 **條件數的意義**：解線性系統 $Ax = b$ 時，**相對**誤差的放大倍率最大為 $\kappa(A)$（已驗證：100 個隨機 $6\times6$ 矩陣，選最壞的 $b$ 與誤差方向時，放大率剛好等於 $\kappa$）；若 $\kappa \gg 1$，微小的 $b$ 誤差會造成 $x$ 劇烈變動。正則化（Regularization）能降低條件數：嶺迴歸把 $A^\top A$ 的特徵值從 $\sigma_i^2$ 變成 $\sigma_i^2+\lambda$，等於墊高最小的那幾個。
 
+![條件數大時，右邊改一點解就跑很遠；嶺迴歸壓低小奇異值的放大倍率](figures/svd-condition.svg)
+
+<i>圖：上，右邊的一個數加 0.05。兩條線垂直時解幾乎不動；兩條線快要平行時（ $\kappa=82$），右邊只變 1.75%，解卻從 $(1,1)$ 跑到 $(0,2)$。下，嶺迴歸把放大倍率從 $1/\sigma$ 改成 $\sigma/(\sigma^2+\lambda)$，代價是解會有一點偏（已驗證）。</i>
+
 ---
 
 ## 6. 偽逆與最小二乘
@@ -104,6 +116,10 @@ $$A_k = \arg\min_{\text{rank}(B)\leq k} \Vert A - B\Vert_F, \quad \Vert A - A_k\
 $$x^{\ast} = A^+ b = V \Sigma^+ U^\top b, \quad \Sigma^+_{ii} = \begin{cases} 1/\sigma_i & \sigma_i \gt 0 \cr 0 & \text{otherwise} \end{cases}$$
 
 這等價於 $\min_x \Vert Ax - b\Vert_2$，數值穩定性遠優於直接求法方程 $(A^\top A)x = A^\top b$（後者條件數為 $\kappa^2$，已驗證）。
+
+![同樣的最小平方問題，法方程的誤差比 SVD 大很多](figures/svd-lstsq.svg)
+
+<i>圖： $30\times8$ 的隨機問題，正確答案已知，每種條件數做 30 次取中位數。 $\kappa$ 每乘 10，SVD 的誤差大約乘 10，法方程大約乘 100；到 $\kappa=10^8$ 時，法方程的答案已經錯一成以上（已驗證，雙精度）。條件數小的時候兩者差不多。</i>
 
 ---
 
@@ -121,6 +137,10 @@ $$X = U \Sigma V^\top \quad \Rightarrow \quad \text{主成分方向} = V \text{ 
 
 $$\text{EVR}_ k = \frac{\sum_{i=1}^k \sigma_i^2}{\sum_{i=1}^r \sigma_i^2}$$
 
+![PCA 在一團斜斜的點裡找到最長的方向](figures/svd-pca.svg)
+
+<i>圖：60 個隨機點，兩個主成分互相垂直。第 1 主成分是 32°，和產生資料時用的 30° 差一點，因為點數有限（已驗證）。維度很高時，雜訊本身也會有大的奇異值，怎麼分辨見 [特徵值與矩陣分解 §7](Matrix-Factorization.md#7-pca-的陷阱雜訊也有主成分)。</i>
+
 ### 7.2 推薦系統（矩陣分解）
 
 用戶-物品評分矩陣 $R \approx U_k \Sigma_k V_k^\top$：將用戶與物品同時嵌入 $k$ 維潛在語義空間，預測未評分項目。Netflix Prize 讓矩陣分解廣為人知，但有兩點要分清楚：評分矩陣大多是空格，不能直接做 SVD，實際做法是只對已知評分做最佳化；冠軍方案是很多模型的組合，矩陣分解是其中重要的一部分（記憶）。
@@ -128,6 +148,10 @@ $$\text{EVR}_ k = \frac{\sum_{i=1}^k \sigma_i^2}{\sum_{i=1}^r \sigma_i^2}$$
 ### 7.3 LSA（潛在語義分析）
 
 詞-文件矩陣 $\xrightarrow{\text{SVD}}$ 語義空間：語義相近的詞在低維空間中距離接近，是 word2vec 之前 NLP 的基礎方法。
+
+![從沒一起出現的「車」與「汽車」，壓到 2 維後變得相近](figures/svd-lsa.svg)
+
+<i>圖：自己編的 6 個詞、7 份文件。「車」和「汽車」從不同時出現，但都和「引擎」一起出現過，壓縮後相似度從 0 變成 0.82。「車」和「貓」也從 0 升到 0.18，因為第 7 份文件把兩個主題連在一起（已驗證）。這是小例子，不代表真實語料的效果。</i>
 
 ### 7.4 LoRA：語言模型的低秩微調
 
@@ -193,6 +217,6 @@ print(f"Explained variance: {(s[:k]**2).sum() / (s**2).sum():.4f}")
 
 SVD 存在性與 Eckart–Young 定理的證明、隨機化 SVD 的實測，見 [特徵值與矩陣分解 §6](Matrix-Factorization.md#6-svd任何矩陣都能拆)。
 
-**沒有涵蓋**：Golub–Kahan 演算法的細節。圖示只檢查了文字，沒有重畫。
+**沒有涵蓋**：Golub–Kahan 演算法的細節。真實語料上的 LSA、推薦系統的實測。§7 的應用概覽圖只檢查了文字，沒有重畫。
 
 **相關筆記**：[矩陣筆記 §12](Matrix.md#12-svd-奇異值分解) 從外積的角度介紹 SVD；[希爾伯特空間](Hilbert-Space.md) 把低秩近似看成投影。

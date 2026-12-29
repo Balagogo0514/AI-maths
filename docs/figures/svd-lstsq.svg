@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" font-family="system-ui,sans-serif">
+<rect width="820" height="470" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="446.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">同一題，換個解法，差很多位數</text>
+<rect x="110" y="60" width="480" height="320" fill="white" stroke="#d0d0d0"/>
+<line x1="110.0" y1="380.0" x2="590.0" y2="380.0" stroke="#eee" stroke-width="1"/>
+<text x="102" y="385.0" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10⁻¹⁶</text>
+<line x1="110.0" y1="300.0" x2="590.0" y2="300.0" stroke="#eee" stroke-width="1"/>
+<text x="102" y="305.0" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10⁻¹²</text>
+<line x1="110.0" y1="220.0" x2="590.0" y2="220.0" stroke="#eee" stroke-width="1"/>
+<text x="102" y="225.0" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10⁻⁸</text>
+<line x1="110.0" y1="140.0" x2="590.0" y2="140.0" stroke="#eee" stroke-width="1"/>
+<text x="102" y="145.0" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10⁻⁴</text>
+<line x1="110.0" y1="60.0" x2="590.0" y2="60.0" stroke="#eee" stroke-width="1"/>
+<text x="102" y="65.0" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<text x="110.0" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10¹</text>
+<text x="178.57142857142856" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10²</text>
+<text x="247.14285714285714" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10³</text>
+<text x="315.71428571428567" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10⁴</text>
+<text x="384.2857142857143" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10⁵</text>
+<text x="452.8571428571429" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10⁶</text>
+<text x="521.4285714285713" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10⁷</text>
+<text x="590.0" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10⁸</text>
+<polyline fill="none" stroke="#d94040" stroke-width="4" opacity="1" points="110.0,350.8 178.6,314.0 247.1,280.0 315.7,237.7 384.3,194.7 452.9,157.9 521.4,121.4 590.0,76.0"/>
+<circle cx="110.0" cy="350.8" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="178.6" cy="314.0" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="247.1" cy="280.0" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="315.7" cy="237.7" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="384.3" cy="194.7" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="452.9" cy="157.9" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="521.4" cy="121.4" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="590.0" cy="76.0" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<polyline fill="none" stroke="#1baf7a" stroke-width="4" opacity="1" points="110.0,358.9 178.6,353.2 247.1,339.9 315.7,321.8 384.3,304.5 452.9,284.9 521.4,264.6 590.0,243.8"/>
+<circle cx="110.0" cy="358.9" r="5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="178.6" cy="353.2" r="5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="247.1" cy="339.9" r="5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="315.7" cy="321.8" r="5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="384.3" cy="304.5" r="5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="452.9" cy="284.9" r="5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="521.4" cy="264.6" r="5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<circle cx="590.0" cy="243.8" r="5" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<text x="604" y="77.98578537207692" text-anchor="start" font-size="17" font-weight="700" fill="#d94040">法方程</text>
+<text x="604" y="101.98578537207692" text-anchor="start" font-size="16" font-weight="400" fill="#0b0b0b">錯一成以上</text>
+<text x="604" y="245.84490792773084" text-anchor="start" font-size="17" font-weight="700" fill="#1baf7a">SVD</text>
+<text x="604" y="269.84490792773084" text-anchor="start" font-size="16" font-weight="400" fill="#0b0b0b">還有 9 位正確</text>
+<text x="410" y="434" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸：條件數 κ；縱軸：解的相對誤差（沒有雜訊，只有捨入）</text>
+</g>
+</svg>

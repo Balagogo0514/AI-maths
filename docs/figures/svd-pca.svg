@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 482" width="820" height="482" font-family="system-ui,sans-serif">
+<rect width="820" height="482" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="458.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">PCA：找出資料散得最開的方向</text>
+<circle cx="299.6" cy="192.8" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="330.2" cy="248.8" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="353.8" cy="174.6" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="226.8" cy="243.2" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="309.2" cy="205.6" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="276.3" cy="215.8" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="220.7" cy="272.5" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="231.3" cy="240.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="289.9" cy="237.1" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="218.2" cy="277.2" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="286.9" cy="238.2" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="379.0" cy="140.6" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="75.6" cy="416.1" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="273.2" cy="251.2" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="297.3" cy="215.1" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="482.1" cy="154.5" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="218.7" cy="197.3" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="328.1" cy="181.9" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="262.2" cy="300.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="294.9" cy="220.3" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="186.0" cy="310.6" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="290.0" cy="259.6" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="272.1" cy="233.9" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="292.7" cy="242.8" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="320.1" cy="178.6" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="322.1" cy="236.7" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="352.9" cy="207.9" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="374.3" cy="215.4" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="361.5" cy="186.3" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="178.6" cy="302.1" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="282.6" cy="221.7" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="213.6" cy="309.3" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="306.3" cy="233.6" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="291.0" cy="200.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="135.4" cy="307.3" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="392.6" cy="178.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="200.5" cy="252.5" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="290.6" cy="195.5" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="274.4" cy="287.2" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="279.2" cy="248.5" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="346.3" cy="187.7" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="158.7" cy="344.1" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="348.4" cy="169.6" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="226.6" cy="263.5" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="313.6" cy="197.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="354.1" cy="181.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="277.7" cy="242.9" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="407.2" cy="237.2" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="269.5" cy="237.5" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="153.6" cy="294.1" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="212.7" cy="241.6" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="261.1" cy="220.4" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="381.9" cy="160.6" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="228.9" cy="314.6" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="435.6" cy="146.7" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="220.2" cy="262.1" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="252.7" cy="218.9" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="284.8" cy="229.4" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="213.1" cy="255.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="182.5" cy="265.9" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<line x1="280.0" y1="235.0" x2="427.4" y2="142.1" stroke="#d94040" stroke-width="5"/>
+<line x1="427.4" y1="142.1" x2="415.5" y2="143.4" stroke="#d94040" stroke-width="5"/>
+<line x1="427.4" y1="142.1" x2="421.1" y2="152.3" stroke="#d94040" stroke-width="5"/>
+<line x1="280.0" y1="235.0" x2="254.1" y2="193.9" stroke="#1baf7a" stroke-width="5"/>
+<line x1="254.1" y1="193.9" x2="255.4" y2="205.8" stroke="#1baf7a" stroke-width="5"/>
+<line x1="254.1" y1="193.9" x2="264.2" y2="200.2" stroke="#1baf7a" stroke-width="5"/>
+<text x="540" y="120" text-anchor="start" font-size="18" font-weight="700" fill="#d94040">第 1 主成分</text>
+<text x="540" y="146" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">方向 32°（真正的長軸 30°）</text>
+<text x="540" y="170" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">占變異數 92.8%</text>
+<text x="540" y="226" text-anchor="start" font-size="18" font-weight="700" fill="#1baf7a">第 2 主成分</text>
+<text x="540" y="252" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">和第 1 個垂直</text>
+<text x="540" y="276" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">占變異數 7.2%</text>
+<text x="540" y="336" text-anchor="start" font-size="16" font-weight="700" fill="#6f6d68">換成只看 x 軸</text>
+<text x="540" y="362" text-anchor="start" font-size="16" font-weight="400" fill="#6f6d68">只留得住 68.5%</text>
+<text x="410" y="446" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">60 個隨機點。箭頭長度是該方向標準差的 2 倍</text>
+</g>
+</svg>
