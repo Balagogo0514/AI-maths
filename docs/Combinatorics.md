@@ -233,6 +233,7 @@ $n=20$ 就有約 $6.08\times10^{16}$ 條路線。就算每秒檢查 10 億條，
 - **已驗證**：小規模的窮舉與直接計算：排列與組合的個數、隔板法與多重集排列、Pascal 恆等式（ $n\le20$ ）、二項式定理（ $n\le14$ ）、Vandermonde 的一個例子、Stirling 比值、錯排（ $n\le8$ ）、Catalan 括號配對（ $n\le6$ ）、骨牌鋪法（ $n\le8$ ）、鴿籠原理的兩個檢查、生日問題、 $K_5$ 與 $K_6$ 的 Ramsey 染色、旅行推銷員路線數。這些都是小範圍的數值，不是一般性證明。
 - **記憶（未驗證）**：容斥原理與錯排公式、 $D_n/n!\to1/e$、Stirling 公式、Catalan 數的其他組合解釋、Fibonacci 遞迴的推導、鴿籠原理的證明、更大的 Ramsey 數、組合優化與 NP-hard 的關係。
 - **另有筆記**：[圖論](Graph-Theory.md)、[生成函數](Generating-Functions.md)。
-- **未涵蓋**：Burnside 引理與 Pólya 計數、極值組合學、組合設計、更一般的 Ramsey 理論。
+- **寫在別篇**：Burnside 引理（數「旋轉後算同一種」的著色）見 [群論 §9.5](Group-Theory.md#95-伯恩賽德引理計數軌道)。
+- **未涵蓋**：Pólya 計數、極值組合學、組合設計、更一般的 Ramsey 理論。
 
 **相關筆記**：[`Generating-Functions.md`](Generating-Functions.md)（用冪級數計數）、[`Graph-Theory.md`](Graph-Theory.md)、[`NP.md`](NP.md)（組合爆炸與 NP-hard 問題）、[`Group-Theory.md`](Group-Theory.md)（群論中的計數）、[`Prime-Theory.md`](Prime-Theory.md)、[`Markov-Chain.md`](Markov-Chain.md)（機率）。
