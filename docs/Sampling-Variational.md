@@ -18,7 +18,7 @@
 貝氏後驗（見 [貝氏定理](Bayes.md)）：
 
 $$
-p(\theta\mid x)=\frac{p(x\mid\theta)\,p(\theta)}{Z},\qquad Z=\int p(x\mid\theta)\,p(\theta)\,d\theta .
+p(\theta\mid x)=\frac{p(x\mid\theta)\thinspace p(\theta)}{Z},\qquad Z=\int p(x\mid\theta)\thinspace p(\theta)\thinspace d\theta .
 $$
 
 分子好算，分母 $Z$ 要對所有 $\theta$ 積分。每個維度切 10 格，20 個參數就有 $10^{20}$ 格，不可能。以下把「知道分子、不知道 $Z$」的分布寫成 $p(x)=\tilde p(x)/Z$。
@@ -46,7 +46,7 @@ $$
 不丟掉，改成加權。每個樣本的權重是 $w=p(x)/q(x)$：
 
 $$
-E_p[f]=\int f(x)\frac{p(x)}{q(x)}q(x)\,dx=E_q[f\,w].
+E_p[f]=\int f(x)\frac{p(x)}{q(x)}q(x)\thinspace dx=E_q[f\thinspace w].
 $$
 
 不知道 $Z$ 時，用 $\tilde p/q$ 當權重，再除以權重總和即可（會有一點偏差，樣本多時消失）。
@@ -80,7 +80,7 @@ $$
 2. 以下面的機率接受，否則**留在原地，並把 $x$ 再記一次**：
 
 $$
-A(x\to y)=\min\Big(1,\ \frac{\tilde p(y)\,q(x\mid y)}{\tilde p(x)\,q(y\mid x)}\Big).
+A(x\to y)=\min\Big(1,\ \frac{\tilde p(y)\thinspace q(x\mid y)}{\tilde p(x)\thinspace q(y\mid x)}\Big).
 $$
 
 只用到**比值**，所以 $Z$ 消掉了，這正是我們要的。提案對稱時，兩個 $q$ 也約掉。
@@ -88,7 +88,7 @@ $$
 **為什麼對。** 只要滿足**細緻平衡**
 
 $$
-p(x)\,T(x\to y)=p(y)\,T(y\to x),
+p(x)\thinspace T(x\to y)=p(y)\thinspace T(y\to x),
 $$
 
 兩邊對 $x$ 積分，就得到 $\int p(x)T(x\to y)dx=p(y)$，也就是 $p$ 走一步之後不變。
@@ -156,7 +156,7 @@ $$
 往高處走一點，再加雜訊：
 
 $$
-x\leftarrow x+\varepsilon\,\nabla\log p(x)+\sqrt{2\varepsilon}\;\xi,\qquad\xi\sim N(0,I).
+x\leftarrow x+\varepsilon\thinspace\nabla\log p(x)+\sqrt{2\varepsilon}\mkern5mu\xi,\qquad\xi\sim N(0,I).
 $$
 
 它是一條隨機微分方程的離散版（見 [布朗運動](Brownian-Motion.md)）。沒有雜訊就是[梯度下降](Gradient-Descent.md)，只會停在最高點；雜訊讓它變成抽樣。[擴散模型](Diffusion-Model.md)學的 score 就是 $\nabla\log p$。
@@ -193,17 +193,17 @@ HMC 仍然**不能**解決相距很遠的多個峰：中間的低谷一樣難跨
 $z$ 是看不到的變數， $x$ 是資料。對任何 $q(z)$：
 
 $$
-\log p(x)=\underbrace{E_q\Big[\log\frac{p(x,z)}{q(z)}\Big]}_{\text{ELBO}}+D_{\mathrm{KL}}\big(q(z)\,\Vert\,p(z\mid x)\big).
+\log p(x)=\underbrace{E_q\Big[\log\frac{p(x,z)}{q(z)}\Big]}_ {\text{ELBO}}+D_{\mathrm{KL}}\big(q(z)\thinspace\Vert\thinspace p(z\mid x)\big).
 $$
 
-**證明。** 把 $p(x,z)=p(z\mid x)\,p(x)$ 代入第一項，得 $\log p(x)+E_q\big[\log\frac{p(z\mid x)}{q(z)}\big]=\log p(x)-D_{\mathrm{KL}}$。移項即得。∎
+**證明。** 把 $p(x,z)=p(z\mid x)\thinspace p(x)$ 代入第一項，得 $\log p(x)+E_q\big[\log\frac{p(z\mid x)}{q(z)}\big]=\log p(x)-D_{\mathrm{KL}}$。移項即得。∎
 
 KL 不會是負的，所以 **ELBO 是 $\log p(x)$ 的下界**。左邊與 $q$ 無關，因此**讓 ELBO 變大，就是讓 KL 變小**，而 ELBO 裡沒有算不出來的 $Z$。
 
 **已驗證**（ $z\sim N(0,1)$， $x\mid z\sim N(z,1)$， $x=2$，隨便取一個 $q=N(0.3,0.8^2)$）：
 
 $$
-\underbrace{-2.772}_{\text{ELBO}}+\underbrace{0.507}_{\text{KL}}\approx\underbrace{-2.266}_{\log p(x)}.
+\underbrace{-2.772}_ {\text{ELBO}}+\underbrace{0.507}_ {\text{KL}}\approx\underbrace{-2.266}_ {\log p(x)}.
 $$
 
 （末位的差距是四捨五入。）
@@ -262,7 +262,7 @@ $$
 把 §6 用神經網路做：編碼器輸出 $q_\phi(z\mid x)$ 的平均與標準差，解碼器給出 $p_\theta(x\mid z)$。ELBO 整理成
 
 $$
-E_{q_\phi}[\log p_\theta(x\mid z)]-D_{\mathrm{KL}}\big(q_\phi(z\mid x)\,\Vert\,p(z)\big),
+E_{q_\phi}[\log p_\theta(x\mid z)]-D_{\mathrm{KL}}\big(q_\phi(z\mid x)\thinspace\Vert\thinspace p(z)\big),
 $$
 
 前一項是重建得多好，後一項要求編碼不要離先驗太遠。
@@ -271,7 +271,7 @@ $$
 
 | 做法 | 梯度 | 條件 |
 |---|---|---|
-| **分數函數**（REINFORCE） | $E_q[f(z)\,\nabla_\phi\log q_\phi(z)]$ | 什麼都能用，包含離散 |
+| **分數函數**（REINFORCE） | $E_q[f(z)\thinspace\nabla_\phi\log q_\phi(z)]$ | 什麼都能用，包含離散 |
 | **重參數化** | 寫成 $z=\mu+\sigma\varepsilon$，再對 $\mu,\sigma$ 微分 | $z$ 連續、 $f$ 可微 |
 
 兩者都不偏，但雜訊差很多。**已驗證**（ $f(z)=\lVert z\rVert^2$，梯度真值是 2，單一樣本的標準差）：

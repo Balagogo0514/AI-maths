@@ -9,7 +9,7 @@
 若隨機變數 `X` 的機率密度函數為
 
 $$
-f_X(x)=\frac{1}{\sqrt{2\pi}\sigma}\exp\left(-\frac{(x-\mu)^2}{2\sigma^2}\right), \quad -\infty < x < \infty
+f_X(x)=\frac{1}{\sqrt{2\pi}\sigma}\exp\left(-\frac{(x-\mu)^2}{2\sigma^2}\right), \quad -\infty \lt x \lt \infty
 $$
 
 其中：
@@ -62,7 +62,7 @@ $$
 
 ![高斯機率密度的鐘形曲線，μ=0，σ 分別為 0.5、1、2](figures/gaussian-pdf.svg)
 
-*圖：高斯機率密度（鐘形曲線， $\mu=0$）。 $\sigma$ 越小曲線越高越窄， $\sigma$ 越大越矮越寬；三條曲線下的面積都等於 $1$。*
+<i>圖：高斯機率密度（鐘形曲線， $\mu=0$）。 $\sigma$ 越小曲線越高越窄， $\sigma$ 越大越矮越寬；三條曲線下的面積都等於 $1$。</i>
 
 ## 3. 為什麼這個函數是合法分布
 
@@ -78,52 +78,52 @@ $$
 考慮積分
 
 $$
-I=\int_{-\infty}^{\infty} e^{-x^2/2}\,dx
+I=\int_{-\infty}^{\infty} e^{-x^2/2}\thinspace dx
 $$
 
 這個積分不能直接用初等反導函數算出，但可以改算 `I^2`：
 
 $$
-I^2=\left(\int_{-\infty}^{\infty} e^{-x^2/2}\,dx\right)
-\left(\int_{-\infty}^{\infty} e^{-y^2/2}\,dy\right)
+I^2=\left(\int_{-\infty}^{\infty} e^{-x^2/2}\thinspace dx\right)
+\left(\int_{-\infty}^{\infty} e^{-y^2/2}\thinspace dy\right)
 $$
 
 把它看成二重積分：
 
 $$
-I^2=\iint_{\mathbb{R}^2} e^{-(x^2+y^2)/2}\,dx\,dy
+I^2=\iint_{\mathbb{R}^2} e^{-(x^2+y^2)/2}\thinspace dx\thinspace dy
 $$
 
 接著改用極座標
 
 $$
-x=r\cos\theta,\qquad y=r\sin\theta,\qquad dx\,dy=r\,dr\,d\theta
+x=r\cos\theta,\qquad y=r\sin\theta,\qquad dx\thinspace dy=r\thinspace dr\thinspace d\theta
 $$
 
 因此
 
 $$
-I^2=\int_0^{2\pi}\int_0^{\infty} e^{-r^2/2}r\,dr\,d\theta
+I^2=\int_0^{2\pi}\int_0^{\infty} e^{-r^2/2}r\thinspace dr\thinspace d\theta
 $$
 
 先算內積分。令
 
 $$
-u=\frac{r^2}{2}\quad\Rightarrow\quad du=r\,dr
+u=\frac{r^2}{2}\quad\Rightarrow\quad du=r\thinspace dr
 $$
 
 則
 
 $$
-\int_0^{\infty} e^{-r^2/2}r\,dr
-=\int_0^{\infty} e^{-u}\,du
+\int_0^{\infty} e^{-r^2/2}r\thinspace dr
+=\int_0^{\infty} e^{-u}\thinspace du
 =1
 $$
 
 所以
 
 $$
-I^2=\int_0^{2\pi} 1\,d\theta=2\pi
+I^2=\int_0^{2\pi} 1\thinspace d\theta=2\pi
 $$
 
 由於 `I>0`，得到
@@ -135,13 +135,13 @@ $$
 也就是
 
 $$
-\int_{-\infty}^{\infty} e^{-x^2/2}\,dx=\sqrt{2\pi}
+\int_{-\infty}^{\infty} e^{-x^2/2}\thinspace dx=\sqrt{2\pi}
 $$
 
 因此
 
 $$
-\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi}}e^{-x^2/2}\,dx=1
+\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi}}e^{-x^2/2}\thinspace dx=1
 $$
 
 這就證明了標準正態分布的密度函數是合法的。
@@ -157,24 +157,24 @@ $$
 令
 
 $$
-z=\frac{x-\mu}{\sigma}\quad\Rightarrow\quad x=\mu+\sigma z,\quad dx=\sigma\,dz
+z=\frac{x-\mu}{\sigma}\quad\Rightarrow\quad x=\mu+\sigma z,\quad dx=\sigma\thinspace dz
 $$
 
 則
 
 $$
-\int_{-\infty}^{\infty} f_X(x)\,dx
+\int_{-\infty}^{\infty} f_X(x)\thinspace dx
 =\int_{-\infty}^{\infty}
 \frac{1}{\sqrt{2\pi}\sigma}
-\exp\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)\,dx
+\exp\left(-\frac{(x-\mu)^2}{2\sigma^2}\right)\thinspace dx
 $$
 
 代換後變成
 
 $$
 \int_{-\infty}^{\infty}
-\frac{1}{\sqrt{2\pi}\sigma}e^{-z^2/2}\sigma\,dz
-=\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi}}e^{-z^2/2}\,dz
+\frac{1}{\sqrt{2\pi}\sigma}e^{-z^2/2}\sigma\thinspace dz
+=\int_{-\infty}^{\infty}\frac{1}{\sqrt{2\pi}}e^{-z^2/2}\thinspace dz
 =1
 $$
 
@@ -218,7 +218,7 @@ $$
 設 $Z \sim N(0,1)$，則
 
 $$
-E[Z]=\int_{-\infty}^{\infty} z\frac{1}{\sqrt{2\pi}}e^{-z^2/2}\,dz
+E[Z]=\int_{-\infty}^{\infty} z\frac{1}{\sqrt{2\pi}}e^{-z^2/2}\thinspace dz
 $$
 
 被積函數
@@ -244,7 +244,7 @@ $$
 也就是
 
 $$
-E[Z^2]=\int_{-\infty}^{\infty} z^2\frac{1}{\sqrt{2\pi}}e^{-z^2/2}\,dz
+E[Z^2]=\int_{-\infty}^{\infty} z^2\frac{1}{\sqrt{2\pi}}e^{-z^2/2}\thinspace dz
 $$
 
 用分部積分可得這個值為 `1`。做法如下：
@@ -252,7 +252,7 @@ $$
 令
 
 $$
-u=z,\qquad dv=z e^{-z^2/2}\,dz
+u=z,\qquad dv=z e^{-z^2/2}\thinspace dz
 $$
 
 則
@@ -264,16 +264,16 @@ $$
 因此
 
 $$
-\int z^2 e^{-z^2/2}\,dz
-=\int z\cdot \left(z e^{-z^2/2}\right)\,dz
+\int z^2 e^{-z^2/2}\thinspace dz
+=\int z\cdot \left(z e^{-z^2/2}\right)\thinspace dz
 $$
 
 在無窮區間上做分部積分：
 
 $$
-\int_{-\infty}^{\infty} z^2 e^{-z^2/2}\,dz
-=\left[-z e^{-z^2/2}\right]_{-\infty}^{\infty}
-+\int_{-\infty}^{\infty} e^{-z^2/2}\,dz
+\int_{-\infty}^{\infty} z^2 e^{-z^2/2}\thinspace dz
+=\left[-z e^{-z^2/2}\right]_ {-\infty}^{\infty}
++\int_{-\infty}^{\infty} e^{-z^2/2}\thinspace dz
 $$
 
 由於
@@ -285,8 +285,8 @@ $$
 所以邊界項為 `0`，故
 
 $$
-\int_{-\infty}^{\infty} z^2 e^{-z^2/2}\,dz
-=\int_{-\infty}^{\infty} e^{-z^2/2}\,dz
+\int_{-\infty}^{\infty} z^2 e^{-z^2/2}\thinspace dz
+=\int_{-\infty}^{\infty} e^{-z^2/2}\thinspace dz
 =\sqrt{2\pi}
 $$
 
@@ -347,7 +347,7 @@ $$
 
 ![標準正態分布的 68-95-99.7 規則，±1σ、±2σ、±3σ 區域分別涵蓋約 68%、95%、99.7% 的面積](figures/gaussian-6895997.svg)
 
-*圖：68-95-99.7 規則。陰影由內而外為 $\pm1\sigma$、 $\pm2\sigma$、 $\pm3\sigma$，下方括線標出各自的整段範圍，涵蓋的機率(曲線下面積)分別約為 $68\%$、 $95\%$、 $99.7\%$。*
+<i>圖：68-95-99.7 規則。陰影由內而外為 $\pm1\sigma$、 $\pm2\sigma$、 $\pm3\sigma$，下方括線標出各自的整段範圍，涵蓋的機率(曲線下面積)分別約為 $68\text{%}$、 $95\text{%}$、 $99.7\text{%}$。</i>
 
 這個規則常用來判斷某個觀測值是否偏離常態太多。
 

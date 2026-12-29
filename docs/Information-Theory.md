@@ -70,17 +70,17 @@ $$
 在 $p=0.5$ 時達到最大值 1 bit。
 
 ![上：二元熵在 p = 0.5 最大，為 1 bit；下：通道容量 log₂(1+SNR) 隨訊號雜訊比緩慢增加](figures/info-theory-curves.svg)
-*圖上：二元熵曲線——均勻分布（ $p=0.5$）不確定性最大，確定事件（ $p=0$ 或 $1$）熵為零。圖下：Shannon-Hartley 定理——通道容量隨 S/N 對數增長：S/N 為 10 倍（10 dB）時 3.46 bit/s/Hz，100 倍（20 dB）6.66，1,000 倍（30 dB）9.97（已驗證， [`tools/basics/redraw3.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw3.py)）。*
+<i>圖上：二元熵曲線——均勻分布（ $p=0.5$）不確定性最大，確定事件（ $p=0$ 或 $1$）熵為零。圖下：Shannon-Hartley 定理——通道容量隨 S/N 對數增長：S/N 為 10 倍（10 dB）時 3.46 bit/s/Hz，100 倍（20 dB）6.66，1,000 倍（30 dB）9.97（已驗證， [`tools/basics/redraw3.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw3.py)）。</i>
 
 ### 2.2 連續隨機變數：微分熵
 
 對連續分布，以積分取代求和，定義**微分熵（Differential Entropy）**：
 
 $$
-h(X) = -\int p(x)\log p(x)\,dx
+h(X) = -\int p(x)\log p(x)\thinspace dx
 $$
 
-微分熵可以是負數（例如均勻分布在 $(0, 0.1)$ 上， $h = \log 0.1 < 0$），與離散熵的性質有所不同。**高斯分布在相同方差下微分熵最大**：
+微分熵可以是負數（例如均勻分布在 $(0, 0.1)$ 上， $h = \log 0.1 \lt 0$），與離散熵的性質有所不同。**高斯分布在相同方差下微分熵最大**：
 
 $$
 h(\mathcal{N}(\mu,\sigma^2)) = \frac{1}{2}\log(2\pi e \sigma^2)
@@ -150,13 +150,13 @@ $$
 - **與熵的關係**： $I(X;X) = H(X)$（一個變數與自身的互資訊等於它的熵）
 
 ![Shannon 資訊量 Venn 圖，展示 H(X)、H(Y)、H(X,Y)、I(X;Y)、H(X|Y)、H(Y|X) 六量之間的關係](figures/information-venn.svg)
-*圖：Shannon 資訊量關係。左圓 = $H(X)$，右圓 = $H(Y)$，交集 = $I(X;Y)$，左差 = $H(X|Y)$，右差 = $H(Y|X)$，全集 = $H(X,Y)$。下半部以「公平的位元、一成機率傳錯」實際計算（已驗證， [`tools/basics/redraw2.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw2.py)）。*
+<i>圖：Shannon 資訊量關係。左圓 = $H(X)$，右圓 = $H(Y)$，交集 = $I(X;Y)$，左差 = $H(X|Y)$，右差 = $H(Y|X)$，全集 = $H(X,Y)$。下半部以「公平的位元、一成機率傳錯」實際計算（已驗證， [`tools/basics/redraw2.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw2.py)）。</i>
 
 相關係數只看得到直線關係，互資訊看得到任何一種關係：
 
 ![Y = X² 的五個點：相關係數 0，互資訊 1.522 bit](figures/info-dependence.svg)
 
-*圖： $X$ 在 $-2$ 到 $2$ 的整數上機率相同， $Y=X^2$。相關係數是 0，互資訊卻等於整個 $H(Y)=1.522$ bit（已驗證）。*
+<i>圖： $X$ 在 $-2$ 到 $2$ 的整數上機率相同， $Y=X^2$。相關係數是 0，互資訊卻等於整個 $H(Y)=1.522$ bit（已驗證）。</i>
 
 ### 4.2 條件互資訊與資料處理不等式
 
@@ -179,7 +179,7 @@ $$
 **KL 散度（Kullback-Leibler Divergence）** 衡量分布 $P$ 相對於 $Q$ 的「額外驚訝度」：
 
 $$
-D_{\text{KL}}(P \| Q) = \sum_x p(x)\log\frac{p(x)}{q(x)}
+D_{\text{KL}}(P \Vert Q) = \sum_x p(x)\log\frac{p(x)}{q(x)}
 $$
 
 ### 5.1 基本性質
@@ -187,26 +187,26 @@ $$
 **非負性（Gibbs 不等式）**：
 
 $$
-D_{\text{KL}}(P \| Q) \geq 0
+D_{\text{KL}}(P \Vert Q) \geq 0
 $$
 
 等號成立當且僅當 $P = Q$（幾乎處處）。
 
-**非對稱性**： $D_{\text{KL}}(P\|Q) \neq D_{\text{KL}}(Q\|P)$，KL 散度不是距離。
+**非對稱性**： $D_{\text{KL}}(P\Vert Q) \neq D_{\text{KL}}(Q\Vert P)$，KL 散度不是距離。
 
-**奇異性**：若存在 $x$ 使 $q(x)=0$ 但 $p(x)>0$，則 $D_{\text{KL}}(P\|Q) = +\infty$。
+**奇異性**：若存在 $x$ 使 $q(x)=0$ 但 $p(x)\gt0$，則 $D_{\text{KL}}(P\Vert Q) = +\infty$。
 
 **與互資訊的關係**：
 
 $$
-I(X;Y) = D_{\text{KL}}(p(x,y) \| p(x)p(y))
+I(X;Y) = D_{\text{KL}}(p(x,y) \Vert p(x)p(y))
 $$
 
 互資訊是聯合分布與乘積分布的 KL 散度——衡量 $X, Y$ 偏離獨立的程度。
 
 ### 5.2 前向與反向 KL
 
-| | $D_{\text{KL}}(P\|Q)$（前向） | $D_{\text{KL}}(Q\|P)$（反向） |
+| | $D_{\text{KL}}(P\Vert Q)$（前向） | $D_{\text{KL}}(Q\Vert P)$（反向） |
 |---|---|---|
 | 優化角度 | 令 $Q$ 覆蓋 $P$ 的所有支撐 | 令 $Q$ 集中於 $P$ 的主要模式 |
 | 傾向 | mean-seeking（均值尋找） | mode-seeking（眾數尋找） |
@@ -224,36 +224,36 @@ $$
 **交叉熵（Cross-Entropy）** 是用 $Q$ 為 $P$ 編碼所需的平均 bit 數：
 
 $$
-H(P, Q) = -\sum_x p(x)\log q(x) = H(P) + D_{\text{KL}}(P\|Q)
+H(P, Q) = -\sum_x p(x)\log q(x) = H(P) + D_{\text{KL}}(P\Vert Q)
 $$
 
 因此最小化交叉熵等價於最小化 KL 散度（ $H(P)$ 為常數，與 $Q$ 無關）。
 
 ![同樣四個符號，用對的碼平均 1.75 個位元，用錯的碼平均 2.625 個](figures/info-wrong-code.svg)
 
-*圖：錯的碼是照 $Q=(\frac18,\frac18,\frac14,\frac12)$ 設計的，多花的 0.875 正好是 $D_{\text{KL}}(P\|Q)$（已驗證）。這裡的機率都是 $1/2$ 的次方，所以碼長剛好等於 $-\log_2 q$；一般情形會有零頭。*
+<i>圖：錯的碼是照 $Q=(\frac18,\frac18,\frac14,\frac12)$ 設計的，多花的 0.875 正好是 $D_{\text{KL}}(P\Vert Q)$（已驗證）。這裡的機率都是 $1/2$ 的次方，所以碼長剛好等於 $-\log_2 q$；一般情形會有零頭。</i>
 
 **在分類任務中**，真實標籤分布為 $P$（one-hot），模型預測為 $Q$（softmax 輸出）：
 
 $$
-\mathcal{L}_{\text{CE}} = -\sum_{c=1}^C y_c \log\hat{y}_c = -\log\hat{y}_{c^*}
+\mathcal{L}_ {\text{CE}} = -\sum_{c=1}^C y_c \log\hat{y}_ c = -\log\hat{y}_ {c^{\ast}}
 $$
 
-其中 $c^*$ 為正確類別。交叉熵損失直接衡量模型對真實分布的近似程度。
+其中 $c^{\ast}$ 為正確類別。交叉熵損失直接衡量模型對真實分布的近似程度。
 
 ## 7. 資訊熵編碼：無損壓縮定理
 
 ### 7.1 Shannon 第一定理
 
-**Shannon 無損壓縮定理**：對獨立同分布符號序列，最優無損壓縮的平均碼長 $L^*$ 滿足：
+**Shannon 無損壓縮定理**：對獨立同分布符號序列，最優無損壓縮的平均碼長 $L^{\ast}$ 滿足：
 
 $$
-H(X) \leq L^* < H(X) + 1 \quad \text{（bit/符號）}
+H(X) \leq L^{\ast} \lt H(X) + 1 \quad \text{（bit/符號）}
 $$
 
 下界 $H(X)$ 不可突破；對長度 $n$ 的序列，每符號平均碼長趨近 $H(X)$（漸近最優性）。
 
-**實際含義**：若一份中文文字的 unigram 熵為 9 bit/字（假設值），**逐字獨立編碼**最多能壓縮到原大小的 $9/16 \approx 56\%$（假設原始以 16 bit Unicode 存儲）。真實文字前後相關，利用上下文的壓縮可以更小；那時的下界是考慮上下文的熵率。
+**實際含義**：若一份中文文字的 unigram 熵為 9 bit/字（假設值），**逐字獨立編碼**最多能壓縮到原大小的 $9/16 \approx 56\text{%}$（假設原始以 16 bit Unicode 存儲）。真實文字前後相關，利用上下文的壓縮可以更小；那時的下界是考慮上下文的熵率。
 
 ### 7.2 Huffman 編碼
 
@@ -264,7 +264,7 @@ $$
 3. 重複直到只剩一個根節點
 4. 左支編 0，右支編 1
 
-平均碼長 $L_{\text{Huffman}}$ 滿足： $H(X) \leq L_{\text{Huffman}} < H(X) + 1$。只有機率都是 $1/2$ 的次方時才剛好等於 $H(X)$。
+平均碼長 $L_{\text{Huffman}}$ 滿足： $H(X) \leq L_{\text{Huffman}} \lt H(X) + 1$。只有機率都是 $1/2$ 的次方時才剛好等於 $H(X)$。
 
 ![四個符號的 Huffman 樹，碼是 0、10、110、111；收到 0100110111 讀成 ABACD](figures/info-huffman.svg)
 
@@ -305,8 +305,8 @@ $$
 
 ### 8.3 Shannon 通道編碼定理（第二定理）
 
-**正向**：若傳輸速率 $R < C$，存在長碼使錯誤機率趨近於零。  
-**逆定理**：若 $R > C$，任何編碼都無法使錯誤機率趨近於零。
+**正向**：若傳輸速率 $R \lt C$，存在長碼使錯誤機率趨近於零。  
+**逆定理**：若 $R \gt C$，任何編碼都無法使錯誤機率趨近於零。
 
 $C$ 是可靠傳輸的**理論極限**。上面的公式針對無記憶通道；有記憶的通道要用更一般的容量定義。
 
@@ -317,7 +317,7 @@ $C$ 是可靠傳輸的**理論極限**。上面的公式針對無記憶通道；
 **AWGN 通道（加性高斯白噪聲）** 的容量是 Shannon–Hartley 定理：
 
 $$
-C = B\log_2\!\left(1 + \frac{S}{N}\right) \quad \text{（bit/s）}
+C = B\log_2\negthinspace\left(1 + \frac{S}{N}\right) \quad \text{（bit/s）}
 $$
 
 其中 $B$ 為頻寬， $S/N$ 為信噪比。WiFi、LTE、5G 均以此公式衡量頻譜效率上限。
@@ -368,7 +368,7 @@ $\beta$ 控制壓縮與保真的權衡（類似 VAE 的 $\beta$-VAE）。這個�
 **SimCLR** 等對比學習方法可理解為最大化同一樣本不同增廣版本的互資訊（BYOL 不用負樣本，不屬於對比學習，這個解釋也較不直接）：
 
 $$
-\max_\theta\; I(Z_1; Z_2)
+\max_\theta\mkern5mu I(Z_1; Z_2)
 $$
 
 其中 $Z_1, Z_2$ 是同一圖像兩個增廣版本的嵌入。
@@ -415,7 +415,7 @@ $$
 **2013 — VAE（Variational Autoencoder）**：整個生成框架就是資訊論的變分不等式：
 
 $$
-\mathcal{L} = \underbrace{\mathbb{E}[\log p(x|z)]}_{\text{重建（交叉熵）}} - \underbrace{D_{\text{KL}}(q(z|x)\|p(z))}_{\text{後驗與先驗的 KL 散度}}
+\mathcal{L} = \underbrace{\mathbb{E}[\log p(x|z)]}_ {\text{重建（交叉熵）}} - \underbrace{D_{\text{KL}}(q(z|x)\Vert p(z))}_ {\text{後驗與先驗的 KL 散度}}
 $$
 
 **2017 — Information Bottleneck（IB）假說**（Shwartz-Ziv & Tishby）：用資訊論解釋深度學習訓練的兩個階段：
@@ -431,7 +431,7 @@ $$
 **2019–2020 — SimCLR / MoCo**：對比學習框架以互資訊最大化為理論基礎；InfoNCE loss 是互資訊下界的直接優化：
 
 $$
-\mathcal{L}_{\text{InfoNCE}} = -\mathbb{E}\left[\log\frac{e^{f(x)^\top f(x^+)/\tau}}{\sum_{j} e^{f(x)^\top f(x_j)/\tau}}\right]
+\mathcal{L}_ {\text{InfoNCE}} = -\mathbb{E}\left[\log\frac{e^{f(x)^\top f(x^+)/\tau}}{\sum_{j} e^{f(x)^\top f(x_j)/\tau}}\right]
 $$
 
 **2020 — 規模律（Scaling Laws）**：Power law $L \propto N^{-\beta}$ 在資訊論視角下是壓縮尺度律——更大的模型以更短的「描述」逼近語言分布（Kolmogorov 視角）。
@@ -458,9 +458,9 @@ Shannon 的原意是解決工程問題（電報、電話）；七十年後，他
 | 聯合熵 | $H(X,Y)$ | 兩變數的總不確定性 |
 | 條件熵 | $H(X\mid Y)$ | 知道 Y 後 X 的剩餘不確定性 |
 | 互資訊 | $I(X;Y) = H(X) - H(X\mid Y)$ | 兩變數共享的資訊量 |
-| KL 散度 | $D_{\text{KL}}(P\|Q) \geq 0$ | P 相對於 Q 的「額外驚訝度」 |
+| KL 散度 | $D_{\text{KL}}(P\Vert Q) \geq 0$ | P 相對於 Q 的「額外驚訝度」 |
 | 交叉熵 | $H(P,Q) = H(P) + D_{\text{KL}}$ | 用 Q 為 P 編碼的平均碼長 |
-| 無損壓縮定理 | $L^* \geq H(X)$ | 壓縮的理論下界 |
+| 無損壓縮定理 | $L^{\ast} \geq H(X)$ | 壓縮的理論下界 |
 | 通道容量 | $C = \max_{p(X)} I(X;Y)$ | 可靠傳輸的速率上限 |
 
 資訊論的核心洞見：**資訊是不確定性的消除，而不確定性本身可以被精確量化。** 從這個基礎出發，Shannon 建立了一個令人驚嘆的理論——它同時告訴我們壓縮的極限、通訊的極限，以及機器學習模型「理解」資料的極限。

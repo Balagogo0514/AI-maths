@@ -70,7 +70,7 @@ for f in files:
         if line.strip()=='$$':
             disp=not disp;continue
         if disp and re.match(r'\s{0,3}((=+|-+)\s*$|[-+*]\s|\d{1,9}[.)]\s|#{1,6}\s|>)',line):rep(f,i,'獨立公式內有一行會被 Markdown 當成標題/清單/引用',line)
-        if not disp and re.search(r'[^\x00-\x7f\u3000]\$(?!\$)',line) and not line.lstrip().startswith('|') :
+        if not disp and re.search(r'[^\x00-\x7f]\$(?![$`])',line) and not line.lstrip().startswith('|') :
             rep(f,i,'非 ASCII 後緊接 $（需加空格）',line)
 if args:  # 指定了筆記時，只檢查它們引用的圖
     svgs=sorted({os.path.join(root,'docs','figures',m) for f in files for m in re.findall(r'figures/([\w.-]+\.svg)',open(f,encoding='utf8').read())})

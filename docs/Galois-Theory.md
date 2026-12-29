@@ -39,7 +39,7 @@
 | **最小多項式** $m_\alpha$ | $F[x]$ 中以 $\alpha$ 為根的次數最低的首一多項式，在 $F$ 上不可約 |
 | **單擴張** | $F(\alpha) \cong F[x]/(m_\alpha)$，且 $[F(\alpha):F] = \deg m_\alpha$ |
 | **塔定理** | $[L:F] = [L:K][K:F]$ |
-| **有限擴張** | $[K:F] < \infty$，則每個元素都是代數元 |
+| **有限擴張** | $[K:F] \lt \infty$，則每個元素都是代數元 |
 
 > 這裡用到的是[環、域、模 §4](Ring-Field-Module.md#4-整環的階層從整環到域)、[環、域、模 §5](Ring-Field-Module.md#5-域field)的結論： $F[x]$ 是 PID，不可約多項式生成極大理想，故 $F[x]/(m_\alpha)$ 是域。
 
@@ -62,7 +62,7 @@
 
 **定義**　設 $K/F$ 為域擴張，
 
-$$\mathrm{Gal}(K/F) = \{\ \sigma : K \to K \ \text{為域自同構},\ \sigma(a) = a\ \ \forall a \in F\ \}$$
+$$\mathrm{Gal}(K/F) = \lbrace\ \sigma : K \to K \ \text{為域自同構},\ \sigma(a) = a\ \ \forall a \in F\ \rbrace$$
 
 運算為函數合成，構成群。
 
@@ -94,7 +94,7 @@ $[K:\mathbb{Q}] = 4$。自同構由 $\sqrt2 \mapsto \pm\sqrt2$、 $\sqrt3 \mapst
 
 | 子群 $H$ | 固定域 $K^H$ |
 |----------|--------------|
-| $\{e\}$ | $K = \mathbb{Q}(\sqrt2, \sqrt3)$ |
+| $\lbrace e\rbrace$ | $K = \mathbb{Q}(\sqrt2, \sqrt3)$ |
 | $\langle \sigma_1 \rangle$（ $\sqrt2 \mapsto -\sqrt2$， $\sqrt3$ 不動） | $\mathbb{Q}(\sqrt3)$ |
 | $\langle \sigma_2 \rangle$（ $\sqrt3 \mapsto -\sqrt3$， $\sqrt2$ 不動） | $\mathbb{Q}(\sqrt2)$ |
 | $\langle \sigma_1\sigma_2 \rangle$（兩者都變號） | $\mathbb{Q}(\sqrt6)$ |
@@ -108,14 +108,14 @@ $[K:\mathbb{Q}] = 4$。自同構由 $\sqrt2 \mapsto \pm\sqrt2$、 $\sqrt3 \mapst
 
 | 子群 | 階 | 是否正規 | 固定域 |
 |------|:--:|:--------:|--------|
-| $\{e\}$ | 1 | ✔ | $K$ |
+| $\lbrace e\rbrace$ | 1 | ✔ | $K$ |
 | 三個 2 階子群 | 2 | ✘ | $\mathbb{Q}(\sqrt[3]2)$、 $\mathbb{Q}(\omega\sqrt[3]2)$、 $\mathbb{Q}(\omega^2\sqrt[3]2)$ |
 | $A_3$ | 3 | ✔ | $\mathbb{Q}(\omega)$ |
 | $S_3$ | 6 | ✔ | $\mathbb{Q}$ |
 
 ![x³=2 的三個根在複數平面上排成正三角形，兩種基本對稱是輪一圈與上下翻](figures/galois-roots.svg)
 
-*圖：「輪一圈」是 $\sqrt[3]2\mapsto\omega\sqrt[3]2$（ $\omega$ 不動），「上下翻」是複數共軛。伽羅瓦群只負責搬動根，不是真的旋轉整個平面。這和[群論 §1](Group-Theory.md#1-動機什麼是對稱) 的正三角形是同一個群。*
+<i>圖：「輪一圈」是 $\sqrt[3]2\mapsto\omega\sqrt[3]2$（ $\omega$ 不動），「上下翻」是複數共軛。伽羅瓦群只負責搬動根，不是真的旋轉整個平面。這和[群論 §1](Group-Theory.md#1-動機什麼是對稱) 的正三角形是同一個群。</i>
 
 注意： $\mathbb{Q}(\sqrt[3]2)/\mathbb{Q}$ **不是**伽羅瓦擴張（它只含 $x^3 - 2$ 的一個根），對應的 2 階子群也**不是**正規子群；而 $\mathbb{Q}(\omega)/\mathbb{Q}$ 是伽羅瓦擴張，對應 $A_3 \trianglelefteq S_3$，且 $\mathrm{Gal}(\mathbb{Q}(\omega)/\mathbb{Q}) \cong S_3/A_3 \cong \mathbb{Z}_2$。
 
@@ -129,7 +129,7 @@ $$\mathrm{Gal}(\mathbb{Q}(\zeta_n)/\mathbb{Q}) \cong (\mathbb{Z}/n\mathbb{Z})^\t
 
 $$\mathrm{Gal}(\mathbb{F}_{p^n}/\mathbb{F}_p) = \langle \mathrm{Frob} \rangle \cong \mathbb{Z}_n,\qquad \mathrm{Frob}(x) = x^p.$$
 
-中間域 $\mathbb{F}_{p^d}$（ $d \mid n$）與 $\mathbb{Z}_n$ 的子群一一對應，與[環、域、模 §5.5](Ring-Field-Module.md#55-有限域)「 $\mathbb{F}_{p^m} \subseteq \mathbb{F}_{p^n} \iff m \mid n$」吻合。
+中間域 $\mathbb{F}_ {p^d}$（ $d \mid n$）與 $\mathbb{Z}_ n$ 的子群一一對應，與[環、域、模 §5.5](Ring-Field-Module.md#55-有限域)「 $\mathbb{F}_ {p^m} \subseteq \mathbb{F}_ {p^n} \iff m \mid n$」吻合。
 
 ### 1.6 伽羅瓦基本定理
 
@@ -137,10 +137,10 @@ $$\mathrm{Gal}(\mathbb{F}_{p^n}/\mathbb{F}_p) = \langle \mathrm{Frob} \rangle \c
 
 1. **一一對應**　下列兩個映射互為反函數，且**反轉包含關係**：
 
-   $$\{\text{中間域 } F \subseteq E \subseteq K\} \;\longleftrightarrow\; \{\text{子群 } H \le G\},\qquad E \mapsto \mathrm{Gal}(K/E),\quad H \mapsto K^H = \{x \in K : \sigma(x) = x\ \forall \sigma\in H\}.$$
+   $$\lbrace\text{中間域 } F \subseteq E \subseteq K\rbrace \mkern5mu\longleftrightarrow\mkern5mu \lbrace\text{子群 } H \le G\rbrace,\qquad E \mapsto \mathrm{Gal}(K/E),\quad H \mapsto K^H = \lbrace x \in K : \sigma(x) = x\ \forall \sigma\in H\rbrace.$$
 
-2. **次數與階**　$[K : E] = |\mathrm{Gal}(K/E)|$， $[E : F] = [G : \mathrm{Gal}(K/E)]$。
-3. **正規性**　$E/F$ 為伽羅瓦擴張 $\iff$ $\mathrm{Gal}(K/E) \trianglelefteq G$，此時
+2. **次數與階** $[K : E] = |\mathrm{Gal}(K/E)|$， $[E : F] = [G : \mathrm{Gal}(K/E)]$。
+3. **正規性** $E/F$ 為伽羅瓦擴張 $\iff$ $\mathrm{Gal}(K/E) \trianglelefteq G$，此時
    $$\mathrm{Gal}(E/F) \cong G / \mathrm{Gal}(K/E).$$
 4. 對任何中間域 $E$， $K/E$ 仍為伽羅瓦擴張。
 
@@ -149,7 +149,7 @@ $$\mathrm{Gal}(\mathbb{F}_{p^n}/\mathbb{F}_p) = \langle \mathrm{Frob} \rangle \c
 | 域的語言 | 群的語言 |
 |----------|----------|
 | 最小的域 $F$ | 最大的群 $G$ |
-| 最大的域 $K$ | 平凡子群 $\{e\}$ |
+| 最大的域 $K$ | 平凡子群 $\lbrace e\rbrace$ |
 | 中間域 $E$ | 子群 $H = \mathrm{Gal}(K/E)$ |
 | 擴張次數 $[E:F]$ | 指數 $[G:H]$ |
 | 擴張次數 $[K:E]$ | 階 $\lvert H\rvert$ |
@@ -162,7 +162,7 @@ $$\mathrm{Gal}(\mathbb{F}_{p^n}/\mathbb{F}_p) = \langle \mathrm{Frob} \rangle \c
 
 ![x³−2 的六個子群與六個中間域，形狀相同而大小順序相反](figures/galois-correspondence.svg)
 
-*圖：1.5 例 3 的完整對應。左右位置相同的方框互相對應；左邊往上變大，右邊往上變小。 $S_3$ 的六個子群與哪些是正規子群已驗證。*
+<i>圖：1.5 例 3 的完整對應。左右位置相同的方框互相對應；左邊往上變大，右邊往上變小。 $S_3$ 的六個子群與哪些是正規子群已驗證。</i>
 
 > 這就是[群論 §6](Group-Theory.md#6-正規子群與商群)「正規子群 ↔ 商群」與[群論 §7](Group-Theory.md#7-群同態與同構定理)「同構定理」的真正歸屬：正規子群對應「本身也是伽羅瓦擴張」的子擴張。
 
@@ -182,7 +182,7 @@ $$f \text{ 可用根式求解} \iff \mathrm{Gal}(f) \text{ 為可解群}。$$
 
 **推論 1.4（阿貝爾—魯菲尼）**　一般的 $n \ge 5$ 次方程**不存在**根式通解公式（完整證明見第 2 節）。
 
-**理由**　$F(a_1, \dots, a_n)$ 上的一般多項式 $x^n + a_1x^{n-1} + \cdots + a_n$ 的伽羅瓦群為 $S_n$；而 $n \ge 5$ 時 $A_n$ 是非交換單群，故 $S_n$ 不可解（[群論 §12](Group-Theory.md#12-可解群與單群)）。
+**理由** $F(a_1, \dots, a_n)$ 上的一般多項式 $x^n + a_1x^{n-1} + \cdots + a_n$ 的伽羅瓦群為 $S_n$；而 $n \ge 5$ 時 $A_n$ 是非交換單群，故 $S_n$ 不可解（[群論 §12](Group-Theory.md#12-可解群與單群)）。
 
 | 次數 | 一般方程的伽羅瓦群 | 可解？ | 根式公式 |
 |:----:|--------------------|:------:|----------|
@@ -191,32 +191,32 @@ $$f \text{ 可用根式求解} \iff \mathrm{Gal}(f) \text{ 為可解群}。$$
 | 4 | $S_4$ | ✔ | 費拉里公式 |
 | $\ge 5$ | $S_n$ | ✘ | **不存在** |
 
-> 可解性鏈： $S_4 \triangleright A_4 \triangleright V_4 \triangleright \{e\}$，各商群為 $\mathbb{Z}_2, \mathbb{Z}_3, V_4$ 皆交換，所以四次方程可解； $S_5 \triangleright A_5 \triangleright \{e\}$，而 $A_5$ 是單群且非交換，鏈在此卡住。
+> 可解性鏈： $S_4 \triangleright A_4 \triangleright V_4 \triangleright \lbrace e\rbrace$，各商群為 $\mathbb{Z}_2, \mathbb{Z}_3, V_4$ 皆交換，所以四次方程可解； $S_5 \triangleright A_5 \triangleright \lbrace e\rbrace$，而 $A_5$ 是單群且非交換，鏈在此卡住。
 
 **具體的不可解例子： $f(x) = x^5 - 6x + 3 \in \mathbb{Q}[x]$， $\mathrm{Gal}(f) \cong S_5$**
 
 1. **不可約**：Eisenstein 判別法取 $p = 3$（ $3 \mid -6$、 $3 \mid 3$、 $9 \nmid 3$）。
 2. **含 5-循環**：不可約 $\Rightarrow$ $5 \mid |\mathrm{Gal}(f)|$，由柯西定理（[群論 §9.4](Group-Theory.md#94-柯西定理)）存在 5 階元素；在 $S_5$ 中 5 階元素就是 5-循環。
-3. **含對換**： $f'(x) = 5x^4 - 6$ 的實根約為 $\pm 1.047$，且 $f(-1.047) \approx 8.0 > 0$、 $f(1.047) \approx -2.0 < 0$，故 $f$ 恰有 **3 個實根與 1 對共軛複根**。複數共軛限制到分裂域上，恰好把那兩個複根對調、其餘不動，是一個**對換**。
+3. **含對換**： $f'(x) = 5x^4 - 6$ 的實根約為 $\pm 1.047$，且 $f(-1.047) \approx 8.0 \gt 0$、 $f(1.047) \approx -2.0 \lt 0$，故 $f$ 恰有 **3 個實根與 1 對共軛複根**。複數共軛限制到分裂域上，恰好把那兩個複根對調、其餘不動，是一個**對換**。
 4. **結論**： $S_p$（ $p$ 為質數）中，一個對換加一個 $p$-循環生成整個 $S_p$。故 $\mathrm{Gal}(f) = S_5$，不可解，方程式 $x^5 - 6x + 3 = 0$ 的根**無法用根式表示**。
 
 ### 1.8 計算伽羅瓦群的小技巧
 
 | 技巧 | 說明 |
 |------|------|
-| **判別式** | $\Delta = \prod_{i < j}(\alpha_i - \alpha_j)^2 \in F$。 $\mathrm{Gal}(f) \subseteq A_n \iff \Delta$ 為 $F$ 中的平方 |
+| **判別式** | $\Delta = \prod_{i \lt j}(\alpha_i - \alpha_j)^2 \in F$。 $\mathrm{Gal}(f) \subseteq A_n \iff \Delta$ 為 $F$ 中的平方 |
 | **三次不可約多項式** | $\Delta$ 為平方 $\Rightarrow$ $\mathrm{Gal} = A_3 \cong \mathbb{Z}_3$；否則 $\mathrm{Gal} = S_3$ |
 | **傳遞性** | 不可約多項式的伽羅瓦群在根上傳遞， $\deg f \mid \lvert \mathrm{Gal}\rvert$ |
 | **模 $p$ 約化（Dedekind）** | 若 $f$ 模 $p$ 後無重根，其分解型（各不可約因式次數）給出 $\mathrm{Gal}(f)$ 中一個該輪換型的元素 |
 | **複數共軛** | 有 $k$ 對非實根，就是 $k$ 個不相交對換的積： $k = 1$ 是對換， $k$ 為偶數才是偶置換 |
 | **質數次不可約** | 含 $p$-循環；再加一個對換即得 $S_p$ |
 
-**例**　$x^3 - 3x + 1$：首先在 $\mathbb{Q}$ 上不可約（ $\pm1$ 都不是根）； $\Delta = -4(-3)^3 - 27(1)^2 = 81 = 9^2$，為平方，故 $\mathrm{Gal} \cong A_3 \cong \mathbb{Z}_3$。
+**例** $x^3 - 3x + 1$：首先在 $\mathbb{Q}$ 上不可約（ $\pm1$ 都不是根）； $\Delta = -4(-3)^3 - 27(1)^2 = 81 = 9^2$，為平方，故 $\mathrm{Gal} \cong A_3 \cong \mathbb{Z}_3$。
 $x^3 - 2$： $\Delta = -27 \cdot 4 = -108$，不是平方，故 $\mathrm{Gal} \cong S_3$，與例 3 一致。
 
 ![x³−3x+1 的三個根可以用「平方減 2」輪一圈；x³−2 的實根算不出另外兩個複數根](figures/galois-cubic.svg)
 
-*圖：左邊知道一個根 $r$，算 $r^2-2$ 就得到下一個根，三次之後回到原來的根（已驗證）。右邊只用有理數和 $\sqrt[3]2$ 做四則運算，結果都是實數，不可能得到複數根。*
+<i>圖：左邊知道一個根 $r$，算 $r^2-2$ 就得到下一個根，三次之後回到原來的根（已驗證）。右邊只用有理數和 $\sqrt[3]2$ 做四則運算，結果都是實數，不可能得到複數根。</i>
 
 ### 1.9 尺規作圖
 
@@ -241,7 +241,7 @@ $x^3 - 2$： $\Delta = -27 \cdot 4 = -108$，不是平方，故 $\mathrm{Gal} \c
 
 ![正 3 到 20 邊形的 φ 值，其中 11 種可以用尺規作圖](figures/galois-polygons.svg)
 
-*圖：3 到 20 之間可作的有 3、4、5、6、8、10、12、15、16、17、20，共 11 種（已驗證 $\varphi$ 的值）。*
+<i>圖：3 到 20 之間可作的有 3、4、5、6、8、10、12、15、16、17、20，共 11 種（已驗證 $\varphi$ 的值）。</i>
 
 ### 1.10 延伸話題
 
@@ -274,7 +274,7 @@ $x^3 - 2$： $\Delta = -27 \cdot 4 = -108$，不是平方，故 $\mathrm{Gal} \c
 
 **定義（根式可解）**　設 $F$ 為特徵 $0$ 的域， $f \in F[t]$。若存在域塔
 
-$$F = F_0 \subseteq F_1 \subseteq \cdots \subseteq F_m,\qquad F_i = F_{i-1}(\alpha_i),\quad \alpha_i^{\,n_i} \in F_{i-1},$$
+$$F = F_0 \subseteq F_1 \subseteq \cdots \subseteq F_m,\qquad F_i = F_{i-1}(\alpha_i),\quad \alpha_i^{\thinspace n_i} \in F_{i-1},$$
 
 使 $f$ 的所有根都落在 $F_m$ 中，則稱 $f$ **可用根式求解**（每一步只是添加一個 $n_i$ 次方根）。
 
@@ -286,7 +286,7 @@ $$f(t) = t^n + a_1 t^{n-1} + \cdots + a_n \in \mathbb{Q}(a_1, \dots, a_n)[t]$$
 
 **本節要證明的定理**
 
-> **定理 2.1（Abel–Ruffini）**　$n \ge 5$ 時，一般 $n$ 次多項式在 $\mathbb{Q}(a_1, \dots, a_n)$ 上不可用根式求解。進一步，存在有理係數的具體五次多項式（如 $x^5 - 6x + 3$）不可用根式求解。
+> **定理 2.1（Abel–Ruffini）** $n \ge 5$ 時，一般 $n$ 次多項式在 $\mathbb{Q}(a_1, \dots, a_n)$ 上不可用根式求解。進一步，存在有理係數的具體五次多項式（如 $x^5 - 6x + 3$）不可用根式求解。
 
 ### 2.2 預備知識一覽
 
@@ -306,7 +306,7 @@ $$f(t) = t^n + a_1 t^{n-1} + \cdots + a_n \in \mathbb{Q}(a_1, \dots, a_n)[t]$$
 
 **基本對稱多項式**　在 $x_1, \dots, x_n$ 中，
 
-$$e_1 = \sum x_i,\quad e_2 = \sum_{i < j} x_ix_j,\quad \dots,\quad e_n = x_1x_2\cdots x_n.$$
+$$e_1 = \sum x_i,\quad e_2 = \sum_{i \lt j} x_ix_j,\quad \dots,\quad e_n = x_1x_2\cdots x_n.$$
 
 **韋達公式**　
 
@@ -327,7 +327,7 @@ $$K^{S_n} = F,\qquad K/F \text{ 為伽羅瓦擴張},\qquad \mathrm{Gal}(K/F) \co
 1. $e_i$ 在 $S_n$ 下不變，故 $F \subseteq K^{S_n}$。
 2. $K$ 是 $g(t) = \prod(t - x_i)$ 在 $F$ 上的分裂域（ $g$ 的係數是 $\pm e_i \in F$）。依次添加 $x_1$（次數 $\le n$）、 $x_2$（ $t - x_1$ 已整除 $g$，次數 $\le n-1$）……，得 $[K:F] \le n!$。
 3. 阿廷定理： $[K : K^{S_n}] = |S_n| = n!$。
-4. $[K:F] = [K:K^{S_n}][K^{S_n}:F] = n!\,[K^{S_n}:F] \le n!$，故 $[K^{S_n}:F] = 1$，即 $K^{S_n} = F$，且 $[K:F] = n!$。 $\blacksquare$
+4. $[K:F] = [K:K^{S_n}][K^{S_n}:F] = n!\thinspace[K^{S_n}:F] \le n!$，故 $[K^{S_n}:F] = 1$，即 $K^{S_n} = F$，且 $[K:F] = n!$。 $\blacksquare$
 
 **推論（一般多項式）**
 
@@ -340,9 +340,9 @@ $$K^{S_n} = F,\qquad K/F \text{ 為伽羅瓦擴張},\qquad \mathrm{Gal}(K/F) \co
 
 設 $F$ 為特徵 $0$ 的域， $\zeta_n$ 為 $n$ 次本原單位根。
 
-**引理 2.3（單位根擴張是阿貝爾擴張）**　$F(\zeta_n)/F$ 為伽羅瓦擴張，且 $\mathrm{Gal}(F(\zeta_n)/F)$ 是**交換群**。
+**引理 2.3（單位根擴張是阿貝爾擴張）** $F(\zeta_n)/F$ 為伽羅瓦擴張，且 $\mathrm{Gal}(F(\zeta_n)/F)$ 是**交換群**。
 
-**證明**　$F(\zeta_n)$ 是 $t^n - 1$ 的分裂域，故為伽羅瓦擴張。任一 $\sigma \in \mathrm{Gal}$ 把 $\zeta_n$ 送到另一個本原 $n$ 次單位根，即 $\sigma(\zeta_n) = \zeta_n^{a(\sigma)}$， $a(\sigma) \in (\mathbb{Z}/n\mathbb{Z})^\times$。又
+**證明** $F(\zeta_n)$ 是 $t^n - 1$ 的分裂域，故為伽羅瓦擴張。任一 $\sigma \in \mathrm{Gal}$ 把 $\zeta_n$ 送到另一個本原 $n$ 次單位根，即 $\sigma(\zeta_n) = \zeta_n^{a(\sigma)}$， $a(\sigma) \in (\mathbb{Z}/n\mathbb{Z})^\times$。又
 
 $$\sigma\tau(\zeta_n) = \sigma(\zeta_n^{a(\tau)}) = \zeta_n^{a(\sigma)a(\tau)},$$
 
@@ -365,7 +365,7 @@ $$\sigma\tau(\zeta_n) = \sigma(\zeta_n^{a(\tau)}) = \zeta_n^{a(\sigma)a(\tau)},$
 
 **定義**　群 $G$ 為**可解群**，若存在子群鏈
 
-$$G = G_0 \trianglerighteq G_1 \trianglerighteq \cdots \trianglerighteq G_r = \{e\},\qquad G_{i+1} \trianglelefteq G_i,\quad G_i/G_{i+1}\ \text{為交換群}.$$
+$$G = G_0 \trianglerighteq G_1 \trianglerighteq \cdots \trianglerighteq G_r = \lbrace e\rbrace,\qquad G_{i+1} \trianglelefteq G_i,\quad G_i/G_{i+1}\ \text{為交換群}.$$
 
 **引理 2.5**　設 $G$ 為群。
 
@@ -377,47 +377,47 @@ $$G = G_0 \trianglerighteq G_1 \trianglerighteq \cdots \trianglerighteq G_r = \{
 **證明**
 
 1. 令 $H_i = H \cap G_i$。則 $H_{i+1} \trianglelefteq H_i$，且由第二同構定理，
-   $$H_i/H_{i+1} = (H\cap G_i)/(H \cap G_{i+1}) \cong (H\cap G_i)G_{i+1}/G_{i+1} \;\le\; G_i/G_{i+1},$$
+   $$H_i/H_{i+1} = (H\cap G_i)/(H \cap G_{i+1}) \cong (H\cap G_i)G_{i+1}/G_{i+1} \mkern5mu\le\mkern5mu G_i/G_{i+1},$$
    交換群的子群仍交換。
 2. 令 $\pi: G \to G/N$，考慮 $\pi(G_i)$。 $\pi(G_{i+1}) \trianglelefteq \pi(G_i)$，且 $G_i \to \pi(G_i) \to \pi(G_i)/\pi(G_{i+1})$ 是滿同態，核含 $G_{i+1}$，所以商 $\pi(G_i)/\pi(G_{i+1})$ 是 $G_i/G_{i+1}$ 的同態像，仍為交換群。
 3. $G/N$ 的鏈由對應定理拉回成 $G \trianglerighteq \cdots \trianglerighteq N$，各層商群與 $G/N$ 的相應商群同構（第三同構定理），皆交換；再接上 $N$ 自己的鏈即得。
-4. 設 $G$ 為單群且可解，取鏈 $G = G_0 \trianglerighteq G_1 \trianglerighteq \cdots$。 $G_1 \trianglelefteq G$，單群只有 $G_1 = G$ 或 $\{e\}$；跳過重複項後，第一個真子群必為 $\{e\}$，於是 $G \cong G/\{e\}$ 為交換群。 $\blacksquare$
+4. 設 $G$ 為單群且可解，取鏈 $G = G_0 \trianglerighteq G_1 \trianglerighteq \cdots$。 $G_1 \trianglelefteq G$，單群只有 $G_1 = G$ 或 $\lbrace e\rbrace$；跳過重複項後，第一個真子群必為 $\lbrace e\rbrace$，於是 $G \cong G/\lbrace e\rbrace$ 為交換群。 $\blacksquare$
 
 ### 2.6 $A_n$（ $n \ge 5$）是單群
 
-**引理 2.6**　$n \ge 3$ 時， $A_n$ 由所有 3-循環生成。
+**引理 2.6** $n \ge 3$ 時， $A_n$ 由所有 3-循環生成。
 
-**證明**　$A_n$ 的元素是偶數個對換之積，只要證明**兩個對換之積**是 3-循環之積：
+**證明** $A_n$ 的元素是偶數個對換之積，只要證明**兩個對換之積**是 3-循環之積：
 
 - $(a\ b)(a\ b) = e$；
 - $(a\ b)(a\ c) = (a\ c\ b)$（有一個共同點）；
 - $(a\ b)(c\ d) = \big[(a\ b)(b\ c)\big]\big[(b\ c)(c\ d)\big]$（無共同點，各括號為 3-循環）。 $\blacksquare$
 
-**引理 2.7**　$n \ge 5$ 時， $A_n$ 中所有 3-循環互相共軛。
+**引理 2.7** $n \ge 5$ 時， $A_n$ 中所有 3-循環互相共軛。
 
-**證明**　在 $S_n$ 中任兩個 3-循環互相共軛，設 $\pi\,\gamma\,\pi^{-1} = \gamma'$。若 $\pi$ 為奇置換，因 $n \ge 5$，可取與 $\gamma$ 不相交的對換 $(d\ e)$（它與 $\gamma$ 交換），再用 $\pi(d\ e)$ 取代 $\pi$，仍有 $(\pi(d\ e))\gamma(\pi(d\ e))^{-1} = \gamma'$，且 $\pi(d\ e)$ 為偶置換。 $\blacksquare$
+**證明**　在 $S_n$ 中任兩個 3-循環互相共軛，設 $\pi\thinspace\gamma\thinspace\pi^{-1} = \gamma'$。若 $\pi$ 為奇置換，因 $n \ge 5$，可取與 $\gamma$ 不相交的對換 $(d\ e)$（它與 $\gamma$ 交換），再用 $\pi(d\ e)$ 取代 $\pi$，仍有 $(\pi(d\ e))\gamma(\pi(d\ e))^{-1} = \gamma'$，且 $\pi(d\ e)$ 為偶置換。 $\blacksquare$
 
-**定理 2.8**　$n \ge 5$ 時， $A_n$ 是單群。
+**定理 2.8** $n \ge 5$ 時， $A_n$ 是單群。
 
-**證明**　設 $N \trianglelefteq A_n$， $N \ne \{e\}$。**目標：證明 $N$ 含一個 3-循環**；之後由引理 2.7， $N$ 含所有 3-循環，再由引理 2.6， $N = A_n$。
+**證明**　設 $N \trianglelefteq A_n$， $N \ne \lbrace e\rbrace$。**目標：證明 $N$ 含一個 3-循環**；之後由引理 2.7， $N$ 含所有 3-循環，再由引理 2.6， $N = A_n$。
 
 取 $\sigma \in N$、 $\sigma \ne e$，按 $\sigma$ 的輪換分解分四種情形（把互不相交的輪換相乘）。
 
-**情形 1： $\sigma$ 含長度 $\ge 4$ 的輪換**　$\sigma = (a_1\ a_2\ a_3\ a_4 \cdots)\tau$。令 $\delta = (a_1\ a_2\ a_3) \in A_n$，則
-$$c = \sigma\,\delta\,\sigma^{-1}\delta^{-1} = \sigma\,(\delta\sigma^{-1}\delta^{-1}) \in N.$$
+**情形 1： $\sigma$ 含長度 $\ge 4$ 的輪換** $\sigma = (a_1\ a_2\ a_3\ a_4 \cdots)\tau$。令 $\delta = (a_1\ a_2\ a_3) \in A_n$，則
+$$c = \sigma\thinspace\delta\thinspace\sigma^{-1}\delta^{-1} = \sigma\thinspace(\delta\sigma^{-1}\delta^{-1}) \in N.$$
 因 $\sigma\delta\sigma^{-1} = (\sigma(a_1)\ \sigma(a_2)\ \sigma(a_3)) = (a_2\ a_3\ a_4)$，直接計算
 $$c = (a_2\ a_3\ a_4)(a_1\ a_3\ a_2) = (a_1\ a_4\ a_2),$$
 是一個 **3-循環**。
 
-**情形 2： $\sigma$ 沒有長度 $\ge 4$ 的輪換，但至少有兩個 3-循環**　$\sigma = (a_1\ a_2\ a_3)(a_4\ a_5\ a_6)\tau$。令 $\delta = (a_1\ a_2\ a_4)$，同法 $c = \sigma\delta\sigma^{-1}\delta^{-1} = (a_2\ a_3\ a_5)(a_4\ a_2\ a_1) = (a_1\ a_4\ a_3\ a_5\ a_2) \in N$，是 **5-循環**，歸結到情形 1。
+**情形 2： $\sigma$ 沒有長度 $\ge 4$ 的輪換，但至少有兩個 3-循環** $\sigma = (a_1\ a_2\ a_3)(a_4\ a_5\ a_6)\tau$。令 $\delta = (a_1\ a_2\ a_4)$，同法 $c = \sigma\delta\sigma^{-1}\delta^{-1} = (a_2\ a_3\ a_5)(a_4\ a_2\ a_1) = (a_1\ a_4\ a_3\ a_5\ a_2) \in N$，是 **5-循環**，歸結到情形 1。
 
-**情形 3：恰好一個 3-循環，其餘為對換**　$\sigma = (a_1\ a_2\ a_3)\tau$， $\tau$ 為不相交對換之積， $\tau^2 = e$。則
+**情形 3：恰好一個 3-循環，其餘為對換** $\sigma = (a_1\ a_2\ a_3)\tau$， $\tau$ 為不相交對換之積， $\tau^2 = e$。則
 $$\sigma^2 = (a_1\ a_3\ a_2) \in N$$
 是 **3-循環**。
 
-**情形 4： $\sigma$ 只由對換組成**（偶數個，至少 2 個）　$\sigma = (a_1\ a_2)(a_3\ a_4)\tau$。令 $\delta = (a_1\ a_2\ a_3)$，則
+**情形 4： $\sigma$ 只由對換組成**（偶數個，至少 2 個） $\sigma = (a_1\ a_2)(a_3\ a_4)\tau$。令 $\delta = (a_1\ a_2\ a_3)$，則
 $$c = \sigma\delta\sigma^{-1}\delta^{-1} = (a_2\ a_1\ a_4)(a_3\ a_2\ a_1) = (a_1\ a_3)(a_2\ a_4) \in N.$$
-因 $n \ge 5$，取 $a_5 \notin \{a_1,\dots,a_4\}$， $\beta = (a_1\ a_3\ a_5)$，則 $\beta c \beta^{-1} = (a_3\ a_5)(a_2\ a_4) \in N$，於是
+因 $n \ge 5$，取 $a_5 \notin \lbrace a_1,\dots,a_4\rbrace$， $\beta = (a_1\ a_3\ a_5)$，則 $\beta c \beta^{-1} = (a_3\ a_5)(a_2\ a_4) \in N$，於是
 $$c\cdot \beta c \beta^{-1} = (a_1\ a_3)(a_3\ a_5) = (a_1\ a_3\ a_5) \in N$$
 是 **3-循環**。
 
@@ -445,11 +445,11 @@ $$1+12+12+15 = 40,\ 1+12+12+20 = 45,\ 1+12+15+20 = 48,$$
 
 *圖：上面試算的樣子。60 個元素逐一算過共軛類，所有拼法的大小共 12 種，和 60 的因數只在兩端重合（已驗證）。*
 
-**推論 2.9**　$n \ge 5$ 時， $S_n$ **不可解**。
+**推論 2.9** $n \ge 5$ 時， $S_n$ **不可解**。
 
-**證明**　$A_n \le S_n$。若 $S_n$ 可解，由引理 2.5（1） $A_n$ 可解；而 $A_n$ 是單群，由引理 2.5（4）它必為交換群。但 $A_n$ 含 $(1\,2\,3)$ 與 $(1\,2\,4)$，兩者不交換，矛盾。 $\blacksquare$
+**證明** $A_n \le S_n$。若 $S_n$ 可解，由引理 2.5（1） $A_n$ 可解；而 $A_n$ 是單群，由引理 2.5（4）它必為交換群。但 $A_n$ 含 $(1\thinspace2\thinspace3)$ 與 $(1\thinspace2\thinspace4)$，兩者不交換，矛盾。 $\blacksquare$
 
-> 對比： $S_2, S_3, S_4$ 都可解（鏈 $S_4 \triangleright A_4 \triangleright V_4 \triangleright \{e\}$，商為 $\mathbb{Z}_2, \mathbb{Z}_3, V_4$）。**$n = 5$ 是第一個讓鏈卡在非交換單群的次數。**
+> 對比： $S_2, S_3, S_4$ 都可解（鏈 $S_4 \triangleright A_4 \triangleright V_4 \triangleright \lbrace e\rbrace$，商為 $\mathbb{Z}_2, \mathbb{Z}_3, V_4$）。**$n = 5$ 是第一個讓鏈卡在非交換單群的次數。**
 
 ### 2.7 主定理的證明：根式可解 $\Rightarrow$ 伽羅瓦群可解
 
@@ -459,9 +459,9 @@ $$1+12+12+15 = 40,\ 1+12+12+20 = 45,\ 1+12+15+20 = 48,$$
 
 **步驟 1：擴成伽羅瓦擴張並加入單位根**　令 $N = n_1 n_2\cdots n_m$， $L$ 為 $F_m(\zeta_N)$ 在 $F$ 上的**伽羅瓦閉包**（含所有共軛）。 $L/F$ 為伽羅瓦擴張， $G = \mathrm{Gal}(L/F)$， $K \subseteq L$。
 
-**步驟 2：把 $L$ 寫成一個根式塔**　列出 $G = \{\sigma_1, \dots, \sigma_k\}$。依下列順序逐一添加：
+**步驟 2：把 $L$ 寫成一個根式塔**　列出 $G = \lbrace\sigma_1, \dots, \sigma_k\rbrace$。依下列順序逐一添加：
 
-$$F \;\subset\; E_1 = F(\zeta_N) \;\subset\; E_1(\sigma_1(\alpha_1)) \;\subset\; \cdots \;\subset\; \cdots(\sigma_1(\alpha_m)) \;\subset\; \cdots(\sigma_2(\alpha_1)) \;\subset\; \cdots \;\subset\; \cdots(\sigma_k(\alpha_m)) = L.$$
+$$F \mkern5mu\subset\mkern5mu E_1 = F(\zeta_N) \mkern5mu\subset\mkern5mu E_1(\sigma_1(\alpha_1)) \mkern5mu\subset\mkern5mu \cdots \mkern5mu\subset\mkern5mu \cdots(\sigma_1(\alpha_m)) \mkern5mu\subset\mkern5mu \cdots(\sigma_2(\alpha_1)) \mkern5mu\subset\mkern5mu \cdots \mkern5mu\subset\mkern5mu \cdots(\sigma_k(\alpha_m)) = L.$$
 
 每一步添加的元素 $\beta = \sigma_j(\alpha_i)$ 滿足
 $$\beta^{n_i} = \sigma_j(a_i) \in \sigma_j(F_{i-1}) = F(\sigma_j(\alpha_1), \dots, \sigma_j(\alpha_{i-1})),$$
@@ -472,13 +472,13 @@ $$\beta^{n_i} = \sigma_j(a_i) \in \sigma_j(F_{i-1}) = F(\sigma_j(\alpha_1), \dot
 - 第一步 $E_1/F$：由引理 2.3，伽羅瓦且交換。
 - 之後每一步 $E \subset E(\beta)$， $\beta^{n_i} \in E$。因 $n_i \mid N$， $\zeta_{n_i} = \zeta_N^{N/n_i} \in E_1 \subseteq E$，由**引理 2.4**，該步為伽羅瓦且循環。
 
-**步驟 4：翻譯成群**　令 $E_0 = F$，塔為 $E_0 \subset E_1 \subset \cdots \subset E_r = L$， $H_j = \mathrm{Gal}(L/E_j)$。則 $G = H_0 \supseteq H_1 \supseteq \cdots \supseteq H_r = \{e\}$。因為 $E_{j+1}/E_j$ 為伽羅瓦擴張，由**基本定理**（第 1.6 節（3））：
+**步驟 4：翻譯成群**　令 $E_0 = F$，塔為 $E_0 \subset E_1 \subset \cdots \subset E_r = L$， $H_j = \mathrm{Gal}(L/E_j)$。則 $G = H_0 \supseteq H_1 \supseteq \cdots \supseteq H_r = \lbrace e\rbrace$。因為 $E_{j+1}/E_j$ 為伽羅瓦擴張，由**基本定理**（第 1.6 節（3））：
 
 $$H_{j+1} \trianglelefteq H_j,\qquad H_j/H_{j+1} \cong \mathrm{Gal}(E_{j+1}/E_j)\ \text{為交換群}.$$
 
 所以 $G$ 可解。
 
-**步驟 5：降回 $f$ 的伽羅瓦群**　$K/F$ 為伽羅瓦擴張， $K \subseteq L$，故 $\mathrm{Gal}(L/K) \trianglelefteq G$，且
+**步驟 5：降回 $f$ 的伽羅瓦群** $K/F$ 為伽羅瓦擴張， $K \subseteq L$，故 $\mathrm{Gal}(L/K) \trianglelefteq G$，且
 $$\mathrm{Gal}(f) = \mathrm{Gal}(K/F) \cong G/\mathrm{Gal}(L/K).$$
 由引理 2.5（2），商群可解。 $\blacksquare$
 
@@ -495,7 +495,7 @@ $$\mathrm{Gal}(f) = \mathrm{Gal}(K/F) \cong G/\mathrm{Gal}(L/K).$$
 
 **傳遞子群引理**
 
-**引理 2.11**　設 $p$ 為質數， $G \le S_p$ 在 $\{1, \dots, p\}$ 上**傳遞**，且 $G$ 含一個對換，則 $G = S_p$。
+**引理 2.11**　設 $p$ 為質數， $G \le S_p$ 在 $\lbrace1, \dots, p\rbrace$ 上**傳遞**，且 $G$ 含一個對換，則 $G = S_p$。
 
 **證明**　定義 $i \sim j$ 當 $i = j$ 或 $(i\ j) \in G$。若 $(i\ j), (j\ k) \in G$，則 $(i\ k) = (i\ j)(j\ k)(i\ j) \in G$，故 $\sim$ 為等價關係。 $G$ 把等價類映到等價類，且因傳遞，所有等價類大小相同，設為 $s$，則 $s \mid p$。 $G$ 含對換，故 $s \ge 2$，所以 $s = p$，即所有對換 $(i\ j) \in G$，故 $G = S_p$。 $\blacksquare$
 
@@ -503,7 +503,7 @@ $$\mathrm{Gal}(f) = \mathrm{Gal}(K/F) \cong G/\mathrm{Gal}(L/K).$$
 
 1. **不可約**：Eisenstein 判別法取 $p = 3$（ $3 \mid 6$、 $3 \mid 3$、 $9 \nmid 3$）。不可約 $\Rightarrow$ 伽羅瓦群在 5 個根上**傳遞**。
 2. **恰有 3 個實根**： $f'(x) = 5x^4 - 6$ 的實根為 $\pm\sqrt[4]{6/5} \approx \pm 1.047$。
-   $$f(-1.047) \approx 8.0 > 0,\qquad f(1.047) \approx -2.0 < 0.$$
+   $$f(-1.047) \approx 8.0 \gt 0,\qquad f(1.047) \approx -2.0 \lt 0.$$
    又 $f(-\infty) = -\infty$、 $f(+\infty) = +\infty$，故 $f$ 在三個區間 $(-\infty,-1.047)$、 $(-1.047, 1.047)$、 $(1.047, \infty)$ 各恰有一個實根，共 **3 個實根與 1 對共軛複根**。
 3. **含對換**：複數共軛限制在分裂域上是一個自同構，它固定 3 個實根，只把那一對複根互換——是一個**對換**。
 4. 由引理 2.11， $\mathrm{Gal}(f) = S_5$，不可解。所以 $x^5 - 6x + 3 = 0$ 的根**不能用根式表示**。
@@ -514,13 +514,13 @@ $$\mathrm{Gal}(f) = \mathrm{Gal}(K/F) \cong G/\mathrm{Gal}(L/K).$$
 
 分裂域為 $\mathbb{Q}(\sqrt[5]2, \zeta_5)$，次數 $5 \cdot 4 = 20$。伽羅瓦群是
 
-$$\mathrm{Gal} \cong \mathbb{Z}_5 \rtimes \mathbb{Z}_4 = F_{20}\ \text{（階 20）},\qquad \mathbb{Z}_5 \trianglelefteq F_{20},\quad F_{20}/\mathbb{Z}_5 \cong \mathbb{Z}_4.$$
+$$\mathrm{Gal} \cong \mathbb{Z}_ 5 \rtimes \mathbb{Z}_ 4 = F_{20}\ \text{（階 20）},\qquad \mathbb{Z}_ 5 \trianglelefteq F_{20},\quad F_{20}/\mathbb{Z}_ 5 \cong \mathbb{Z}_ 4.$$
 
-這是可解群（ $\mathbb{Z}_5$ 與 $\mathbb{Z}_4$ 皆交換），所以根可用根式表示： $\sqrt[5]2\,\zeta_5^k$。
+這是可解群（ $\mathbb{Z}_5$ 與 $\mathbb{Z}_4$ 皆交換），所以根可用根式表示： $\sqrt[5]2\thinspace\zeta_5^k$。
 
 ![x⁵−6x+3 有三個實根和一對共軛複根；x⁵−2 的五個根排成正五邊形](figures/galois-quintics.svg)
 
-*圖：左邊的三個實根約為 −1.671、0.506、1.402，複根約為 $-0.118\pm1.587i$（已驗證）；紫色箭頭就是例 1 第 3 步的對換。排得整齊只是幫助想像，能不能用根式解仍要看群。*
+<i>圖：左邊的三個實根約為 −1.671、0.506、1.402，複根約為 $-0.118\pm1.587i$（已驗證）；紫色箭頭就是例 1 第 3 步的對換。排得整齊只是幫助想像，能不能用根式解仍要看群。</i>
 
 **不可約五次多項式的完整判別**
 
@@ -571,7 +571,7 @@ $$u = r_1 + \omega r_2 + \omega^2 r_3,\qquad v = r_1 + \omega^2 r_2 + \omega r_3
 **解三次方程 $x^3 + px + q = 0$**（ $e_1 = 0$、 $e_2 = p$、 $e_3 = -q$）：
 
 1. 計算 $uv = e_1^2 - 3e_2 = -3p$； $u^3 + v^3 = 2e_1^3 - 9e_1e_2 + 27e_3 = -27q$。
-2. 故 $u^3, v^3$ 是二次方程 $z^2 + 27q\,z - 27p^3 = 0$ 的兩根——**只需一次平方根**（對應 $S_3/A_3 = \mathbb{Z}_2$）。
+2. 故 $u^3, v^3$ 是二次方程 $z^2 + 27q\thinspace z - 27p^3 = 0$ 的兩根——**只需一次平方根**（對應 $S_3/A_3 = \mathbb{Z}_2$）。
 3. 再取一次**立方根**得 $u, v$（對應 $A_3 = \mathbb{Z}_3$）。
 4. 因 $1 + \omega + \omega^2 = 0$， $r_1 = (r_1+r_2+r_3 + u + v)/3 = (u+v)/3$，其餘根類似。
 
@@ -582,16 +582,16 @@ $$x = \sqrt[3]{-\tfrac q2 + \sqrt{\tfrac{q^2}{4} + \tfrac{p^3}{27}}} + \sqrt[3]{
 
 | 次數 | 群鏈 | 對應的解法步驟 |
 |:----:|------|----------------|
-| 2 | $S_2 \triangleright \{e\}$ | 一次平方根（判別式） |
-| 3 | $S_3 \triangleright A_3 \triangleright \{e\}$ | 平方根（ $S_3/A_3$） $\to$ 立方根（ $A_3 \cong \mathbb{Z}_3$） |
-| 4 | $S_4 \triangleright A_4 \triangleright V_4 \triangleright \{e\}$ | 預解三次方程（ $S_4/V_4 \cong S_3$ 可解） $\to$ 平方根 $\to$ 平方根（ $V_4 = \mathbb{Z}_2^2$） |
-| **5** | $S_5 \triangleright A_5 \triangleright \{e\}$ | 平方根（ $S_5/A_5$） $\to$ **卡住**： $A_5$ 除了 $\{e\}$ 與自己之外沒有正規子群，不存在「再開一次根號」就能縮小對稱性的方法 |
+| 2 | $S_2 \triangleright \lbrace e\rbrace$ | 一次平方根（判別式） |
+| 3 | $S_3 \triangleright A_3 \triangleright \lbrace e\rbrace$ | 平方根（ $S_3/A_3$） $\to$ 立方根（ $A_3 \cong \mathbb{Z}_3$） |
+| 4 | $S_4 \triangleright A_4 \triangleright V_4 \triangleright \lbrace e\rbrace$ | 預解三次方程（ $S_4/V_4 \cong S_3$ 可解） $\to$ 平方根 $\to$ 平方根（ $V_4 = \mathbb{Z}_2^2$） |
+| **5** | $S_5 \triangleright A_5 \triangleright \lbrace e\rbrace$ | 平方根（ $S_5/A_5$） $\to$ **卡住**： $A_5$ 除了 $\lbrace e\rbrace$ 與自己之外沒有正規子群，不存在「再開一次根號」就能縮小對稱性的方法 |
 
 ![三次方程先開平方由 S₃ 降到 A₃，再開立方降到只剩不動](figures/galois-cardano.svg)
 
-*圖：上排是**一般**三次方程的群鏈，下排用 $x^3-6x-9=0$ 示範計算，得到 $x=3$（已驗證）。這個例子有有理根，它自己的伽羅瓦群其實比 $S_3$ 小，選它只是因為數字漂亮；也是第 4 節第 13 題的答案。*
+<i>圖：上排是**一般**三次方程的群鏈，下排用 $x^3-6x-9=0$ 示範計算，得到 $x=3$（已驗證）。這個例子有有理根，它自己的伽羅瓦群其實比 $S_3$ 小，選它只是因為數字漂亮；也是第 4 節第 13 題的答案。</i>
 
-> 每個根號（開 $n$ 次方）只能把對稱群切掉一個**交換商**（ $\mathbb{Z}_p$ 或其乘積）。要把 $S_5$ 一路切到 $\{e\}$，就必須一路都有交換商；但 $A_5$ 是單群，唯一的商是它自己，而它不是交換的。
+> 每個根號（開 $n$ 次方）只能把對稱群切掉一個**交換商**（ $\mathbb{Z}_p$ 或其乘積）。要把 $S_5$ 一路切到 $\lbrace e\rbrace$，就必須一路都有交換商；但 $A_5$ 是單群，唯一的商是它自己，而它不是交換的。
 
 ### 2.10 小結與常見誤解
 
@@ -653,7 +653,7 @@ $$x = \sqrt[3]{-\tfrac q2 + \sqrt{\tfrac{q^2}{4} + \tfrac{p^3}{27}}} + \sqrt[3]{
 
 4. 利用判別式判斷 $x^3 - x + 1$ 與 $x^3 - 3x + 1$ 在 $\mathbb{Q}$ 上的伽羅瓦群。（答案： $\Delta = -23$，為 $S_3$； $\Delta = 81$，為 $\mathbb{Z}_3$。）
 5. 證明正七邊形不能尺規作圖（提示： $\varphi(7) = 6$，並用第 1.9 節）。
-6. 證明 $\mathrm{Gal}(\mathbb{F}_{p^n}/\mathbb{F}_p)$ 是由弗羅貝尼烏斯映射生成的 $n$ 階循環群，並列出 $\mathbb{F}_{p^{12}}$ 的所有子域。
+6. 證明 $\mathrm{Gal}(\mathbb{F}_ {p^n}/\mathbb{F}_ p)$ 是由弗羅貝尼烏斯映射生成的 $n$ 階循環群，並列出 $\mathbb{F}_ {p^{12}}$ 的所有子域。
 
 #### 挑戰
 
@@ -677,7 +677,7 @@ $$x = \sqrt[3]{-\tfrac q2 + \sqrt{\tfrac{q^2}{4} + \tfrac{p^3}{27}}} + \sqrt[3]{
 
 #### 挑戰
 
-16. 列出 $S_5$ 的全部傳遞子群 $C_5, D_5, F_{20}, A_5, S_5$，並說明 $F_{20}$ 的結構與其可解性；由此說明「不可約五次多項式可根式求解 $\iff$ 伽羅瓦群 $\in\{C_5, D_5, F_{20}\}$」。
+16. 列出 $S_5$ 的全部傳遞子群 $C_5, D_5, F_{20}, A_5, S_5$，並說明 $F_{20}$ 的結構與其可解性；由此說明「不可約五次多項式可根式求解 $\iff$ 伽羅瓦群 $\in\lbrace C_5, D_5, F_{20}\rbrace$」。
 17. 說明為何「存在對所有係數都成立的根式公式」等價於「一般多項式在 $\mathbb{Q}(a_1,\dots,a_n)$ 上可用根式求解」，並討論「對所有 **有理** 係數成立」這個較弱的主張為何也不成立。
 18. 嘗試證明：若 $\mathrm{Gal}(f)$ 可解，則 $f$ 可用根式求解（逆命題）。提示：先加入單位根；再對可解群的循環商層，使用拉格朗日預解式與 Kummer 理論（定理 2.10 的逆）。
 
@@ -698,7 +698,7 @@ $$x = \sqrt[3]{-\tfrac q2 + \sqrt{\tfrac{q^2}{4} + \tfrac{p^3}{27}}} + \sqrt[3]{
 
 - [群論](Group-Theory.md)：正規子群、單群與可解群
 - [環、域、模](Ring-Field-Module.md)：域、有限域與域擴張
-- [代數統一範例](Algebra-Examples.md)：以 $\mathbb{Z}_2$ 與 $\mathbb{Z}_{12}$ 為伽羅瓦群的完整例子
+- [代數統一範例](Algebra-Examples.md)：以 $\mathbb{Z}_ 2$ 與 $\mathbb{Z}_ {12}$ 為伽羅瓦群的完整例子
 - [矩陣分解](Matrix-Factorization.md)：大矩陣的特徵值因此只能反覆逼近
 
 更正紀錄：第 2.7 節流程圖裡的定理編號原本停留在拆檔前的 22.2、22.9、22.10，已改成 2.2、2.9、2.10，內容不變。

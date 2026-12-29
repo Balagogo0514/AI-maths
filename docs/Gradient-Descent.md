@@ -11,7 +11,7 @@
 給定損失函數 $\mathcal{L}(\theta)$，其中 $\theta$ 是模型全部參數，最基本的梯度下降更新規則是
 
 $$
-\theta \leftarrow \theta - \eta \, \nabla_\theta \mathcal{L}(\theta)
+\theta \leftarrow \theta - \eta \thinspace \nabla_\theta \mathcal{L}(\theta)
 $$
 
 其中 $\eta$ 是學習率（learning rate）。這個式子本身極為簡單，但在 LLM 中， $\theta$ 的維度可能高達 $10^{11}$ 量級， $\nabla_\theta \mathcal{L}$ 這個梯度本身，就是靠反向傳播才算得出來的（見 [反向傳播](Backpropagation.md) 第 2、3 節）。
@@ -20,7 +20,7 @@ $$
 
 ![梯度下降在 f = x² + 4y² 上的路徑、x 與 y 兩個方向各自的變化，以及不同學習率要走幾步](figures/gradient-descent-contour.svg)
 
-*圖：長軸方向平、短軸方向陡，所以 $\eta=0.18$ 時 $x$ 每步乘 0.64、 $y$ 每步乘 −0.44，走成鋸齒（已驗證， [`tools/basics/redraw3.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw3.py)）。Adam 替每個參數各自調步長，能緩解這種沿著座標軸的差異；谷地若是斜的，幫助就小得多（記憶）。*
+<i>圖：長軸方向平、短軸方向陡，所以 $\eta=0.18$ 時 $x$ 每步乘 0.64、 $y$ 每步乘 −0.44，走成鋸齒（已驗證， [`tools/basics/redraw3.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw3.py)）。Adam 替每個參數各自調步長，能緩解這種沿著座標軸的差異；谷地若是斜的，幫助就小得多（記憶）。</i>
 
 **學習率的上限由最陡的方向決定（已驗證）**：上圖的 $f=x^2+4y^2$，兩個方向的曲率是 2 與 8，所以 $\eta$ 必須小於 $2/8=0.25$。從 $(3,1.5)$ 走到離最低點 $10^{-6}$ 以內：
 
@@ -50,7 +50,7 @@ $$
 $$
 
 $$
-\theta_t \leftarrow \theta_{t-1} - \eta \, \frac{\hat{m}_t}{\sqrt{\hat{v}_t}+\epsilon}
+\theta_t \leftarrow \theta_{t-1} - \eta \thinspace \frac{\hat{m}_t}{\sqrt{\hat{v}_t}+\epsilon}
 $$
 
 其中 $g_t = \nabla_\theta \mathcal{L}(\theta_{t-1})$ 就是反向傳播算出的梯度。AdamW 則是把 L2 權重衰減（weight decay）從梯度計算中解耦出來，直接對參數做衰減，而非混入梯度，原論文報告這能改善 Adam 的泛化，後來成為 LLM 預訓練與微調最常見的選擇（記憶）。
@@ -82,10 +82,10 @@ LLM 訓練通常不用固定學習率，而是搭配：
 ### 3.2 梯度裁剪（Gradient Clipping）
 
 $$
-g \leftarrow g \cdot \min\left(1, \frac{c}{\|g\|_2}\right)
+g \leftarrow g \cdot \min\left(1, \frac{c}{\Vert g\Vert_2}\right)
 $$
 
-當反向傳播算出的梯度範數 $\|g\|_2$ 超過閾值 $c$ 時，等比例縮小整個梯度向量。這在 LLM 訓練中幾乎是必備機制，因為極深的 Transformer 偶爾會出現梯度尖峰（gradient spike），若不裁剪，一次異常更新就可能讓訓練發散。這個問題與第 6 節「殘差流」的性質直接相關。
+當反向傳播算出的梯度範數 $\Vert g\Vert_2$ 超過閾值 $c$ 時，等比例縮小整個梯度向量。這在 LLM 訓練中幾乎是必備機制，因為極深的 Transformer 偶爾會出現梯度尖峰（gradient spike），若不裁剪，一次異常更新就可能讓訓練發散。這個問題與第 6 節「殘差流」的性質直接相關。
 
 ### 3.3 梯度累積（Gradient Accumulation）
 
@@ -158,7 +158,7 @@ $$
 
 若每個雅可比矩陣 $J_{F_l}$ 的**最大奇異值**都小於 1（使用飽和型激活函數時很常見），這個連乘會讓梯度隨層數呈指數衰減，也就是 [反向傳播 §7](Backpropagation.md#7-研究與工程上的意義)提到的**梯度消失**。對只有幾層的網路影響不大，但對 LLM 動辄數十層的 Transformer 堆疊而言，這會讓最前面幾層幾乎收不到有效梯度，梯度下降對這些層的更新形同停滯。
 
-> 原文寫的是「譜半徑」，那不夠：不同的矩陣相乘時，譜半徑小不保證乘積小。例如 $A=\begin{pmatrix}0&2\\0&0\end{pmatrix}$ 的譜半徑是 0，但 $A$ 與 $A^\top$ 交替乘 10 次，範數是 $2^{10}=1024$（已驗證）。最大奇異值才保證每乘一次都變小。
+> 原文寫的是「譜半徑」，那不夠：不同的矩陣相乘時，譜半徑小不保證乘積小。例如 $`A=\begin{pmatrix}0&2\\0&0\end{pmatrix}`$ 的譜半徑是 0，但 $A$ 與 $A^\top$ 交替乘 10 次，範數是 $2^{10}=1024$（已驗證）。最大奇異值才保證每乘一次都變小。
 
 ### 6.2 殘差連接如何改變這個乘積
 
@@ -195,7 +195,7 @@ $$
 
 ![96 層隨機矩陣的梯度倍數：沒有殘差會消失，有殘差則可能爆炸](figures/gd-residual-norm.svg)
 
-*圖：「每層強度」是隨機雅可比矩陣把向量放大的平均倍數。強度 0.1 時，沒有殘差的梯度剩 $4.3\times10^{-97}$ 倍，有殘差則是 1.6 倍；強度 0.5 時，有殘差反而放大到約 36,000 倍；強度 1.0 時，沒有殘差反而最穩（0.43 倍）。*
+<i>圖：「每層強度」是隨機雅可比矩陣把向量放大的平均倍數。強度 0.1 時，沒有殘差的梯度剩 $4.3\times10^{-97}$ 倍，有殘差則是 1.6 倍；強度 0.5 時，有殘差反而放大到約 36,000 倍；強度 1.0 時，沒有殘差反而最穩（0.43 倍）。</i>
 
 所以深層網路除了殘差，還要把每一層的輸出控制在夠小：LayerNorm、縮小初始化（GPT-2 把殘差層的初始權重再乘 $1/\sqrt{N}$，記憶）與梯度裁剪，都在做這件事。真實網路的各層不是獨立的隨機矩陣，這裡只示範趨勢。
 

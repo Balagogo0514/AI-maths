@@ -21,30 +21,30 @@ $$
 所謂正交，可以先看最常見的幾個關係（區間取在 $[-\pi,\pi]$）：
 
 $$
-\int_{-\pi}^{\pi}\sin(mx)\sin(nx)\,dx=
+\int_{-\pi}^{\pi}\sin(mx)\sin(nx)\thinspace dx=
 \begin{cases}
-0,&m\ne n,\\
+0,&m\ne n,\cr
 \pi,&m=n,
 \end{cases}
 $$
 
 $$
-\int_{-\pi}^{\pi}\cos(mx)\cos(nx)\,dx=
+\int_{-\pi}^{\pi}\cos(mx)\cos(nx)\thinspace dx=
 \begin{cases}
-0,&m\ne n,\\
+0,&m\ne n,\cr
 \pi,&m=n\ge 1,
 \end{cases}
 $$
 
 $$
-\int_{-\pi}^{\pi}\sin(mx)\cos(nx)\,dx=0.
+\int_{-\pi}^{\pi}\sin(mx)\cos(nx)\thinspace dx=0.
 $$
 
 這表示不同頻率之間不會互相干擾，因此我們可以用積分把某個頻率的係數單獨「投影」出來。
 
 ![不同頻率相乘後正負面積抵消，相同頻率相乘全為正；六個波兩兩相乘的積分只有對角線是 π](figures/fs-orthogonal.svg)
 
-*圖： $\sin 2x\cdot\sin 3x$ 的正、負面積都是 $1.278$，相減為 0（已驗證）。*
+<i>圖： $\sin 2x\cdot\sin 3x$ 的正、負面積都是 $1.278$，相減為 0（已驗證）。</i>
 
 ## 2. 標準形式
 
@@ -63,22 +63,22 @@ $$
 對應的係數由下列公式決定：
 
 $$
-a_0=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\,dx,
+a_0=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\thinspace dx,
 $$
 
 $$
-a_n=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\cos(nx)\,dx,\qquad n\ge 1,
+a_n=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\cos(nx)\thinspace dx,\qquad n\ge 1,
 $$
 
 $$
-b_n=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\sin(nx)\,dx,\qquad n\ge 1.
+b_n=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\sin(nx)\thinspace dx,\qquad n\ge 1.
 $$
 
 從這些公式可以看出，傅立葉級數不是任意猜一串係數，而是透過正交性精確算出每個頻率的權重。
 
 ## 3. 一般週期 $T$ 的形式
 
-若函數的週期不是 $2\pi$，而是一般的 $T>0$，則可以改寫成
+若函數的週期不是 $2\pi$，而是一般的 $T\gt0$，則可以改寫成
 
 $$
 f(x)\sim \frac{a_0}{2}+\sum_{n=1}^{\infty}\left(a_n\cos\frac{2\pi nx}{T}+b_n\sin\frac{2\pi nx}{T}\right).
@@ -87,15 +87,15 @@ $$
 係數則變成
 
 $$
-a_0=\frac{2}{T}\int_{x_0}^{x_0+T}f(x)\,dx,
+a_0=\frac{2}{T}\int_{x_0}^{x_0+T}f(x)\thinspace dx,
 $$
 
 $$
-a_n=\frac{2}{T}\int_{x_0}^{x_0+T}f(x)\cos\frac{2\pi nx}{T}\,dx,
+a_n=\frac{2}{T}\int_{x_0}^{x_0+T}f(x)\cos\frac{2\pi nx}{T}\thinspace dx,
 $$
 
 $$
-b_n=\frac{2}{T}\int_{x_0}^{x_0+T}f(x)\sin\frac{2\pi nx}{T}\,dx.
+b_n=\frac{2}{T}\int_{x_0}^{x_0+T}f(x)\sin\frac{2\pi nx}{T}\thinspace dx.
 $$
 
 其中 $x_0$ 可以任選，只要積分區間完整涵蓋一個週期即可。
@@ -117,7 +117,7 @@ $$
 其中
 
 $$
-c_n=\frac{1}{2\pi}\int_{-\pi}^{\pi}f(x)e^{-inx}\,dx.
+c_n=\frac{1}{2\pi}\int_{-\pi}^{\pi}f(x)e^{-inx}\thinspace dx.
 $$
 
 這種形式在線性代數、量子力學、訊號分析與傅立葉變換中非常常見，因為它把正弦與餘弦統一成同一種指數基底。
@@ -173,21 +173,21 @@ $$
 計算
 
 $$
-b_n=\frac{1}{\pi}\int_{-\pi}^{\pi}x\sin(nx)\,dx
+b_n=\frac{1}{\pi}\int_{-\pi}^{\pi}x\sin(nx)\thinspace dx
 =\frac{2(-1)^{n+1}}{n}.
 $$
 
 因此
 
 $$
-x\sim 2\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n}\sin(nx),\qquad -\pi < x < \pi.
+x\sim 2\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n}\sin(nx),\qquad -\pi \lt x \lt \pi.
 $$
 
 這個例子很重要，因為它說明了看起來不是波形的函數，也能拆成無限多個波形的和。把前幾項畫出來時，會看到近似曲線愈來愈接近直線，但在跳躍點附近仍會出現明顯波動。
 
 ![用 1、4、20 個正弦波逼近斜線 y = x；各個波的係數正負輪流；乘上 cos 的面積左右抵消](figures/fs-sawtooth.svg)
 
-*圖：在 $x=\pi/2\approx1.571$，1、4、20 個波的和是 $2.000$、 $1.333$、 $1.521$（已驗證）。下格說明 §5.2：奇函數乘上 $\cos$，左右面積一正一負，所以 $a_n=0$。*
+<i>圖：在 $x=\pi/2\approx1.571$，1、4、20 個波的和是 $2.000$、 $1.333$、 $1.521$（已驗證）。下格說明 §5.2：奇函數乘上 $\cos$，左右面積一正一負，所以 $a_n=0$。</i>
 
 ## 7. 例子二：方波與奇次諧波
 
@@ -196,8 +196,8 @@ $$
 $$
 f(x)=
 \begin{cases}
-1,&0 < x < \pi,\\
--1,&-\pi < x<0,
+1,&0 \lt x \lt \pi,\cr
+-1,&-\pi \lt x\lt0,
 \end{cases}
 $$
 
@@ -256,7 +256,7 @@ $$
 
 ![方波在跳躍點附近放大：5、20、80 個波的最高點越來越靠近跳躍點，高度都約 1.18](figures/fs-gibbs.svg)
 
-*圖：用 5、20、80 個奇次諧波，最高點分別在 $x=0.314$、 $0.079$、 $0.020$，高度是 $1.182$、 $1.179$、 $1.179$（已驗證）。極限高度是 $\dfrac{2}{\pi}\int_0^{\pi}\dfrac{\sin t}{t}\,dt\approx1.17898$（公式憑記憶，積分值已驗證）。*
+<i>圖：用 5、20、80 個奇次諧波，最高點分別在 $x=0.314$、 $0.079$、 $0.020$，高度是 $1.182$、 $1.179$、 $1.179$（已驗證）。極限高度是 $\dfrac{2}{\pi}\int_0^{\pi}\dfrac{\sin t}{t}\thinspace dt\approx1.17898$（公式憑記憶，積分值已驗證）。</i>
 
 所以要分清楚兩件事：**固定看某一點**，誤差會趨近 0（§8.1）；但**看整條曲線的最大過衝**，它一直約 $0.18$，只是位置越來越靠近跳躍點。
 
@@ -267,7 +267,7 @@ $$
 傅立葉級數不只是在做函數分解，也是在做能量分配。對於足夠好的函數，有
 
 $$
-\frac{1}{\pi}\int_{-\pi}^{\pi}|f(x)|^2\,dx
+\frac{1}{\pi}\int_{-\pi}^{\pi}|f(x)|^2\thinspace dx
 =\frac{a_0^2}{2}+\sum_{n=1}^{\infty}(a_n^2+b_n^2).
 $$
 
@@ -275,7 +275,7 @@ $$
 
 ![方波與斜線的能量在各頻率的占比：前 5 個波分別占 96.0% 與 89.0%](figures/fs-energy.svg)
 
-*圖：方波光是基頻就占 $81.1\%$ 的能量，斜線 $y=x$ 的基頻占 $60.8\%$（已驗證）。只留少數係數就能保住大部分能量，這是壓縮的基本想法。*
+<i>圖：方波光是基頻就占 $81.1\text{%}$ 的能量，斜線 $y=x$ 的基頻占 $60.8\text{%}$（已驗證）。只留少數係數就能保住大部分能量，這是壓縮的基本想法。</i>
 
 ## 11. 與傅立葉變換有什麼不同？
 
@@ -290,27 +290,27 @@ $$
 
 傅立葉級數與傅立葉變換是同一件事的兩個版本：級數把週期函數分解成離散頻率，變換把非週期函數分解成連續頻率。當週期 $T$ 拉到無限長，級數的頻率間隔 $1/T$ 趨近 0，離散的係數就變成連續的頻譜。
 
-> 本節的變換寫成 $F(\xi)=\int_{-\infty}^{\infty}f(t)\,e^{-2\pi i\xi t}\,dt$（ $2\pi$ 放在指數裡），變數用 $t$。不同教科書把 $2\pi$ 放在別處，公式前面的常數會跟著變。標示「（已驗證）」者是我用程式算過的數值結果（浮點近似，只檢查具體例子，不是證明）。
+> 本節的變換寫成 $F(\xi)=\int_{-\infty}^{\infty}f(t)\thinspace e^{-2\pi i\xi t}\thinspace dt$（ $2\pi$ 放在指數裡），變數用 $t$。不同教科書把 $2\pi$ 放在別處，公式前面的常數會跟著變。標示「（已驗證）」者是我用程式算過的數值結果（浮點近似，只檢查具體例子，不是證明）。
 
 | | 傅立葉級數 | 傅立葉變換 |
 |---|---|---|
 | 適用 | 週期為 $T$ 的函數 | 整條實數軸上的函數（可積或平方可積） |
 | 頻率 | 離散： $n/T$，間隔 $1/T$ | 連續： $\xi\in\mathbb{R}$ |
-| 係數／頻譜 | $c_n=\dfrac1T\int_{-T/2}^{T/2}f\,e^{-2\pi int/T}dt$ | $F(\xi)=\int f\,e^{-2\pi i\xi t}dt$ |
-| 關係 | $T\,c_n\to F(n/T)$（ $T\to\infty$） | 頻率間隔 $1/T\to0$，離散和變成積分 |
+| 係數／頻譜 | $c_n=\dfrac1T\int_{-T/2}^{T/2}f\thinspace e^{-2\pi int/T}dt$ | $F(\xi)=\int f\thinspace e^{-2\pi i\xi t}dt$ |
+| 關係 | $T\thinspace c_n\to F(n/T)$（ $T\to\infty$） | 頻率間隔 $1/T\to0$，離散和變成積分 |
 | 能量 | $\sum\lvert c_n\rvert^2=\dfrac1T\int_{T}\lvert f\rvert^2$ | $\int\lvert f\rvert^2=\int\lvert F\rvert^2$ |
 
 ![由傅立葉級數到傅立葉變換：週期趨近無限長、Poisson 求和與混疊、週期函數的變換是尖峰](figures/fs-to-ft.svg)
 
 **數值檢查（已驗證）**：
 
-- **週期趨近無限長， $T\,c_n$ 趨近 $F(n/T)$**： $f(t)=e^{-\lvert t\rvert}$， $F(\xi)=\dfrac{2}{1+4\pi^2\xi^2}$。取 $n=0,1,2,4,8$，最大差距 $\max_n\lvert T c_n-F(n/T)\rvert$： $T=4$ 為 0.27、 $T=16$ 為 6.7e-04、 $T=64$ 為 2.5e-14、 $T=256$ 為 6.7e-16。差距大約隨 $e^{-T/2}$ 下降（被截掉的尾巴）。
+- **週期趨近無限長， $T\thinspace c_n$ 趨近 $F(n/T)$**： $f(t)=e^{-\lvert t\rvert}$， $F(\xi)=\dfrac{2}{1+4\pi^2\xi^2}$。取 $n=0,1,2,4,8$，最大差距 $\max_n\lvert T c_n-F(n/T)\rvert$： $T=4$ 為 0.27、 $T=16$ 為 6.7e-04、 $T=64$ 為 2.5e-14、 $T=256$ 為 6.7e-16。差距大約隨 $e^{-T/2}$ 下降（被截掉的尾巴）。
 - **週期化對應頻域取樣（Poisson 求和）**： $f=e^{-\pi t^2}$（它的變換也是 $e^{-\pi\xi^2}$）。 $\sum_kf(t+kT)$ 與 $\dfrac1T\sum_nF(n/T)e^{2\pi int/T}$ 在 $(T,t)=(1.5,0.3)$、 $(3.0,1.1)$、 $(0.8,0.2)$ 三組都一致，差距最大 1.1e-16。
 - **時域取樣對應頻域週期化（混疊）**：同一個高斯函數，取樣間隔 $D$： $D\sum_nf(nD)e^{-2\pi i\xi nD}$ 與 $\sum_kF(\xi+k/D)$ 在 $(D,\xi)=(0.5,0.3)$、 $(0.25,0.9)$、 $(1.0,0.2)$ 三組一致到 12 位小數。 $k\neq0$ 的項就是混疊，這是離散傅立葉變換（DFT）與取樣定理的基礎（對照 [`Harmonic-Analysis.md` §3.4](Harmonic-Analysis.md#34-nyquist-shannon-採樣定理)）。
 - **能量守恆兩種寫法**：級數（ $T=16$） $\sum\lvert c_n\rvert^2=0.06249999$， $\dfrac1T\int\lvert f\rvert^2=0.06249999$；變換 $\int\lvert f\rvert^2=\int\lvert F\rvert^2=1.00000000$。
 - **週期函數的變換是「尖峰」，面積就是級數係數**： $f=\cos(2\pi\cdot3t)$ 在長度 $L$ 的視窗上做變換， $\xi=3$ 處的峰值是 $L/2$（ $L=4,16,64,256$ 得 $2,8,32,128$），峰寬約 $1/L$，在 $\xi\in[2,4]$ 內的面積是 0.476、0.494、0.498、0.4996，趨近 $0.5=c_1$（頻率 3 的係數）。視窗無限長時，峰高趨近無限、寬度趨近 0，面積固定，這就是 Dirac $\delta$。
 
-**記憶（未驗證）**：週期函數的傅立葉變換是 Dirac 梳 $F(\xi)=\sum_nc_n\,\delta(\xi-n/T)$，級數係數就是 $\delta$ 的權重（需要廣義函數的語言）；卷積與乘法互換在兩個版本都成立（級數對應圓周卷積）；DFT 與 FFT 是這套理論的有限、可計算版本。
+**記憶（未驗證）**：週期函數的傅立葉變換是 Dirac 梳 $F(\xi)=\sum_nc_n\thinspace\delta(\xi-n/T)$，級數係數就是 $\delta$ 的權重（需要廣義函數的語言）；卷積與乘法互換在兩個版本都成立（級數對應圓周卷積）；DFT 與 FFT 是這套理論的有限、可計算版本。
 
 **沒有涵蓋**：Poisson 求和的證明與適用條件、Plancherel 定理在 $L^2$ 上的嚴格陳述、廣義函數的定義、Shannon 取樣定理的完整敘述與重建公式、窗函數的選擇；所有數值只涵蓋具體例子（ $e^{-\lvert t\rvert}$、高斯函數、 $\cos$）。
 
@@ -353,21 +353,21 @@ $$
 因此
 
 $$
-\int_{-\pi}^{\pi}\cos(mx)\cos(nx)\,dx
-=\frac12\int_{-\pi}^{\pi}\cos((m-n)x)\,dx
-+\frac12\int_{-\pi}^{\pi}\cos((m+n)x)\,dx.
+\int_{-\pi}^{\pi}\cos(mx)\cos(nx)\thinspace dx
+=\frac12\int_{-\pi}^{\pi}\cos((m-n)x)\thinspace dx
++\frac12\int_{-\pi}^{\pi}\cos((m+n)x)\thinspace dx.
 $$
 
 當 $m\ne n$ 時， $m-n\ne 0$ 且 $m+n\ne 0$，而
 
 $$
-\int_{-\pi}^{\pi}\cos(kx)\,dx=0\qquad (k\ne 0),
+\int_{-\pi}^{\pi}\cos(kx)\thinspace dx=0\qquad (k\ne 0),
 $$
 
 所以
 
 $$
-\int_{-\pi}^{\pi}\cos(mx)\cos(nx)\,dx=0 \qquad (m\ne n).
+\int_{-\pi}^{\pi}\cos(mx)\cos(nx)\thinspace dx=0 \qquad (m\ne n).
 $$
 
 當 $m=n$ 時，
@@ -379,17 +379,17 @@ $$
 因此
 
 $$
-\int_{-\pi}^{\pi}\cos^2(nx)\,dx
-=\frac12\int_{-\pi}^{\pi}1\,dx+\frac12\int_{-\pi}^{\pi}\cos(2nx)\,dx
+\int_{-\pi}^{\pi}\cos^2(nx)\thinspace dx
+=\frac12\int_{-\pi}^{\pi}1\thinspace dx+\frac12\int_{-\pi}^{\pi}\cos(2nx)\thinspace dx
 =\frac12(2\pi)+0=\pi.
 $$
 
 所以
 
 $$
-\int_{-\pi}^{\pi}\cos(mx)\cos(nx)\,dx=
+\int_{-\pi}^{\pi}\cos(mx)\cos(nx)\thinspace dx=
 \begin{cases}
-0,&m\ne n,\\
+0,&m\ne n,\cr
 \pi,&m=n\ge 1.
 \end{cases}
 $$
@@ -403,7 +403,7 @@ $$
 可得
 
 $$
-\int_{-\pi}^{\pi}\sin(mx)\sin(nx)\,dx=0 \qquad (m\ne n).
+\int_{-\pi}^{\pi}\sin(mx)\sin(nx)\thinspace dx=0 \qquad (m\ne n).
 $$
 
 若 $m=n$，則
@@ -415,17 +415,17 @@ $$
 因此
 
 $$
-\int_{-\pi}^{\pi}\sin^2(nx)\,dx
-=\frac12\int_{-\pi}^{\pi}1\,dx-\frac12\int_{-\pi}^{\pi}\cos(2nx)\,dx
+\int_{-\pi}^{\pi}\sin^2(nx)\thinspace dx
+=\frac12\int_{-\pi}^{\pi}1\thinspace dx-\frac12\int_{-\pi}^{\pi}\cos(2nx)\thinspace dx
 =\pi.
 $$
 
 所以
 
 $$
-\int_{-\pi}^{\pi}\sin(mx)\sin(nx)\,dx=
+\int_{-\pi}^{\pi}\sin(mx)\sin(nx)\thinspace dx=
 \begin{cases}
-0,&m\ne n,\\
+0,&m\ne n,\cr
 \pi,&m=n.
 \end{cases}
 $$
@@ -439,13 +439,13 @@ $$
 而
 
 $$
-\int_{-\pi}^{\pi}\sin(kx)\,dx=0,
+\int_{-\pi}^{\pi}\sin(kx)\thinspace dx=0,
 $$
 
 所以
 
 $$
-\int_{-\pi}^{\pi}\sin(mx)\cos(nx)\,dx=0.
+\int_{-\pi}^{\pi}\sin(mx)\cos(nx)\thinspace dx=0.
 $$
 
 這就是傅立葉級數最核心的正交性來源。
@@ -461,57 +461,57 @@ $$
 要找 $a_m$，就在等式兩邊同乘 $\cos(mx)$，再從 $-\pi$ 積到 $\pi$：
 
 $$
-\int_{-\pi}^{\pi}f(x)\cos(mx)\,dx
-=\int_{-\pi}^{\pi}\frac{a_0}{2}\cos(mx)\,dx
-+\sum_{n=1}^{\infty}a_n\int_{-\pi}^{\pi}\cos(nx)\cos(mx)\,dx
-+\sum_{n=1}^{\infty}b_n\int_{-\pi}^{\pi}\sin(nx)\cos(mx)\,dx.
+\int_{-\pi}^{\pi}f(x)\cos(mx)\thinspace dx
+=\int_{-\pi}^{\pi}\frac{a_0}{2}\cos(mx)\thinspace dx
++\sum_{n=1}^{\infty}a_n\int_{-\pi}^{\pi}\cos(nx)\cos(mx)\thinspace dx
++\sum_{n=1}^{\infty}b_n\int_{-\pi}^{\pi}\sin(nx)\cos(mx)\thinspace dx.
 $$
 
 由上一節的正交公式：
 
-- $\int_{-\pi}^{\pi}\cos(mx)\,dx=0$
-- $\int_{-\pi}^{\pi}\sin(nx)\cos(mx)\,dx=0$
-- $\int_{-\pi}^{\pi}\cos(nx)\cos(mx)\,dx$ 只有在 $n=m$ 時不為零
+- $\int_{-\pi}^{\pi}\cos(mx)\thinspace dx=0$
+- $\int_{-\pi}^{\pi}\sin(nx)\cos(mx)\thinspace dx=0$
+- $\int_{-\pi}^{\pi}\cos(nx)\cos(mx)\thinspace dx$ 只有在 $n=m$ 時不為零
 
 因此只剩
 
 $$
-\int_{-\pi}^{\pi}f(x)\cos(mx)\,dx
-=a_m\int_{-\pi}^{\pi}\cos^2(mx)\,dx
+\int_{-\pi}^{\pi}f(x)\cos(mx)\thinspace dx
+=a_m\int_{-\pi}^{\pi}\cos^2(mx)\thinspace dx
 =a_m\pi.
 $$
 
 所以
 
 $$
-a_m=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\cos(mx)\,dx.
+a_m=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\cos(mx)\thinspace dx.
 $$
 
 完全同理，兩邊同乘 $\sin(mx)$ 再積分，可得
 
 $$
-b_m=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\sin(mx)\,dx.
+b_m=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\sin(mx)\thinspace dx.
 $$
 
 最後把原展開式直接從 $-\pi$ 積到 $\pi$：
 
 $$
-\int_{-\pi}^{\pi}f(x)\,dx
-=\int_{-\pi}^{\pi}\frac{a_0}{2}\,dx
-+\sum_{n=1}^{\infty}a_n\int_{-\pi}^{\pi}\cos(nx)\,dx
-+\sum_{n=1}^{\infty}b_n\int_{-\pi}^{\pi}\sin(nx)\,dx.
+\int_{-\pi}^{\pi}f(x)\thinspace dx
+=\int_{-\pi}^{\pi}\frac{a_0}{2}\thinspace dx
++\sum_{n=1}^{\infty}a_n\int_{-\pi}^{\pi}\cos(nx)\thinspace dx
++\sum_{n=1}^{\infty}b_n\int_{-\pi}^{\pi}\sin(nx)\thinspace dx.
 $$
 
 後兩串都消掉，所以
 
 $$
-\int_{-\pi}^{\pi}f(x)\,dx=\frac{a_0}{2}\cdot 2\pi=a_0\pi.
+\int_{-\pi}^{\pi}f(x)\thinspace dx=\frac{a_0}{2}\cdot 2\pi=a_0\pi.
 $$
 
 因此
 
 $$
-a_0=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\,dx.
+a_0=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\thinspace dx.
 $$
 
 這樣就得到前文的三個係數公式。
@@ -527,7 +527,7 @@ $$
 而 $\sin(nx)$ 是奇函數，所以 $f(x)\sin(nx)$ 是奇函數。奇函數在對稱區間上的積分為零，因此
 
 $$
-b_n=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\sin(nx)\,dx=0.
+b_n=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\sin(nx)\thinspace dx=0.
 $$
 
 這表示偶函數的傅立葉級數只剩餘弦項。
@@ -541,13 +541,13 @@ $$
 而 $\cos(nx)$ 是偶函數，所以 $f(x)\cos(nx)$ 是奇函數，因此
 
 $$
-a_n=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\cos(nx)\,dx=0.
+a_n=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\cos(nx)\thinspace dx=0.
 $$
 
 同時
 
 $$
-a_0=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\,dx=0.
+a_0=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\thinspace dx=0.
 $$
 
 所以奇函數的傅立葉級數只剩正弦項。這也是很多例子能迅速簡化的原因。
@@ -569,19 +569,19 @@ $$
 只需要計算
 
 $$
-b_n=\frac{1}{\pi}\int_{-\pi}^{\pi}x\sin(nx)\,dx.
+b_n=\frac{1}{\pi}\int_{-\pi}^{\pi}x\sin(nx)\thinspace dx.
 $$
 
 由於 $x$ 和 $\sin(nx)$ 都是奇函數，兩者乘積是偶函數，因此
 
 $$
-b_n=\frac{2}{\pi}\int_{0}^{\pi}x\sin(nx)\,dx.
+b_n=\frac{2}{\pi}\int_{0}^{\pi}x\sin(nx)\thinspace dx.
 $$
 
 接著做分部積分。令
 
 $$
-u=x,\qquad dv=\sin(nx)\,dx,
+u=x,\qquad dv=\sin(nx)\thinspace dx,
 $$
 
 則
@@ -593,15 +593,15 @@ $$
 所以
 
 $$
-\int x\sin(nx)\,dx
-=-\frac{x\cos(nx)}{n}+\frac{1}{n}\int \cos(nx)\,dx
+\int x\sin(nx)\thinspace dx
+=-\frac{x\cos(nx)}{n}+\frac{1}{n}\int \cos(nx)\thinspace dx
 =-\frac{x\cos(nx)}{n}+\frac{\sin(nx)}{n^2}.
 $$
 
 代入 $0$ 到 $\pi$：
 
 $$
-\int_{0}^{\pi}x\sin(nx)\,dx
+\int_{0}^{\pi}x\sin(nx)\thinspace dx
 =\left[-\frac{x\cos(nx)}{n}+\frac{\sin(nx)}{n^2}\right]_{0}^{\pi}.
 $$
 
@@ -614,7 +614,7 @@ $$
 所以
 
 $$
-\int_{0}^{\pi}x\sin(nx)\,dx=-\frac{\pi(-1)^n}{n}.
+\int_{0}^{\pi}x\sin(nx)\thinspace dx=-\frac{\pi(-1)^n}{n}.
 $$
 
 因此
@@ -627,7 +627,7 @@ $$
 最後得到
 
 $$
-x\sim 2\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n}\sin(nx),\qquad -\pi < x < \pi.
+x\sim 2\sum_{n=1}^{\infty}\frac{(-1)^{n+1}}{n}\sin(nx),\qquad -\pi \lt x \lt \pi.
 $$
 
 ### 14.5 例子：方波為什麼只剩奇次諧波
@@ -637,22 +637,22 @@ $$
 $$
 f(x)=
 \begin{cases}
-1,&0 < x < \pi,\\
--1,&-\pi < x<0.
+1,&0 \lt x \lt \pi,\cr
+-1,&-\pi \lt x\lt0.
 \end{cases}
 $$
 
 這是奇函數，所以只需計算 $b_n$：
 
 $$
-b_n=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\sin(nx)\,dx
-=\frac{2}{\pi}\int_{0}^{\pi}\sin(nx)\,dx.
+b_n=\frac{1}{\pi}\int_{-\pi}^{\pi}f(x)\sin(nx)\thinspace dx
+=\frac{2}{\pi}\int_{0}^{\pi}\sin(nx)\thinspace dx.
 $$
 
 這裡利用了在 $(0,\pi)$ 上 $f(x)=1$。接著計算
 
 $$
-\int_{0}^{\pi}\sin(nx)\,dx
+\int_{0}^{\pi}\sin(nx)\thinspace dx
 =\left[-\frac{\cos(nx)}{n}\right]_{0}^{\pi}
 =\frac{1-\cos(n\pi)}{n}
 =\frac{1-(-1)^n}{n}.
@@ -689,7 +689,7 @@ $$
 那麼把右邊平方後再積分：
 
 $$
-\int_{-\pi}^{\pi}|f(x)|^2\,dx.
+\int_{-\pi}^{\pi}|f(x)|^2\thinspace dx.
 $$
 
 展開時會出現常數平方項、正弦平方項、餘弦平方項，以及大量交叉項。由於不同頻率彼此正交，交叉項積分後全部消失，只留下
@@ -700,24 +700,24 @@ $$
 $$
 
 $$
-\int_{-\pi}^{\pi}a_n^2\cos^2(nx)\,dx=a_n^2\pi,
+\int_{-\pi}^{\pi}a_n^2\cos^2(nx)\thinspace dx=a_n^2\pi,
 $$
 
 $$
-\int_{-\pi}^{\pi}b_n^2\sin^2(nx)\,dx=b_n^2\pi.
+\int_{-\pi}^{\pi}b_n^2\sin^2(nx)\thinspace dx=b_n^2\pi.
 $$
 
 因此
 
 $$
-\int_{-\pi}^{\pi}|f(x)|^2\,dx
+\int_{-\pi}^{\pi}|f(x)|^2\thinspace dx
 =\frac{a_0^2}{2}\pi+\pi\sum_{n=1}^{\infty}(a_n^2+b_n^2).
 $$
 
 兩邊同除以 $\pi$，就得到
 
 $$
-\frac{1}{\pi}\int_{-\pi}^{\pi}|f(x)|^2\,dx
+\frac{1}{\pi}\int_{-\pi}^{\pi}|f(x)|^2\thinspace dx
 =\frac{a_0^2}{2}+\sum_{n=1}^{\infty}(a_n^2+b_n^2).
 $$
 
@@ -737,7 +737,7 @@ $$
 
 ![Dirichlet kernel：總面積固定、頻率越多越集中；在跳躍點左右各占一半；沒有跳躍的地方誤差被振盪抵消](figures/fs-kernel.svg)
 
-*圖：證明的三個想法。部分和是用 kernel 取加權平均；kernel 左右對稱，所以跳躍點得到平均值；剩下的部分被快速振盪抵消，方波在 $x=1$ 的誤差是 $0.1313$、 $0.0649$、 $0.0124$（ $N=3$、 $10$、 $40$，已驗證）。kernel 有正有負，取絕對值後的面積會隨 $N$ 變大（ $N=3$、 $10$、 $40$ 時，除以 $2\pi$ 是 $1.778$、 $2.223$、 $2.770$），所以不能只靠「面積固定又集中」就下結論，還需要後面的步驟。*
+<i>圖：證明的三個想法。部分和是用 kernel 取加權平均；kernel 左右對稱，所以跳躍點得到平均值；剩下的部分被快速振盪抵消，方波在 $x=1$ 的誤差是 $0.1313$、 $0.0649$、 $0.0124$（ $N=3$、 $10$、 $40$，已驗證）。kernel 有正有負，取絕對值後的面積會隨 $N$ 變大（ $N=3$、 $10$、 $40$ 時，除以 $2\pi$ 是 $1.778$、 $2.223$、 $2.770$），所以不能只靠「面積固定又集中」就下結論，還需要後面的步驟。</i>
 
 我們要證明：若 $f$ 是 $2\pi$ 週期函數，且在每個區間上分段 $C^1$，那麼在任意點 $x$，
 
@@ -753,9 +753,9 @@ $$
 
 $$
 S_N(f;x)
-=\frac{1}{2\pi}\int_{-\pi}^{\pi}f(y)\,dy
-+\sum_{n=1}^{N}\left(\frac{1}{\pi}\int_{-\pi}^{\pi}f(y)\cos(ny)\,dy\right)\cos(nx)
-+\sum_{n=1}^{N}\left(\frac{1}{\pi}\int_{-\pi}^{\pi}f(y)\sin(ny)\,dy\right)\sin(nx).
+=\frac{1}{2\pi}\int_{-\pi}^{\pi}f(y)\thinspace dy
++\sum_{n=1}^{N}\left(\frac{1}{\pi}\int_{-\pi}^{\pi}f(y)\cos(ny)\thinspace dy\right)\cos(nx)
++\sum_{n=1}^{N}\left(\frac{1}{\pi}\int_{-\pi}^{\pi}f(y)\sin(ny)\thinspace dy\right)\sin(nx).
 $$
 
 把積分提出來，再用
@@ -768,7 +768,7 @@ $$
 
 $$
 S_N(f;x)
-=\frac{1}{\pi}\int_{-\pi}^{\pi}f(y)\left(\frac12+\sum_{n=1}^{N}\cos(n(y-x))\right)\,dy.
+=\frac{1}{\pi}\int_{-\pi}^{\pi}f(y)\left(\frac12+\sum_{n=1}^{N}\cos(n(y-x))\right)\thinspace dy.
 $$
 
 令
@@ -786,13 +786,13 @@ $$
 因此
 
 $$
-S_N(f;x)=\frac{1}{2\pi}\int_{-\pi}^{\pi}f(y)D_N(y-x)\,dy.
+S_N(f;x)=\frac{1}{2\pi}\int_{-\pi}^{\pi}f(y)D_N(y-x)\thinspace dy.
 $$
 
 再利用週期性做變數替換 $t=x-y$，可寫成
 
 $$
-S_N(f;x)=\frac{1}{2\pi}\int_{-\pi}^{\pi}f(x-t)D_N(t)\,dt.
+S_N(f;x)=\frac{1}{2\pi}\int_{-\pi}^{\pi}f(x-t)D_N(t)\thinspace dt.
 $$
 
 這就是 Dirichlet kernel 的卷積形式。
@@ -820,13 +820,13 @@ $$
 因此
 
 $$
-S_N(f;x)=\frac{1}{2\pi}\int_{-\pi}^{\pi}f(x-t)\frac{\sin\bigl((N+\tfrac12)t\bigr)}{\sin(t/2)}\,dt.
+S_N(f;x)=\frac{1}{2\pi}\int_{-\pi}^{\pi}f(x-t)\frac{\sin\bigl((N+\tfrac12)t\bigr)}{\sin(t/2)}\thinspace dt.
 $$
 
 另外，因為 $D_N$ 是偶函數，所以
 
 $$
-S_N(f;x)=\frac{1}{2\pi}\int_{0}^{\pi}\bigl(f(x-t)+f(x+t)\bigr)D_N(t)\,dt.
+S_N(f;x)=\frac{1}{2\pi}\int_{0}^{\pi}\bigl(f(x-t)+f(x+t)\bigr)D_N(t)\thinspace dt.
 $$
 
 #### 第三步：把目標值抽出來
@@ -840,19 +840,19 @@ $$
 又因為
 
 $$
-\int_{-\pi}^{\pi}D_N(t)\,dt=2\pi,
+\int_{-\pi}^{\pi}D_N(t)\thinspace dt=2\pi,
 $$
 
 而 $D_N$ 是偶函數，所以
 
 $$
-\int_{0}^{\pi}D_N(t)\,dt=\pi.
+\int_{0}^{\pi}D_N(t)\thinspace dt=\pi.
 $$
 
 因此
 
 $$
-A=\frac{1}{2\pi}\int_{0}^{\pi}\bigl(f(x^-)+f(x^+)\bigr)D_N(t)\,dt.
+A=\frac{1}{2\pi}\int_{0}^{\pi}\bigl(f(x^-)+f(x^+)\bigr)D_N(t)\thinspace dt.
 $$
 
 把這一式從 $S_N(f;x)$ 減掉，得到
@@ -860,7 +860,7 @@ $$
 $$
 S_N(f;x)-A
 =\frac{1}{2\pi}\int_{0}^{\pi}
-\bigl(f(x-t)+f(x+t)-f(x^-)-f(x^+)\bigr)D_N(t)\,dt.
+\bigl(f(x-t)+f(x+t)-f(x^-)-f(x^+)\bigr)D_N(t)\thinspace dt.
 $$
 
 再代入
@@ -875,7 +875,7 @@ $$
 S_N(f;x)-A
 =\frac{1}{2\pi}\int_{0}^{\pi}
 \bigl(f(x-t)+f(x+t)-f(x^-)-f(x^+)\bigr)
-\frac{\sin\bigl((N+\tfrac12)t\bigr)}{\sin(t/2)}\,dt.
+\frac{\sin\bigl((N+\tfrac12)t\bigr)}{\sin(t/2)}\thinspace dt.
 $$
 
 現在定義
@@ -888,7 +888,7 @@ $$
 
 $$
 S_N(f;x)-A
-=\frac{1}{\pi}\int_{0}^{\pi}g_x(t)\sin\bigl((N+\tfrac12)t\bigr)\,dt.
+=\frac{1}{\pi}\int_{0}^{\pi}g_x(t)\sin\bigl((N+\tfrac12)t\bigr)\thinspace dt.
 $$
 
 #### 第四步：為什麼 $g_x(t)$ 可積
@@ -917,7 +917,7 @@ $$
 Riemann-Lebesgue 引理告訴我們：若 $g\in L^1([0,\pi])$，則
 
 $$
-\int_{0}^{\pi}g(t)\sin(\lambda t)\,dt\to 0
+\int_{0}^{\pi}g(t)\sin(\lambda t)\thinspace dt\to 0
 \qquad (\lambda\to\infty).
 $$
 
@@ -944,7 +944,7 @@ $$
 若
 
 $$
-S_N(f;x)=\frac{1}{2\pi}\int_{-\pi}^{\pi}f(x-t)D_N(t)\,dt,
+S_N(f;x)=\frac{1}{2\pi}\int_{-\pi}^{\pi}f(x-t)D_N(t)\thinspace dt,
 \qquad
 D_N(t)=\frac{\sin\bigl((N+\tfrac12)t\bigr)}{\sin(t/2)},
 $$
@@ -952,7 +952,7 @@ $$
 則因為 $D_N$ 是偶函數，可寫成
 
 $$
-S_N(f;x)=\frac{1}{2\pi}\int_{0}^{\pi}\bigl(f(x-t)+f(x+t)\bigr)D_N(t)\,dt.
+S_N(f;x)=\frac{1}{2\pi}\int_{0}^{\pi}\bigl(f(x-t)+f(x+t)\bigr)D_N(t)\thinspace dt.
 $$
 
 令
@@ -967,13 +967,13 @@ $$
 
 $$
 S_N(f;x)-A
-=\frac{1}{\pi}\int_{0}^{\pi}g_x(t)\sin\bigl((N+\tfrac12)t\bigr)\,dt.
+=\frac{1}{\pi}\int_{0}^{\pi}g_x(t)\sin\bigl((N+\tfrac12)t\bigr)\thinspace dt.
 $$
 
 若 $f$ 分段光滑，則 $g_x\in L^1([0,\pi])$。由 Riemann-Lebesgue 引理，
 
 $$
-\int_{0}^{\pi}g_x(t)\sin\bigl((N+\tfrac12)t\bigr)\,dt\to 0,
+\int_{0}^{\pi}g_x(t)\sin\bigl((N+\tfrac12)t\bigr)\thinspace dt\to 0,
 $$
 
 故

@@ -75,7 +75,7 @@ $$
 **它就是深度學習的訓練目標。** 把上式加負號再平均，就是交叉熵：
 
 $$
--\frac1n\sum_i\log p_\theta(x_i)=H(\hat p)+D_{\mathrm{KL}}(\hat p\,\Vert\,p_\theta),
+-\frac1n\sum_i\log p_\theta(x_i)=H(\hat p)+D_{\mathrm{KL}}(\hat p\thinspace\Vert\thinspace p_\theta),
 $$
 
 其中 $\hat p$ 是資料的分布。第一項和模型無關，所以**最大概似＝最小化交叉熵＝最小化 KL**。語言模型的損失就是它，見 [損失函數](Loss-Function.md) 與 [資訊論](Information-Theory.md)。
@@ -91,10 +91,10 @@ $$
 **Cramér–Rao 下界**：任何不偏估計（在一般的平滑條件下）都有
 
 $$
-\mathrm{Var}(\hat\theta)\ge\frac{1}{n\,I(\theta)}.
+\mathrm{Var}(\hat\theta)\ge\frac{1}{n\thinspace I(\theta)}.
 $$
 
-**證明。** 令 $s=\frac{\partial}{\partial\theta}\log p_\theta(\text{全部資料})$。把 $\int p_\theta=1$ 對 $\theta$ 微分，得 $E[s]=0$；把 $\int\hat\theta\,p_\theta=\theta$ 對 $\theta$ 微分，得 $E[\hat\theta s]=1$。所以 $\mathrm{Cov}(\hat\theta,s)=1$。由 Cauchy–Schwarz 不等式， $1\le\mathrm{Var}(\hat\theta)\,\mathrm{Var}(s)$，而 $\mathrm{Var}(s)=nI(\theta)$。∎
+**證明。** 令 $s=\frac{\partial}{\partial\theta}\log p_\theta(\text{全部資料})$。把 $\int p_\theta=1$ 對 $\theta$ 微分，得 $E[s]=0$；把 $\int\hat\theta\thinspace p_\theta=\theta$ 對 $\theta$ 微分，得 $E[\hat\theta s]=1$。所以 $\mathrm{Cov}(\hat\theta,s)=1$。由 Cauchy–Schwarz 不等式， $1\le\mathrm{Var}(\hat\theta)\thinspace\mathrm{Var}(s)$，而 $\mathrm{Var}(s)=nI(\theta)$。∎
 
 資料很多時，MLE 會趨近常態，變異數趨近這個下界（標準定理，此處不證明）。**已驗證**（指數分布，真正速率 2）：
 
@@ -219,7 +219,7 @@ $$
 
 ### 7.1 多重比較
 
-20 個其實沒效果的檢定，至少一個「顯著」的機率是 $1-0.95^{20}=64\%$。兩種校正：
+20 個其實沒效果的檢定，至少一個「顯著」的機率是 $1-0.95^{20}=64\text{%}$。兩種校正：
 
 - **Bonferroni**：做 $m$ 次，門檻改成 $\alpha/m$。保證「一個都沒冤枉」的機率至少 $1-\alpha$。證明就是機率相加： $m\cdot\frac{\alpha}{m}=\alpha$，不需要獨立。
 - **Benjamini–Hochberg（BH）**：控制的是「宣稱有效的裡面，假的占多少」。把 p 值由小到大排，找最大的 $k$ 使 $p_{(k)}\le\frac km\alpha$，前 $k$ 個都算發現。1995 年的證明需要各檢定獨立，後來推廣到某些正相關的情形（搜尋：[2001 年論文](https://projecteuclid.org/journals/annals-of-statistics/volume-29/issue-4/The-control-of-the-false-discovery-rate-in-multiple-testing/10.1214/aos/1013699998.pdf)）。
@@ -249,7 +249,7 @@ A/B 測試跑到一半，每天看一次 p 值，一小於 0.05 就停。這也�
 貝氏做法把 $\theta$ 也當成隨機的：先有**先驗**，看過資料後更新成**後驗**。
 
 $$
-p(\theta\mid\text{資料})\propto p(\text{資料}\mid\theta)\,p(\theta).
+p(\theta\mid\text{資料})\propto p(\text{資料}\mid\theta)\thinspace p(\theta).
 $$
 
 **最簡單的例子**：答對率 $\theta$ 的先驗取 $\mathrm{Beta}(a,b)$。看到 $k$ 對、 $n-k$ 錯，後驗就是

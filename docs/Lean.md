@@ -28,7 +28,7 @@ def total : Nat → Nat
 ## 2. 第一個證明：高斯求和
 
 $$
-2\,(1+2+\cdots+n)=n(n+1)
+2\thinspace(1+2+\cdots+n)=n(n+1)
 $$
 
 ```lean

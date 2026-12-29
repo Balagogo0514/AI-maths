@@ -14,7 +14,7 @@
 
 第一個數學神經元模型：加權輸入超過閾值即激活，純二元輸出。
 
-$$y = \begin{cases} 1 & \text{if } \sum_i w_i x_i \geq \theta \\ 0 & \text{otherwise} \end{cases}$$
+$$y = \begin{cases} 1 & \text{if } \sum_i w_i x_i \geq \theta \cr 0 & \text{otherwise} \end{cases}$$
 
 ### 1.2 感知機（Rosenblatt 1957）
 
@@ -154,8 +154,8 @@ ImageNet 預訓練 → 微調（Fine-tuning）的範式在此時代成熟：在�
 
 **標準 RNN** 是早期處理序列的神經網路，共享同一組權重逐步展開：
 
-$$h_t = \tanh(W_{hh}\, h_{t-1} + W_{xh}\, x_t + b_h)$$
-$$y_t = W_{hy}\, h_t + b_y$$
+$$h_t = \tanh(W_{hh}\thinspace h_{t-1} + W_{xh}\thinspace x_t + b_h)$$
+$$y_t = W_{hy}\thinspace h_t + b_y$$
 
 - $h_t$：隱藏狀態，扮演「記憶」角色
 - $W_{hh}$：狀態轉移矩陣（同一組，跨所有時間步共享）
@@ -175,12 +175,12 @@ x₁ → [h₁] → [h₂] → [h₃] → ... → [hₜ] → y
 
 $$\frac{\partial L}{\partial h_1} = \frac{\partial L}{\partial h_T} \cdot \prod_{t=2}^{T} \frac{\partial h_t}{\partial h_{t-1}} = \frac{\partial L}{\partial h_T} \cdot \prod_{t=2}^{T} W_{hh}^\top \cdot \text{diag}(\tanh'(\cdot))$$
 
-- $\|W_{hh}\| < 1$：梯度必定指數衰減 → **消失**，難以學長程依賴
-- $\|W_{hh}\| > 1$：**可能**爆炸，也可能因 $\tanh$ 飽和而仍然消失（爆炸可用梯度裁剪 Gradient Clipping 緩解）
+- $\Vert W_{hh}\Vert \lt 1$：梯度必定指數衰減 → **消失**，難以學長程依賴
+- $\Vert W_{hh}\Vert \gt 1$：**可能**爆炸，也可能因 $\tanh$ 飽和而仍然消失（爆炸可用梯度裁剪 Gradient Clipping 緩解）
 
 **GRU（Gated Recurrent Unit，Cho 2014）**：LSTM 的輕量替代，只用兩個門（重置門 $r_t$、更新門 $z_t$）：
 
-$$\tilde{h}_t = \tanh(W[r_t \odot h_{t-1}, x_t]),\quad h_t = (1-z_t)\odot h_{t-1} + z_t \odot \tilde{h}_t$$
+$$\tilde{h}_ t = \tanh(W[r_t \odot h_{t-1}, x_t]),\quad h_t = (1-z_t)\odot h_{t-1} + z_t \odot \tilde{h}_ t$$
 
 參數比 LSTM 少 25%，許多任務性能相當。
 
@@ -197,13 +197,13 @@ $$\tilde{h}_t = \tanh(W[r_t \odot h_{t-1}, x_t]),\quad h_t = (1-z_t)\odot h_{t-1
 **LSTM 門控機制**（Hochreiter & Schmidhuber 1997；遺忘門是 Gers 等人 2000 年才加上的）：
 
 $$\begin{align}
-f_t &= \sigma(W_f [h_{t-1}, x_t] + b_f) & \text{(遺忘門)} \\
-i_t &= \sigma(W_i [h_{t-1}, x_t] + b_i) & \text{(輸入門)} \\
-o_t &= \sigma(W_o [h_{t-1}, x_t] + b_o) & \text{(輸出門)} \\
+f_t &= \sigma(W_f [h_{t-1}, x_t] + b_f) & \text{(遺忘門)} \cr
+i_t &= \sigma(W_i [h_{t-1}, x_t] + b_i) & \text{(輸入門)} \cr
+o_t &= \sigma(W_o [h_{t-1}, x_t] + b_o) & \text{(輸出門)} \cr
 c_t &= f_t \odot c_{t-1} + i_t \odot \tilde{c}_t & \text{(細胞狀態)}
 \end{align}$$
 
-其中 $\tilde{c}_t = \tanh(W_c [h_{t-1}, x_t] + b_c)$，輸出 $h_t = o_t \odot \tanh(c_t)$。細胞狀態 $c_t$ 的更新是相加，梯度每退一步只乘上遺忘門 $f_t$，接近 1 時就能傳很遠。
+其中 $\tilde{c}_ t = \tanh(W_c [h_{t-1}, x_t] + b_c)$，輸出 $h_t = o_t \odot \tanh(c_t)$。細胞狀態 $c_t$ 的更新是相加，梯度每退一步只乘上遺忘門 $f_t$，接近 1 時就能傳很遠。
 
 ![RNN 展開，以及不同權重大小下往回傳 60 步的梯度](figures/dl-rnn.svg)
 
@@ -243,7 +243,7 @@ Transformer 把注意力抽象為三個角色：
 | **K**（Key） | 我有什麼？ | 資料庫索引 |
 | **V**（Value） | 實際內容是什麼？ | 資料庫值 |
 
-$$\text{Attention}(Q, K, V) = \text{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}\right)V$$
+$$\text{Attention}(Q, K, V) = \text{softmax}\negthinspace\left(\frac{QK^\top}{\sqrt{d_k}}\right)V$$
 
 **四步計算流程**：
 
@@ -268,9 +268,9 @@ $$Q = XW^Q,\quad K = XW^K,\quad V = XW^V \quad (W^Q, W^K \in \mathbb{R}^{d \time
 
 單頭只能捕捉一種關係（如句法），多頭允許同時學習多種模式：
 
-$$\text{head}_i = \text{Attention}(QW_i^Q,\; KW_i^K,\; VW_i^V)$$
+$$\text{head}_i = \text{Attention}(QW_i^Q,\mkern5mu KW_i^K,\mkern5mu VW_i^V)$$
 
-$$\text{MultiHead}(Q,K,V) = \text{Concat}(\text{head}_1, \ldots, \text{head}_h)\, W^O$$
+$$\text{MultiHead}(Q,K,V) = \text{Concat}(\text{head}_1, \ldots, \text{head}_h)\thinspace W^O$$
 
 每頭維度 $d_k = d/h$，總計算量和單一大頭差不多。有研究觀察到部分的頭偏向句法、共指或相鄰位置，但多數頭沒有這麼清楚的分工。
 
@@ -280,11 +280,11 @@ Self-Attention 無順序感知—— $A_{ij}$ 只看內容相似度，對位置 
 
 **正弦位置編碼（原始 Transformer）**：
 
-$$PE_{(pos,2i)} = \sin\!\left(\frac{pos}{10000^{2i/d}}\right), \quad PE_{(pos,2i+1)} = \cos\!\left(\frac{pos}{10000^{2i/d}}\right)$$
+$$PE_{(pos,2i)} = \sin\negthinspace\left(\frac{pos}{10000^{2i/d}}\right), \quad PE_{(pos,2i+1)} = \cos\negthinspace\left(\frac{pos}{10000^{2i/d}}\right)$$
 
 **RoPE（現代主流，LLaMA / Qwen）**：把相對位置旋轉進 Q、K 向量：
 
-$$\tilde{q}_m = q_m e^{im\theta}, \quad \tilde{k}_n = k_n e^{in\theta} \quad \Rightarrow \quad \tilde{q}_m \cdot \tilde{k}_n = \text{Re}[(q_m \cdot k_n^*)\, e^{i(m-n)\theta}]$$
+$$\tilde{q}_m = q_m e^{im\theta}, \quad \tilde{k}_n = k_n e^{in\theta} \quad \Rightarrow \quad \tilde{q}_m \cdot \tilde{k}_n = \text{Re}[(q_m \cdot k_n^{\ast})\thinspace e^{i(m-n)\theta}]$$
 
 除了內容本身，內積只依賴**相對位置** $m-n$（已驗證：位置 (7, 3) 與 (107, 103) 的內積相同）。
 
@@ -394,7 +394,7 @@ V:  [V_1          | V_2          | ... | V_8             ]
 | 方法 | K/V 組數 | KV Cache 大小 | 品質 |
 |------|---------|--------------|------|
 | MHA（Multi-Head） | $H$ | 100% | 最好 |
-| GQA（Grouped-Query） | $G$（ $G < H$） | $G/H$（常見 12.5–50%） | ≈MHA |
+| GQA（Grouped-Query） | $G$（ $G \lt H$） | $G/H$（常見 12.5–50%） | ≈MHA |
 | MQA（Multi-Query） | 1 | $1/H$（約 3%） | 略降 |
 
 **GQA 在現代 LLM 的採用**：LLaMA-3、Mistral、Qwen2、Gemma2 均使用 GQA（通常 $H=32, G=8$ 或 $H=64, G=8$）。GQA 推理速度接近 MQA，品質接近 MHA，採用很廣；另有 DeepSeek 的 MLA 等做法。
@@ -411,9 +411,9 @@ Transformer 的 Self-Attention 是**集合操作**——把 token 當無序集�
 
 **Sinusoidal PE（Vaswani 2017，原始 Transformer）**
 
-$$PE_{(pos,2i)} = \sin\!\left(\frac{pos}{10000^{2i/d}}\right), \quad PE_{(pos,2i+1)} = \cos\!\left(\frac{pos}{10000^{2i/d}}\right)$$
+$$PE_{(pos,2i)} = \sin\negthinspace\left(\frac{pos}{10000^{2i/d}}\right), \quad PE_{(pos,2i+1)} = \cos\negthinspace\left(\frac{pos}{10000^{2i/d}}\right)$$
 
-直接相加： $x'_{pos} = x_{pos} + PE_{pos}$
+直接相加： $x'_ {pos} = x_{pos} + PE_{pos}$
 
 | 設計要點 | 說明 |
 |---------|------|
@@ -430,7 +430,7 @@ $$PE_{(pos,2i)} = \sin\!\left(\frac{pos}{10000^{2i/d}}\right), \quad PE_{(pos,2i
 PE_table ∈ ℝ^{max_len × d}   ← 可訓練 Embedding 矩陣
 ```
 
-把位置當 token id 查表，加到 token embedding。優點：更靈活；缺點：超過 `max_len` 無法外推，多 $\text{max\_len} \times d$ 個參數。
+把位置當 token id 查表，加到 token embedding。優點：更靈活；缺點：超過 `max_len` 無法外推，多 $\text{max_len} \times d$ 個參數。
 
 ---
 
@@ -442,11 +442,11 @@ $$\tilde{q}_m = q_m \cdot e^{im\theta}, \quad \tilde{k}_n = k_n \cdot e^{in\thet
 
 內積自然包含相對位置：
 
-$$\langle \tilde{q}_m, \tilde{k}_n \rangle = \text{Re}\!\left[q_m k_n^* \cdot e^{i(m-n)\theta}\right]$$
+$$\langle \tilde{q}_m, \tilde{k}_n \rangle = \text{Re}\negthinspace\left[q_m k_n^{\ast} \cdot e^{i(m-n)\theta}\right]$$
 
-實作：對 $(q_{2i},\, q_{2i+1})$ 成對旋轉（2D 旋轉矩陣），旋轉角 $\theta_i = 10000^{-2i/d}$：
+實作：對 $(q_{2i},\thinspace q_{2i+1})$ 成對旋轉（2D 旋轉矩陣），旋轉角 $\theta_i = 10000^{-2i/d}$：
 
-$$\begin{bmatrix}\tilde{q}_{2i}\\\tilde{q}_{2i+1}\end{bmatrix} = \begin{bmatrix}\cos m\theta_i & -\sin m\theta_i\\\sin m\theta_i & \cos m\theta_i\end{bmatrix} \begin{bmatrix}q_{2i}\\q_{2i+1}\end{bmatrix}$$
+$$\begin{bmatrix}\tilde{q}_ {2i}\cr\tilde{q}_ {2i+1}\end{bmatrix} = \begin{bmatrix}\cos m\theta_i & -\sin m\theta_i\cr\sin m\theta_i & \cos m\theta_i\end{bmatrix} \begin{bmatrix}q_{2i}\cr q_{2i+1}\end{bmatrix}$$
 
 | 優點 | 說明 |
 |------|------|
@@ -473,7 +473,7 @@ $m_h$ 是每個 head 的斜率（超參數，各頭不同）。距離越遠懲�
 
 | | Sinusoidal | Learned | RoPE | ALiBi |
 |---|:---:|:---:|:---:|:---:|
-| 額外參數 | 0 | $\text{max\_len} \times d$ | 0 | 0 |
+| 額外參數 | 0 | $\text{max_len} \times d$ | 0 | 0 |
 | 外推能力 | 有限 | 無 | 有限（+YaRN 後較強） | 較強 |
 | 相對位置 | 可推導 | 否 | 原生 | 原生 |
 | 注入方式 | 加法 | 加法 | 旋轉 Q/K | Attention bias |
@@ -514,7 +514,7 @@ $$\mu = \frac{1}{d}\sum_{j=1}^d x_j, \quad \sigma^2 = \frac{1}{d}\sum_{j=1}^d (x
 
 $$\hat{x}_i = \frac{x_i - \mu}{\sqrt{\sigma^2 + \epsilon}}, \quad y_i = \gamma_i \hat{x}_i + \beta_i$$
 
-- $\gamma, \beta \in \mathbb{R}^d$：可學習的 scale / shift，初始化 $\gamma=\mathbf{1},\, \beta=\mathbf{0}$
+- $\gamma, \beta \in \mathbb{R}^d$：可學習的 scale / shift，初始化 $\gamma=\mathbf{1},\thinspace \beta=\mathbf{0}$
 - $\epsilon \approx 10^{-5}$：防止除零
 - 淨效果：輸出均值≈0、方差≈1，再由 $\gamma,\beta$ 決定最終尺度
 
@@ -576,7 +576,7 @@ x ──┬───────────────────────
 $$\text{FFN}(x) = W_2 \cdot \text{ReLU}(W_1 x + b_1) + b_2$$
 
 - $W_1 \in \mathbb{R}^{d_{ff} \times d}$， $W_2 \in \mathbb{R}^{d \times d_{ff}}$
-- 原始論文： $d = 512,\; d_{ff} = 2048$（**4× 擴展比**）
+- 原始論文： $d = 512,\mkern5mu d_{ff} = 2048$（**4× 擴展比**）
 - 參數量： $2 \times d \times d_{ff}$，約佔整個模型 **2/3** 的參數
 - 設計直覺：先投影到高維空間學習豐富非線性組合，再壓縮回 $d$ 維保持殘差維度一致
 
@@ -593,7 +593,7 @@ $$\text{FFN}(x) = W_2 \cdot \text{ReLU}(W_1 x + b_1) + b_2$$
 
 **GELU** 近似：
 
-$$\text{GELU}(x) \approx 0.5x\!\left(1 + \tanh\!\left[\sqrt{2/\pi}(x + 0.044715x^3)\right]\right)$$
+$$\text{GELU}(x) \approx 0.5x\negthinspace\left(1 + \tanh\negthinspace\left[\sqrt{2/\pi}(x + 0.044715x^3)\right]\right)$$
 
 ---
 
@@ -601,13 +601,13 @@ $$\text{GELU}(x) \approx 0.5x\!\left(1 + \tanh\!\left[\sqrt{2/\pi}(x + 0.044715x
 
 GLU（Gated Linear Unit）思想：兩個投影——一個做激活、一個做門控，逐元素相乘：
 
-$$\text{FFN}_{\text{SwiGLU}}(x) = \bigl(\text{Swish}(xW_1) \odot xW_3\bigr)\, W_2, \quad \text{Swish}(x) = x \cdot \sigma(x)$$
+$$\text{FFN}_{\text{SwiGLU}}(x) = \bigl(\text{Swish}(xW_1) \odot xW_3\bigr)\thinspace W_2, \quad \text{Swish}(x) = x \cdot \sigma(x)$$
 
 現在有**三個矩陣**（ $W_1, W_2, W_3$），為保持參數量與 2 矩陣版相同， $d_{ff}$ 縮小：
 
 $$d_{ff} = \tfrac{2}{3} \times 4d = \tfrac{8d}{3} \approx 2.67d \quad\text{（再取整到某個倍數）}$$
 
-LLaMA-3 8B 實際值： $d = 4096,\; d_{ff} = 14336$（ $= 3.5d$，比上式再放大）
+LLaMA-3 8B 實際值： $d = 4096,\mkern5mu d_{ff} = 14336$（ $= 3.5d$，比上式再放大）
 
 ---
 
@@ -641,7 +641,7 @@ LLaMA-3 8B 實際值： $d = 4096,\; d_{ff} = 14336$（ $= 3.5d$，比上式再�
 
 **FFN 與 MoE 的關係**
 
-MoE 就是把一個 Dense FFN 替換成 $N$ 個 Expert FFN，每次 token 只激活 top-$k$ 個：
+MoE 就是把一個 Dense FFN 替換成 $N$ 個 Expert FFN，每次 token 只激活 top-$`k`$ 個：
 
 ```
 Dense：  token ──► FFN ──► 輸出
@@ -678,7 +678,7 @@ $$m_t = \beta_1 m_{t-1} + (1-\beta_1)g_t, \quad v_t = \beta_2 v_{t-1} + (1-\beta
 
 **AdamW**（Loshchilov & Hutter 2017）把 Weight Decay 從梯度中**分離**，直接作用於參數：
 
-$$\theta_t = \theta_{t-1} - \alpha\!\left(\frac{\hat{m}_t}{\sqrt{\hat{v}_t}+\epsilon} + \lambda\theta_{t-1}\right)$$
+$$\theta_t = \theta_{t-1} - \alpha\negthinspace\left(\frac{\hat{m}_ t}{\sqrt{\hat{v}_ t}+\epsilon} + \lambda\theta_{t-1}\right)$$
 
 原始 Adam 的 L2 正則化會被 $\hat{v}_t$ 縮放，不等價於真正的 Weight Decay；AdamW 修正了此問題。
 
@@ -694,7 +694,7 @@ $$\theta_t = \theta_{t-1} - \alpha\!\left(\frac{\hat{m}_t}{\sqrt{\hat{v}_t}+\eps
 
 **學習率調度：Warmup + Cosine Decay**
 
-$$\text{lr}(t) = \begin{cases} \alpha_{\max} \cdot \dfrac{t}{T_{\text{warm}}} & t \le T_{\text{warm}} \\[6pt] \alpha_{\min} + \dfrac{\alpha_{\max}-\alpha_{\min}}{2}\!\left(1+\cos\dfrac{(t-T_{\text{warm}})\pi}{T_{\text{total}}-T_{\text{warm}}}\right) & t > T_{\text{warm}} \end{cases}$$
+$$\text{lr}(t) = \begin{cases} \alpha_{\max} \cdot \dfrac{t}{T_{\text{warm}}} & t \le T_{\text{warm}} \cr \alpha_{\min} + \dfrac{\alpha_{\max}-\alpha_{\min}}{2}\negthinspace\left(1+\cos\dfrac{(t-T_{\text{warm}})\pi}{T_{\text{total}}-T_{\text{warm}}}\right) & t \gt T_{\text{warm}} \end{cases}$$
 
 - **Warmup**：前 1–5% 步數線性升到 $\alpha_{\max}$，讓 Adam 動量估計趨穩，防止初期大梯度發散
 - **Cosine Decay**：平滑下降到 $\alpha_{\min}$，例如 $0.1 \times \alpha_{\max}$
@@ -721,7 +721,7 @@ FP32 master weights → 複製 BF16 → 前向（BF16）→ loss（FP32）
 
 **梯度裁切（Gradient Clipping）**
 
-$$g \leftarrow g \cdot \min\!\left(1,\; \frac{c}{\|g\|_2}\right), \quad c = 1.0$$
+$$g \leftarrow g \cdot \min\negthinspace\left(1,\mkern5mu \frac{c}{\Vert g\Vert_2}\right), \quad c = 1.0$$
 
 在 AdamW 更新**前**執行，防止偶發大梯度破壞訓練穩定性。
 
@@ -790,15 +790,15 @@ Loss 與 $N$、 $D$、 $C$ 各自呈幂律：
 
 $$L(N) \approx \left(\frac{N_c}{N}\right)^{0.076}, \quad L(D) \approx \left(\frac{D_c}{D}\right)^{0.095}, \quad L(C) \approx \left(\frac{C_c}{C}\right)^{0.050}$$
 
-**結論**：算力增加時，Kaplan 建議大部分拿去放大模型（最佳模型大小約 $\propto C^{0.73}$，記憶）→ GPT-3（175B）訓練 300B tokens，模型遠比資料「厚」。（舊版說理由是 $\alpha_N > \alpha_D$，但上式中 $0.076 < 0.095$，剛好相反。）
+**結論**：算力增加時，Kaplan 建議大部分拿去放大模型（最佳模型大小約 $\propto C^{0.73}$，記憶）→ GPT-3（175B）訓練 300B tokens，模型遠比資料「厚」。（舊版說理由是 $\alpha_N \gt \alpha_D$，但上式中 $0.076 \lt 0.095$，剛好相反。）
 
 ---
 
 **Chinchilla（Hoffmann et al. 2022，DeepMind）——計算最優**
 
-重新實驗更多 $(N, D)$ 組合，推翻 Kaplan，提出**最優比例 $D^* \approx 20N$**：
+重新實驗更多 $(N, D)$ 組合，推翻 Kaplan，提出**最優比例 $D^{\ast} \approx 20N$**：
 
-$$N^* \propto C^{0.5}, \quad D^* \propto C^{0.5}$$
+$$N^{\ast} \propto C^{0.5}, \quad D^{\ast} \propto C^{0.5}$$
 
 聯合損失擬合：
 
@@ -863,7 +863,7 @@ LLaMA-3 8B 用 15T tokens 訓練 8B 模型（ $D/N = 1875\times$），讓小模�
 
 **縮放點積注意力**：
 
-$$\text{Attention}(Q, K, V) = \text{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}\right)V$$
+$$\text{Attention}(Q, K, V) = \text{softmax}\negthinspace\left(\frac{QK^\top}{\sqrt{d_k}}\right)V$$
 
 - $Q = XW^Q$（Query）、 $K = XW^K$（Key）、 $V = XW^V$（Value）
 - $\sqrt{d_k}$ 防止內積過大導致 softmax 飽和
@@ -974,7 +974,7 @@ $$P(x_1,\ldots,x_T) = \prod_{t=1}^{T} P(x_t \mid x_1,\ldots,x_{t-1})$$
 
 **Causal Mask 的本質**——把未來位置設為 $-\infty$，softmax 後為 0：
 
-$$\text{Mask}_{ij} = \begin{cases} 0 & i \geq j \\ -\infty & i < j \end{cases}$$
+$$\text{Mask}_{ij} = \begin{cases} 0 & i \geq j \cr -\infty & i \lt j \end{cases}$$
 
 ```
 位置  1  2  3  4
@@ -1021,13 +1021,13 @@ $$L = -\sum_t \log P(x_t \mid x_1, \ldots, x_{t-1})$$
 
 **Decoder-only（GPT 系列）— 因果語言模型（CLM）**：
 
-$$L = -\frac{1}{T}\sum_{t=1}^{T} \log P(x_t \mid x_1, \ldots, x_{t-1};\, \theta)$$
+$$L = -\frac{1}{T}\sum_{t=1}^{T} \log P(x_t \mid x_1, \ldots, x_{t-1};\thinspace \theta)$$
 
 每個位置預測下一個 token，對整個序列的交叉熵取平均。
 
 **Encoder-only（BERT）— 遮蔽語言模型（MLM）**：
 
-$$L = -\sum_{i \in \mathcal{M}} \log P(x_i \mid x_{\setminus \mathcal{M}};\, \theta)$$
+$$L = -\sum_{i \in \mathcal{M}} \log P(x_i \mid x_{\setminus \mathcal{M}};\thinspace \theta)$$
 
 只對被遮蔽的位置集合 $\mathcal{M}$ 計算損失，其餘位置不參與梯度回傳。
 
@@ -1050,7 +1050,7 @@ $$L = -\sum_{i \in \mathcal{M}} \log P(x_i \mid x_{\setminus \mathcal{M}};\, \th
 
 $$m_t = \beta_1 m_{t-1} + (1-\beta_1) g_t \quad (\text{一階矩})$$
 $$v_t = \beta_2 v_{t-1} + (1-\beta_2) g_t^2 \quad (\text{二階矩})$$
-$$\theta_t = \theta_{t-1} - \eta \cdot \frac{\hat{m}_t}{\sqrt{\hat{v}_t} + \epsilon} - \eta \lambda \theta_{t-1}$$
+$$\theta_t = \theta_{t-1} - \eta \cdot \frac{\hat{m}_ t}{\sqrt{\hat{v}_ t} + \epsilon} - \eta \lambda \theta_{t-1}$$
 
 | 超參數 | 典型值 | 作用 |
 |--------|--------|------|
@@ -1081,7 +1081,7 @@ $$\eta_t = \eta_{\min} + \frac{1}{2}(\eta_{\max} - \eta_{\min})\left(1 + \cos\fr
 
 Transformer 偶發梯度爆炸，以全域 L2 範數裁剪穩定訓練：
 
-$$\text{if } \|g\|_2 > \delta: \quad g \leftarrow g \cdot \frac{\delta}{\|g\|_2}$$
+$$\text{if } \Vert g\Vert_2 \gt \delta: \quad g \leftarrow g \cdot \frac{\delta}{\Vert g\Vert_2}$$
 
 典型值 $\delta = 1.0$，不改變梯度方向，僅縮放大小。
 
@@ -1221,7 +1221,7 @@ $$z_{\text{vision}} = \text{MLP}(\text{ViT}(I)) \in \mathbb{R}^{L \times d}$$
 
 **Rotary Position Embedding（Su et al. 2021）**：將相對位置資訊注入 Attention，方便把上下文加長：
 
-$$q_m \cdot k_n \propto \text{Re}\left[(W_q x_m)(W_k x_n)^* e^{i(m-n)\theta}\right]$$
+$$q_m \cdot k_n \propto \text{Re}\left[(W_q x_m)(W_k x_n)^{\ast} e^{i(m-n)\theta}\right]$$
 
 除內容外，內積只依賴相對位置 $m-n$。RoPE 本身並不會自動外推；長上下文還要靠調整旋轉頻率、用長文本再訓練，以及省記憶體的注意力實作。
 
@@ -1229,7 +1229,7 @@ $$q_m \cdot k_n \propto \text{Re}\left[(W_q x_m)(W_k x_n)^* e^{i(m-n)\theta}\rig
 
 **OpenAI o1/o3、DeepSeek-R1（2024–2025）**：推理時投入更多計算，不直接輸出答案，而是先「思考」（Chain-of-Thought 內化）。
 
-$$\text{Answer} = \text{LLM}\!\left(\text{problem} + \underbrace{\text{scratchpad thinking}}_{\text{測試時計算}}\right)$$
+$$\text{Answer} = \text{LLM}\negthinspace\left(\text{problem} + \underbrace{\text{scratchpad thinking}}_{\text{測試時計算}}\right)$$
 
 Scaling Law 從「訓練算力」延伸到「推理算力」。
 
@@ -1386,7 +1386,7 @@ Top-2: Expert 2 (0.42), Expert 4 (0.31)
 
 **輔助損失**（Switch Transformer / ST-MoE）：
 
-$$\mathcal{L}_{\text{aux}} = \alpha \cdot E \cdot \sum_{i=1}^{E} f_i \cdot P_i$$
+$$\mathcal{L}_ {\text{aux}} = \alpha \cdot E \cdot \sum_{i=1}^{E} f_i \cdot P_i$$
 
 - $f_i$ = Expert $i$ 實際處理的 token 比例（離散，不可微）
 - $P_i$ = Router 分配給 Expert $i$ 的平均機率（連續，可微）
@@ -1409,7 +1409,7 @@ $$\mathcal{L}_{\text{aux}} = \alpha \cdot E \cdot \sum_{i=1}^{E} f_i \cdot P_i$$
 
 傳統 MoE 每個 Expert 很大， $k=2$ 只有 $\binom{8}{2}=28$ 種組合。DeepSeek-MoE 拆得更細：
 
-$$\text{MoE}(x) = \underbrace{\sum_{i=1}^{K_s} \text{Expert}_i^{\text{shared}}(x)}_{\text{共享 Expert（每次都激活）}} + \underbrace{\sum_{i \in \text{Top-k}(g)} \tilde{g}_i \cdot \text{Expert}_i^{\text{routing}}(x)}_{\text{路由 Expert（競爭激活）}}$$
+$$\text{MoE}(x) = \underbrace{\sum_{i=1}^{K_s} \text{Expert}_ i^{\text{shared}}(x)}_ {\text{共享 Expert（每次都激活）}} + \underbrace{\sum_{i \in \text{Top-k}(g)} \tilde{g}_ i \cdot \text{Expert}_ i^{\text{routing}}(x)}_ {\text{路由 Expert（競爭激活）}}$$
 
 - **Shared Expert**：設計構想是處理通用知識，每個 token 必選
 - **Routing Expert**：設計構想是處理較專門的內容，競爭選 $k$ 個

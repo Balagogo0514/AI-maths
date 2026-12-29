@@ -26,8 +26,8 @@ $$U_i(\sigma) = \sum_{s \in S} u_i(s) \prod_{j \in N} \sigma_j(s_j)$$
 最著名的賽局。兩名嫌疑人各自選擇**合作（C）** 或**背叛（D）**：
 
 $$\begin{array}{c|cc}
- & \text{B 合作} & \text{B 背叛} \\\hline
-\text{A 合作} & (3,3) & (0,5) \\
+ & \text{B 合作} & \text{B 背叛} \cr\hline
+\text{A 合作} & (3,3) & (0,5) \cr
 \text{A 背叛} & (5,0) & (1,1)
 \end{array}$$
 
@@ -45,9 +45,9 @@ $$\begin{array}{c|cc}
 
 ## 3. Nash 均衡
 
-> **Nash 均衡**：策略組合 $(s_1^*, \ldots, s_n^*)$，使得每個參與者在其他人策略固定時，**無誘因單方面偏離**：
+> **Nash 均衡**：策略組合 $(s_1^{\ast}, \ldots, s_n^{\ast})$，使得每個參與者在其他人策略固定時，**無誘因單方面偏離**：
 >
-> $$u_i(s_i^*, s_{-i}^*) \geq u_i(s_i, s_{-i}^*) \quad \forall s_i \in S_i,\; \forall i$$
+> $$u_i(s_i^{\ast}, s_{-i}^{\ast}) \geq u_i(s_i, s_{-i}^{\ast}) \quad \forall s_i \in S_i,\mkern5mu \forall i$$
 
 **Nash 存在定理（1950）**：參與者與策略數都有限的賽局，至少存在一個混合策略 Nash 均衡。
 
@@ -137,7 +137,7 @@ $$\begin{array}{c|cc}
 
 參與者比較合作收益現值與背叛一次後收益現值，設貼現因子 $\delta \in (0,1)$：
 
-$$\underbrace{\frac{3}{1-\delta}}_{\text{永遠合作}} \geq \underbrace{5 + \frac{\delta}{1-\delta}}_{\text{背叛一次後雙方永遠背叛}} \implies \delta \geq \frac{1}{2}$$
+$$\underbrace{\frac{3}{1-\delta}}_ {\text{永遠合作}} \geq \underbrace{5 + \frac{\delta}{1-\delta}}_ {\text{背叛一次後雙方永遠背叛}} \implies \delta \geq \frac{1}{2}$$
 
 $\delta \geq 0.5$ 時永遠合作是 Nash 均衡，合作從個體理性中自然浮現。
 
@@ -149,9 +149,9 @@ $\delta \geq 0.5$ 時永遠合作是 Nash 均衡，合作從個體理性中自�
 
 參與者有**私有類型** $\theta_i$（例如對商品的保留價格），其他人只知其機率分布 $p(\theta_{-i})$。
 
-**貝氏 Nash 均衡（BNE）**：策略 $s_i^*(\theta_i)$ 對每個類型 $\theta_i$ 都最大化期望收益：
+**貝氏 Nash 均衡（BNE）**：策略 $s_i^{\ast}(\theta_i)$ 對每個類型 $\theta_i$ 都最大化期望收益：
 
-$$s_i^*(\theta_i) = \arg\max_{s_i} \mathbb{E}_{\theta_{-i}}\!\left[u_i(s_i, s_{-i}^*(\theta_{-i}), \theta_i)\right]$$
+$$s_i^{\ast}(\theta_i) = \arg\max_{s_i} \mathbb{E}_ {\theta_{-i}}\negthinspace\left[u_i(s_i, s_{-i}^{\ast}(\theta_{-i}), \theta_i)\right]$$
 
 **應用：密封第二價格拍賣（Vickrey Auction）**
 
@@ -165,7 +165,7 @@ $n$ 個玩家組成聯盟，如何**公平分配**合作產生的總收益 $v(N)
 
 **Shapley Value**：玩家 $i$ 的公平份額 = 其在所有可能加入順序中**邊際貢獻的平均**：
 
-$$\phi_i(v) = \sum_{S \subseteq N \setminus \{i\}} \frac{|S|!\,(n-|S|-1)!}{n!}\bigl[v(S \cup \{i\}) - v(S)\bigr]$$
+$$\phi_i(v) = \sum_{S \subseteq N \setminus \lbrace i\rbrace} \frac{|S|!\thinspace(n-|S|-1)!}{n!}\bigl[v(S \cup \lbrace i\rbrace) - v(S)\bigr]$$
 
 滿足四條公理：
 1. **效率性**： $\sum_i \phi_i = v(N)$（總收益全部分配）
@@ -201,9 +201,9 @@ $$u_i(\theta_i, \theta_i) \geq u_i(\hat{\theta}_i, \theta_i) \quad \forall \hat{
 
 讓每個人支付自己對他人造成的外部性，使真實報告成為優勢策略：
 
-$$\text{稅}_{i} = \sum_{j \neq i} v_j(s^*_{-i}) - \sum_{j \neq i} v_j(s^*)$$
+$$\text{稅}_ {i} = \sum_{j \neq i} v_j(s^{\ast}_ {-i}) - \sum_{j \neq i} v_j(s^{\ast})$$
 
-其中 $s^*$ 是所有人參與時的社會最優選擇， $s^*_{-i}$ 是不計入 $i$ 的選擇。
+其中 $s^{\ast}$ 是所有人參與時的社會最優選擇， $s^{\ast}_{-i}$ 是不計入 $i$ 的選擇。
 
 ---
 
@@ -213,9 +213,9 @@ $$\text{稅}_{i} = \sum_{j \neq i} v_j(s^*_{-i}) - \sum_{j \neq i} v_j(s^*)$$
 
 生成器 $G$ 與判別器 $D$ 的極小極大賽局：
 
-$$\min_G \max_D \; \mathbb{E}_{x \sim p_{\text{data}}}[\log D(x)] + \mathbb{E}_{z \sim p_z}[\log(1 - D(G(z)))]$$
+$$\min_G \max_D \mkern5mu \mathbb{E}_ {x \sim p_{\text{data}}}[\log D(x)] + \mathbb{E}_ {z \sim p_z}[\log(1 - D(G(z)))]$$
 
-Nash 均衡條件： $D^*(x) = \frac{1}{2}$， $G^*$ 完美複製真實分布 $p_G = p_{\text{data}}$。GAN 訓練困難，很大一部分來自尋找均衡的困難（見 10.2 的繞圈現象）。上面的均衡是假設 $G$、 $D$ 可以是任意函數時的結果；換成有限大小的神經網路，不保證存在這樣的均衡（記憶）。
+Nash 均衡條件： $D^{\ast}(x) = \frac{1}{2}$， $G^{\ast}$ 完美複製真實分布 $p_G = p_{\text{data}}$。GAN 訓練困難，很大一部分來自尋找均衡的困難（見 10.2 的繞圈現象）。上面的均衡是假設 $G$、 $D$ 可以是任意函數時的結果；換成有限大小的神經網路，不保證存在這樣的均衡（記憶）。
 
 ### 10.2 多智能體強化學習（MARL）
 

@@ -18,7 +18,7 @@
 要解 $y'=f(t,y)$，起點 $y(0)$ 已知。最簡單的做法是假設這一小步內斜率不變：
 
 $$
-y_{n+1}=y_n+h\,f(t_n,y_n).
+y_{n+1}=y_n+h\thinspace f(t_n,y_n).
 $$
 
 ![歐拉法的折線，以及三種方法的誤差](figures/ode-order.svg)
@@ -34,7 +34,7 @@ $$
 **證明。** 記誤差 $e_n$。舊的誤差經過一步最多放大 $1+hL$ 倍，再加上新的誤差：
 
 $$
-e_{n+1}\le(1+hL)\,e_n+\tfrac{Mh^2}{2}.
+e_{n+1}\le(1+hL)\thinspace e_n+\tfrac{Mh^2}{2}.
 $$
 
 從 $e_0=0$ 開始累加等比級數，得 $e_n\le\frac{Mh^2}{2}\cdot\frac{(1+hL)^n-1}{hL}$，再用 $(1+hL)^n\le e^{LT}$。∎
@@ -65,10 +65,10 @@ $$
 
 ## 3. 穩定度與剛性
 
-看最簡單的衰減 $y'=-ky$（ $k>0$），真正的解會變小。歐拉法給出
+看最簡單的衰減 $y'=-ky$（ $k\gt0$），真正的解會變小。歐拉法給出
 
 $$
-y_{n+1}=(1-hk)\,y_n.
+y_{n+1}=(1-hk)\thinspace y_n.
 $$
 
 只有 $\lvert1-hk\rvert\le1$，也就是 $h\le\frac2k$ 時才不會越來越大。**超過這條線，誤差每步放大並且正負交替。**
@@ -119,13 +119,13 @@ $$
 
 $$
 \begin{aligned}
-p^2-hpq&=p(p-hq)=p\,p'=p'^2+hp'q,\\
-p^2+q^2-hpq&=p'^2+hp'q+q^2=p'^2+q(q+hp')=p'^2+qq'\\
+p^2-hpq&=p(p-hq)=p\thinspace p'=p'^2+hp'q,\cr
+p^2+q^2-hpq&=p'^2+hp'q+q^2=p'^2+q(q+hp')=p'^2+qq'\cr
 &=p'^2+q'(q'-hp')=p'^2+q'^2-hp'q'.\qquad∎
 \end{aligned}
 $$
 
-$\tilde H$ 和真正的能量只差 $hpq$，所以 $h<2$ 時能量永遠只在小範圍內擺動。這類方法叫**辛積分**；常用的**蛙跳法**（Verlet）是它的對稱版本，2 階。
+$\tilde H$ 和真正的能量只差 $hpq$，所以 $h\lt2$ 時能量永遠只在小範圍內擺動。這類方法叫**辛積分**；常用的**蛙跳法**（Verlet）是它的對稱版本，2 階。
 
 ![行星模擬的能量誤差](figures/ode-energy.svg)
 
@@ -147,14 +147,14 @@ $\tilde H$ 和真正的能量只差 $hpq$，所以 $h<2$ 時能量永遠只在�
 ### 5.1 熱方程
 
 $$
-u_t=u_{xx}\quad\Rightarrow\quad u_i^{\text{新}}=u_i+r\,(u_{i+1}-2u_i+u_{i-1}),\qquad r=\frac{\Delta t}{\Delta x^2}.
+u_t=u_{xx}\quad\Rightarrow\quad u_i^{\text{新}}=u_i+r\thinspace(u_{i+1}-2u_i+u_{i-1}),\qquad r=\frac{\Delta t}{\Delta x^2}.
 $$
 
 **定理。** $r\le\frac12$ 時，新的值永遠不會超過舊值的最大與最小。
 
 **證明。** 改寫成 $u_i^{\text{新}}=(1-2r)u_i+ru_{i+1}+ru_{i-1}$。 $r\le\frac12$ 時三個係數都不是負的，加起來是 1，所以是**加權平均**。∎
 
-$r>\frac12$ 時，一格正一格負的鋸齒每步大約乘上 $1-4r<-1$，會一直變大。
+$r\gt\frac12$ 時，一格正一格負的鋸齒每步大約乘上 $1-4r\lt-1$，會一直變大。
 
 ![熱方程的鋸齒，以及對流的抹平](figures/ode-pde.svg)
 
@@ -176,10 +176,10 @@ Crank–Nicolson 也有代價：它對最細的鋸齒幾乎只是**變號**而�
 $u_t+u_x=0$ 的解是形狀不變、往右移動的波。每步移動 $c=\Delta t/\Delta x$ 格。用左邊那格（上風處）來更新：
 
 $$
-u_i^{\text{新}}=(1-c)\,u_i+c\,u_{i-1}.
+u_i^{\text{新}}=(1-c)\thinspace u_i+c\thinspace u_{i-1}.
 $$
 
-$0\le c\le1$ 時又是加權平均，所以穩定。 $c>1$ 時，正確答案來自更左邊的格子，公式卻根本沒看到那裡，不可能算對。這叫 **CFL 條件**，由 Courant、Friedrichs、Lewy 在 1928 年提出；它是必要條件，不是充分條件（搜尋：[Encyclopedia of Mathematics](https://encyclopediaofmath.org/wiki/Courant-Friedrichs-Lewy_condition)）。
+$0\le c\le1$ 時又是加權平均，所以穩定。 $c\gt1$ 時，正確答案來自更左邊的格子，公式卻根本沒看到那裡，不可能算對。這叫 **CFL 條件**，由 Courant、Friedrichs、Lewy 在 1928 年提出；它是必要條件，不是充分條件（搜尋：[Encyclopedia of Mathematics](https://encyclopediaofmath.org/wiki/Courant-Friedrichs-Lewy_condition)）。
 
 **已驗證**（波繞一圈後的高度，正確是 1）：
 
@@ -212,7 +212,7 @@ $$
 
 ## 7. 隨機微分方程
 
-$dX=a\,dt+b\,dW$ 的最簡單解法是 **Euler–Maruyama**：每步加上 $a\,h+b\sqrt h\,\xi$， $\xi$ 是標準常態亂數。雜訊的大小是 $\sqrt h$，不是 $h$（見 [布朗運動](Brownian-Motion.md)）。
+$dX=a\thinspace dt+b\thinspace dW$ 的最簡單解法是 **Euler–Maruyama**：每步加上 $a\thinspace h+b\sqrt h\thinspace\xi$， $\xi$ 是標準常態亂數。雜訊的大小是 $\sqrt h$，不是 $h$（見 [布朗運動](Brownian-Motion.md)）。
 
 「準」有兩種意思，**已驗證**（幾何布朗運動）：
 
@@ -249,7 +249,7 @@ $$
 
 **證明。** $u'=\frac{x'}{\alpha}-\frac{\alpha'x}{\alpha^2}=\big(\frac{\sigma'}{\alpha}-\frac{\sigma\alpha'}{\alpha^2}\big)\epsilon=s'\epsilon$。∎
 
-對它用歐拉法， $u_{\text{新}}=u+(s_{\text{新}}-s)\,\epsilon$，**正好就是 DDIM**。DPM-Solver 沿用同樣的想法做到二、三階，一階版就是 DDIM（搜尋：[DPM-Solver](https://arxiv.org/abs/2206.00927)）。
+對它用歐拉法， $u_{\text{新}}=u+(s_{\text{新}}-s)\thinspace\epsilon$，**正好就是 DDIM**。DPM-Solver 沿用同樣的想法做到二、三階，一階版就是 DDIM（搜尋：[DPM-Solver](https://arxiv.org/abs/2206.00927)）。
 
 ![五種取樣法中的四種，誤差隨計算次數的變化](figures/ode-sampler.svg)
 

@@ -52,7 +52,7 @@ $$
 
 ![球面上一點貼著一張平面，箭頭在平面裡；離接觸點越近，平面越像球面](figures/riem-tangent.svg)
 
-*圖：在半徑 1 的球面上，沿切線走 $s$，離球面約 $s^2/2$（已驗證）。所以局部可以當成平的來算。*
+<i>圖：在半徑 1 的球面上，沿切線走 $s$，離球面約 $s^2/2$（已驗證）。所以局部可以當成平的來算。</i>
 
 ## 3. 黎曼度量的定義
 
@@ -68,7 +68,7 @@ $$
 
 1. 對每個 $p$， $g_p$ 對兩個變數雙線性
 2. $g_p(u,v)=g_p(v,u)$
-3. 對所有非零向量 $v\in T_pM$，都有 $g_p(v,v)>0$
+3. 對所有非零向量 $v\in T_pM$，都有 $g_p(v,v)\gt0$
 4. 這些內積隨著點 $p$ 平滑變化
 
 最後一條很重要，因為如果度量不是平滑變化，就無法發展微分幾何裡的微分運算。
@@ -80,13 +80,13 @@ $$
 在局部座標 $(x^1,\dots,x^n)$ 下，黎曼度量可以寫成
 
 $$
-g = \sum_{i,j=1}^n g_{ij}(x)\,dx^i\otimes dx^j.
+g = \sum_{i,j=1}^n g_{ij}(x)\thinspace dx^i\otimes dx^j.
 $$
 
 也常簡寫成
 
 $$
-ds^2 = \sum_{i,j=1}^n g_{ij}(x)\,dx^i dx^j.
+ds^2 = \sum_{i,j=1}^n g_{ij}(x)\thinspace dx^i dx^j.
 $$
 
 這裡的係數矩陣
@@ -118,13 +118,13 @@ $$
 若 $v\in T_pM$，則它的長度定義為
 
 $$
-\|v\|_g=\sqrt{g_p(v,v)}.
+\Vert v\Vert_g=\sqrt{g_p(v,v)}.
 $$
 
 若 $u,v\in T_pM$ 都非零，則夾角 $\theta$ 可由
 
 $$
-\cos\theta=\frac{g_p(u,v)}{\|u\|_g\|v\|_g}
+\cos\theta=\frac{g_p(u,v)}{\Vert u\Vert_g\Vert v\Vert_g}
 $$
 
 決定。
@@ -132,7 +132,7 @@ $$
 接著，若 $\gamma:[a,b]\to M$ 是一條光滑曲線，它的長度定義為
 
 $$
-L(\gamma)=\int_a^b \sqrt{g_{\gamma(t)}(\dot{\gamma}(t),\dot{\gamma}(t))}\,dt.
+L(\gamma)=\int_a^b \sqrt{g_{\gamma(t)}(\dot{\gamma}(t),\dot{\gamma}(t))}\thinspace dt.
 $$
 
 有了曲線長度，就可以定義流形上兩點 $p,q$ 的距離：
@@ -181,7 +181,7 @@ $$
 
 ![同一條直線，在平面上是直的，用角度與距離當座標畫出來是彎的](figures/riem-polar.svg)
 
-*圖：用極座標解第 6 節的測地線方程，換回平面座標仍然是直線 $x=1$（已驗證）。*
+<i>圖：用極座標解第 6 節的測地線方程，換回平面座標仍然是直線 $x=1$（已驗證）。</i>
 
 ## 6. 測地線：曲空間中的「直線」
 
@@ -221,14 +221,14 @@ $$
 半徑 1 的球面用 $\theta$（離北極的角度）與 $\varphi$（經度）當座標，度量是
 
 $$
-ds^2=d\theta^2+\sin^2\theta\,d\varphi^2
+ds^2=d\theta^2+\sin^2\theta\thinspace d\varphi^2
 $$
 
 代入測地線方程得到
 
 $$
-\ddot\theta=\sin\theta\cos\theta\,\dot\varphi^2,\qquad
-\ddot\varphi=-2\cot\theta\,\dot\theta\,\dot\varphi
+\ddot\theta=\sin\theta\cos\theta\thinspace\dot\varphi^2,\qquad
+\ddot\varphi=-2\cot\theta\thinspace\dot\theta\thinspace\dot\varphi
 $$
 
 直接用數值方法解這組方程，走出的曲線和大圓重合，差距小於 $10^{-9}$（已驗證）。
@@ -267,7 +267,7 @@ $$
 
 ### 7.2 截面曲率
 
-對於切空間中的一個二維平面 $\sigma=\mathrm{span}\{u,v\}$，可以定義它的**截面曲率**（sectional curvature）：
+對於切空間中的一個二維平面 $\sigma=\mathrm{span}\lbrace u,v\rbrace$，可以定義它的**截面曲率**（sectional curvature）：
 
 $$
 K(u,v)
@@ -334,11 +334,11 @@ $$
 
 *圖：邊長完全一樣，只有曲率不同，內角和就不同（已驗證）。*
 
-常用的模型是上半平面 $y>0$，度量為 $(dx^2+dy^2)/y^2$。測地線是圓心在底邊上的半圓，以及鉛直線（記憶）。
+常用的模型是上半平面 $y\gt0$，度量為 $(dx^2+dy^2)/y^2$。測地線是圓心在底邊上的半圓，以及鉛直線（記憶）。
 
 ![上半平面中兩點之間，半圓弧長 2.89，水平線長 4](figures/riem-halfplane.svg)
 
-*圖：從 $(-2,1)$ 到 $(2,1)$，水平線長 4，半圓弧只有 2.89（已驗證）。*
+<i>圖：從 $(-2,1)$ 到 $(2,1)$，水平線長 4，半圓弧只有 2.89（已驗證）。</i>
 
 ### 8.4 曲面上的第一基本形式
 
@@ -351,7 +351,7 @@ $$
 給出，則它的黎曼度量可寫為
 
 $$
-ds^2 = E\,du^2 + 2F\,du\,dv + G\,dv^2,
+ds^2 = E\thinspace du^2 + 2F\thinspace du\thinspace dv + G\thinspace dv^2,
 $$
 
 其中
@@ -370,15 +370,15 @@ $$
 
 | 空間 | 度量 | 曲率 |
 | --- | --- | --- |
-| 單位球面 | $d\theta^2+\sin^2\theta\,d\varphi^2$ | $+1$（半徑 $r$ 時為 $1/r^2$） |
+| 單位球面 | $d\theta^2+\sin^2\theta\thinspace d\varphi^2$ | $+1$（半徑 $r$ 時為 $1/r^2$） |
 | 上半平面（雙曲） | $(dx^2+dy^2)/y^2$ | $-1$ |
-| 常態分布 $N(\mu,\sigma^2)$ | $(d\mu^2+2\,d\sigma^2)/\sigma^2$ | $-\frac12$ |
+| 常態分布 $N(\mu,\sigma^2)$ | $(d\mu^2+2\thinspace d\sigma^2)/\sigma^2$ | $-\frac12$ |
 
 最後一列把「每一個常態分布」當成空間裡的一個點，用 Fisher 資訊當度量。它量的是兩個分布有多容易分辨：相鄰兩個分布的 KL 散度約等於 $\frac12 ds^2$（已驗證）。例如平均值差 1，在 $\sigma=0.1$ 時一眼就分得出來，在 $\sigma=10$ 時幾乎沒有差別；用一般的歐氏距離卻看不出這件事。
 
 ![三對平均值都差 1 的常態分布：σ=0.1 完全分開，σ=1 部分重疊，σ=10 幾乎重合](figures/riem-fisher.svg)
 
-*圖：KL 散度分別是 50、0.5、0.005（已驗證）。固定 $\sigma$ 直走的長度平方，一半剛好就是 KL；但那條直線不是測地線，真正的距離更短。*
+<i>圖：KL 散度分別是 50、0.5、0.005（已驗證）。固定 $\sigma$ 直走的長度平方，一半剛好就是 KL；但那條直線不是測地線，真正的距離更短。</i>
 
 自然梯度就是在這個度量下走最陡的方向（記憶）。KL 散度見[資訊理論](Information-Theory.md)，一般的梯度下降見[梯度下降](Gradient-Descent.md)。
 
@@ -411,7 +411,7 @@ $$
 差別在於，黎曼度量要求正定，因此
 
 $$
-g_p(v,v)>0 \quad (v\ne 0),
+g_p(v,v)\gt0 \quad (v\ne 0),
 $$
 
 而相對論中的時空度量不是正定的，因為它必須區分時間方向與空間方向。

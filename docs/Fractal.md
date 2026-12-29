@@ -132,10 +132,10 @@ $$
 
 **迭代函數系統（Iterated Function System, IFS）** 是生成碎形的標準數學框架。
 
-給定一組收縮映射（contracting maps） $\{f_1, f_2, \ldots, f_n\}$，每個 $f_i$ 滿足：
+給定一組收縮映射（contracting maps） $\lbrace f_1, f_2, \ldots, f_n\rbrace$，每個 $f_i$ 滿足：
 
 $$
-d(f_i(x), f_i(y)) \leq s_i \cdot d(x, y), \quad 0 < s_i < 1
+d(f_i(x), f_i(y)) \leq s_i \cdot d(x, y), \quad 0 \lt s_i \lt 1
 $$
 
 根據 **Banach 不動點定理**，存在唯一的**吸引子（Attractor）** $A$，使得：
@@ -150,10 +150,10 @@ $$
 
 | 映射 | 係數 | 機率 |
 |---|---|---|
-| $f_1$ | $\begin{pmatrix}0&0\\0&0.16\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}+\begin{pmatrix}0\\0\end{pmatrix}$ | 1% |
-| $f_2$ | $\begin{pmatrix}0.85&0.04\\-0.04&0.85\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}+\begin{pmatrix}0\\1.6\end{pmatrix}$ | 85% |
-| $f_3$ | $\begin{pmatrix}0.2&-0.26\\0.23&0.22\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}+\begin{pmatrix}0\\1.6\end{pmatrix}$ | 7% |
-| $f_4$ | $\begin{pmatrix}-0.15&0.28\\0.26&0.24\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}+\begin{pmatrix}0\\0.44\end{pmatrix}$ | 7% |
+| $f_1$ | $`\begin{pmatrix}0&0\\0&0.16\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}+\begin{pmatrix}0\\0\end{pmatrix}`$ | 1% |
+| $f_2$ | $`\begin{pmatrix}0.85&0.04\\-0.04&0.85\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}+\begin{pmatrix}0\\1.6\end{pmatrix}`$ | 85% |
+| $f_3$ | $`\begin{pmatrix}0.2&-0.26\\0.23&0.22\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}+\begin{pmatrix}0\\1.6\end{pmatrix}`$ | 7% |
+| $f_4$ | $`\begin{pmatrix}-0.15&0.28\\0.26&0.24\end{pmatrix}\begin{pmatrix}x\\y\end{pmatrix}+\begin{pmatrix}0\\0.44\end{pmatrix}`$ | 7% |
 
 四條簡單的仿射變換，就能生成逼真的蕨類葉片形狀——這展示了碎形幾何用極簡規則描述複雜自然形狀的能力。
 
@@ -170,7 +170,7 @@ $$
 其邊界具有無窮複雜的結構，放大任意局部都會出現新的細節，包括整個 Mandelbrot 集合的縮小版本。
 
 ![Mandelbrot 集合全景，黑色區域為不發散的點集合，外圍顏色標示逸出速度，藍色快、橙色慢](figures/mandelbrot-set.svg)
-*圖：Mandelbrot 集合。黑色 = 迭代 90 次後仍不發散（屬於集合）；藍色外圍逸出最快，越靠近邊界越慢（橙色）。例如外圍的 $c=2$ 走 2 步就超過 2，靠近邊界的 $c=0.26$ 要 30 步（已驗證）。舊圖說把快慢寫反，已更正。右側大圓為主心臟形，左側圓為週期-2 球，邊界處藏有無窮層碎形細節。*
+<i>圖：Mandelbrot 集合。黑色 = 迭代 90 次後仍不發散（屬於集合）；藍色外圍逸出最快，越靠近邊界越慢（橙色）。例如外圍的 $c=2$ 走 2 步就超過 2，靠近邊界的 $c=0.26$ 要 30 步（已驗證）。舊圖說把快慢寫反，已更正。右側大圓為主心臟形，左側圓為週期-2 球，邊界處藏有無窮層碎形細節。</i>
 
 **Julia 集合**與其密切相關：固定 $c$，改變起始點 $z_0$，不發散的起始點全體叫**填滿的 Julia 集合**，它的邊界才是 Julia 集合 $J_c$（記憶）。每個 $c$ 對應一個不同的 Julia 集合， $c \in M$ 當且僅當對應的 Julia 集合是連通的。
 
@@ -181,7 +181,7 @@ $$
 **混沌**關注動態系統對初始條件的敏感性：
 
 $$
-|\delta x(t)| \approx |\delta x(0)| e^{\lambda t}, \quad \lambda > 0
+|\delta x(t)| \approx |\delta x(0)| e^{\lambda t}, \quad \lambda \gt 0
 $$
 
 其中 $\lambda$ 為正的**李雅普諾夫指數（Lyapunov Exponent）**，代表系統的發散速率。
@@ -198,12 +198,12 @@ $$
 
 | $r$ 範圍 | 長期行為 |
 |---|---|
-| $r < 3$ | 收斂到唯一不動點 $x^* = 1 - 1/r$ |
+| $r \lt 3$ | 收斂到唯一不動點 $x^{\ast} = 1 - 1/r$ |
 | $r \approx 3$ | 第一次**分岔**：收斂到週期 2 循環 |
 | $r \approx 3.449$ | 第二次分岔：週期 4 |
 | $r \approx 3.544$ | 週期 8、16、32…（倍週期） |
 | $r \approx 3.5699$ | **費根鮑姆點**：混沌正式開始 |
-| $r > 3.5699$ | 混沌（夾雜著週期窗口，如 $r \approx 3.83$ 的週期 3） |
+| $r \gt 3.5699$ | 混沌（夾雜著週期窗口，如 $r \approx 3.83$ 的週期 3） |
 
 相鄰兩次分岔的 $r$ 間距之比趨向**費根鮑姆常數（Feigenbaum Constant）**：
 
@@ -215,7 +215,7 @@ $\delta$ 是**普適常數**：不論 Logistic Map 還是 $\sin$ 映射，只要
 
 **碎形在哪裡？** 在 $r\approx3.5699$ 那一刻， $x$ 長期會停留的位置（**吸引子**）是一個 **Cantor 集**（記憶）：不斷放大，裡面還是一團一團、中間有空隙。數格子估出的維度約 0.53（已驗證， [`tools/basics/redraw3.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/redraw3.py)；格子大小 $2^{-5}$ 到 $2^{-16}$，換一段大小會差一點）。
 
-> **更正**：舊版說「分岔點的集合 $\{r_1,r_2,\ldots\}$ 形成 Cantor 集」。分岔點只是一串收斂到 3.5699 的數，不是 Cantor 集；是碎形的是那個 $r$ 的吸引子。
+> **更正**：舊版說「分岔點的集合 $\lbrace r_1,r_2,\ldots\rbrace$ 形成 Cantor 集」。分岔點只是一串收斂到 3.5699 的數，不是 Cantor 集；是碎形的是那個 $r$ 的吸引子。
 
 前六個分岔點算得 3、3.449490、3.544090、3.564407、3.568759、3.569692，相鄰間距的比是 4.751、4.656、4.668、4.669（已驗證，同一支程式）。
 
@@ -272,7 +272,7 @@ $$
 \mathbb{E}[|B_H(t) - B_H(s)|^2] \propto |t-s|^{2H}
 $$
 
-其中 $H$ 為 Hurst 指數， $H=0.5$ 是標準隨機遊走， $H>0.5$ 為持續性（趨勢）行為， $H<0.5$ 為反持續性（震盪）行為。
+其中 $H$ 為 Hurst 指數， $H=0.5$ 是標準隨機遊走， $H\gt0.5$ 為持續性（趨勢）行為， $H\lt0.5$ 為反持續性（震盪）行為。
 
 ### 7.4 時間序列的碎形分析
 
@@ -290,7 +290,7 @@ $$
 x_{n+1} = r \cdot x_n (1 - x_n), \quad x_0 \in (0,1)
 $$
 
-當 $r \approx 3.99$ 時，系統進入完全混沌區（正的李雅普諾夫指數 $\lambda > 0$），輸出序列 $\{x_n\}$ 通過大多數統計隨機性測試，可作為串流密碼（stream cipher）的 keystream。
+當 $r \approx 3.99$ 時，系統進入完全混沌區（正的李雅普諾夫指數 $\lambda \gt 0$），輸出序列 $\lbrace x_n\rbrace$ 通過大多數統計隨機性測試，可作為串流密碼（stream cipher）的 keystream。
 
 ```python
 def logistic_map(r, x0, n):
@@ -370,9 +370,9 @@ $$
 
 32 位元那組的 30 個初值**全部落入同一個週期 18675**（週期長度完全相同，我推測是同一個吸引子，但沒有逐一檢查）。週期比隨機映射預期的短很多，而且不同金鑰共用同一條軌道，等於金鑰空間縮水。這個實驗用固定小數，不是 IEEE 雙精度浮點，我沒有測雙精度的週期。
 
-**3. $r=4$ 時，輸出位元是種子的線性函數（已驗證）**： $r=4$ 的 Logistic Map 與「倍增映射」共軛：令 $x=\sin^2(\pi\theta)$，則 $\theta\mapsto2\theta\bmod1$。我用 200 位高精度驗證，**輸出的第 $n$ 個位元（ $x>1/2$）恰好等於 $\theta$ 的第 $n$ 位與第 $n+1$ 位二進位數的 XOR**（前 100 個位元完全吻合）。因此拿到 60 個輸出位元，就能還原 $\theta$ 的前 61 位二進位位數（只剩第一位 2 種可能），這是純線性（XOR）的結構，攻擊者不需要解任何難題。
+**3. $r=4$ 時，輸出位元是種子的線性函數（已驗證）**： $r=4$ 的 Logistic Map 與「倍增映射」共軛：令 $x=\sin^2(\pi\theta)$，則 $\theta\mapsto2\theta\bmod1$。我用 200 位高精度驗證，**輸出的第 $n$ 個位元（ $x\gt1/2$）恰好等於 $\theta$ 的第 $n$ 位與第 $n+1$ 位二進位數的 XOR**（前 100 個位元完全吻合）。因此拿到 60 個輸出位元，就能還原 $\theta$ 的前 61 位二進位位數（只剩第一位 2 種可能），這是純線性（XOR）的結構，攻擊者不需要解任何難題。
 
-**4. $r=3.9999$（§8.1 的例子）：雙精度 keystream，看 40 個位元就能還原種子（已驗證）**： $r<4$ 時不再與倍增映射共軛，但仍能用「反函數」攻擊。攻擊者知道演算法與 $r$，拿到前 40 個輸出位元（例如已知明文的片段）：
+**4. $r=3.9999$（§8.1 的例子）：雙精度 keystream，看 40 個位元就能還原種子（已驗證）**： $r\lt4$ 時不再與倍增映射共軛，但仍能用「反函數」攻擊。攻擊者知道演算法與 $r$，拿到前 40 個輸出位元（例如已知明文的片段）：
 
 1. 從 $x_{40}$ 所在的半邊出發，逐步用映射的反函數（每次兩個分支，由對應的位元決定選哪一支）反推，得到 $x_0$ 所在的區間，寬約 $1.0\times10^{-12}$ 到 $1.5\times10^{-12}$。
 2. 區間內約有 5,400 到 19,000 個雙精度浮點數（每個都是候選種子）。

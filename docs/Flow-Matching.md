@@ -16,15 +16,15 @@
 
 抽雜訊 $x_0$ 與資料 $x_1$，令
 
-$$x_t=(1-t)\,x_0+t\,x_1,\qquad 0\le t\le 1$$
+$$x_t=(1-t)\thinspace x_0+t\thinspace x_1,\qquad 0\le t\le 1$$
 
 這條線的速度是 $x_1-x_0$。讓網路 $v_\theta$ 看 $x_t$ 和 $t$，去猜這個速度：
 
-$$\min_\theta\ E\,\lVert v_\theta(x_t,t)-(x_1-x_0)\rVert^2$$
+$$\min_\theta\ E\thinspace\lVert v_\theta(x_t,t)-(x_1-x_0)\rVert^2$$
 
 平方誤差的最佳答案是條件平均，所以學到的是
 
-$$v(x,t)=E[\,x_1-x_0\mid x_t=x\,]$$
+$$v(x,t)=E[\thinspace x_1-x_0\mid x_t=x\thinspace]$$
 
 生成時從 $x_0$ 出發，解 $\frac{dz}{dt}=v(z,t)$ 到 $t=1$。最簡單的做法是分 $N$ 步，每步走 $\frac1N v$。
 
@@ -58,7 +58,7 @@ $$\frac{d}{dt}E[\varphi(x_t)]=E[\nabla\varphi(x_t)\cdot(x_1-x_0)]=E[\nabla\varph
 
 隨機配對訓練之後，沿著流走會得到新的配對 $(z_0,z_1)$，它的成本**不會比原本高**：
 
-$$E\lVert z_1-z_0\rVert^2=E\Bigl\lVert\int_0^1 v(z_t,t)\,dt\Bigr\rVert^2\le\int_0^1E\lVert v(x_t,t)\rVert^2dt\le E\lVert x_1-x_0\rVert^2$$
+$$E\lVert z_1-z_0\rVert^2=E\Bigl\lVert\int_0^1 v(z_t,t)\thinspace dt\Bigr\rVert^2\le\int_0^1E\lVert v(x_t,t)\rVert^2dt\le E\lVert x_1-x_0\rVert^2$$
 
 兩個不等號都是同一個道理：先平均再平方，不會大於先平方再平均。中間用到 §2 的「 $z_t$ 與 $x_t$ 分布相同」。
 
@@ -109,11 +109,11 @@ $$E\lVert z_1-z_0\rVert^2=E\Bigl\lVert\int_0^1 v(z_t,t)\,dt\Bigr\rVert^2\le\int_
 
 **MeanFlow：學平均速度。** 令 $u(x,t,s)$ 是從時間 $t$ 走到 $s$ 的位移除以時間，一步到底就是 $x_1=x_0+u(x_0,0,1)$。設終點 $z_s$ 固定，把
 
-$$(s-t)\,u(z_t,t,s)=z_s-z_t$$
+$$(s-t)\thinspace u(z_t,t,s)=z_s-z_t$$
 
 沿著路徑對 $t$ 微分，左邊是 $-u+(s-t)\frac{du}{dt}$，右邊是 $-v$，所以
 
-$$u=v+(s-t)\,\frac{du}{dt}$$
+$$u=v+(s-t)\thinspace\frac{du}{dt}$$
 
 右邊只用到瞬間速度與網路自己的導數，訓練時不必解方程，也不需要老師模型（[搜尋](https://arxiv.org/html/2505.13447v1)）。 $s=t$ 時就變回普通的流匹配。
 
@@ -159,11 +159,11 @@ $$u=v+(s-t)\,\frac{du}{dt}$$
 
 起點是標準高斯時，速度和 [擴散模型](Diffusion-Model.md#3-score-based-sde統一框架) 的 score 可以直接換算：
 
-$$v(x,t)=\frac{x+(1-t)\,\nabla\log p_t(x)}{t}$$
+$$v(x,t)=\frac{x+(1-t)\thinspace\nabla\log p_t(x)}{t}$$
 
 推導只有兩步：
 
-1. 對 $x_t=(1-t)x_0+tx_1$ 取條件平均，得到 $x=(1-t)\,E[x_0\mid x]+t\,E[x_1\mid x]$，所以 $v=\bigl(x-E[x_0\mid x]\bigr)/t$。
+1. 對 $x_t=(1-t)x_0+tx_1$ 取條件平均，得到 $x=(1-t)\thinspace E[x_0\mid x]+t\thinspace E[x_1\mid x]$，所以 $v=\bigl(x-E[x_0\mid x]\bigr)/t$。
 2. $x_0$ 是高斯，所以 $\nabla\log p_t(x)=-E[x_0\mid x]/(1-t)$，代入即得。
 
 在 $t=0.2$、 $0.5$、 $0.8$ 各 200 點，和數值微分的差都小於 $10^{-7}$（已驗證）。
@@ -171,7 +171,7 @@ $$v(x,t)=\frac{x+(1-t)\,\nabla\log p_t(x)}{t}$$
 | | 擴散模型（DDPM） | 流匹配 |
 |---|---|---|
 | 時間方向 | 0 是資料，往後加雜訊 | 0 是雜訊，1 是資料 |
-| 中間的混合方式 | $\sqrt{\bar\alpha_t}\,x_0+\sqrt{1-\bar\alpha_t}\,\epsilon$ | $(1-t)\,x_0+t\,x_1$ |
+| 中間的混合方式 | $\sqrt{\bar\alpha_t}\thinspace x_0+\sqrt{1-\bar\alpha_t}\thinspace\epsilon$ | $(1-t)\thinspace x_0+t\thinspace x_1$ |
 | 網路預測 | 雜訊或 score | 速度 |
 | 生成 | 隨機或確定性 | 確定性 |
 | 起點 | 高斯 | 可以是別的分布 |
@@ -182,9 +182,9 @@ $$v(x,t)=\frac{x+(1-t)\,\nabla\log p_t(x)}{t}$$
 
 訓練時隨機把一部分樣本的條件 $c$ 拿掉，同一個網路就會兩種速度：看條件的 $v(x,t\mid c)$，和不看條件的 $v(x,t)$。生成時改走
 
-$$v_w(x,t)=v(x,t)+w\,\bigl[v(x,t\mid c)-v(x,t)\bigr]$$
+$$v_w(x,t)=v(x,t)+w\thinspace\bigl[v(x,t\mid c)-v(x,t)\bigr]$$
 
-$w=1$ 是普通的條件生成； $w>1$ 是往「條件造成的差別」多走一些，也就是外推。每一步要算兩次網路（記憶）。
+$w=1$ 是普通的條件生成； $w\gt1$ 是往「條件造成的差別」多走一些，也就是外推。每一步要算兩次網路（記憶）。
 
 [擴散模型 §5.2](Diffusion-Model.md#52-classifier-free-guidancecfg) 放大的是雜訊預測，兩者是同一件事：§6 的換算是「固定的 $x/t$ 加上 score 的固定倍數」，而權重 $1-w$ 與 $w$ 加起來是 1，所以 $x/t$ 不變，score 也照同樣的比例外推。
 
@@ -209,11 +209,11 @@ $w=8$ 時平均到了 2.59，離真實的中心 1 很遠。這可以看成「引
 | 全程 CFG：1.5 那團的占比 | 50% | 35% | 21% | 4% | 0% |
 | 加強版分布 | 50% | 48% | 46% | 44% | 42% |
 
-第二列是常見的誤解：以為 CFG 是從「加強版分布」 $p(x)^{1-w}\,p(x\mid c)^w$ 抽樣。兩列差很多，所以**不是**。原因是每個時刻外推的都是已經加了雜訊的分布，而「先加強再加雜訊」和「先加雜訊再加強」不一樣。Bradley 與 Nakkiran 也指出 CFG 產生的不是這個分布（[搜尋](https://arxiv.org/html/2408.09000v2)）。
+第二列是常見的誤解：以為 CFG 是從「加強版分布」 $p(x)^{1-w}\thinspace p(x\mid c)^w$ 抽樣。兩列差很多，所以**不是**。原因是每個時刻外推的都是已經加了雜訊的分布，而「先加強再加雜訊」和「先加雜訊再加強」不一樣。Bradley 與 Nakkiran 也指出 CFG 產生的不是這個分布（[搜尋](https://arxiv.org/html/2408.09000v2)）。
 
 **什麼時候引導，差很多。** 同一個例子，固定 $w=3$，只在某段時間引導（已驗證）：
 
-| 引導的時段 | 1.5 那團的占比 | 太靠近另一類（ $x<0.75$ ） |
+| 引導的時段 | 1.5 那團的占比 | 太靠近另一類（ $x\lt0.75$ ） |
 |---|---|---|
 | 不引導 | 50% | 3.3% |
 | 全程 | 4% | 0% |

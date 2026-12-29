@@ -42,7 +42,7 @@ $$
 
 （ $\cot\theta=1/\tan\theta$ 在 $90^\circ$ 不能直接用，因為 $\tan 90^\circ$ 沒有定義；但 $\cot 90^\circ=\cos 90^\circ/\sin 90^\circ=0$。）
 
-這套定義直觀，但只適用於 $0 < \theta < \pi/2$ 的銳角。若要處理鈍角、負角、超過 $360^\circ$ 的角，就需要更一般的定義。
+這套定義直觀，但只適用於 $0 \lt \theta \lt \pi/2$ 的銳角。若要處理鈍角、負角、超過 $360^\circ$ 的角，就需要更一般的定義。
 
 ### 2.2 單位圓中的定義
 
@@ -74,7 +74,7 @@ $$
 
 ![單位圓上角度 θ 對應的點 P=(cosθ, sinθ)，顯示 cos 為橫投影、sin 為縱投影](figures/unit-circle.svg)
 
-*圖：單位圓定義下， $\cos\theta$ 是點 $P$ 在 $x$ 軸的投影， $\sin\theta$ 是在 $y$ 軸的投影。四個特殊點 $(1,0)$、 $(0,1)$、 $(-1,0)$、 $(0,-1)$ 分別對應 $\theta=0,\,\pi/2,\,\pi,\,3\pi/2$。*
+<i>圖：單位圓定義下， $\cos\theta$ 是點 $P$ 在 $x$ 軸的投影， $\sin\theta$ 是在 $y$ 軸的投影。四個特殊點 $(1,0)$、 $(0,1)$、 $(-1,0)$、 $(0,-1)$ 分別對應 $\theta=0,\thinspace\pi/2,\thinspace\pi,\thinspace3\pi/2$。</i>
 
 在這張圖中，點 $P$ 的水平座標是 $\cos\theta$，垂直座標是 $\sin\theta$。因此，三角函數不只是邊長比，也可以理解為單位圓上的座標函數。
 
@@ -112,13 +112,11 @@ $$
 
 - $\sin x$ 與 $\cos x$ 對所有 $x\in\mathbb{R}$ 都有定義。
 - $\tan x$ 在 $\cos x=0$ 時無定義，即
-  $$
-  x\neq \frac{\pi}{2}+k\pi,\qquad k\in\mathbb{Z}.
-  $$
+
+  $$x\neq \frac{\pi}{2}+k\pi,\qquad k\in\mathbb{Z}.$$
 - $\cot x$ 在 $\sin x=0$ 時無定義，即
-  $$
-  x\neq k\pi,\qquad k\in\mathbb{Z}.
-  $$
+
+  $$x\neq k\pi,\qquad k\in\mathbb{Z}.$$
 
 又因為單位圓上座標滿足 $-1\le x,y\le 1$，所以
 
@@ -283,7 +281,7 @@ $$
 $$
 R(\beta)=
 \begin{pmatrix}
-\cos\beta & -\sin\beta\\
+\cos\beta & -\sin\beta\cr
 \sin\beta & \cos\beta
 \end{pmatrix}.
 $$
@@ -301,7 +299,7 @@ $$
 
 $$
 \begin{pmatrix}
-\cos\alpha\\
+\cos\alpha\cr
 \sin\alpha
 \end{pmatrix},
 $$
@@ -310,7 +308,7 @@ $$
 
 $$
 \begin{pmatrix}
-\cos(\alpha+\beta)\\
+\cos(\alpha+\beta)\cr
 \sin(\alpha+\beta)
 \end{pmatrix}.
 $$
@@ -320,11 +318,11 @@ $$
 $$
 R(\beta)
 \begin{pmatrix}
-\cos\alpha\\
+\cos\alpha\cr
 \sin\alpha
 \end{pmatrix}
 = \begin{pmatrix}
-\cos\beta\cos\alpha-\sin\beta\sin\alpha\\
+\cos\beta\cos\alpha-\sin\beta\sin\alpha\cr
 \sin\beta\cos\alpha+\cos\beta\sin\alpha
 \end{pmatrix}.
 $$
@@ -599,7 +597,7 @@ $$
 
 ![上：弧長等於 h；下：三塊面積夾出 sin h < h < tan h](figures/trig-limit.svg)
 
-在這張圖中，上半板表示在單位圓裡若角度用弧度表示，角 $h$ 對應的弧長就是 $h$ 本身；下半板則呈現 $0<h<\pi/2$ 時 $\sin h < h < \tan h$ 的幾何夾擠（比較三塊面積），因此可進一步推出 $1 < \frac{h}{\sin h} < \frac{1}{\cos h}$，在 $h\to 0$ 時夾出 $\frac{\sin h}{h}\to 1$。 $h<0$ 時， $\sin h/h$ 是偶函數，結果相同。
+在這張圖中，上半板表示在單位圓裡若角度用弧度表示，角 $h$ 對應的弧長就是 $h$ 本身；下半板則呈現 $0\lt h\lt\pi/2$ 時 $\sin h \lt h \lt \tan h$ 的幾何夾擠（比較三塊面積），因此可進一步推出 $1 \lt \frac{h}{\sin h} \lt \frac{1}{\cos h}$，在 $h\to 0$ 時夾出 $\frac{\sin h}{h}\to 1$。 $h\lt0$ 時， $\sin h/h$ 是偶函數，結果相同。
 
 第一個極限若用幾何夾擠可以證明，第二個則可由
 
@@ -739,13 +737,13 @@ $$
 這裡取正號，是因為 $y\in[-\pi/2,\pi/2]$ 時 $\cos y\ge 0$。故
 
 $$
-\frac{d}{dx}\arcsin x=\frac{1}{\sqrt{1-x^2}},\qquad |x|<1.
+\frac{d}{dx}\arcsin x=\frac{1}{\sqrt{1-x^2}},\qquad |x|\lt1.
 $$
 
 同理可得
 
 $$
-\frac{d}{dx}\arccos x=-\frac{1}{\sqrt{1-x^2}},\qquad |x|<1.
+\frac{d}{dx}\arccos x=-\frac{1}{\sqrt{1-x^2}},\qquad |x|\lt1.
 $$
 
 #### $\arctan x$ 的導數
@@ -791,29 +789,29 @@ $$
 由導數公式可立刻得到
 
 $$
-\int \sin x\,dx=-\cos x+C,
+\int \sin x\thinspace dx=-\cos x+C,
 $$
 
 $$
-\int \cos x\,dx=\sin x+C,
+\int \cos x\thinspace dx=\sin x+C,
 $$
 
 $$
-\int \sec^2 x\,dx=\tan x+C.
+\int \sec^2 x\thinspace dx=\tan x+C.
 $$
 
 由反三角函數導數又可得到
 
 $$
-\int \frac{1}{\sqrt{1-x^2}}\,dx=\arcsin x+C,
+\int \frac{1}{\sqrt{1-x^2}}\thinspace dx=\arcsin x+C,
 $$
 
 $$
-\int \frac{1}{\sqrt{1-x^2}}\,dx=-\arccos x+C,
+\int \frac{1}{\sqrt{1-x^2}}\thinspace dx=-\arccos x+C,
 $$
 
 $$
-\int \frac{1}{1+x^2}\,dx=\arctan x+C.
+\int \frac{1}{1+x^2}\thinspace dx=\arctan x+C.
 $$
 
 前兩式看似不同，其實只差常數： $\arcsin x+\arccos x=\pi/2$（已驗證），所以兩個 $C$ 不是同一個數。
@@ -912,9 +910,9 @@ $$
 更具體地說，把位置往後移 $k$，每一對 $(\sin,\cos)$ 就是旋轉一個只和 $k$ 有關的角度（令 $\omega_i=10000^{-2i/d}$）：
 
 $$
-\begin{pmatrix}\sin\omega_i(\text{pos}+k)\\ \cos\omega_i(\text{pos}+k)\end{pmatrix}
-=\begin{pmatrix}\cos\omega_i k & \sin\omega_i k\\ -\sin\omega_i k & \cos\omega_i k\end{pmatrix}
-\begin{pmatrix}\sin\omega_i\text{pos}\\ \cos\omega_i\text{pos}\end{pmatrix}.
+\begin{pmatrix}\sin\omega_i(\text{pos}+k)\cr \cos\omega_i(\text{pos}+k)\end{pmatrix}
+=\begin{pmatrix}\cos\omega_i k & \sin\omega_i k\cr -\sin\omega_i k & \cos\omega_i k\end{pmatrix}
+\begin{pmatrix}\sin\omega_i\text{pos}\cr \cos\omega_i\text{pos}\end{pmatrix}.
 $$
 
 這就是和角公式（已驗證）。把「旋轉」直接用在 Q 與 K 上，就是 [RoPE](KV-Cache.md#142-rope旋轉位置編碼現代主流)。
@@ -942,15 +940,15 @@ $$
 
 $$
 \begin{pmatrix}
-x'\\
+x'\cr
 y'
 \end{pmatrix}
 = \begin{pmatrix}
-\cos\theta & -\sin\theta\\
+\cos\theta & -\sin\theta\cr
 \sin\theta & \cos\theta
 \end{pmatrix}
 \begin{pmatrix}
-x\\
+x\cr
 y
 \end{pmatrix}.
 $$
@@ -979,7 +977,7 @@ $$
 
 $$
 \begin{pmatrix}
-\cos\theta\\
+\cos\theta\cr
 \sin\theta
 \end{pmatrix},
 $$
@@ -1032,8 +1030,8 @@ $$
 | 半角公式 | $\sin^2\dfrac{x}{2}=\dfrac{1-\cos x}{2}$， $\cos^2\dfrac{x}{2}=\dfrac{1+\cos x}{2}$ |
 | 導數 | $(\sin x)'=\cos x$， $(\cos x)'=-\sin x$， $(\tan x)'=\sec^2 x$ |
 | 反函數導數 | $(\arcsin x)'=\dfrac{1}{\sqrt{1-x^2}}$， $(\arccos x)'=-\dfrac{1}{\sqrt{1-x^2}}$， $(\arctan x)'=\dfrac{1}{1+x^2}$ |
-| 積分 | $\int \sin x\,dx=-\cos x+C$， $\int \cos x\,dx=\sin x+C$ |
-| 反三角積分 | $\int \dfrac{1}{\sqrt{1-x^2}}\,dx=\arcsin x+C=-\arccos x+C$， $\int \dfrac{1}{1+x^2}\,dx=\arctan x+C$ |
+| 積分 | $\int \sin x\thinspace dx=-\cos x+C$， $\int \cos x\thinspace dx=\sin x+C$ |
+| 反三角積分 | $\int \dfrac{1}{\sqrt{1-x^2}}\thinspace dx=\arcsin x+C=-\arccos x+C$， $\int \dfrac{1}{1+x^2}\thinspace dx=\arctan x+C$ |
 
 若把本篇濃縮成一句話，可以說：三角函數是把「角度」轉成「可運算的座標與訊號」的語言，而這正是它在數學、AI 與工程中持續重要的原因。
 
@@ -1048,7 +1046,7 @@ $$
 | §4.6 | 和差化積缺 $\cos A-\cos B$ | 補上 |
 | §5.1 | 主值定義缺 $\arccos$ | 補上 |
 | §5.2 | 用角度制時「上式不會等於 $1$」，但上式的極限是 $0$ | 只有 $\sin h/h$ 受影響， $(\cos h-1)/h$ 仍趨近 $0$ |
-| §5.2 | $\sin h<h<\tan h$ 沒寫範圍 | 補上 $0<h<\pi/2$ |
+| §5.2 | $\sin h\lt h\lt\tan h$ 沒寫範圍 | 補上 $0\lt h\lt\pi/2$ |
 | §6.2 的圖 | 標示 $0.35\sin(8\pi x)$，畫出來的比例卻約 $0.65$ | 按公式重畫 |
 
 原本 11 張 TikZ 圖在 GitHub 與網頁上只會顯示原始碼：10 張改成 SVG，1 張和 §2.2 的單位圓圖重複，已合併。

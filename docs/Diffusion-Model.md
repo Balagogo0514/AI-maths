@@ -59,9 +59,9 @@ $$
 **去噪 = 學習 Score Function（Tweedie 公式）**：
 
 $$
-\hat{x}_0 = \frac{x_t + (1-\bar\alpha_t)\nabla_{x_t}\log p(x_t)}{\sqrt{\bar\alpha_t}}
+\hat{x}_ 0 = \frac{x_t + (1-\bar\alpha_t)\nabla_{x_t}\log p(x_t)}{\sqrt{\bar\alpha_t}}
 \quad \Longleftrightarrow \quad
-\hat\epsilon^*(x_t,t) = -\sqrt{1-\bar\alpha_t}\;\nabla_{x_t}\log p(x_t)
+\hat\epsilon^{\ast}(x_t,t) = -\sqrt{1-\bar\alpha_t}\mkern5mu\nabla_{x_t}\log p(x_t)
 $$
 
 訓練神經網路預測噪聲 $\hat\epsilon_\theta(x_t, t)$，等價於學習各噪聲等級的 Score Function。
@@ -72,11 +72,11 @@ $$
 
 判別器達到最佳時，GAN 的原始損失等價於最小化 **JS 散度**：
 
-$$\mathcal{L}_{\text{GAN}} = \mathbb{E}[\log D(x)] + \mathbb{E}[\log(1-D(G(z)))] \equiv 2\,\text{JS}(p_{\text{data}} \| p_{\text{gen}}) - 2\log 2$$
+$$\mathcal{L}_ {\text{GAN}} = \mathbb{E}[\log D(x)] + \mathbb{E}[\log(1-D(G(z)))] \equiv 2\thinspace\text{JS}(p_{\text{data}} \Vert p_{\text{gen}}) - 2\log 2$$
 
 **訓練初期的梯度消失**：當 $p_{\text{gen}}$ 和 $p_{\text{data}}$ 幾乎不重疊（維度詛咒下幾乎必然如此）：
 
-$$\text{JS}(p_{\text{data}} \| p_{\text{gen}}) = \log 2 \quad\text{（常數）} \implies \nabla_\theta \mathcal{L} = 0$$
+$$\text{JS}(p_{\text{data}} \Vert p_{\text{gen}}) = \log 2 \quad\text{（常數）} \implies \nabla_\theta \mathcal{L} = 0$$
 
 這是「判別器完美」時的理論極限；實務上常改用不會飽和的損失來避開。WGAN 改用 Wasserstein 距離緩解此問題，但博弈本質不變：  
 Generator 和 Discriminator 的**博弈均衡**（Nash equilibrium）極難達到，  
@@ -91,17 +91,17 @@ Generator 可能只找「欺騙 D 的捷徑」而不生成多樣圖像 → 模�
 
 但 **Score Function** $s(x) = \nabla_x \log p(x)$ 把 $Z$ 自動消掉：
 
-$$s(x) = \nabla_x \log \frac{e^{-E(x)}}{Z} = \underbrace{-\nabla_x E(x)}_{\text{可計算}} - \underbrace{\nabla_x \log Z}_{= 0,\ Z\text{ 不依賴 }x}$$
+$$s(x) = \nabla_x \log \frac{e^{-E(x)}}{Z} = \underbrace{-\nabla_x E(x)}_ {\text{可計算}} - \underbrace{\nabla_x \log Z}_ {= 0,\ Z\text{ 不依賴 }x}$$
 
 **Hyvärinen（2005）Score Matching**：用 Fisher 散度訓練，完全不需要 $Z$：
 
-$$\mathcal{L}_{\text{SM}} = \mathbb{E}_{p(x)}\!\left[\text{tr}(\nabla_x s_\theta(x)) + \tfrac{1}{2}\|s_\theta(x)\|^2\right]$$
+$$\mathcal{L}_ {\text{SM}} = \mathbb{E}_ {p(x)}\negthinspace\left[\text{tr}(\nabla_x s_\theta(x)) + \tfrac{1}{2}\Vert s_\theta(x)\Vert^2\right]$$
 
 **問題**：需要計算 Jacobian 的跡，大約要做 $d$ 次反向傳播， $d=786{,}432$ 時代價巨大。
 
 **Vincent（2011）Denoising Score Matching 的解法**：加噪聲後 score 有閉合形式：
 
-$$\nabla_{x_t} \log q(x_t | x_0) = -\frac{x_t - \sqrt{\bar\alpha_t}\,x_0}{1-\bar\alpha_t} = -\frac{\epsilon}{\sqrt{1-\bar\alpha_t}}$$
+$$\nabla_{x_t} \log q(x_t | x_0) = -\frac{x_t - \sqrt{\bar\alpha_t}\thinspace x_0}{1-\bar\alpha_t} = -\frac{\epsilon}{\sqrt{1-\bar\alpha_t}}$$
 
 因此訓練目標變成：**「預測加入的噪聲 $\epsilon$」**，完全不需要計算 Jacobian，
 每個樣本只要一次反向傳播。這就是為什麼 $\hat\epsilon_\theta(x_t,t)$ 等價於估計 score function。
@@ -114,7 +114,7 @@ $$\nabla_{x_t} \log q(x_t | x_0) = -\frac{x_t - \sqrt{\bar\alpha_t}\,x_0}{1-\bar
 
 $$\text{高維高斯 } \mathcal{N}(0, I_d) \text{ 的質量集中在半徑} \approx \sqrt{d} \text{ 的球殼上}$$
 
-驗證： $\mathbb{E}[\|x\|^2] = d$， $\text{Var}(\|x\|^2) = 2d$，故 $\|x\| \approx \sqrt{d}$ 以高概率成立。
+驗證： $\mathbb{E}[\Vert x\Vert^2] = d$， $\text{Var}(\Vert x\Vert^2) = 2d$，故 $\Vert x\Vert \approx \sqrt{d}$ 以高概率成立。
 
 **對插值的影響**：兩個獨立的高斯雜訊向量取平均，長度只剩原來的 $1/\sqrt2\approx0.707$ 倍（20 萬維，已驗證），掉到球殼內側、模型沒見過的地方。所以在**雜訊空間**插值時，常改走球面上的弧線（球面插值，slerp）。
 
@@ -136,7 +136,7 @@ $$\text{高維高斯 } \mathcal{N}(0, I_d) \text{ 的質量集中在半徑} \app
 這是一個**清晰的回歸問題**，損失函數是簡單的 MSE：
 
 $$
-\mathcal{L} = \mathbb{E}_{t, x_0, \epsilon}\!\left[\|\epsilon - \hat\epsilon_\theta(x_t, t)\|^2\right]
+\mathcal{L} = \mathbb{E}_ {t, x_0, \epsilon}\negthinspace\left[\Vert\epsilon - \hat\epsilon_\theta(x_t, t)\Vert^2\right]
 $$
 
 沒有對抗、沒有博弈，訓練通常穩定得多。目標是單純的 MSE，但神經網路仍是非凸的，並沒有保證收斂到最佳。
@@ -162,13 +162,13 @@ t 小（低噪聲）→ 幾乎清晰的圖去噪 → 學精細細節（毛髮紋
 
 **前向 SDE（Itô 微分方程）**：
 
-$$dx = \underbrace{f(x,t)}_{\text{漂移項}} dt + \underbrace{g(t)}_{\text{擴散係數}} dW$$
+$$dx = \underbrace{f(x,t)}_ {\text{漂移項}} dt + \underbrace{g(t)}_ {\text{擴散係數}} dW$$
 
 DDPM 對應 $f(x,t) = -\frac{\beta(t)}{2}x$（Ornstein-Uhlenbeck 過程），這個 SDE 能將（變異數有限的）任意分布逐漸推向 $\mathcal{N}(0,I)$。其中 $dW$ 是布朗運動的增量；為什麼加上往原點的拉力後變異數不會無限變寬，見 [布朗運動 §8](Brownian-Motion.md#8-加上漂移隨機微分方程)。
 
 **Anderson（1982）逆向 SDE 定理**：
 
-$$dx = \underbrace{\left[f(x,t) - g(t)^2\,\nabla_x\log p_t(x)\right]}_{\text{逆向漂移 = 前向漂移 − g²×score}} dt + g(t)\,d\bar W$$
+$$dx = \underbrace{\left[f(x,t) - g(t)^2\thinspace\nabla_x\log p_t(x)\right]}_{\text{逆向漂移 = 前向漂移 − g²×score}} dt + g(t)\thinspace d\bar W$$
 
 如果 score 完全正確、起點也正好是 $p_T$，這個方程會**還原出原始分布** $p_{\text{data}}(x)$（不是還原某一張特定的圖），
 唯一需要的額外項是 **score function** $\nabla_x\log p_t(x)$。
@@ -247,13 +247,13 @@ $$dx = \underbrace{\left[f(x,t) - g(t)^2\,\nabla_x\log p_t(x)\right]}_{\text{逆
 
 給定真實資料 $x_0$，逐步加高斯噪聲：
 
-$$q(x_t | x_{t-1}) = \mathcal{N}\!\left(\sqrt{1-\beta_t}\, x_{t-1},\; \beta_t I\right)$$
+$$q(x_t | x_{t-1}) = \mathcal{N}\negthinspace\left(\sqrt{1-\beta_t}\thinspace x_{t-1},\mkern5mu \beta_t I\right)$$
 
 利用重參數化技巧，可以**一步**從 $x_0$ 採樣任意時間步 $x_t$：
 
-$$x_t = \sqrt{\bar{\alpha}_t}\, x_0 + \sqrt{1 - \bar{\alpha}_t}\, \epsilon, \quad \epsilon \sim \mathcal{N}(0, I)$$
+$$x_t = \sqrt{\bar{\alpha}_t}\thinspace x_0 + \sqrt{1 - \bar{\alpha}_t}\thinspace \epsilon, \quad \epsilon \sim \mathcal{N}(0, I)$$
 
-其中 $\bar{\alpha}_t = \prod_{s=1}^t (1 - \beta_s)$， $\beta_t$ 是**噪聲排程（noise schedule）**。
+其中 $\bar{\alpha}_ t = \prod_{s=1}^t (1 - \beta_s)$， $\beta_t$ 是**噪聲排程（noise schedule）**。
 
 - $t = 0$：原始資料 $x_0$
 - $t = T$：幾乎純高斯 $x_T \approx \mathcal{N}(0, I)$
@@ -271,9 +271,9 @@ $$x_t = \sqrt{\bar{\alpha}_t}\, x_0 + \sqrt{1 - \bar{\alpha}_t}\, \epsilon, \qua
 
 逆向條件分布由 Bayes 定理推導，仍是高斯分布：
 
-$$q(x_{t-1}|x_t, x_0) = \mathcal{N}\!\left(\tilde{\mu}_t(x_t, x_0),\; \tilde{\beta}_t I\right)$$
+$$q(x_{t-1}|x_t, x_0) = \mathcal{N}\negthinspace\left(\tilde{\mu}_t(x_t, x_0),\mkern5mu \tilde{\beta}_t I\right)$$
 
-$$\tilde{\mu}_t = \frac{\sqrt{\bar{\alpha}_{t-1}}\,\beta_t}{1-\bar{\alpha}_t} x_0 + \frac{\sqrt{\alpha_t}(1-\bar{\alpha}_{t-1})}{1-\bar{\alpha}_t} x_t$$
+$$\tilde{\mu}_ t = \frac{\sqrt{\bar{\alpha}_ {t-1}}\thinspace\beta_t}{1-\bar{\alpha}_ t} x_0 + \frac{\sqrt{\alpha_t}(1-\bar{\alpha}_ {t-1})}{1-\bar{\alpha}_ t} x_t$$
 
 神經網路 $\epsilon_\theta(x_t, t)$ 預測加入的噪聲 $\epsilon$，再還原出均值；把 $x_0$ 用 $\epsilon$ 表示代入上式，就得到 2.4 節的取樣公式（四個時間點數值相符，已驗證）。
 
@@ -283,7 +283,7 @@ $$\tilde{\mu}_t = \frac{\sqrt{\bar{\alpha}_{t-1}}\,\beta_t}{1-\bar{\alpha}_t} x_
 
 DDPM 的訓練目標（ELBO 的簡化形式）：
 
-$$\mathcal{L} = \mathbb{E}_{t,\, x_0,\, \epsilon}\!\left[\|\epsilon - \epsilon_\theta(x_t, t)\|^2\right]$$
+$$\mathcal{L} = \mathbb{E}_ {t,\thinspace x_0,\thinspace \epsilon}\negthinspace\left[\Vert\epsilon - \epsilon_\theta(x_t, t)\Vert^2\right]$$
 
 **直覺**：讓網路在每個時間步 $t$ 學會「猜出加了什麼噪聲」。訓練穩定，無 GAN 的對抗訓練困難。
 
@@ -291,7 +291,7 @@ $$\mathcal{L} = \mathbb{E}_{t,\, x_0,\, \epsilon}\!\left[\|\epsilon - \epsilon_\
 
 給定 $x_T \sim \mathcal{N}(0,I)$，逐步去噪：
 
-$$x_{t-1} = \frac{1}{\sqrt{\alpha_t}}\!\left(x_t - \frac{1-\alpha_t}{\sqrt{1-\bar{\alpha}_t}}\,\epsilon_\theta(x_t, t)\right) + \sigma_t z, \quad z \sim \mathcal{N}(0,I)$$
+$$x_{t-1} = \frac{1}{\sqrt{\alpha_t}}\negthinspace\left(x_t - \frac{1-\alpha_t}{\sqrt{1-\bar{\alpha}_ t}}\thinspace\epsilon_\theta(x_t, t)\right) + \sigma_t z, \quad z \sim \mathcal{N}(0,I)$$
 
 共需 $T$（通常 1000）步，每步一次神經網路前向計算。
 
@@ -301,15 +301,15 @@ $$x_{t-1} = \frac{1}{\sqrt{\alpha_t}}\!\left(x_t - \frac{1-\alpha_t}{\sqrt{1-\ba
 
 Song et al.（2021）將離散步驟推廣為**連續隨機微分方程**：
 
-$$dx = f(x,t)\,dt + g(t)\,dW_t \quad \text{（前向 SDE）}$$
+$$dx = f(x,t)\thinspace dt + g(t)\thinspace dW_t \quad \text{（前向 SDE）}$$
 
 **逆向 SDE**（Anderson, 1982）：
 
-$$dx = \left[f(x,t) - g(t)^2\, \underbrace{\nabla_x \log p_t(x)}_{\text{score function}}\right]dt + g(t)\,d\bar{W}_t$$
+$$dx = \left[f(x,t) - g(t)^2\thinspace \underbrace{\nabla_x \log p_t(x)}_{\text{score function}}\right]dt + g(t)\thinspace d\bar{W}_t$$
 
 神經網路學習 **score function** $s_\theta(x,t) \approx \nabla_x \log p_t(x)$，訓練目標稱為 **score matching**：
 
-$$\mathcal{L}_{\text{SM}} = \mathbb{E}_{t, x_0, x_t}\!\left[\lambda(t)\,\|s_\theta(x_t,t) - \nabla_{x_t}\log q(x_t|x_0)\|^2\right]$$
+$$\mathcal{L}_ {\text{SM}} = \mathbb{E}_ {t, x_0, x_t}\negthinspace\left[\lambda(t)\thinspace\Vert s_\theta(x_t,t) - \nabla_{x_t}\log q(x_t|x_0)\Vert^2\right]$$
 
 其中 $\lambda(t)$ 是權重；取 $\lambda=1-\bar\alpha_t$ 就回到 2.3 節的噪聲預測損失。
 
@@ -325,7 +325,7 @@ DDPM 的 1000 步採樣是主要缺點，多種方法大幅加速：
 
 DDIM（Song et al., 2020）利用對應的**確定性 ODE**：
 
-$$dx = \left[f(x,t) - \frac{1}{2}g(t)^2\,s_\theta(x,t)\right]dt$$
+$$dx = \left[f(x,t) - \frac{1}{2}g(t)^2\thinspace s_\theta(x,t)\right]dt$$
 
 與 SDE 具有相同的邊際分布，但去除了隨機項，可用 10–50 步完成生成，且結果可複現。
 
@@ -347,7 +347,7 @@ $$dx = \left[f(x,t) - \frac{1}{2}g(t)^2\,s_\theta(x,t)\right]dt$$
 
 訓練一個外部分類器 $p_\phi(c|x_t)$，採樣時加入梯度引導：
 
-$$\hat{\epsilon} = \epsilon_\theta(x_t, t) - \sqrt{1-\bar{\alpha}_t}\,\nabla_{x_t}\log p_\phi(c|x_t)$$
+$$\hat{\epsilon} = \epsilon_\theta(x_t, t) - \sqrt{1-\bar{\alpha}_ t}\thinspace\nabla_{x_t}\log p_\phi(c|x_t)$$
 
 需要在每個噪聲層級訓練分類器，繁瑣。
 
@@ -357,7 +357,7 @@ Ho & Salimans（2021）的主流方法，訓練時隨機以機率 $p$ 丟棄條�
 
 $$\epsilon_{\text{guided}} = \epsilon_\theta(x_t, \emptyset) + w \cdot \bigl[\epsilon_\theta(x_t, c) - \epsilon_\theta(x_t, \emptyset)\bigr]$$
 
-- $w=0$ 是無條件， $w=1$ 是一般的條件生成（不放大）， $w>1$ 才是引導
+- $w=0$ 是無條件， $w=1$ 是一般的條件生成（不放大）， $w\gt1$ 才是引導
 - 常用值依模型而定：Stable Diffusion 1 預設 7.5，較新的模型常用 3–5 左右（記憶）
 - $w$ 越大：越符合條件，多樣性降低
 - 一個模型同時學有條件/無條件，無需外部分類器
@@ -409,16 +409,16 @@ $w$ 大時不只變得單調（標準差縮小），平均也被推到 $+1$ 類�
 **前向過程（固定數學，無需學習）**：
 
 $$
-q(x_t | x_{t-1}) = \mathcal{N}\!\left(\sqrt{1-\beta_t}\, x_{t-1},\ \beta_t I\right)
+q(x_t | x_{t-1}) = \mathcal{N}\negthinspace\left(\sqrt{1-\beta_t}\thinspace x_{t-1},\ \beta_t I\right)
 $$
 
 每步乘以 $\sqrt{1-\beta_t}$（壓縮訊號）並加高斯噪聲， $T$ 步後 $x_T \sim \mathcal{N}(0, I)$。  
-一步採樣公式： $x_t = \sqrt{\bar\alpha_t}\, x_0 + \sqrt{1-\bar\alpha_t}\, \epsilon$， $\epsilon \sim \mathcal{N}(0,I)$。
+一步採樣公式： $x_t = \sqrt{\bar\alpha_t}\thinspace x_0 + \sqrt{1-\bar\alpha_t}\thinspace \epsilon$， $\epsilon \sim \mathcal{N}(0,I)$。
 
 **逆向過程（神經網路學習）**：
 
 $$
-x_{t-1} = \frac{1}{\sqrt{\alpha_t}}\!\left(x_t - \frac{1-\alpha_t}{\sqrt{1-\bar\alpha_t}}\,\hat\epsilon_\theta(x_t, t, c)\right) + \sigma_t z
+x_{t-1} = \frac{1}{\sqrt{\alpha_t}}\negthinspace\left(x_t - \frac{1-\alpha_t}{\sqrt{1-\bar\alpha_t}}\thinspace\hat\epsilon_\theta(x_t, t, c)\right) + \sigma_t z
 $$
 
 骨幹網路 $\hat\epsilon_\theta$ 輸入「帶噪 latent + 時間步 + 條件」，預測加入的噪聲 $\epsilon$，  
@@ -475,7 +475,7 @@ U-Net 的 Encoder-Decoder 結構 + Skip Connection 天然滿足這個需求：
 #### ResBlock 內部結構
 
 $$
-\text{ResBlock}(x, t) = x + \text{Conv}_{3\times3}\!\left(\text{SiLU}\!\left(\text{GroupNorm}\!\left(\text{Conv}_{3\times3}(\text{GroupNorm}(x))\right) + \text{MLP}(t)\right)\right)
+\text{ResBlock}(x, t) = x + \text{Conv}_ {3\times3}\negthinspace\left(\text{SiLU}\negthinspace\left(\text{GroupNorm}\negthinspace\left(\text{Conv}_ {3\times3}(\text{GroupNorm}(x))\right) + \text{MLP}(t)\right)\right)
 $$
 
 | 組件 | 作用 |
@@ -499,7 +499,7 @@ Encoder 的中間特徵圖透過 Skip Connection 直接傳給對應的 Decoder �
 
 ![U-Net 的縮小、放大與 skip 連接，以及卷積與注意力的感受野](figures/diffusion-cnn.svg)
 
-**更正**：舊圖把「估計原圖 $\hat x_0=(x_t-\sqrt{1-\bar\alpha_t}\,\hat\epsilon)/\sqrt{\bar\alpha_t}$」誤標成 $x_{t-1}$；正確的一步取樣見 [§2.4](#24-採樣ddpm)。
+**更正**：舊圖把「估計原圖 $\hat x_0=(x_t-\sqrt{1-\bar\alpha_t}\thinspace\hat\epsilon)/\sqrt{\bar\alpha_t}$」誤標成 $x_{t-1}$；正確的一步取樣見 [§2.4](#24-採樣ddpm)。
 
 ### 7.2 Diffusion Transformer（DiT）
 
@@ -537,7 +537,7 @@ $$
 U-Net 與部分 DiT（如 PixArt-α）透過 **Cross-Attention** 注入文字條件：
 
 $$
-\text{Cross-Attn}(Q_{\text{image}}, K_{\text{text}}, V_{\text{text}}) = \text{softmax}\!\left(\frac{Q K^\top}{\sqrt{d_k}}\right) V
+\text{Cross-Attn}(Q_{\text{image}}, K_{\text{text}}, V_{\text{text}}) = \text{softmax}\negthinspace\left(\frac{Q K^\top}{\sqrt{d_k}}\right) V
 $$
 
 | 角色 | 來源 | 意義 |

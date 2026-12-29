@@ -39,7 +39,7 @@
 如果規則 $h$ 在看資料**之前**就決定了，訓練誤差就是平均數，會集中在真值附近。錯誤介於 0 與 1 之間時，**Hoeffding 不等式**說：
 
 $$
-P\big(\lvert\hat L(h)-L(h)\rvert>\varepsilon\big)\le2e^{-2n\varepsilon^2}.
+P\big(\lvert\hat L(h)-L(h)\rvert\gt\varepsilon\big)\le2e^{-2n\varepsilon^2}.
 $$
 
 **已驗證**（100 題，差超過 0.1）：上界是 0.271；真正的機率在錯誤率 0.5 時是 0.035，錯誤率 0.1 時是 0.001。它保證正確，但偏保守。
@@ -106,7 +106,7 @@ $$
 |---|:-:|:-:|:-:|:-:|
 | 保證的差距 | 1.26（沒有意義） | 0.46 | 0.16 | 0.06 |
 
-**參數個數不等於 VC 維。** $\sin(\omega x)>0$ 只有一個參數，卻能把任意多點任意標記，VC 維是無限大。我驗證了 6 個點的全部 64 種標法，每種都找得到 $\omega$。
+**參數個數不等於 VC 維。** $\sin(\omega x)\gt0$ 只有一個參數，卻能把任意多點任意標記，VC 維是無限大。我驗證了 6 個點的全部 64 種標法，每種都找得到 $\omega$。
 
 ## 5. 看長度而不是個數：Rademacher 複雜度與間隔
 
@@ -133,7 +133,7 @@ $$
 換個角度，用平方誤差。真正的規律是 $f$，雜訊變異數是 $\sigma^2$。每次拿到不同的訓練資料，會學出不同的 $\hat f$。在某一點 $x$ 上：
 
 $$
-E[(y-\hat f(x))^2]=\underbrace{(E[\hat f(x)]-f(x))^2}_{\text{偏差}^2}+\underbrace{\mathrm{Var}(\hat f(x))}_{\text{變異}}+\underbrace{\sigma^2}_{\text{雜訊}}.
+E[(y-\hat f(x))^2]=\underbrace{(E[\hat f(x)]-f(x))^2}_ {\text{偏差}^2}+\underbrace{\mathrm{Var}(\hat f(x))}_ {\text{變異}}+\underbrace{\sigma^2}_ {\text{雜訊}}.
 $$
 
 **證明。** $y-\hat f=(f-E\hat f)+(E\hat f-\hat f)+\text{雜訊}$，三項平方後，交叉項的平均都是 0（新資料的雜訊與 $\hat f$ 獨立）。∎

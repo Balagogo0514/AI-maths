@@ -35,7 +35,7 @@ $$
 兩條由定義推出的基本不等式，我在 $\mathbb{C}^5$ 隨機取了 20000 組向量檢查（已驗證）。第一條是 Cauchy–Schwarz 不等式：
 
 $$
-\lvert\langle x,y\rangle\rvert\le\lVert x\rVert\,\lVert y\rVert ,
+\lvert\langle x,y\rangle\rvert\le\lVert x\rVert\thinspace\lVert y\rVert ,
 $$
 
 第二條是三角不等式：
@@ -52,7 +52,7 @@ $$
 | --- | --- | --- | --- |
 | $\mathbb{R}^n$、 $\mathbb{C}^n$ | 向量 | $\sum x_i\overline{y_i}$ | 有限維，自動完備 |
 | $\ell^2$ | 平方和有限的無窮數列 | $\sum x_i\overline{y_i}$ | 無窮維的「標準模型」 |
-| $L^2(a,b)$ | 平方可積的函數 | $\int_a^b f\overline{g}\,dx$ | 傅立葉分析的舞台 |
+| $L^2(a,b)$ | 平方可積的函數 | $\int_a^b f\overline{g}\thinspace dx$ | 傅立葉分析的舞台 |
 | 多項式，配上 $L^2$ 內積 | 多項式 | 同上 | **有內積但不完備**，見 §5 |
 
 最後一列是重要的反例：有內積不等於是希爾伯特空間。
@@ -84,7 +84,7 @@ $$
 
 ## 4. 標準正交基與 Parseval 等式
 
-若 $\{\varphi_k\}$ 是互相正交、長度為 1 的一組向量（標準正交系），任一向量 $f$ 的「座標」就是
+若 $\lbrace\varphi_k\rbrace$ 是互相正交、長度為 1 的一組向量（標準正交系），任一向量 $f$ 的「座標」就是
 
 $$
 c_k=\langle f,\varphi_k\rangle .
@@ -199,7 +199,7 @@ $$
 傅立葉級數（§4.1）是離散座標版，傅立葉變換則是連續版。用酉正規化
 
 $$
-\hat f(\omega)=\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty}f(t)\,e^{-i\omega t}\,dt ,
+\hat f(\omega)=\frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty}f(t)\thinspace e^{-i\omega t}\thinspace dt ,
 $$
 
 Plancherel 定理說，這個變換把 $L^2(\mathbb{R})$ 映到自己，並保持長度與內積（記憶）：
@@ -221,9 +221,9 @@ $$
 - **$\sin t/t$**：取 $\lvert t\rvert\le T$， $T=10,20,40,60$ 時 $\int\lvert f\rvert$ 是 5.12、6.03、6.93、7.43，一直增長（已知對數發散，這裡只是跡象）；能量 $\int\lvert f\rvert^2$ 是 3.0373、3.0906、3.1169、3.1248，趨近 $\pi=3.1416$（差 0.0168，與 $T=60$ 的尾端約 $1/60$ 吻合）。頻譜的能量同樣是 3.1248。
 - **平面波不在 $L^2$**： $T=10,100,1000$ 時 $\lVert e^{i\omega t}\rVert^2=20,200,2000$。
 - **Hermite 函數是特徵基底**：前 8 個 $h_0,\dots,h_7$ 的 Gram 矩陣誤差 $2.2\times10^{-16}$。 $\langle h_n,\mathcal F h_n\rangle$ 依序約 $1,-i,-1,i,1,-i,-1,i$，即特徵值 $(-i)^n$（數值與理論相差約 $10^{-4}$ 到 $2\times10^{-3}$，是我用線性插值取樣造成的離散誤差，不是理論偏差）。特徵值只依 $n\bmod 4$ 而定，所以 $\mathcal F^4=I$； $\mathcal F^2$ 是反射，數值誤差 $1.9\times10^{-3}$， $\mathcal F^4$ 與恆等的誤差 $3.6\times10^{-3}$（同樣是插值誤差）。
-- **不確定性**：高斯 $\sigma=0.5,1,2$ 的時間寬度乘頻率寬度都是 0.5000； $e^{-\lvert t\rvert}$ 約 0.707，沒有低於 0.5。一般形式的下界 $\Delta t\,\Delta\omega\ge 1/2$，高斯達到等號，屬記憶。
+- **不確定性**：高斯 $\sigma=0.5,1,2$ 的時間寬度乘頻率寬度都是 0.5000； $e^{-\lvert t\rvert}$ 約 0.707，沒有低於 0.5。一般形式的下界 $\Delta t\thinspace\Delta\omega\ge 1/2$，高斯達到等號，屬記憶。
 
-Hermite 函數構成 $L^2(\mathbb{R})$ 的完備標準正交基、以及 $\mathcal F$ 的譜恰好是 $\{1,-i,-1,i\}$，也是記憶，沒有證明。離散版（64 點 DFT）見本節上面的酉性檢查；級數與變換的極限關係見 [`Fourier-Series.md` §11](Fourier-Series.md#11-與傅立葉變換有什麼不同)，更廣的調和分析脈絡見 [`Harmonic-Analysis.md` §3](Harmonic-Analysis.md#3-核心定理)。
+Hermite 函數構成 $L^2(\mathbb{R})$ 的完備標準正交基、以及 $\mathcal F$ 的譜恰好是 $\lbrace1,-i,-1,i\rbrace$，也是記憶，沒有證明。離散版（64 點 DFT）見本節上面的酉性檢查；級數與變換的極限關係見 [`Fourier-Series.md` §11](Fourier-Series.md#11-與傅立葉變換有什麼不同)，更廣的調和分析脈絡見 [`Harmonic-Analysis.md` §3](Harmonic-Analysis.md#3-核心定理)。
 
 ## 8. 與本筆記庫其他篇章的關係
 

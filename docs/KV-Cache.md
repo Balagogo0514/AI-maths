@@ -656,7 +656,7 @@ $$
 完整計算：
 
 $$
-\text{Attention}(Q,K,V) = \text{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}\right)V
+\text{Attention}(Q,K,V) = \text{softmax}\negthinspace\left(\frac{QK^\top}{\sqrt{d_k}}\right)V
 $$
 
 **為什麼除以 $\sqrt{d_k}$？**
@@ -682,14 +682,14 @@ $$
 單頭只能學一種關注模式。多頭讓模型**並行學習不同子空間的關係**：
 
 $$
-\text{head}_h = \text{Attention}(QW_Q^h,\; KW_K^h,\; VW_V^h)
+\text{head}_h = \text{Attention}(QW_Q^h,\mkern5mu KW_K^h,\mkern5mu VW_V^h)
 $$
 
 $$
-\text{MultiHead}(Q,K,V) = \text{Concat}(\text{head}_1,\ldots,\text{head}_H)\,W_O
+\text{MultiHead}(Q,K,V) = \text{Concat}(\text{head}_1,\ldots,\text{head}_H)\thinspace W_O
 $$
 
-典型設定： $d_\text{model}=512,\; H=8,\; d_k=d_v=64$（即 $d_\text{model}/H$）
+典型設定： $d_\text{model}=512,\mkern5mu H=8,\mkern5mu d_k=d_v=64$（即 $d_\text{model}/H$）
 
 **各頭傾向學什麼**（BERT 可視化研究）：
 
@@ -727,11 +727,11 @@ Attention 本身對序列順序完全無感知（排列不變），**必須注�
 ### 14.1 Sinusoidal PE（原始 Transformer）
 
 $$
-\text{PE}(\text{pos},\, 2i)   = \sin\!\left(\frac{\text{pos}}{10000^{2i/d}}\right)
+\text{PE}(\text{pos},\thinspace 2i)   = \sin\negthinspace\left(\frac{\text{pos}}{10000^{2i/d}}\right)
 $$
 
 $$
-\text{PE}(\text{pos},\, 2i+1) = \cos\!\left(\frac{\text{pos}}{10000^{2i/d}}\right)
+\text{PE}(\text{pos},\thinspace 2i+1) = \cos\negthinspace\left(\frac{\text{pos}}{10000^{2i/d}}\right)
 $$
 
 每個維度 $i$ 對應一個頻率，從高頻（ $i=0$，快速振盪）到低頻（ $i=d/2$，緩慢振盪）。
@@ -745,13 +745,13 @@ LLaMA、GPT-NeoX、Mistral 等模型採用。
 **核心思想**：將 Q/K 向量按二維旋轉矩陣旋轉，旋轉角正比於位置：
 
 $$
-\tilde{q}_{\text{pos}} = R_{\text{pos}}\, q, \quad \tilde{k}_{\text{pos}} = R_{\text{pos}}\, k
+\tilde{q}_ {\text{pos}} = R_{\text{pos}}\thinspace q, \quad \tilde{k}_ {\text{pos}} = R_{\text{pos}}\thinspace k
 $$
 
 點積具有「相對位置性質」：
 
 $$
-\tilde{q}_i^\top \tilde{k}_j = q^\top R_{j-i}\, k
+\tilde{q}_ i^\top \tilde{k}_ j = q^\top R_{j-i}\thinspace k
 $$
 
 即點積只依賴兩者的相對位置，絕對位置消失（因為 $R_i^\top R_j=R_{j-i}$；已驗證）。

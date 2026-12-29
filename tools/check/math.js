@@ -13,7 +13,7 @@ let files=process.argv.slice(2);
 if(!files.length)files=fs.readdirSync(docs).filter(f=>f.endsWith('.md')).map(f=>path.join(docs,f));
 let totalF=0,totalBad=0;
 for(const file of files){
-  const s=fs.readFileSync(file,'utf8');const items=[];let m;
+  const s=fs.readFileSync(file,'utf8').replace(/\$`([^\n]+?)`\$/g,(a,b)=>'$'+b+'$');/* GitHub 專用的反引號寫法 $`…`$ */const items=[];let m;
   const rest=s.replace(/\$\$([\s\S]+?)\$\$/g,(a,b)=>{items.push(['display',b]);return ' '});
   const inl=/\$([^$\n]+?)\$/g;while((m=inl.exec(rest)))items.push(['inline',m[1]]);
   let bad=0;

@@ -19,7 +19,7 @@ $$
 Av=\lambda v,\qquad v\ne0.
 $$
 
-例如 $A=\begin{pmatrix}2&1\\1&2\end{pmatrix}$：方向 $(1,1)$ 被拉長 3 倍，方向 $(1,-1)$ 不變。所以特徵值是 3 與 1。
+例如 $`A=\begin{pmatrix}2&1\\1&2\end{pmatrix}`$：方向 $(1,1)$ 被拉長 3 倍，方向 $(1,-1)$ 不變。所以特徵值是 3 與 1。
 
 ![特徵向量，以及特徵值小於 1 仍先暴增的例子](figures/mf-eigen.svg)
 
@@ -35,15 +35,15 @@ $$
 
 中間的 $V^{-1}V$ 全部抵消，所以乘 $k$ 次只要把 $k$ 次方放到對角線上。
 
-**例子**：費氏數列的 $(F_{k+1},F_k)$ 是反覆乘上 $\begin{pmatrix}1&1\\1&0\end{pmatrix}$，特徵值是 $\frac{1\pm\sqrt5}{2}$。直接算出 $F_{30}=832040$（已驗證）。黃金比例就是這樣出現的。
+**例子**：費氏數列的 $(F_{k+1},F_k)$ 是反覆乘上 $`\begin{pmatrix}1&1\\1&0\end{pmatrix}`$，特徵值是 $\frac{1\pm\sqrt5}{2}$。直接算出 $F_{30}=832040$（已驗證）。黃金比例就是這樣出現的。
 
-**不是每個矩陣都能對角化**，例如 $\begin{pmatrix}1&1\\0&1\end{pmatrix}$ 只有一個特徵方向。特徵值也可能是複數，例如旋轉。
+**不是每個矩陣都能對角化**，例如 $`\begin{pmatrix}1&1\\0&1\end{pmatrix}`$ 只有一個特徵方向。特徵值也可能是複數，例如旋轉。
 
 ### 1.2 特徵值沒有告訴你的事
 
 反覆乘同一個矩陣，長遠來看由最大的 $\lvert\lambda\rvert$ 決定：小於 1 就會消失。但**中途可能先暴增**。
 
-**已驗證**： $\begin{pmatrix}0.9&5\\0&0.8\end{pmatrix}$ 的特徵值只有 0.9 與 0.8，乘 6 次時卻放大到 **13.5 倍**，到第 60 次才縮到 0.09。原因是兩個特徵向量幾乎同方向。要保證每一步都不放大，看的是最大奇異值，見 [梯度下降 §6.1](Gradient-Descent.md)。
+**已驗證**： $`\begin{pmatrix}0.9&5\\0&0.8\end{pmatrix}`$ 的特徵值只有 0.9 與 0.8，乘 6 次時卻放大到 **13.5 倍**，到第 60 次才縮到 0.09。原因是兩個特徵向量幾乎同方向。要保證每一步都不放大，看的是最大奇異值，見 [梯度下降 §6.1](Gradient-Descent.md)。
 
 ## 2. 對稱矩陣：最乾淨的情形
 
@@ -76,7 +76,7 @@ $$
 **已驗證**（電腦的雙精度，約 16 位有效數字）：
 
 $$
-\begin{pmatrix}10^{-20}&1\\1&1\end{pmatrix}x=\begin{pmatrix}1\\2\end{pmatrix},\qquad\text{正確答案}\approx(1,1).
+\begin{pmatrix}10^{-20}&1\cr1&1\end{pmatrix}x=\begin{pmatrix}1\cr2\end{pmatrix},\qquad\text{正確答案}\approx(1,1).
 $$
 
 | 做法 | 算出的答案 |
@@ -88,10 +88,10 @@ $$
 
 ### 3.2 Cholesky：對稱正定時省一半
 
-$A$ 對稱，而且 $x^\top Ax>0$（ $x\ne0$）時，可以寫成 $A=LL^\top$，計算量減半，也不用換列。例如
+$A$ 對稱，而且 $x^\top Ax\gt0$（ $x\ne0$）時，可以寫成 $A=LL^\top$，計算量減半，也不用換列。例如
 
 $$
-\begin{pmatrix}4&2\\2&3\end{pmatrix}=\begin{pmatrix}2&0\\1&\sqrt2\end{pmatrix}\begin{pmatrix}2&1\\0&\sqrt2\end{pmatrix}.
+\begin{pmatrix}4&2\cr2&3\end{pmatrix}=\begin{pmatrix}2&0\cr1&\sqrt2\end{pmatrix}\begin{pmatrix}2&1\cr0&\sqrt2\end{pmatrix}.
 $$
 
 **最常見的用途是造出有相關的亂數**： $z$ 是獨立的標準常態，則 $Lz$ 的共變異數是 $E[Lzz^\top L^\top]=LL^\top=A$。∎（用 40 萬個樣本驗證過。）擴散模型、高斯過程與 [抽樣](Sampling-Variational.md) 都用得到。
@@ -172,7 +172,7 @@ SVD 的意義見 [SVD 筆記](SVD.md)，這裡補上它省略的兩個證明。
 
 ### 6.1 為什麼一定存在
 
-**證明。** $A^\top A$ 是對稱矩陣，由 §2 有垂直的特徵向量 $v_i$，特徵值 $\lambda_i=\lVert Av_i\rVert^2\ge0$。令 $\sigma_i=\sqrt{\lambda_i}$；對 $\sigma_i>0$ 的，令 $u_i=Av_i/\sigma_i$。它們互相垂直，因為
+**證明。** $A^\top A$ 是對稱矩陣，由 §2 有垂直的特徵向量 $v_i$，特徵值 $\lambda_i=\lVert Av_i\rVert^2\ge0$。令 $\sigma_i=\sqrt{\lambda_i}$；對 $\sigma_i\gt0$ 的，令 $u_i=Av_i/\sigma_i$。它們互相垂直，因為
 
 $$
 u_i^\top u_j=\frac{v_i^\top A^\top Av_j}{\sigma_i\sigma_j}=\frac{\lambda_jv_i^\top v_j}{\sigma_i\sigma_j}=0\quad(i\ne j),
@@ -185,7 +185,7 @@ $$
 $A_k$ 只保留前 $k$ 個奇異值。任何秩不超過 $k$ 的 $B$ 都滿足
 
 $$
-\lVert A-B\rVert_2\ge\sigma_{k+1},\qquad\lVert A-B\rVert_F^2\ge\sum_{i>k}\sigma_i^2,
+\lVert A-B\rVert_2\ge\sigma_{k+1},\qquad\lVert A-B\rVert_F^2\ge\sum_{i\gt k}\sigma_i^2,
 $$
 
 而 $A_k$ 剛好讓兩者都取等號。
@@ -242,7 +242,7 @@ $A=U\Sigma V^\top$ 時，令 $O=UV^\top$：保留方向，把所有奇異值改�
 
 **定理。** 在所有「最多放大 1 倍」（ $\lVert X\rVert_2\le1$）的 $X$ 裡， $O$ 與 $A$ 的內積最大，值是 $\sum\sigma_i$。
 
-**證明。** 內積 $\langle A,X\rangle=\sum_i\sigma_i\,u_i^\top Xv_i$，而每個 $\lvert u_i^\top Xv_i\rvert\le\lVert X\rVert_2\le1$。取 $X=UV^\top$ 時每項都是 1。∎
+**證明。** 內積 $\langle A,X\rangle=\sum_i\sigma_i\thinspace u_i^\top Xv_i$，而每個 $\lvert u_i^\top Xv_i\rvert\le\lVert X\rVert_2\le1$。取 $X=UV^\top$ 時每項都是 1。∎
 
 **這解釋了 Muon 優化器的更新方向**：梯度下降問「固定步長，哪個方向降最快？」步長用一般長度量，答案是負梯度；用**譜範數**（最多把輸入放大多少）量，答案就是 $-UV^\top$。效果是讓所有方向都有相同的更新幅度，不被少數大的奇異值主宰。Muon 對動量做這件事（搜尋：[分析論文](https://arxiv.org/html/2602.04669)）。
 
@@ -252,7 +252,7 @@ $$
 X\leftarrow\tfrac32X-\tfrac12XX^\top X.
 $$
 
-代入 $X=U\Sigma V^\top$，可見它只把每個 $\sigma$ 變成 $\frac{3\sigma-\sigma^3}{2}$，在 $0<\sigma<1$ 時一直增加、趨近 1。∎ 這叫 Newton–Schulz，只用矩陣乘法。
+代入 $X=U\Sigma V^\top$，可見它只把每個 $\sigma$ 變成 $\frac{3\sigma-\sigma^3}{2}$，在 $0\lt\sigma\lt1$ 時一直增加、趨近 1。∎ 這叫 Newton–Schulz，只用矩陣乘法。
 
 ![Newton–Schulz 讓奇異值逐漸變成 1](figures/mf-polar.svg)
 
@@ -260,7 +260,7 @@ $$
 
 ## 9. 低秩與 AI
 
-- **LoRA**：微調時只學 $\Delta W=BA$，秩不超過 $r$。由 §6.2，若理想的更新是 $\Delta W^*$，這樣最少也有 $\sqrt{\sum_{i>r}\sigma_i^2}$ 的誤差。所以它好不好用，取決於更新的奇異值衰減得多快。論文觀察到很小的 $r$ 就夠用（搜尋：[LoRA](https://arxiv.org/abs/2106.09685)），這是**經驗**，不是定理。細節見 [深度學習演化史 §8.4](Deep-Learning-History.md)。
+- **LoRA**：微調時只學 $\Delta W=BA$，秩不超過 $r$。由 §6.2，若理想的更新是 $\Delta W^{\ast}$，這樣最少也有 $\sqrt{\sum_{i\gt r}\sigma_i^2}$ 的誤差。所以它好不好用，取決於更新的奇異值衰減得多快。論文觀察到很小的 $r$ 就夠用（搜尋：[LoRA](https://arxiv.org/abs/2106.09685)），這是**經驗**，不是定理。細節見 [深度學習演化史 §8.4](Deep-Learning-History.md)。
 - **注意力**： $QK^\top$ 的秩不超過 key 的維度，但經過 softmax 之後就不再低秩（記憶）。
 - **訓練的穩定**：多層相乘會讓奇異值差距越來越大，這是需要殘差連接與正規化的原因之一，見 [梯度下降](Gradient-Descent.md)。
 

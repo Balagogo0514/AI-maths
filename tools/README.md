@@ -35,6 +35,7 @@ bash tools/check/run.sh        # 第一次會自動 npm install（mathjax-full�
 | `check/math.js` | 用 MathJax 逐條渲染所有 `$…$`、`$$…$$`，印出失敗的公式；`node tools/check/math.js docs/X.md` 只查單一檔案 |
 | `check/links.mjs` | 檢查所有站內連結 `](X.md#錨點)`：目標檔存在、錨點用 `github-slugger` 重算後也存在 |
 | `check/linkify.py` | 把文字參考 `` `X.md` §N.M `` 轉成可點連結；不加參數是乾跑（理想結果為「改動檔案 {}」），加 `apply` 才寫回；內建「移除連結後文字必須完全相同」的安全檢查 |
+| `check/ghmath.py` | 檢查公式在 GitHub 上會不會走樣，`--fix` 直接改寫，`--live` 在推送後抓 GitHub 的實際輸出逐條比對。GitHub 會先把公式當 Markdown 處理：反斜線加標點（`\,`、`\{`、`\\` 等）會被吃掉、`*` 會變斜體、`*圖：…*` 裡的公式不會被認出來。規則列在檔案開頭 |
 | `check/lint.py` | 檢查 GitHub 上容易渲染失敗的寫法：`\operatorname`、`\text{}` 內有中文（僅提示）、非 ASCII 字元後緊接 `$`、獨立公式行首為 `=`/`+`/`-`、表格被切斷或格數不符，以及 SVG 是否為合法 XML；`python3 tools/check/lint.py docs/X.md` 只查該筆記與它引用的圖，新筆記應為 0 |
 | `check/blocks.py` | 用 GitHub 的 Markdown 解析器 cmark-gfm（`pip install cmarkgfm`）檢查每個 `$$` 獨立公式是否整段留在同一個段落或清單項目裡，沒有被切成標題、清單、引用；只驗證區塊結構，不含之後的數學式渲染 |
 | `check/shot.js` | 把 SVG 截成 PNG 目視檢查（需全域 playwright：`NODE_PATH=$(npm root -g) node tools/check/shot.js <絕對路徑.svg> out.png 840 <高>`） |
@@ -153,7 +154,7 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/losses.py` 重算 [損失函數](../docs/Loss-Function.md) 圖中的數字：離群值對最佳猜測的影響、交叉熵與 MSE 的梯度和步數、溢位門檻、Focal Loss 的占比、交叉熵拆成熵加 KL、label smoothing 的最低點、損失與準確率不一致的例子。只需要 numpy，不到 1 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
-`python3 tools/basics/series.py` 重算 [泰勒展開](../docs/Taylor.md) 與 [傅立葉級數](../docs/Fourier-Series.md) 圖中的數字：各階誤差與拉格朗日上限、$e^{-20}$ 的捨入誤差、正交性、Gibbs 過衝、能量占比、Dirichlet kernel。只需要 numpy，約 1 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
+`python3 tools/basics/series.py` 重算 [泰勒展開](../docs/Taylor.md) 與 [傅立葉級數](../docs/Fourier-Series.md) 圖中的數字：各階誤差與拉格朗日上限、 $e^{-20}$ 的捨入誤差、正交性、Gibbs 過衝、能量占比、Dirichlet kernel。只需要 numpy，約 1 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
 `python3 tools/basics/convex.py` 重算 [凸優化](../docs/Convex-Optimization.md) 標「已驗證」的敘述：凸性抽樣、步長門檻、四種方法的步數、最壞例子與下界、重球法繞圈、牛頓法、LASSO、注水與線性規劃的影子價格、對偶間隙、SVM、SGD 的誤差地板、Adam 反例、鞍點。需要 numpy、scipy，約 3 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 

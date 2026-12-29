@@ -39,16 +39,16 @@
 單變數：若 $y=f(u)$、 $u=g(x)$，則
 
 $$
-\frac{dy}{dx}=\frac{dy}{du}\,\frac{du}{dx}.
+\frac{dy}{dx}=\frac{dy}{du}\thinspace\frac{du}{dx}.
 $$
 
 多變數：若損失 $L$ 透過多個中間量 $u_1,\dots,u_m$ 依賴 $x_i$，則
 
 $$
-\frac{\partial L}{\partial x_i}=\sum_{j=1}^{m}\frac{\partial L}{\partial u_j}\,\frac{\partial u_j}{\partial x_i}.
+\frac{\partial L}{\partial x_i}=\sum_{j=1}^{m}\frac{\partial L}{\partial u_j}\thinspace\frac{\partial u_j}{\partial x_i}.
 $$
 
-向量形式：複合函數的雅可比矩陣是各層雅可比矩陣的乘積， $J_{g\circ f}=J_g\,J_f$。這部分的定義與例子見 [`Matrix-Jacobian.md` §5](Matrix-Jacobian.md#5-鏈式法則與反向傳播)，證明見 [`Chain-Rule.md`](Chain-Rule.md)。
+向量形式：複合函數的雅可比矩陣是各層雅可比矩陣的乘積， $J_{g\circ f}=J_g\thinspace J_f$。這部分的定義與例子見 [`Matrix-Jacobian.md` §5](Matrix-Jacobian.md#5-鏈式法則與反向傳播)，證明見 [`Chain-Rule.md`](Chain-Rule.md)。
 
 ---
 
@@ -69,16 +69,16 @@ $$
 定義誤差信號 $\delta^{(l)}=\partial\mathcal{L}/\partial z^{(l)}$。因為 $z^{(l+1)}=W^{(l+1)}\phi\big(z^{(l)}\big)+b^{(l+1)}$，所以
 
 $$
-\frac{\partial z^{(l+1)}}{\partial z^{(l)}}=W^{(l+1)}\,\mathrm{diag}\big(\phi'(z^{(l)})\big).
+\frac{\partial z^{(l+1)}}{\partial z^{(l)}}=W^{(l+1)}\thinspace\mathrm{diag}\big(\phi'(z^{(l)})\big).
 $$
 
 由鏈式法則， $\delta^{(l)}$ 等於這個雅可比矩陣的轉置，乘上已經算好的下游梯度：
 
 $$
-\delta^{(l)}=\Big(W^{(l+1)}\,\mathrm{diag}\big(\phi'(z^{(l)})\big)\Big)^{\!\top}\delta^{(l+1)}=\big(W^{(l+1)\top}\delta^{(l+1)}\big)\odot\phi'\big(z^{(l)}\big).
+\delta^{(l)}=\Big(W^{(l+1)}\thinspace\mathrm{diag}\big(\phi'(z^{(l)})\big)\Big)^{\negthinspace\top}\delta^{(l+1)}=\big(W^{(l+1)\top}\delta^{(l+1)}\big)\odot\phi'\big(z^{(l)}\big).
 $$
 
-最後一個等號用了：對角矩陣乘向量，等於逐元素相乘。這正是 [`Backpropagation.md` §3](Backpropagation.md#3-由輸出層開始的遞迴推導) 的遞迴式。參數梯度是鏈式法則的最後一步：因為 $z^{(l)}_i=\sum_k W^{(l)}_{ik}a^{(l-1)}_k+b^{(l)}_i$，所以 $\partial z^{(l)}_i/\partial W^{(l)}_{ik}=a^{(l-1)}_k$，得到
+最後一個等號用了：對角矩陣乘向量，等於逐元素相乘。這正是 [`Backpropagation.md` §3](Backpropagation.md#3-由輸出層開始的遞迴推導) 的遞迴式。參數梯度是鏈式法則的最後一步：因為 $z^{(l)}_ i=\sum_k W^{(l)}_ {ik}a^{(l-1)}_ k+b^{(l)}_ i$，所以 $\partial z^{(l)}_ i/\partial W^{(l)}_ {ik}=a^{(l-1)}_ k$，得到
 
 $$
 \frac{\partial\mathcal{L}}{\partial W^{(l)}}=\delta^{(l)}\big(a^{(l-1)}\big)^{\top},\qquad
@@ -100,24 +100,24 @@ $$
 網路：輸入 2 維 → 隱藏層 3 個神經元（ReLU）→ 輸出 1 個（不加激活函數）。損失 $\mathcal{L}=\tfrac12(a-y)^2$，輸入 $x=(1,2)$，目標 $y=1$，權重是我挑的數字，不是訓練出來的。
 
 $$
-W^{(1)}=\begin{pmatrix}0.5&-1\\1&0.5\\0&1\end{pmatrix},\qquad b^{(1)}=(0,\,0.5,\,-1)
+W^{(1)}=\begin{pmatrix}0.5&-1\cr1&0.5\cr0&1\end{pmatrix},\qquad b^{(1)}=(0,\thinspace0.5,\thinspace-1)
 $$
 
 $$
-W^{(2)}=(1,\,-1,\,0.5),\qquad b^{(2)}=0.1
+W^{(2)}=(1,\thinspace-1,\thinspace0.5),\qquad b^{(2)}=0.1
 $$
 
-**前向（已驗證）**： $z^{(1)}=(-1.5,\,2.5,\,1)$， $a^{(1)}=(0,\,2.5,\,1)$， $z^{(2)}=a^{(2)}=-1.9$， $\mathcal{L}=\tfrac12(-1.9-1)^2=4.205$。
+**前向（已驗證）**： $z^{(1)}=(-1.5,\thinspace2.5,\thinspace1)$， $a^{(1)}=(0,\thinspace2.5,\thinspace1)$， $z^{(2)}=a^{(2)}=-1.9$， $\mathcal{L}=\tfrac12(-1.9-1)^2=4.205$。
 
 **反向（已驗證）**：
 
 - $\delta^{(2)}=a^{(2)}-y=-2.9$
-- $\delta^{(1)}=\big(W^{(2)\top}\delta^{(2)}\big)\odot\mathrm{ReLU}'\big(z^{(1)}\big)=(-2.9,\,2.9,\,-1.45)\odot(0,\,1,\,1)=(0,\,2.9,\,-1.45)$
-- $\partial\mathcal{L}/\partial W^{(2)}=\delta^{(2)}a^{(1)\top}=(0,\,-7.25,\,-2.9)$
+- $\delta^{(1)}=\big(W^{(2)\top}\delta^{(2)}\big)\odot\mathrm{ReLU}'\big(z^{(1)}\big)=(-2.9,\thinspace2.9,\thinspace-1.45)\odot(0,\thinspace1,\thinspace1)=(0,\thinspace2.9,\thinspace-1.45)$
+- $\partial\mathcal{L}/\partial W^{(2)}=\delta^{(2)}a^{(1)\top}=(0,\thinspace-7.25,\thinspace-2.9)$
 - $\partial\mathcal{L}/\partial W^{(1)}=\delta^{(1)}x^{\top}$，即
 
 $$
-\begin{pmatrix}0&0\\2.9&5.8\\-1.45&-2.9\end{pmatrix}
+\begin{pmatrix}0&0\cr2.9&5.8\cr-1.45&-2.9\end{pmatrix}
 $$
 
 第一個神經元的 $z^{(1)}_1=-1.5$ 小於 0，ReLU 的導數為 0，所以它整列梯度都是 0：這個局部導數把那條路徑擋掉了。
@@ -125,7 +125,7 @@ $$
 **逐項展開成路徑乘積（已驗證）**： $\partial\mathcal{L}/\partial W^{(1)}_{2,2}$ 沿著 $x_2\to h_2\to a^{(2)}$ 這條路徑，四個局部導數相乘：
 
 $$
-\frac{\partial\mathcal{L}}{\partial W^{(1)}_{2,2}}=(a^{(2)}-y)\cdot W^{(2)}_{1,2}\cdot\mathrm{ReLU}'\big(z^{(1)}_2\big)\cdot x_2=(-2.9)(-1)(1)(2)=5.8.
+\frac{\partial\mathcal{L}}{\partial W^{(1)}_ {2,2}}=(a^{(2)}-y)\cdot W^{(2)}_ {1,2}\cdot\mathrm{ReLU}'\big(z^{(1)}_ 2\big)\cdot x_2=(-2.9)(-1)(1)(2)=5.8.
 $$
 
 這與上面 $\delta^{(1)}x^{\top}$ 的對應項相同。
@@ -136,7 +136,7 @@ $$
 
 ![中心差分與單邊差分的誤差隨步子大小變化，都是中間最小、兩端變大](figures/bpcr-numdiff.svg)
 
-*圖：同一個網路把 ReLU 換成 tanh。中心差分在步子 $10^{-5}$ 附近最準，單邊差分在 $10^{-8}$ 附近最準，而且沒有那麼準（已驗證，雙精度；換網路或換精度，最好的步子會不同）。*
+<i>圖：同一個網路把 ReLU 換成 tanh。中心差分在步子 $10^{-5}$ 附近最準，單邊差分在 $10^{-8}$ 附近最準，而且沒有那麼準（已驗證，雙精度；換網路或換精度，最好的步子會不同）。</i>
 
 ---
 
@@ -149,7 +149,7 @@ $$
 **例子（已驗證）**： $u=3w$，輸出 $=u^2+5u$。 $u$ 同時進入兩個分支，所以
 
 $$
-\frac{d\,\text{輸出}}{dw}=(2u+5)\cdot3.
+\frac{d\thinspace\text{輸出}}{dw}=(2u+5)\cdot3.
 $$
 
 在 $w=0.7$（ $u=2.1$）： $(4.2+5)\cdot3=27.6$。數值微分得到 $27.600000003$，吻合。
@@ -158,7 +158,7 @@ $$
 
 ![三個殘差塊展開成 8 條路，貢獻分別加起來是 1、0.4、−0.17、−0.06，總和 1.17](figures/bpcr-residual.svg)
 
-*圖：純量的例子，每塊是 $h\leftarrow h+F(h)$，局部導數是 $1+F'$。三塊相乘展開，就是 $2^3=8$ 條路徑的總和（已驗證）。真的網路裡 1 會變成單位矩陣，其他路徑仍可能把它抵消，所以殘差連接只是比較不容易消失，不是保證。*
+<i>圖：純量的例子，每塊是 $h\leftarrow h+F(h)$，局部導數是 $1+F'$。三塊相乘展開，就是 $2^3=8$ 條路徑的總和（已驗證）。真的網路裡 1 會變成單位矩陣，其他路徑仍可能把它抵消，所以殘差連接只是比較不容易消失，不是保證。</i>
 
 ---
 
@@ -206,7 +206,7 @@ sigmoid 的導數 $\sigma'=\sigma(1-\sigma)\le\tfrac14$，每一層的局部導�
 
 ![ReLU 網路的權重變異數取 4/n、2/n、1/n，傳回第 1 層時 δ 是 616 倍、0.85 倍、0.0012 倍](figures/bpcr-init.svg)
 
-*圖：只改初始化的大小（已驗證，寬 128、20 個種子的中位數）。ReLU 平均關掉一半的神經元，所以變異數 $c/n$ 每層約乘 $\sqrt{c/2}$； $c=2$ 剛好是 1，這就是 He 初始化的 2 的來源。*
+<i>圖：只改初始化的大小（已驗證，寬 128、20 個種子的中位數）。ReLU 平均關掉一半的神經元，所以變異數 $c/n$ 每層約乘 $\sqrt{c/2}$； $c=2$ 剛好是 1，這就是 He 初始化的 2 的來源。</i>
 
 ---
 
@@ -218,7 +218,7 @@ sigmoid 的導數 $\sigma'=\sigma(1-\sigma)\le\tfrac14$，每一層的局部導�
 
 ![ReLU 只有一點沒有斜率；四捨五入的斜率幾乎到處是 0，梯度下降走 50 步都不動](figures/bpcr-nondiff.svg)
 
-*圖：右邊想讓 $w$ 四捨五入後等於 2。拿掉四捨五入，同樣走 50 步就會到 2（已驗證）。*
+<i>圖：右邊想讓 $w$ 四捨五入後等於 2。拿掉四捨五入，同樣走 50 步就會到 2（已驗證）。</i>
 
 ---
 
