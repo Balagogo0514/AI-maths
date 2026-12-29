@@ -112,10 +112,12 @@ $$
 
 - $\sin x$ 與 $\cos x$ 對所有 $x\in\mathbb{R}$ 都有定義。
 - $\tan x$ 在 $\cos x=0$ 時無定義，即
+
   $$
   x\neq \frac{\pi}{2}+k\pi,\qquad k\in\mathbb{Z}.
   $$
 - $\cot x$ 在 $\sin x=0$ 時無定義，即
+
   $$
   x\neq k\pi,\qquad k\in\mathbb{Z}.
   $$

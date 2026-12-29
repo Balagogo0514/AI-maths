@@ -236,7 +236,7 @@ $\sqrt2 = \zeta_8 + \zeta_8^{-1} \in \mathbb{Q}(\zeta_8)$，且 $\mathrm{Gal}(\m
 | **群**（加法） | $(\mathbb{Z}_{12}, +)$ | 12 階**循環群** | 子群、商群、元素的階 |
 | **群**（乘法） | 單位群 $\mathbb{Z}_{12}^\times$ | $\lbrace1, 5, 7, 11\rbrace \cong \mathbb{Z}_2 \times \mathbb{Z}_2$（**非**循環） | 哪些元素可逆？ |
 | **環** | $(\mathbb{Z}_{12}, +, \cdot)$ | 有零因子， $\cong \mathbb{Z}_4 \times \mathbb{Z}_3$ | 理想、商環、中國剩餘定理 |
-| **域** | 商 $\mathbb{Z}_{12}/\mathfrak{m}$ | $\mathbb{F}_2$、 $\mathbb{F}_ 3$（ $\mathbb{Z}_ {12}$ 本身不是域） | 何時能除？ |
+| **域** | 商 $\mathbb{Z}_ {12}/\mathfrak{m}$ | $\mathbb{F}_ 2$、 $\mathbb{F}_ 3$（ $\mathbb{Z}_ {12}$ 本身不是域） | 何時能除？ |
 | **模** | $\mathbb{Z}$-模／ $\mathbb{Z}_{12}$-模 | 扭模 $\mathbb{Z}_4 \oplus \mathbb{Z}_3$ | 結構定理、同態群 |
 | **伽羅瓦群** | $\mathrm{Gal}(\mathbb{F}_ {2^{12}}/\mathbb{F}_ 2)$、 $\mathrm{Gal}(\mathbb{Q}(\zeta_{13})/\mathbb{Q})$ | 都同構於 $\mathbb{Z}_ {12}$ | 中間域、尺規作圖 |
 
@@ -323,7 +323,7 @@ $$\mathbb{Z}_{12}^\times \cong \mathbb{Z}_2 \times \mathbb{Z}_2 = V_4\ (\text{Kl
 | $D_6$ | ✘ | ✘ | 3 | 1 | 正六邊形的對稱群 |
 | $\mathbb{Z}_3 \rtimes \mathbb{Z}_4$ | ✘ | ✘ | 3 | 1 | 雙循環群 $\mathrm{Dic}_3$，有 8 個子群 |
 
-12 階群共 5 種（[群論 §3.2](Group-Theory.md#32-小階群的分類)的分類延伸）。在 $\mathbb{Z}_{12}$ 中， $n_2 = n_3 = 1$，Sylow 子群 $\mathbb{Z}_4$ 與 $\mathbb{Z}_ 3$ 都是正規的，所以 $\mathbb{Z}_ {12} \cong \mathbb{Z}_ 4 \times \mathbb{Z}_ 3$。
+12 階群共 5 種（[群論 §3.2](Group-Theory.md#32-小階群的分類)的分類延伸）。在 $\mathbb{Z}_ {12}$ 中， $n_2 = n_3 = 1$，Sylow 子群 $\mathbb{Z}_ 4$ 與 $\mathbb{Z}_ 3$ 都是正規的，所以 $\mathbb{Z}_ {12} \cong \mathbb{Z}_ 4 \times \mathbb{Z}_ 3$。
 
 ### 2.3 作為環
 
@@ -374,7 +374,7 @@ $$\mathbb{Z}_ {12} = 4\mathbb{Z}_ {12} \oplus 9\mathbb{Z}_ {12} = \lbrace0, 4, 8
 
 ### 2.4 作為域
 
-| | $\mathbb{Z}_{12}$ | $\mathbb{F}_ 2,\ \mathbb{F}_ 3$ | $\mathbb{Z}_ {13}$ |
+| | $\mathbb{Z}_ {12}$ | $\mathbb{F}_ 2,\ \mathbb{F}_ 3$ | $\mathbb{Z}_ {13}$ |
 |---|:-:|:-:|:-:|
 | 特徵 | 12（合數！） | 2、3 | 13 |
 | 有零因子？ | 有 | 無 | 無 |
@@ -535,7 +535,7 @@ $$\mathrm{Gal}(\mathbb{Q}(\zeta_{13})/\mathbb{Q}) \cong (\mathbb{Z}/13\mathbb{Z}
 
 15. 列出 $\mathbb{F}_ {2^{12}}$ 的所有子域，並說明為何 $\mathbb{F}_ {2^3}$ 與 $\mathbb{F}_ {2^4}$ 的複合域是 $\mathbb{F}_ {2^{12}}$。
 16. 證明 $\mathbb{Q}(\zeta_{13})$ 有唯一的二次子域 $\mathbb{Q}(\sqrt{13})$，並推出正 13 邊形不能尺規作圖。
-17. 分別計算 $\mathbb{Z}_{12}$ 與 $\mathbb{Z}_ 2 \times \mathbb{Z}_ 6$ 的子群個數，並解釋這如何決定 $\mathbb{Q}(\zeta_{13})$ 與 $\mathbb{Q}(\zeta_{21})$ 的中間域個數。
+17. 分別計算 $\mathbb{Z}_ {12}$ 與 $\mathbb{Z}_ 2 \times \mathbb{Z}_ 6$ 的子群個數，並解釋這如何決定 $\mathbb{Q}(\zeta_{13})$ 與 $\mathbb{Q}(\zeta_{21})$ 的中間域個數。
 
 ---
 

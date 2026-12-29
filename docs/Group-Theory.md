@@ -87,7 +87,7 @@
 **證明（2）**　若 $b, c$ 皆為 $a$ 的反元素，則
 $b = be = b(ac) = (ba)c = ec = c$。
 
-**證明（4）**　$(ab)(b^{-1}a^{-1}) = a(bb^{-1})a^{-1} = aa^{-1} = e$，由反元素唯一性即得。
+**證明（4）** $(ab)(b^{-1}a^{-1}) = a(bb^{-1})a^{-1} = aa^{-1} = e$，由反元素唯一性即得。
 
 **證明（5）**　在 $ab = ac$ 兩邊左乘 $a^{-1}$ 即得 $b = c$。 $\blacksquare$
 
@@ -166,9 +166,9 @@ $$\langle g \rangle = \lbrace g^k : k \in \mathbb{Z} \rbrace$$
 
 ### 4.3 其他重要子群
 
-- **中心**　$Z(G) = \lbrace z \in G : zg = gz,\ \forall g \in G \rbrace$，為 $G$ 的交換（正規）子群。
-- **中心化子**　$C_G(a) = \lbrace g \in G : ga = ag \rbrace$。
-- **正規化子**　$N_G(H) = \lbrace g \in G : gHg^{-1} = H \rbrace$。
+- **中心** $Z(G) = \lbrace z \in G : zg = gz,\ \forall g \in G \rbrace$，為 $G$ 的交換（正規）子群。
+- **中心化子** $C_G(a) = \lbrace g \in G : ga = ag \rbrace$。
+- **正規化子** $N_G(H) = \lbrace g \in G : gHg^{-1} = H \rbrace$。
 
 ---
 
@@ -201,7 +201,7 @@ $$|G| = [G : H] \cdot |H|.$$
 
 特別地，子群的階整除群的階。
 
-**證明**　$G$ 被分成 $[G:H]$ 個互不相交的左陪集，每個含 $|H|$ 個元素，故 $|G| = [G:H]\thinspace|H|$。 $\blacksquare$
+**證明** $G$ 被分成 $[G:H]$ 個互不相交的左陪集，每個含 $|H|$ 個元素，故 $|G| = [G:H]\thinspace|H|$。 $\blacksquare$
 
 ### 5.3 推論
 
@@ -278,7 +278,7 @@ $$H / (H \cap N) \cong HN / N.$$
 
 $$(G/N)\thinspace/\thinspace(K/N) \cong G/K.$$
 
-**對應定理**　$G/N$ 的子群與 $G$ 中包含 $N$ 的子群一一對應，且正規性保持。
+**對應定理** $G/N$ 的子群與 $G$ 中包含 $N$ 的子群一一對應，且正規性保持。
 
 ### 7.3 第一同構定理的例子
 
@@ -346,9 +346,9 @@ $$\sigma = \begin{pmatrix} 1&2&3&4&5&6 \cr 3&1&2&5&4&6 \end{pmatrix} = (1\ 3\ 2)
 
 ### 9.2 軌道與穩定子
 
-- **軌道**　$\mathrm{Orb}(x) = G \cdot x = \lbrace g \cdot x : g \in G \rbrace$。不同軌道構成 $X$ 的一個劃分。
-- **穩定子**　$\mathrm{Stab}(x) = G_x = \lbrace g \in G : g \cdot x = x \rbrace \le G$。
-- **固定點集**　$\mathrm{Fix}(g) = \lbrace x \in X : g \cdot x = x \rbrace$。
+- **軌道** $\mathrm{Orb}(x) = G \cdot x = \lbrace g \cdot x : g \in G \rbrace$。不同軌道構成 $X$ 的一個劃分。
+- **穩定子** $\mathrm{Stab}(x) = G_x = \lbrace g \in G : g \cdot x = x \rbrace \le G$。
+- **固定點集** $\mathrm{Fix}(g) = \lbrace x \in X : g \cdot x = x \rbrace$。
 
 **定理 9.1（軌道—穩定子定理）**
 
@@ -427,7 +427,7 @@ $|G| = 15 = 3 \cdot 5$。
 
 群 $G, H$ 的**直積** $G \times H$ 以分量方式運算： $(g_1, h_1)(g_2, h_2) = (g_1g_2,\ h_1h_2)$。 $|G \times H| = |G||H|$。
 
-**中國剩餘定理（群論版）**　$\mathbb{Z}_ m \times \mathbb{Z}_ n \cong \mathbb{Z}_ {mn} \iff \gcd(m, n) = 1$。
+**中國剩餘定理（群論版）** $\mathbb{Z}_ m \times \mathbb{Z}_ n \cong \mathbb{Z}_ {mn} \iff \gcd(m, n) = 1$。
 
 **內直積判定**　若 $H, K \trianglelefteq G$， $H \cap K = \lbrace e\rbrace$，且 $G = HK$，則 $G \cong H \times K$。
 
@@ -443,9 +443,9 @@ $$\mathbb{Z}^r \times \mathbb{Z}_ {p_1^{e_1}} \times \cdots \times \mathbb{Z}_ {
 
 其中 $r \ge 0$ 為**秩**，每個 $n_i \ge 2$，且表示法唯一。
 
-**推論**　$n$ 階有限交換群的同構類個數，等於把 $n$ 的各質冪指數分別做分拆後所得個數之**乘積**。
+**推論** $n$ 階有限交換群的同構類個數，等於把 $n$ 的各質冪指數分別做分拆後所得個數之**乘積**。
 
-**例：12 階交換群**　$12 = 2^2 \cdot 3$。
+**例：12 階交換群** $12 = 2^2 \cdot 3$。
 
 - $2^2$ 的分拆： $\lbrace2\rbrace$、 $\lbrace1, 1\rbrace$ → $\mathbb{Z}_4$、 $\mathbb{Z}_2^2$
 - $3^1$ 的分拆： $\lbrace1\rbrace$ → $\mathbb{Z}_3$
@@ -473,7 +473,7 @@ $$\lbrace e\rbrace = G_0 \trianglelefteq G_1 \trianglelefteq \cdots \trianglelef
 3. 李型（Lie type）有限單群的無窮族；
 4. 26 個**散在單群**（最大者為「魔群」，階約 $8 \times 10^{53}$）。
 
-**定理 12.1**　$n \ge 5$ 時 $A_n$ 為單群。最小的非交換單群為 $A_5$（階 60）。
+**定理 12.1** $n \ge 5$ 時 $A_n$ 為單群。最小的非交換單群為 $A_5$（階 60）。
 
 ### 12.2 可解群
 

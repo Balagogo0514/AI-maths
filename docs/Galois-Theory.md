@@ -139,8 +139,8 @@ $$\mathrm{Gal}(\mathbb{F}_{p^n}/\mathbb{F}_p) = \langle \mathrm{Frob} \rangle \c
 
    $$\lbrace\text{中間域 } F \subseteq E \subseteq K\rbrace \mkern5mu\longleftrightarrow\mkern5mu \lbrace\text{子群 } H \le G\rbrace,\qquad E \mapsto \mathrm{Gal}(K/E),\quad H \mapsto K^H = \lbrace x \in K : \sigma(x) = x\ \forall \sigma\in H\rbrace.$$
 
-2. **次數與階**　$[K : E] = |\mathrm{Gal}(K/E)|$， $[E : F] = [G : \mathrm{Gal}(K/E)]$。
-3. **正規性**　$E/F$ 為伽羅瓦擴張 $\iff$ $\mathrm{Gal}(K/E) \trianglelefteq G$，此時
+2. **次數與階** $[K : E] = |\mathrm{Gal}(K/E)|$， $[E : F] = [G : \mathrm{Gal}(K/E)]$。
+3. **正規性** $E/F$ 為伽羅瓦擴張 $\iff$ $\mathrm{Gal}(K/E) \trianglelefteq G$，此時
    $$\mathrm{Gal}(E/F) \cong G / \mathrm{Gal}(K/E).$$
 4. 對任何中間域 $E$， $K/E$ 仍為伽羅瓦擴張。
 
@@ -182,7 +182,7 @@ $$f \text{ 可用根式求解} \iff \mathrm{Gal}(f) \text{ 為可解群}。$$
 
 **推論 1.4（阿貝爾—魯菲尼）**　一般的 $n \ge 5$ 次方程**不存在**根式通解公式（完整證明見第 2 節）。
 
-**理由**　$F(a_1, \dots, a_n)$ 上的一般多項式 $x^n + a_1x^{n-1} + \cdots + a_n$ 的伽羅瓦群為 $S_n$；而 $n \ge 5$ 時 $A_n$ 是非交換單群，故 $S_n$ 不可解（[群論 §12](Group-Theory.md#12-可解群與單群)）。
+**理由** $F(a_1, \dots, a_n)$ 上的一般多項式 $x^n + a_1x^{n-1} + \cdots + a_n$ 的伽羅瓦群為 $S_n$；而 $n \ge 5$ 時 $A_n$ 是非交換單群，故 $S_n$ 不可解（[群論 §12](Group-Theory.md#12-可解群與單群)）。
 
 | 次數 | 一般方程的伽羅瓦群 | 可解？ | 根式公式 |
 |:----:|--------------------|:------:|----------|
@@ -211,7 +211,7 @@ $$f \text{ 可用根式求解} \iff \mathrm{Gal}(f) \text{ 為可解群}。$$
 | **複數共軛** | 有 $k$ 對非實根，就是 $k$ 個不相交對換的積： $k = 1$ 是對換， $k$ 為偶數才是偶置換 |
 | **質數次不可約** | 含 $p$-循環；再加一個對換即得 $S_p$ |
 
-**例**　$x^3 - 3x + 1$：首先在 $\mathbb{Q}$ 上不可約（ $\pm1$ 都不是根）； $\Delta = -4(-3)^3 - 27(1)^2 = 81 = 9^2$，為平方，故 $\mathrm{Gal} \cong A_3 \cong \mathbb{Z}_3$。
+**例** $x^3 - 3x + 1$：首先在 $\mathbb{Q}$ 上不可約（ $\pm1$ 都不是根）； $\Delta = -4(-3)^3 - 27(1)^2 = 81 = 9^2$，為平方，故 $\mathrm{Gal} \cong A_3 \cong \mathbb{Z}_3$。
 $x^3 - 2$： $\Delta = -27 \cdot 4 = -108$，不是平方，故 $\mathrm{Gal} \cong S_3$，與例 3 一致。
 
 ![x³−3x+1 的三個根可以用「平方減 2」輪一圈；x³−2 的實根算不出另外兩個複數根](figures/galois-cubic.svg)
@@ -286,7 +286,7 @@ $$f(t) = t^n + a_1 t^{n-1} + \cdots + a_n \in \mathbb{Q}(a_1, \dots, a_n)[t]$$
 
 **本節要證明的定理**
 
-> **定理 2.1（Abel–Ruffini）**　$n \ge 5$ 時，一般 $n$ 次多項式在 $\mathbb{Q}(a_1, \dots, a_n)$ 上不可用根式求解。進一步，存在有理係數的具體五次多項式（如 $x^5 - 6x + 3$）不可用根式求解。
+> **定理 2.1（Abel–Ruffini）** $n \ge 5$ 時，一般 $n$ 次多項式在 $\mathbb{Q}(a_1, \dots, a_n)$ 上不可用根式求解。進一步，存在有理係數的具體五次多項式（如 $x^5 - 6x + 3$）不可用根式求解。
 
 ### 2.2 預備知識一覽
 
@@ -340,9 +340,9 @@ $$K^{S_n} = F,\qquad K/F \text{ 為伽羅瓦擴張},\qquad \mathrm{Gal}(K/F) \co
 
 設 $F$ 為特徵 $0$ 的域， $\zeta_n$ 為 $n$ 次本原單位根。
 
-**引理 2.3（單位根擴張是阿貝爾擴張）**　$F(\zeta_n)/F$ 為伽羅瓦擴張，且 $\mathrm{Gal}(F(\zeta_n)/F)$ 是**交換群**。
+**引理 2.3（單位根擴張是阿貝爾擴張）** $F(\zeta_n)/F$ 為伽羅瓦擴張，且 $\mathrm{Gal}(F(\zeta_n)/F)$ 是**交換群**。
 
-**證明**　$F(\zeta_n)$ 是 $t^n - 1$ 的分裂域，故為伽羅瓦擴張。任一 $\sigma \in \mathrm{Gal}$ 把 $\zeta_n$ 送到另一個本原 $n$ 次單位根，即 $\sigma(\zeta_n) = \zeta_n^{a(\sigma)}$， $a(\sigma) \in (\mathbb{Z}/n\mathbb{Z})^\times$。又
+**證明** $F(\zeta_n)$ 是 $t^n - 1$ 的分裂域，故為伽羅瓦擴張。任一 $\sigma \in \mathrm{Gal}$ 把 $\zeta_n$ 送到另一個本原 $n$ 次單位根，即 $\sigma(\zeta_n) = \zeta_n^{a(\sigma)}$， $a(\sigma) \in (\mathbb{Z}/n\mathbb{Z})^\times$。又
 
 $$\sigma\tau(\zeta_n) = \sigma(\zeta_n^{a(\tau)}) = \zeta_n^{a(\sigma)a(\tau)},$$
 
@@ -385,37 +385,37 @@ $$G = G_0 \trianglerighteq G_1 \trianglerighteq \cdots \trianglerighteq G_r = \l
 
 ### 2.6 $A_n$（ $n \ge 5$）是單群
 
-**引理 2.6**　$n \ge 3$ 時， $A_n$ 由所有 3-循環生成。
+**引理 2.6** $n \ge 3$ 時， $A_n$ 由所有 3-循環生成。
 
-**證明**　$A_n$ 的元素是偶數個對換之積，只要證明**兩個對換之積**是 3-循環之積：
+**證明** $A_n$ 的元素是偶數個對換之積，只要證明**兩個對換之積**是 3-循環之積：
 
 - $(a\ b)(a\ b) = e$；
 - $(a\ b)(a\ c) = (a\ c\ b)$（有一個共同點）；
 - $(a\ b)(c\ d) = \big[(a\ b)(b\ c)\big]\big[(b\ c)(c\ d)\big]$（無共同點，各括號為 3-循環）。 $\blacksquare$
 
-**引理 2.7**　$n \ge 5$ 時， $A_n$ 中所有 3-循環互相共軛。
+**引理 2.7** $n \ge 5$ 時， $A_n$ 中所有 3-循環互相共軛。
 
 **證明**　在 $S_n$ 中任兩個 3-循環互相共軛，設 $\pi\thinspace\gamma\thinspace\pi^{-1} = \gamma'$。若 $\pi$ 為奇置換，因 $n \ge 5$，可取與 $\gamma$ 不相交的對換 $(d\ e)$（它與 $\gamma$ 交換），再用 $\pi(d\ e)$ 取代 $\pi$，仍有 $(\pi(d\ e))\gamma(\pi(d\ e))^{-1} = \gamma'$，且 $\pi(d\ e)$ 為偶置換。 $\blacksquare$
 
-**定理 2.8**　$n \ge 5$ 時， $A_n$ 是單群。
+**定理 2.8** $n \ge 5$ 時， $A_n$ 是單群。
 
 **證明**　設 $N \trianglelefteq A_n$， $N \ne \lbrace e\rbrace$。**目標：證明 $N$ 含一個 3-循環**；之後由引理 2.7， $N$ 含所有 3-循環，再由引理 2.6， $N = A_n$。
 
 取 $\sigma \in N$、 $\sigma \ne e$，按 $\sigma$ 的輪換分解分四種情形（把互不相交的輪換相乘）。
 
-**情形 1： $\sigma$ 含長度 $\ge 4$ 的輪換**　$\sigma = (a_1\ a_2\ a_3\ a_4 \cdots)\tau$。令 $\delta = (a_1\ a_2\ a_3) \in A_n$，則
+**情形 1： $\sigma$ 含長度 $\ge 4$ 的輪換** $\sigma = (a_1\ a_2\ a_3\ a_4 \cdots)\tau$。令 $\delta = (a_1\ a_2\ a_3) \in A_n$，則
 $$c = \sigma\thinspace\delta\thinspace\sigma^{-1}\delta^{-1} = \sigma\thinspace(\delta\sigma^{-1}\delta^{-1}) \in N.$$
 因 $\sigma\delta\sigma^{-1} = (\sigma(a_1)\ \sigma(a_2)\ \sigma(a_3)) = (a_2\ a_3\ a_4)$，直接計算
 $$c = (a_2\ a_3\ a_4)(a_1\ a_3\ a_2) = (a_1\ a_4\ a_2),$$
 是一個 **3-循環**。
 
-**情形 2： $\sigma$ 沒有長度 $\ge 4$ 的輪換，但至少有兩個 3-循環**　$\sigma = (a_1\ a_2\ a_3)(a_4\ a_5\ a_6)\tau$。令 $\delta = (a_1\ a_2\ a_4)$，同法 $c = \sigma\delta\sigma^{-1}\delta^{-1} = (a_2\ a_3\ a_5)(a_4\ a_2\ a_1) = (a_1\ a_4\ a_3\ a_5\ a_2) \in N$，是 **5-循環**，歸結到情形 1。
+**情形 2： $\sigma$ 沒有長度 $\ge 4$ 的輪換，但至少有兩個 3-循環** $\sigma = (a_1\ a_2\ a_3)(a_4\ a_5\ a_6)\tau$。令 $\delta = (a_1\ a_2\ a_4)$，同法 $c = \sigma\delta\sigma^{-1}\delta^{-1} = (a_2\ a_3\ a_5)(a_4\ a_2\ a_1) = (a_1\ a_4\ a_3\ a_5\ a_2) \in N$，是 **5-循環**，歸結到情形 1。
 
-**情形 3：恰好一個 3-循環，其餘為對換**　$\sigma = (a_1\ a_2\ a_3)\tau$， $\tau$ 為不相交對換之積， $\tau^2 = e$。則
+**情形 3：恰好一個 3-循環，其餘為對換** $\sigma = (a_1\ a_2\ a_3)\tau$， $\tau$ 為不相交對換之積， $\tau^2 = e$。則
 $$\sigma^2 = (a_1\ a_3\ a_2) \in N$$
 是 **3-循環**。
 
-**情形 4： $\sigma$ 只由對換組成**（偶數個，至少 2 個）　$\sigma = (a_1\ a_2)(a_3\ a_4)\tau$。令 $\delta = (a_1\ a_2\ a_3)$，則
+**情形 4： $\sigma$ 只由對換組成**（偶數個，至少 2 個） $\sigma = (a_1\ a_2)(a_3\ a_4)\tau$。令 $\delta = (a_1\ a_2\ a_3)$，則
 $$c = \sigma\delta\sigma^{-1}\delta^{-1} = (a_2\ a_1\ a_4)(a_3\ a_2\ a_1) = (a_1\ a_3)(a_2\ a_4) \in N.$$
 因 $n \ge 5$，取 $a_5 \notin \lbrace a_1,\dots,a_4\rbrace$， $\beta = (a_1\ a_3\ a_5)$，則 $\beta c \beta^{-1} = (a_3\ a_5)(a_2\ a_4) \in N$，於是
 $$c\cdot \beta c \beta^{-1} = (a_1\ a_3)(a_3\ a_5) = (a_1\ a_3\ a_5) \in N$$
@@ -445,9 +445,9 @@ $$1+12+12+15 = 40,\ 1+12+12+20 = 45,\ 1+12+15+20 = 48,$$
 
 *圖：上面試算的樣子。60 個元素逐一算過共軛類，所有拼法的大小共 12 種，和 60 的因數只在兩端重合（已驗證）。*
 
-**推論 2.9**　$n \ge 5$ 時， $S_n$ **不可解**。
+**推論 2.9** $n \ge 5$ 時， $S_n$ **不可解**。
 
-**證明**　$A_n \le S_n$。若 $S_n$ 可解，由引理 2.5（1） $A_n$ 可解；而 $A_n$ 是單群，由引理 2.5（4）它必為交換群。但 $A_n$ 含 $(1\thinspace2\thinspace3)$ 與 $(1\thinspace2\thinspace4)$，兩者不交換，矛盾。 $\blacksquare$
+**證明** $A_n \le S_n$。若 $S_n$ 可解，由引理 2.5（1） $A_n$ 可解；而 $A_n$ 是單群，由引理 2.5（4）它必為交換群。但 $A_n$ 含 $(1\thinspace2\thinspace3)$ 與 $(1\thinspace2\thinspace4)$，兩者不交換，矛盾。 $\blacksquare$
 
 > 對比： $S_2, S_3, S_4$ 都可解（鏈 $S_4 \triangleright A_4 \triangleright V_4 \triangleright \lbrace e\rbrace$，商為 $\mathbb{Z}_2, \mathbb{Z}_3, V_4$）。**$n = 5$ 是第一個讓鏈卡在非交換單群的次數。**
 
@@ -478,7 +478,7 @@ $$H_{j+1} \trianglelefteq H_j,\qquad H_j/H_{j+1} \cong \mathrm{Gal}(E_{j+1}/E_j)
 
 所以 $G$ 可解。
 
-**步驟 5：降回 $f$ 的伽羅瓦群**　$K/F$ 為伽羅瓦擴張， $K \subseteq L$，故 $\mathrm{Gal}(L/K) \trianglelefteq G$，且
+**步驟 5：降回 $f$ 的伽羅瓦群** $K/F$ 為伽羅瓦擴張， $K \subseteq L$，故 $\mathrm{Gal}(L/K) \trianglelefteq G$，且
 $$\mathrm{Gal}(f) = \mathrm{Gal}(K/F) \cong G/\mathrm{Gal}(L/K).$$
 由引理 2.5（2），商群可解。 $\blacksquare$
 

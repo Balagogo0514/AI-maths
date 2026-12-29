@@ -119,7 +119,7 @@ $$u(x,t) = \sum_{n=1}^{\infty} c_n X_n(x) e^{-\alpha\lambda_n t}$$
 
 ### 4.2 傅立葉變換
 
-對空間做傅立葉變換 $\hat{u}(k,t) = \mathcal{F}[u](k,t)$，熱方程變為：
+對空間做傅立葉變換 $\hat{u}(k,t) = \mathcal{F}[u]{}(k,t)$，熱方程變為：
 
 $$\frac{\partial \hat{u}}{\partial t} = -\alpha k^2 \hat{u} \implies \hat{u}(k,t) = \hat{u}(k,0)\thinspace e^{-\alpha k^2 t}$$
 
@@ -262,7 +262,7 @@ $$dx = \left[-\frac{\beta(t)}{2}x - \beta(t)\nabla_x \log p_t(x)\right]dt + \sqr
 
 $$\mathcal{L} = \underbrace{\lambda_1 \mathcal{L}_ {\text{PDE}}}_ {\text{內部殘差}} + \underbrace{\lambda_2 \mathcal{L}_ {\text{BC}}}_ {\text{邊界條件}} + \underbrace{\lambda_3 \mathcal{L}_ {\text{data}}}_ {\text{量測數據}}$$
 
-$$\mathcal{L}_ {\text{PDE}} = \frac{1}{N}\sum_{i=1}^N \left|\mathcal{N}[u_\theta](x_i,t_i)\right|^2$$
+$$\mathcal{L}_ {\text{PDE}} = \frac{1}{N}\sum_{i=1}^N \left|\mathcal{N}[u_\theta]{}(x_i,t_i)\right|^2$$
 
 $\mathcal{N}[\cdot]$ 是 PDE 算子（例如 $\partial_t u - \alpha \nabla^2 u$），利用自動微分計算偏導數。
 
