@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" width="820" height="460" font-family="system-ui,sans-serif">
+<rect width="820" height="460" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="436.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">拿錯密碼本，平均每個字多花 0.875 個位元</text>
+<text x="110" y="80" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">符號</text>
+<text x="230" y="80" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">真的機率</text>
+<text x="400" y="80" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">用對的碼</text>
+<text x="600" y="80" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">用錯的碼</text>
+<text x="110" y="128" text-anchor="middle" font-size="20" font-weight="700" fill="#0b0b0b">A</text>
+<text x="230" y="128" text-anchor="middle" font-size="18" font-weight="400" fill="#0b0b0b">1/2</text>
+<rect x="352.0" y="106.0" width="30.0" height="32.0" fill="#1baf7a" fill-opacity="0.85" rx="4"/>
+<text x="367" y="128" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">0</text>
+<rect x="552.0" y="106.0" width="30.0" height="32.0" fill="#d94040" fill-opacity="0.85" rx="4"/>
+<text x="567" y="128" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<rect x="586.0" y="106.0" width="30.0" height="32.0" fill="#d94040" fill-opacity="0.85" rx="4"/>
+<text x="601" y="128" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<rect x="620.0" y="106.0" width="30.0" height="32.0" fill="#d94040" fill-opacity="0.85" rx="4"/>
+<text x="635" y="128" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<text x="110" y="180" text-anchor="middle" font-size="20" font-weight="700" fill="#0b0b0b">B</text>
+<text x="230" y="180" text-anchor="middle" font-size="18" font-weight="400" fill="#0b0b0b">1/4</text>
+<rect x="352.0" y="158.0" width="30.0" height="32.0" fill="#1baf7a" fill-opacity="0.85" rx="4"/>
+<text x="367" y="180" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<rect x="386.0" y="158.0" width="30.0" height="32.0" fill="#1baf7a" fill-opacity="0.85" rx="4"/>
+<text x="401" y="180" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">0</text>
+<rect x="552.0" y="158.0" width="30.0" height="32.0" fill="#d94040" fill-opacity="0.85" rx="4"/>
+<text x="567" y="180" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<rect x="586.0" y="158.0" width="30.0" height="32.0" fill="#d94040" fill-opacity="0.85" rx="4"/>
+<text x="601" y="180" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<rect x="620.0" y="158.0" width="30.0" height="32.0" fill="#d94040" fill-opacity="0.85" rx="4"/>
+<text x="635" y="180" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">0</text>
+<text x="110" y="232" text-anchor="middle" font-size="20" font-weight="700" fill="#0b0b0b">C</text>
+<text x="230" y="232" text-anchor="middle" font-size="18" font-weight="400" fill="#0b0b0b">1/8</text>
+<rect x="352.0" y="210.0" width="30.0" height="32.0" fill="#1baf7a" fill-opacity="0.85" rx="4"/>
+<text x="367" y="232" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<rect x="386.0" y="210.0" width="30.0" height="32.0" fill="#1baf7a" fill-opacity="0.85" rx="4"/>
+<text x="401" y="232" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<rect x="420.0" y="210.0" width="30.0" height="32.0" fill="#1baf7a" fill-opacity="0.85" rx="4"/>
+<text x="435" y="232" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">0</text>
+<rect x="552.0" y="210.0" width="30.0" height="32.0" fill="#d94040" fill-opacity="0.85" rx="4"/>
+<text x="567" y="232" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<rect x="586.0" y="210.0" width="30.0" height="32.0" fill="#d94040" fill-opacity="0.85" rx="4"/>
+<text x="601" y="232" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">0</text>
+<text x="110" y="284" text-anchor="middle" font-size="20" font-weight="700" fill="#0b0b0b">D</text>
+<text x="230" y="284" text-anchor="middle" font-size="18" font-weight="400" fill="#0b0b0b">1/8</text>
+<rect x="352.0" y="262.0" width="30.0" height="32.0" fill="#1baf7a" fill-opacity="0.85" rx="4"/>
+<text x="367" y="284" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<rect x="386.0" y="262.0" width="30.0" height="32.0" fill="#1baf7a" fill-opacity="0.85" rx="4"/>
+<text x="401" y="284" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<rect x="420.0" y="262.0" width="30.0" height="32.0" fill="#1baf7a" fill-opacity="0.85" rx="4"/>
+<text x="435" y="284" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<rect x="552.0" y="262.0" width="30.0" height="32.0" fill="#d94040" fill-opacity="0.85" rx="4"/>
+<text x="567" y="284" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">0</text>
+<text x="400" y="346" text-anchor="middle" font-size="20" font-weight="700" fill="#1baf7a">平均 1.75</text>
+<text x="600" y="346" text-anchor="middle" font-size="20" font-weight="700" fill="#d94040">平均 2.625</text>
+<text x="410" y="392" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">錯的碼以為 D 最常見，把最短的碼給了它</text>
+<text x="410" y="424" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">1.75 是熵，2.625 是交叉熵，相差的 0.875 就是 KL 散度</text>
+</g>
+</svg>

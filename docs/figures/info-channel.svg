@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 496" width="820" height="496" font-family="system-ui,sans-serif">
+<rect width="820" height="496" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="472.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">多傳幾次會變準，但越來越慢；Shannon 說不必這樣</text>
+<rect x="110" y="60" width="480" height="320" fill="white" stroke="#d0d0d0"/>
+<rect x="110.0" y="60.0" width="242.7" height="320.0" fill="#1baf7a" fill-opacity="0.12" rx="0"/>
+<line x1="110.0" y1="95.6" x2="590.0" y2="95.6" stroke="#e5e5e5" stroke-width="1"/>
+<text x="102" y="100.55555555555554" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10%</text>
+<line x1="110.0" y1="214.1" x2="590.0" y2="214.1" stroke="#e5e5e5" stroke-width="1"/>
+<text x="102" y="219.07407407407408" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">1%</text>
+<line x1="110.0" y1="332.6" x2="590.0" y2="332.6" stroke="#e5e5e5" stroke-width="1"/>
+<text x="102" y="337.5925925925926" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">0.1%</text>
+<text x="110.0" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="201.42857142857142" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0.2</text>
+<text x="292.85714285714283" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0.4</text>
+<text x="384.2857142857143" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0.6</text>
+<text x="475.71428571428567" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0.8</text>
+<text x="567.1428571428571" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="2.4" opacity="1" points="567.1,95.6 262.4,161.1 201.4,222.1 175.3,280.9 160.8,338.5"/>
+<circle cx="567.1" cy="95.6" r="7" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="559.1428571428571" y="121.55555555555554" text-anchor="end" font-size="15" font-weight="700" fill="#eb6834">傳 1 次</text>
+<circle cx="262.4" cy="161.1" r="7" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="274.3809523809524" y="179.077566655737" text-anchor="start" font-size="15" font-weight="700" fill="#eb6834">傳 3 次</text>
+<circle cx="201.4" cy="222.1" r="7" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="213.42857142857142" y="240.07718344567076" text-anchor="start" font-size="15" font-weight="700" fill="#eb6834">傳 5 次</text>
+<circle cx="175.3" cy="280.9" r="7" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="187.30612244897958" y="298.9369640314736" text-anchor="start" font-size="15" font-weight="700" fill="#eb6834">傳 7 次</text>
+<circle cx="160.8" cy="338.5" r="7" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="172.79365079365078" y="356.53763456079093" text-anchor="start" font-size="15" font-weight="700" fill="#eb6834">傳 9 次</text>
+<line x1="352.7" y1="60.0" x2="352.7" y2="380.0" stroke="#1baf7a" stroke-width="3" stroke-dasharray="6 5"/>
+<text x="362.74285714285713" y="324.5925925925926" text-anchor="start" font-size="17" font-weight="700" fill="#1baf7a">容量 0.531</text>
+<text x="610" y="110" text-anchor="start" font-size="15" font-weight="700" fill="#0b0b0b">綠色區域：</text>
+<text x="610" y="136" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">錯誤率可以</text>
+<text x="610" y="160" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">要多低有多低，</text>
+<text x="610" y="184" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">速度不必降到 0</text>
+<text x="410" y="434" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸：每傳一次平均送出幾 bit；縱軸：猜錯的機率</text>
+<text x="410" y="460" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">每次傳有一成機率出錯；代價是要用很長的碼，一次編很多個位元</text>
+</g>
+</svg>

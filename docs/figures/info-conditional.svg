@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 432" width="820" height="432" font-family="system-ui,sans-serif">
+<rect width="820" height="432" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="408.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">看了天空，平均更好猜；但看到陰天，反而更難猜</text>
+<text x="270" y="94" text-anchor="end" font-size="17" font-weight="700" fill="#0b0b0b">還沒看天空</text>
+<text x="270" y="116" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">下雨 14%</text>
+<rect x="290.0" y="78.0" width="233.6" height="40.0" fill="#6f6d68" fill-opacity="0.85" rx="4"/>
+<text x="533.6" y="105" text-anchor="start" font-size="18" font-weight="700" fill="#0b0b0b">0.584</text>
+<text x="270" y="166" text-anchor="end" font-size="17" font-weight="700" fill="#0b0b0b">看到晴天（八成）</text>
+<text x="270" y="188" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">下雨 5%</text>
+<rect x="290.0" y="150.0" width="114.4" height="40.0" fill="#1baf7a" fill-opacity="0.85" rx="4"/>
+<text x="414.4" y="177" text-anchor="start" font-size="18" font-weight="700" fill="#0b0b0b">0.286</text>
+<text x="270" y="238" text-anchor="end" font-size="17" font-weight="700" fill="#0b0b0b">看到陰天（兩成）</text>
+<text x="270" y="260" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">下雨 50%</text>
+<rect x="290.0" y="222.0" width="400.0" height="40.0" fill="#d94040" fill-opacity="0.85" rx="4"/>
+<text x="700" y="249" text-anchor="start" font-size="18" font-weight="700" fill="#0b0b0b">1</text>
+<text x="270" y="310" text-anchor="end" font-size="17" font-weight="700" fill="#0b0b0b">看了之後，平均</text>
+<text x="270" y="332" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">0.8 × 0.286 + 0.2 × 1</text>
+<rect x="290.0" y="294.0" width="171.6" height="40.0" fill="#2a78d6" fill-opacity="0.85" rx="4"/>
+<text x="451.6" y="321" text-anchor="end" font-size="18" font-weight="700" fill="#fff">0.429</text>
+<line x1="523.6" y1="70.0" x2="523.6" y2="350.0" stroke="#6f6d68" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="410" y="396" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">數字是「會不會下雨」還剩幾 bit 的不確定；虛線是原來的</text>
+</g>
+</svg>
