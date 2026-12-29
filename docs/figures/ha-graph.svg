@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 772" width="820" height="772" font-family="system-ui,sans-serif">
+<rect width="820" height="772" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="350.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">圖上的「頻率」：鄰居之間差多少</text>
+<line x1="54.0" y1="128.0" x2="54.0" y2="212.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="54.0" y1="128.0" x2="98.0" y2="120.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="54.0" y1="128.0" x2="130.0" y2="170.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="54.0" y1="212.0" x2="98.0" y2="120.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="54.0" y1="212.0" x2="130.0" y2="170.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="98.0" y1="120.0" x2="130.0" y2="170.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="182.0" y1="170.0" x2="214.0" y2="120.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="182.0" y1="170.0" x2="258.0" y2="128.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="182.0" y1="170.0" x2="258.0" y2="212.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="214.0" y1="120.0" x2="258.0" y2="128.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="214.0" y1="120.0" x2="258.0" y2="212.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="258.0" y1="128.0" x2="258.0" y2="212.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="130.0" y1="170.0" x2="182.0" y2="170.0" stroke="#b9c0ca" stroke-width="2"/>
+<circle cx="54.0" cy="128.0" r="15" fill="#fff" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="54" cy="128" r="15" fill="#2a78d6" fill-opacity="0.95"/>
+<text x="54" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">+</text>
+<circle cx="54.0" cy="212.0" r="15" fill="#fff" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="54" cy="212" r="15" fill="#2a78d6" fill-opacity="0.95"/>
+<text x="54" y="218" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">+</text>
+<circle cx="98.0" cy="120.0" r="15" fill="#fff" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="98" cy="120" r="15" fill="#2a78d6" fill-opacity="0.95"/>
+<text x="98" y="126" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">+</text>
+<circle cx="130.0" cy="170.0" r="15" fill="#fff" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="130" cy="170" r="15" fill="#2a78d6" fill-opacity="0.95"/>
+<text x="130" y="176" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">+</text>
+<circle cx="182.0" cy="170.0" r="15" fill="#fff" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="182" cy="170" r="15" fill="#2a78d6" fill-opacity="0.95"/>
+<text x="182" y="176" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">+</text>
+<circle cx="214.0" cy="120.0" r="15" fill="#fff" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="214" cy="120" r="15" fill="#2a78d6" fill-opacity="0.95"/>
+<text x="214" y="126" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">+</text>
+<circle cx="258.0" cy="128.0" r="15" fill="#fff" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="258" cy="128" r="15" fill="#2a78d6" fill-opacity="0.95"/>
+<text x="258" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">+</text>
+<circle cx="258.0" cy="212.0" r="15" fill="#fff" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="258" cy="212" r="15" fill="#2a78d6" fill-opacity="0.95"/>
+<text x="258" y="218" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">+</text>
+<text x="156" y="84" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">最低頻：0</text>
+<text x="156" y="256" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">每個點都一樣</text>
+<line x1="312.0" y1="128.0" x2="312.0" y2="212.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="312.0" y1="128.0" x2="356.0" y2="120.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="312.0" y1="128.0" x2="388.0" y2="170.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="312.0" y1="212.0" x2="356.0" y2="120.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="312.0" y1="212.0" x2="388.0" y2="170.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="356.0" y1="120.0" x2="388.0" y2="170.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="440.0" y1="170.0" x2="472.0" y2="120.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="440.0" y1="170.0" x2="516.0" y2="128.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="440.0" y1="170.0" x2="516.0" y2="212.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="472.0" y1="120.0" x2="516.0" y2="128.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="472.0" y1="120.0" x2="516.0" y2="212.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="516.0" y1="128.0" x2="516.0" y2="212.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="388.0" y1="170.0" x2="440.0" y2="170.0" stroke="#b9c0ca" stroke-width="2"/>
+<circle cx="312.0" cy="128.0" r="15" fill="#fff" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="312" cy="128" r="15" fill="#2a78d6" fill-opacity="0.95"/>
+<text x="312" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">+</text>
+<circle cx="312.0" cy="212.0" r="15" fill="#fff" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="312" cy="212" r="15" fill="#2a78d6" fill-opacity="0.95"/>
+<text x="312" y="218" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">+</text>
+<circle cx="356.0" cy="120.0" r="15" fill="#fff" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="356" cy="120" r="15" fill="#2a78d6" fill-opacity="0.95"/>
+<text x="356" y="126" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">+</text>
+<circle cx="388.0" cy="170.0" r="15" fill="#fff" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="388" cy="170" r="15" fill="#2a78d6" fill-opacity="0.67"/>
+<text x="388" y="176" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">+</text>
+<circle cx="440.0" cy="170.0" r="15" fill="#fff" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="440" cy="170" r="15" fill="#eb6834" fill-opacity="0.67"/>
+<text x="440" y="176" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">−</text>
+<circle cx="472.0" cy="120.0" r="15" fill="#fff" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="472" cy="120" r="15" fill="#eb6834" fill-opacity="0.95"/>
+<text x="472" y="126" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">−</text>
+<circle cx="516.0" cy="128.0" r="15" fill="#fff" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="516" cy="128" r="15" fill="#eb6834" fill-opacity="0.95"/>
+<text x="516" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">−</text>
+<circle cx="516.0" cy="212.0" r="15" fill="#fff" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="516" cy="212" r="15" fill="#eb6834" fill-opacity="0.95"/>
+<text x="516" y="218" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">−</text>
+<text x="414" y="84" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">低頻：0.35</text>
+<text x="414" y="256" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">1 條線兩端相反</text>
+<line x1="570.0" y1="128.0" x2="570.0" y2="212.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="570.0" y1="128.0" x2="614.0" y2="120.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="570.0" y1="128.0" x2="646.0" y2="170.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="570.0" y1="212.0" x2="614.0" y2="120.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="570.0" y1="212.0" x2="646.0" y2="170.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="614.0" y1="120.0" x2="646.0" y2="170.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="698.0" y1="170.0" x2="730.0" y2="120.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="698.0" y1="170.0" x2="774.0" y2="128.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="698.0" y1="170.0" x2="774.0" y2="212.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="730.0" y1="120.0" x2="774.0" y2="128.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="730.0" y1="120.0" x2="774.0" y2="212.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="774.0" y1="128.0" x2="774.0" y2="212.0" stroke="#b9c0ca" stroke-width="2"/>
+<line x1="646.0" y1="170.0" x2="698.0" y2="170.0" stroke="#b9c0ca" stroke-width="2"/>
+<circle cx="570.0" cy="128.0" r="15" fill="#fff" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="570" cy="128" r="15" fill="#2a78d6" fill-opacity="0.32"/>
+<text x="570" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">+</text>
+<circle cx="570.0" cy="212.0" r="15" fill="#fff" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="570" cy="212" r="15" fill="#2a78d6" fill-opacity="0.32"/>
+<text x="570" y="218" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">+</text>
+<circle cx="614.0" cy="120.0" r="15" fill="#fff" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="614" cy="120" r="15" fill="#2a78d6" fill-opacity="0.32"/>
+<text x="614" y="126" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">+</text>
+<circle cx="646.0" cy="170.0" r="15" fill="#fff" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="646" cy="170" r="15" fill="#eb6834" fill-opacity="0.95"/>
+<text x="646" y="176" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">−</text>
+<circle cx="698.0" cy="170.0" r="15" fill="#fff" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="698" cy="170" r="15" fill="#2a78d6" fill-opacity="0.95"/>
+<text x="698" y="176" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">+</text>
+<circle cx="730.0" cy="120.0" r="15" fill="#fff" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="730" cy="120" r="15" fill="#eb6834" fill-opacity="0.32"/>
+<text x="730" y="126" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">−</text>
+<circle cx="774.0" cy="128.0" r="15" fill="#fff" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="774" cy="128" r="15" fill="#eb6834" fill-opacity="0.32"/>
+<text x="774" y="134" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">−</text>
+<circle cx="774.0" cy="212.0" r="15" fill="#fff" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="774" cy="212" r="15" fill="#eb6834" fill-opacity="0.32"/>
+<text x="774" y="218" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">−</text>
+<text x="672" y="84" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">最高頻：5.65</text>
+<text x="672" y="256" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">7 條線兩端相反</text>
+<text x="410" y="312" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">8 個人分兩群，共 13 條線，兩群之間只有一條。藍正、橘負，顏色越深數值越大</text>
+<text x="410" y="338" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">第二張不用任何標籤，就把兩群分開了</text>
+</g>
+<g transform="translate(0 -16.0)">
+<rect x="10" y="390" width="800" height="384.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="414" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">GCN 疊太多層：兩群的特徵越來越像</text>
+<rect x="90.0" y="450.0" width="424.0" height="240.0" fill="none" fill-opacity="1" rx="2" stroke="#d5d9df" stroke-width="1.5"/>
+<text x="80" y="695" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<line x1="90.0" y1="690.0" x2="514.0" y2="690.0" stroke="#eceef1" stroke-width="1"/>
+<text x="80" y="575.0" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">0.5</text>
+<line x1="90.0" y1="570.0" x2="514.0" y2="570.0" stroke="#eceef1" stroke-width="1"/>
+<text x="80" y="455" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<line x1="90.0" y1="450.0" x2="514.0" y2="450.0" stroke="#eceef1" stroke-width="1"/>
+<text x="90.0" y="712" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="196.0" y="712" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10</text>
+<text x="302.0" y="712" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">20</text>
+<text x="408.0" y="712" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">30</text>
+<text x="514.0" y="712" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">40</text>
+<path d="M90.0 450.0L100.6 462.5L111.2 471.5L121.8 480.0L132.4 487.8L143.0 494.9L153.6 501.3L164.2 507.3L174.8 512.7L185.4 517.6L196.0 522.2L206.6 526.3L217.2 530.1L227.8 533.5L238.4 536.7L249.0 539.6L259.6 542.2L270.2 544.6L280.8 546.8L291.4 548.8L302.0 550.7L312.6 552.4L323.2 553.9L333.8 555.3L344.4 556.6L355.0 557.8L365.6 558.9L376.2 559.8L386.8 560.7L397.4 561.6L408.0 562.3L418.6 563.0L429.2 563.6L439.8 564.2L450.4 564.7L461.0 565.2L471.6 565.6L482.2 566.0L492.8 566.4L503.4 566.7L514.0 567.0" fill="none" stroke="#2a78d6" stroke-width="4" stroke-linejoin="round" />
+<path d="M90.0 690.0L100.6 678.0L111.2 669.1L121.8 660.6L132.4 652.8L143.0 645.7L153.6 639.2L164.2 633.3L174.8 627.9L185.4 623.0L196.0 618.4L206.6 614.3L217.2 610.5L227.8 607.1L238.4 603.9L249.0 601.0L259.6 598.4L270.2 596.0L280.8 593.8L291.4 591.7L302.0 589.9L312.6 588.2L323.2 586.7L333.8 585.3L344.4 584.0L355.0 582.8L365.6 581.7L376.2 580.8L386.8 579.9L397.4 579.0L408.0 578.3L418.6 577.6L429.2 577.0L439.8 576.4L450.4 575.9L461.0 575.4L471.6 575.0L482.2 574.6L492.8 574.2L503.4 573.9L514.0 573.5" fill="none" stroke="#eb6834" stroke-width="4" stroke-linejoin="round" />
+<text x="540" y="490" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">第一群的平均</text>
+<text x="540" y="660" text-anchor="start" font-size="16" font-weight="700" fill="#eb6834">第二群的平均</text>
+<text x="540" y="560" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">5 層：0.81 與 0.18</text>
+<text x="540" y="586" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">40 層：0.51 與 0.49</text>
+<text x="410" y="752" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸：層數。只算「和鄰居平均」，沒有權重與非線性</text>
+</g>
+</svg>
