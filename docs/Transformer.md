@@ -973,6 +973,30 @@ $$
 
 ---
 
+## 14. 小結、標註與沒有涵蓋的內容
+
+記住五件事：
+
+1. **三種注意力是同一個運算**：Self、因果 Self 與 Cross 的差別，只在能看哪些位置，以及 K、V 從哪裡來（§1.1、§1.2）。
+2. **參數大多在 FFN**：標準設定占每層的 66.7%；LLaMA-3 8B 因為共用 KV 頭，占到 80.8%（§3，已驗證的算術）。
+3. **殘差連接不只幫助梯度**：在隨機權重的玩具模型裡，只疊注意力約 6 層，所有 token 就變得一樣；加上殘差會慢很多（§3，已驗證）。
+4. **BERT 與 GPT 主要差在遮罩**：GPT 每格的機率可以相乘成整句的機率，BERT 的不行（§9.9，已驗證）。
+5. **沒有免費的長文**：Transformer 能精確回看，但每步要讀的內容越來越多；Mamba 每步成本固定，代價是細節可能遺失（§10.4、§10.7）。
+
+**已驗證**：標「已驗證」的都是算術，或隨機權重的小型玩具模型，不是真實模型的實測；程式見各節連結。
+
+**記憶（沒有查證）**：§6 的 MoE、§7 的倍率、§8 與 §9 的模型規格和歷史、§10 的 Mamba 效能數字、§11 與 §12 的架構比較，除了該處另有標示的以外，都是憑記憶整理。
+
+**沒有涵蓋**：
+
+- 訓練或執行任何真實的 Transformer、BERT、GPT 或 Mamba。
+- 位置編碼的推導與注意力的逐步計算，見 [KV Cache 與 Attention 機制](KV-Cache.md)。
+- 分詞器的訓練細節、優化器與學習率設定、分散式訓練。
+
+**相關筆記**：[KV Cache 與 Attention 機制](KV-Cache.md)、[LLM 的記憶體](LLM-Memory.md)、[激活函數](Activation-Function.md)、[深度學習演化史](Deep-Learning-History.md)、[擴散模型](Diffusion-Model.md)、[Chain-of-Thought](Chain-of-Thought.md)。
+
+---
+
 ## 參考文獻
 
 - Vaswani, A. et al. (2017). *Attention Is All You Need*. NeurIPS.
