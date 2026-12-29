@@ -246,7 +246,7 @@ Hermite 函數構成 $L^2(\mathbb{R})$ 的完備標準正交基、以及 $\mathc
 
 ## 10. 小結與標註
 
-**已驗證（我自己寫程式算過）：**
+**已驗證（我自己寫程式算過；重算程式：[`tools/basics/hilbert.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/hilbert.py)）：**
 
 - $\mathbb{C}^5$ 20000 組隨機向量的 Cauchy–Schwarz、三角不等式、共軛對稱。
 - $\mathbb{C}^6$ 中 3 維子空間投影，2000 次：殘差正交、畢氏等式、冪等、最近性（每次另取 50 點）。

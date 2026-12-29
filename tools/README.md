@@ -126,6 +126,10 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/riemann.py` 重算 [黎曼猜想](../docs/Riemann-Hypothesis.md) 四張圖的數字：前三個零點高度的 ζ、質數計數到 10⁸ 的誤差、零點的波、Robin 比值、高度 10,000 以內 10,142 個零點的間距。需要 numpy、mpmath，約 7 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
+`python3 tools/basics/real_analysis.py`、`hilbert.py`、`brownian.py`（同一資料夾）分別重算 [實變函數](../docs/Real-Analysis.md)、[希爾伯特空間](../docs/Hilbert-Space.md)、[布朗運動](../docs/Brownian-Motion.md) 標「已驗證」的數字。需要 numpy、sympy、scipy，各約 2、3、15 秒。
+
+`python3 tools/crypto/ecc.py`、`groups.py`、`cycles.py`、`factoring.py`（同一資料夾，共用 `lib.py`）分別重算 [橢圓曲線密碼學](../docs/Elliptic-Curve-Cryptography.md)、[群論與密碼學](../docs/Group-Theory-Cryptography.md)、[判圈演算法](../docs/Cycle-Detection.md)、[整數分解演算法](../docs/Factoring-Algorithms.md) 的數字，全是小規模的例子。各約 2 到 20 秒；`groups.py` 需要 numpy，其餘只用標準庫。隨機實驗換一批樣本重做，組數比筆記少，只看是否相近；耗時沒有收。
+
 `python3 tools/basics/cot_figs.py` 重算 [Chain-of-Thought](../docs/Chain-of-Thought.md) 後來新增圖的數字：照表連查、24 點的窮舉、水池、逐步出錯與檢查、只看答案的強化學習。只用標準庫，約 1 秒，沒有用到真實的語言模型。
 
 `python3 tools/basics/harm_figs.py` 重算 [調和分析](../docs/Harmonic-Analysis.md) 後來新增六張圖的數字：FFT 的乘法次數、不確定性、混疊、圖的頻率與 GCN、DCT 壓縮、有限平面的掛谷集。需要 numpy，約 1 秒。

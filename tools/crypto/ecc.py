@@ -1,0 +1,181 @@
+"""重算 docs/Elliptic-Curve-Cryptography.md 的數字（只用標準庫，約 3 秒）。
+
+用法：python3 tools/crypto/ecc.py
+數字不符時以非 0 結束。耗時的量測（毫秒）因機器而異，沒有收進來。
+"""
+import hashlib
+from itertools import product
+from math import log, log2, pi, sqrt
+
+from lib import *
+
+rng = random.Random(1)
+
+# §1 實數上的弦：y² = x³ + 7
+(x1, y1), (x2, y2) = (-1, sqrt(6)), (2, sqrt(15))
+t = (y2 - y1) / (x2 - x1)
+x3 = t * t - x1 - x2
+y3 = t * (x1 - x3) - y1
+check("弦的斜率、P+Q、代回曲線", [t, x3, y3, y3**2 - x3**3 - 7], [0.4745, -0.7749, -2.5563, 0], 6e-5)
+
+# §2 玩具曲線的群公理
+E = Curve(17, 2, 2, (5, 1), 19)
+S = E.points()
+check("點數（含無窮遠點）", len(S), 19)
+add = {(P, Q): E.mul(P, Q) for P, Q in product(S, S)}
+true("封閉、交換律、反元素", all(v in S and v == add[Q, P] for (P, Q), v in add.items()) and all(add[P, E.inv(P)] is None for P in S))
+true("結合律 6859 組", all(add[add[P, Q], R] == add[P, add[Q, R]] for P, Q, R in product(S, S, S)))
+M = [E.pow(E.g, k) for k in range(20)]
+true("G 生成全部 19 個元素", set(M[:19]) == set(S) and M[19] is None)
+
+# §3 倍點再加點、secp256k1
+true("13G 的中間結果", [M[1], M[3], M[6], M[13]] == [(5, 1), (10, 6), (16, 13), (16, 4)])
+P256 = 2**256 - 2**32 - 977
+N = 0xFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFEBAAEDCE6AF48A03BBFD25E8CD0364141
+K = Curve(P256, 0, 7, (0x79BE667EF9DCBBAC55A06295CE870B07029BFCDB2DCE28D959F2815B16F81798,
+                       0x483ADA7726A3C4655DA4FBFC0E1108A8FD17B448A68554199C47D08FFB10D4B8), N)
+kG = lambda k: K.pow(K.g, k)
+true("secp256k1 的階是質數、N·G 是單位元", is_prime(N) and is_prime(P256) and kG(N) is None)
+near("256 位元的 k：倍點加加點的平均次數", sum(256 + rng.getrandbits(256).bit_count() for _ in range(2000)) / 2000, 378, 0.03)
+
+# §4 大步小步法
+check("√階、階的一半", [isqrt(n) for n in (10627, 255149, 15964423)] + [n // 2 for n in (10627, 255149, 15964423)],
+      [103, 505, 3995, 5313, 127574, 7982211])
+near("BSGS 平均步數除以 √階", sum(bsgs(E, E.g, M[k], 19)[1] for k in range(19)) / 19 / sqrt(19), 1.7, 0.15)
+check("模 29：小步表", [pow(2, j, 29) for j in range(6)], [1, 2, 4, 8, 16, 3])
+check("模 29：大步", [22 * pow(2, -6 * i, 29) % 29 for i in range(5)], [22, 23, 28, 24, 4])
+check("2^26 模 29", pow(2, 26, 29), 22)
+true("玩具曲線的小步表", M[:5] == [None, (5, 1), (6, 3), (10, 6), (3, 1)])
+back = E.inv(M[5])
+true("玩具曲線的大步", [(16, 4), E.mul((16, 4), back), E.mul(E.mul((16, 4), back), back)] == [(16, 4), (13, 7), (10, 6)])
+true("19 個 k 都解對", all(bsgs(E, E.g, M[k], 19)[0] == k for k in range(19)))
+
+# 時間換記憶體：期望總步數是 t + N/(2t)；12 次平均的相對標準誤約 17%
+big = 2**32
+table = {2**8: 7488204, 2**10: 2449975, 2**12: 453921, 2**14: 146079, 2**16: 98854}
+near("筆記的量測與公式的比", [v / (t + big / (2 * t)) for t, v in table.items()], [1] * 5, 0.35)
+p = big + 15
+true("2^32 後的第一個質數", is_prime(p) and not any(is_prime(q) for q in range(big + 1, p)))
+G = Mod(p, primitive_root(p), p - 1)
+got = []
+for t in (2**14, 2**16):
+    xs = [rng.randrange(p - 1) for _ in range(12)]
+    res = [bsgs(G, G.g, pow(G.g, x, p), p - 1, t) for x in xs]
+    true(f"表大小 {t}：12 次都解對", [r[0] for r in res] == xs)
+    got.append(sum(r[1] for r in res) / 12)
+near("表大小 2^14、2^16 的平均步數", got, [146079, 98854], 0.4)
+
+# §4.2 rho 的小例子：起點只要指數對得上就行，把所有起點找一遍
+G = Mod(426737, 144375, 179)
+h = 310353
+true("g 的階是 179、h = g^144", pow(G.g, 179, G.p) == 1 and pow(G.g, 144, G.p) == h)
+step = walk3(G, G.g, h, 179)
+
+
+def path(a, b):
+    out = [(pow(G.g, a, G.p) * pow(h, b, G.p) % G.p, a, b)]
+    for _ in range(21):
+        out.append(step(out[-1]))
+    return out
+
+
+hits = [w for a in range(179) for b in range(179)
+        for w in [path(a, b)] if w[7][1:] == (145, 51) and w[21][1:] == (48, 38)]
+true("存在筆記那條路：第 7 與第 21 步同值，前 21 個都不同",
+     any(w[7][0] == w[21][0] and len({v[0] for v in w[:21]}) == 21 for w in hits))
+check("解出 x", (48 - 145) * pow(51 - 38, -1, 179) % 179, 144)
+
+
+def first_repeat(q, runs):
+    G = subgroup(q, rng)
+    total = 0
+    for _ in range(runs):
+        step = walk3(G, G.g, pow(G.g, rng.randrange(1, q), G.p), q)
+        a, b = rng.randrange(q), rng.randrange(q)
+        s = (pow(G.g, a, G.p), a, 0)
+        seen = set()
+        while s[0] not in seen:
+            seen.add(s[0])
+            s = step(s)
+        total += len(seen)
+    return total / runs / sqrt(q)
+
+
+near("第一次重複前的步數（除以 √q）", [first_repeat(43049, 300), first_repeat(936487, 300), first_repeat(8987653, 100)], [1.55, 1.55, 1.70], 0.2)
+rows = []
+for q in (857137, 16589411):
+    G = subgroup(q, rng)
+    r = b = 0
+    for _ in range(30):
+        x = rng.randrange(1, q)
+        h = pow(G.g, x, G.p)
+        (u, n1), (v, n2) = rho(G, G.g, h, q, rng), bsgs(G, G.g, h, q)
+        assert u == v == x
+        r, b = r + 3 * n1 / 30, b + n2 / 30
+    rows += [r / sqrt(q), b / sqrt(q)]
+near("rho、BSGS 的步數除以 √q（20、24 位元）", rows, [4.4, 1.5, 2.8, 1.6], 0.65)
+
+# §5 ECDH、ECDSA、重複使用 nonce
+a, b = rng.randrange(1, N), rng.randrange(1, N)
+A, B = kG(a), kG(b)
+true("ECDH 兩邊相同、(a+b)G = aG+bG", K.pow(B, a) == K.pow(A, b) and kG((a + b) % N) == K.mul(A, B))
+H = lambda m: int.from_bytes(hashlib.sha256(m).digest(), "big")
+
+
+def sign(m, d, k):
+    r = kG(k)[0] % N
+    return r, pow(k, -1, N) * (H(m) + r * d) % N
+
+
+def verify(m, sig, Q):
+    r, s = sig
+    w = pow(s, -1, N)
+    R = K.mul(kG(H(m) * w % N), K.pow(Q, r * w % N))
+    return R is not None and R[0] % N == r
+
+
+k = rng.randrange(1, N)
+(r, s1), (_, s2) = sign(b"one", a, k), sign(b"two", a, k)
+true("簽章通過、換訊息被拒", verify(b"one", (r, s1), A) and not verify(b"two", (r, s1), A))
+kk = (H(b"one") - H(b"two")) * pow(s1 - s2, -1, N) % N
+check("同一個 nonce：還原的私鑰與真的相差", (s1 * kk - H(b"one")) * pow(r, -1, N) % N - a, 0)
+
+# §6 安全強度的算術
+year = 365.25 * 86400
+near("2^128、每秒 10^9／10^12／10^18 次要幾年", [2**128] + [2**128 / v / year for v in (1e9, 1e12, 1e18)], [3.4e38, 1.1e22, 1.1e19, 1.1e13], 0.03)
+nfs = lambda bits: (64 / 9 * bits * log(2))**(1 / 3) * log(bits * log(2))**(2 / 3) / log(2)
+check("數域篩的粗估（位元）", [round(nfs(b)) for b in (1024, 2048, 3072)], [87, 117, 139])
+
+# §6.1 光滑數
+check("最大質因數", [max(factor(n)) for n in (12, 100, 105, 91, 97)], [3, 5, 7, 13, 97])
+check("7-光滑的個數：到 100、到 10000", [sum(smooth(n, (2, 3, 5, 7)) is not None for n in range(1, m + 1)) for m in (100, 10000)], [46, 338])
+check("1649", [41**2 % 1649, 42**2 % 1649, 43**2 % 1649, 41 * 43 % 1649, gcd(114 - 80, 1649), gcd(114 + 80, 1649)], [32, 115, 200, 114, 17, 97])
+
+# §6.2 看起來隨機，不等於沒有結構
+Q31 = 2**31 - 1
+C = Curve(Q31, 0, 7)
+g = C.random_point(rng)
+c, low = None, 0
+for _ in range(20000):
+    c = C.mul(c, g)
+    low += c[0] < Q31 // 2
+n = (2**30 + 3) * (2**31 - 1)
+lowR = sum(pow(m, 65537, n) < n // 2 for m in range(2, 20002))
+near("落在下半區的比例：kG、m^e", [low / 20000, lowR / 20000], [0.4962, 0.5034], 0.04)
+frac = []
+for B, T in ((100, 60000), (1000, 20000), (10000, 4000)):
+    base = [q for q in SMALL if q < B]
+    frac.append(sum(smooth(rng.randrange(2**29, 2**30), base) is not None for _ in range(T)) / T)
+near("2^30 附近的光滑比例：B=100、1000、10000", frac, [0.0016, 0.0445, 0.1937], 0.35)
+check("u = ln x / ln B", [30 * log(2) / log(B) for B in (30, 100, 1000, 10000)], [6.11, 4.52, 3.01, 2.26], 0.01)
+pts = [(x, y) for x in range(1, 3000) for y in [pow(x**3 + 7, (Q31 + 1) // 4, Q31)] if (y * y - x**3 - 7) % Q31 == 0]
+check("x 小於 3000 的點數", len(pts), 1528)
+hit = 0
+for _ in range(20000):
+    s = C.mul(rng.choice(pts), rng.choice(pts))
+    hit += s is not None and s[0] < 3000
+check("兩個小點相加仍小的次數", hit, 0, 1)
+near("隨機的期望", 3000 / Q31, 1.4e-6, 0.01)
+p, q = 3571, 2999
+true("n = 3571×2999：x^17 由兩邊決定", all(pow(x, 17, p * q) == crt((p, q), (pow(x, 17, p), pow(x, 17, q))) for x in range(0, p * q, 997)))
+done()

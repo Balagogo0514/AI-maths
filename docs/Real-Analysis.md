@@ -265,7 +265,7 @@ $$
 
 > 測度量集合的大小，積分把高度與大小相乘加總，收斂定理說明在什麼條件下，取極限不會漏掉面積。
 
-**已驗證（我用程式計算的例子，不是定理的證明）：**
+**已驗證（我用程式計算的例子，不是定理的證明；重算程式：[`tools/basics/real_analysis.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/real_analysis.py)）：**
 
 - 有理數覆蓋的總長、Cantor 集與胖 Cantor 集各步的總長、Dirichlet 的兩種 Riemann 和、Thomae 的上和。
 - $x^2$ 的兩種切法、三個函數列的積分、尖刺控制函數的下界。

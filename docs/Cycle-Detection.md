@@ -2,7 +2,7 @@
 
 一個數列如果每一項只由前一項決定，在有限的範圍裡遲早會繞圈。這篇比較 Floyd、Brent、Gosper、Nivasch 與特徵點五種「發現繞圈」的方法，以及它們怎麼用在 Pollard rho。
 
-> 標示「（已驗證）」者，是我用程式算過的結果，只檢查具體例子，不是證明；「搜尋」只讀了結果摘要，未開全文；「記憶」為依印象整理、尚未核對。
+> 標示「（已驗證）」者，是我用程式算過的結果，只檢查具體例子，不是證明；「搜尋」只讀了結果摘要，未開全文；「記憶」為依印象整理、尚未核對。重算程式：[`tools/crypto/cycles.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/crypto/cycles.py)（不含耗時；隨機實驗換新樣本，只看是否相近）。
 >
 > 本篇由[群論與密碼學](Group-Theory-Cryptography.md) 的 §6 拆出，**小節編號不變**，圖裡寫的「§6.x」也照舊。§0 到 §6.3、§6.34、§6.35 在[群論與密碼學](Group-Theory-Cryptography.md)；§6.4 到 §6.14、§6.21 在[整數分解演算法](Factoring-Algorithms.md)；§6.22 到 §6.33 在[量子演算法與後量子密碼](Quantum-Algorithms.md)。
 
