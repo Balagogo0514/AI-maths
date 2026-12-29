@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 692" width="820" height="692" font-family="system-ui,sans-serif">
+<rect width="820" height="692" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="412.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">把 0.1 一直乘下去，電腦在第 324 次放棄</text>
+<rect x="100" y="60" width="470" height="290" fill="white" stroke="#d0d0d0"/>
+<line x1="100.0" y1="73.2" x2="570.0" y2="73.2" stroke="#999" stroke-width="1"/>
+<text x="100.0" y="372" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="252.28" y="372" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">324</text>
+<text x="570.0" y="372" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1000</text>
+<line x1="100.0" y1="73.2" x2="570.0" y2="73.2" stroke="#eee" stroke-width="1.2"/>
+<text x="92" y="78.18181818181819" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<line x1="100.0" y1="152.3" x2="570.0" y2="152.3" stroke="#eee" stroke-width="1.2"/>
+<text x="92" y="157.27272727272728" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10⁻³⁰⁰</text>
+<line x1="100.0" y1="231.4" x2="570.0" y2="231.4" stroke="#eee" stroke-width="1.2"/>
+<text x="92" y="236.36363636363637" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10⁻⁶⁰⁰</text>
+<line x1="100.0" y1="336.8" x2="570.0" y2="336.8" stroke="#eee" stroke-width="1.2"/>
+<text x="92" y="341.8181818181818" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10⁻¹⁰⁰⁰</text>
+<rect x="252.3" y="60" width="317.7" height="290" fill="#d94040" fill-opacity=".07"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="7" opacity="1" points="100.0,73.2 570.0,336.8"/>
+<polyline fill="none" stroke="#d94040" stroke-width="3" opacity="1" points="100.0,73.2 251.8,158.3"/>
+<text x="410.2" y="100" text-anchor="middle" font-size="16" font-weight="700" fill="#d94040">直接乘：已經變成 0</text>
+<rect x="600.0" y="138.0" width="14.0" height="14.0" fill="#2a78d6" fill-opacity="0.9" rx="3"/>
+<text x="620" y="150" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">對數相加</text>
+<rect x="600.0" y="172.0" width="14.0" height="14.0" fill="#d94040" fill-opacity="0.9" rx="3"/>
+<text x="620" y="184" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">直接連乘</text>
+<text x="600" y="246" text-anchor="start" font-size="15" font-weight="400" fill="#6f6d68">乘 1,000 次：</text>
+<text x="600" y="272" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">直接乘得 0</text>
+<text x="600" y="298" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">對數得 −2302.585</text>
+<text x="410" y="400" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸是乘了幾次，縱軸是真正的大小</text>
+</g>
+<g transform="translate(0 -4.0)">
+<rect x="10" y="440" width="800" height="242.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="464" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">兩個太小的數相加，先提出大的那個</text>
+<rect x="70.0" y="510.0" width="680.0" height="46.0" fill="#d94040" fill-opacity="0.1" rx="8"/>
+<text x="90" y="539" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">直接算</text>
+<text x="200" y="539" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">e⁻¹⁰⁰⁰ + e⁻¹⁰⁰¹ → 0 + 0 → ln 0，壞掉</text>
+<rect x="70.0" y="570.0" width="680.0" height="46.0" fill="#1baf7a" fill-opacity="0.1" rx="8"/>
+<text x="90" y="599" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">先提出來</text>
+<text x="200" y="599" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">−1000 + ln(1 + e⁻¹) = −999.687</text>
+<text x="410" y="660" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">電腦能存的最小數有限：e 的 −746 次方就已經變成 0</text>
+</g>
+</svg>
