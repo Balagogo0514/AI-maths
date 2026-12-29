@@ -2396,7 +2396,8 @@ Bronstein 等人提出的**幾何深度學習**（Geometric Deep Learning）用�
 
 ## 31. 相關筆記與沒有涵蓋的內容
 
-- [群論與密碼學](Group-Theory-Cryptography.md)：離散對數、Pohlig–Hellman、Shor
+- [群論與密碼學](Group-Theory-Cryptography.md)：離散對數、Pohlig–Hellman
+- [量子演算法與後量子密碼](Quantum-Algorithms.md)：Shor 演算法
 - [橢圓曲線加密](Elliptic-Curve-Cryptography.md)：另一種有限交換群
 - [組合數學](Combinatorics.md)：排列組合與計數
 - [調和分析](Harmonic-Analysis.md)：球諧函數與傅立葉變換

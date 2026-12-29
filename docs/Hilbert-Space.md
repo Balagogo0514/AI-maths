@@ -192,7 +192,7 @@ $$
 - $F^\dagger F-I$ 的最大元素是 $5.0\times10^{-15}$；
 - 隨機複向量 $u,v$： $\langle Fu,Fv\rangle-\langle u,v\rangle$ 的大小是 $1.6\times10^{-13}$，長度差為 0。
 
-所以「傅立葉變換不改變能量」就是 Parseval，也就是 DFT 在希爾伯特空間裡做的是一次旋轉。量子版本 QFT 同理，量子計算中的每一步演化也是酉的，見 [`Group-Theory-Cryptography.md` §6.27](Group-Theory-Cryptography.md#627-shor-演算法與量子傅立葉變換的關係)。
+所以「傅立葉變換不改變能量」就是 Parseval，也就是 DFT 在希爾伯特空間裡做的是一次旋轉。量子版本 QFT 同理，量子計算中的每一步演化也是酉的，見 [`Quantum-Algorithms.md` §6.27](Quantum-Algorithms.md#627-shor-演算法與量子傅立葉變換的關係)。
 
 ### 7.1 傅立葉變換： $L^2(\mathbb{R})$ 上的酉算子
 
@@ -235,7 +235,7 @@ Hermite 函數構成 $L^2(\mathbb{R})$ 的完備標準正交基、以及 $\mathc
 | [`Matrix.md` §3](Matrix.md#3-內積的數學定義與幾何意義) | 有限維內積的定義與幾何，是本筆記 §1、§3 的特例 |
 | [`SVD.md` §4](SVD.md#4-低秩近似eckart-young-定理) | 低秩近似（Eckart–Young）是「投影到最佳子空間」；SVD 的奇異向量是正交基 |
 | [`Riemann-Hypothesis.md` §14](Riemann-Hypothesis.md#14-應用與條件結果) | Hilbert–Pólya 想法把零點看成某個算子的特徵值；本筆記沒有涵蓋算子的譜 |
-| [`Group-Theory-Cryptography.md` §6.27](Group-Theory-Cryptography.md#627-shor-演算法與量子傅立葉變換的關係) | QFT 是酉算子（本筆記 §7） |
+| [`Quantum-Algorithms.md` §6.27](Quantum-Algorithms.md#627-shor-演算法與量子傅立葉變換的關係) | QFT 是酉算子（本筆記 §7） |
 
 ## 9. 常見誤解
 
