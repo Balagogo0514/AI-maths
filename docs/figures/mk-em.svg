@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 760" width="820" height="760" font-family="system-ui,sans-serif">
+<rect width="820" height="760" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="398.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">Baum–Welch：一輪一輪變好，但起點不能亂設</text>
+<rect x="100.0" y="66.0" width="420.0" height="270.0" fill="none" fill-opacity="1" rx="2" stroke="#d5d9df" stroke-width="1.5"/>
+<line x1="100.0" y1="336.0" x2="520.0" y2="336.0" stroke="#eceef1" stroke-width="1"/>
+<text x="92" y="341.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">-2000</text>
+<line x1="100.0" y1="213.3" x2="520.0" y2="213.3" stroke="#eceef1" stroke-width="1"/>
+<text x="92" y="218.27272727272725" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">-1900</text>
+<line x1="100.0" y1="90.5" x2="520.0" y2="90.5" stroke="#eceef1" stroke-width="1"/>
+<text x="92" y="95.54545454545453" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">-1800</text>
+<text x="100.0" y="356" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<text x="240.0" y="356" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">20</text>
+<text x="380.0" y="356" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">40</text>
+<text x="520.0" y="356" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">60</text>
+<path d="M107.0 306.5L114.0 288.6L121.0 278.3L128.0 271.8L135.0 267.5L142.0 264.5L149.0 262.3L156.0 260.7L163.0 259.5L170.0 258.4L177.0 257.6L184.0 256.9L191.0 256.2L198.0 255.5L205.0 254.9L212.0 254.1L219.0 253.3L226.0 252.3L233.0 251.1L240.0 249.6L247.0 247.6L254.0 244.9L261.0 241.2L268.0 236.0L275.0 228.7L282.0 218.3L289.0 203.6L296.0 183.8L303.0 159.4L310.0 133.6L317.0 111.7L324.0 97.4L331.0 90.2L338.0 87.3L345.0 86.2L352.0 85.8L359.0 85.6L366.0 85.5L373.0 85.4L380.0 85.3L387.0 85.2L394.0 85.1L401.0 85.1L408.0 85.0L415.0 85.0L422.0 85.0L429.0 85.0L436.0 84.9L443.0 84.9L450.0 84.9L457.0 84.9L464.0 84.9L471.0 84.9L478.0 84.8L485.0 84.8L492.0 84.8L499.0 84.8L506.0 84.8L513.0 84.8L520.0 84.8" fill="none" stroke="#2a78d6" stroke-width="3.6" stroke-linejoin="round" />
+<path d="M100.0 333.8L107.0 260.2L114.0 258.6L121.0 257.2L128.0 256.0L135.0 254.7L142.0 253.4L149.0 251.9L156.0 250.1L163.0 247.9L170.0 244.9L177.0 240.9L184.0 235.3L191.0 227.3L198.0 216.0L205.0 200.2L212.0 179.1L219.0 153.9L226.0 128.2L233.0 107.5L240.0 94.9L247.0 88.9L254.0 86.6L261.0 85.8L268.0 85.5L275.0 85.3L282.0 85.3L289.0 85.2L296.0 85.1L303.0 85.1L310.0 85.1L317.0 85.0L324.0 85.0L331.0 85.0L338.0 84.9L345.0 84.9L352.0 84.9L359.0 84.9L366.0 84.9L373.0 84.9L380.0 84.9L387.0 84.8L394.0 84.8L401.0 84.8L408.0 84.8L415.0 84.8L422.0 84.8L429.0 84.8L436.0 84.8L443.0 84.8L450.0 84.8L457.0 84.8L464.0 84.8L471.0 84.8L478.0 84.8L485.0 84.8L492.0 84.8L499.0 84.8L506.0 84.8L513.0 84.8L520.0 84.8" fill="none" stroke="#1baf7a" stroke-width="3.6" stroke-linejoin="round" />
+<path d="M100.0 304.6L107.0 243.2L114.0 236.3L121.0 225.9L128.0 210.7L135.0 189.6L142.0 163.4L149.0 136.4L156.0 114.7L163.0 101.4L170.0 94.8L177.0 91.8L184.0 90.2L191.0 89.2L198.0 88.5L205.0 87.9L212.0 87.4L219.0 87.0L226.0 86.6L233.0 86.3L240.0 86.1L247.0 85.9L254.0 85.7L261.0 85.6L268.0 85.5L275.0 85.4L282.0 85.3L289.0 85.2L296.0 85.1L303.0 85.1L310.0 85.0L317.0 85.0L324.0 85.0L331.0 84.9L338.0 84.9L345.0 84.9L352.0 84.9L359.0 84.9L366.0 84.9L373.0 84.8L380.0 84.8L387.0 84.8L394.0 84.8L401.0 84.8L408.0 84.8L415.0 84.8L422.0 84.8L429.0 84.8L436.0 84.8L443.0 84.8L450.0 84.8L457.0 84.8L464.0 84.8L471.0 84.8L478.0 84.8L485.0 84.8L492.0 84.8L499.0 84.8L506.0 84.8L513.0 84.8L520.0 84.8" fill="none" stroke="#7c56c8" stroke-width="3.6" stroke-linejoin="round" />
+<path d="M100.0 278.7L107.0 256.0L114.0 256.0L121.0 256.0L128.0 256.0L135.0 256.0L142.0 256.0L149.0 256.0L156.0 256.0L163.0 256.0L170.0 256.0L177.0 256.0L184.0 256.0L191.0 256.0L198.0 256.0L205.0 256.0L212.0 256.0L219.0 256.0L226.0 256.0L233.0 256.0L240.0 256.0L247.0 256.0L254.0 256.0L261.0 256.0L268.0 256.0L275.0 256.0L282.0 256.0L289.0 256.0L296.0 256.0L303.0 256.0L310.0 256.0L317.0 256.0L324.0 256.0L331.0 256.0L338.0 256.0L345.0 256.0L352.0 256.0L359.0 256.0L366.0 256.0L373.0 256.0L380.0 256.0L387.0 256.0L394.0 256.0L401.0 256.0L408.0 256.0L415.0 256.0L422.0 256.0L429.0 256.0L436.0 256.0L443.0 256.0L450.0 256.0L457.0 256.0L464.0 256.0L471.0 256.0L478.0 256.0L485.0 256.0L492.0 256.0L499.0 256.0L506.0 256.0L513.0 256.0L520.0 256.0" fill="none" stroke="#d94040" stroke-width="3.6" stroke-linejoin="round" />
+<text x="540" y="96" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">三個隨機起點</text>
+<text x="540" y="120" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">都爬到同一個高度</text>
+<text x="540" y="253.98181818181814" text-anchor="start" font-size="17" font-weight="700" fill="#d94040">兩種心情設成一樣</text>
+<text x="540" y="277.98181818181814" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">永遠分不開，卡住</text>
+<text x="410" y="386" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸：第幾輪。縱軸：模型解釋資料的能力（對數概似），越高越好</text>
+</g>
+<g transform="translate(0 -8.0)">
+<rect x="10" y="430" width="800" height="324.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="454" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">學到的和真的差不多（3000 天資料）</text>
+<text x="220" y="508" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">開心隔天還開心</text>
+<rect x="236.0" y="488.0" width="336.0" height="14.0" fill="#6f6d68" fill-opacity="0.85" rx="2"/>
+<text x="580.0" y="500" text-anchor="start" font-size="14" font-weight="700" fill="#6f6d68">0.80</text>
+<rect x="236.0" y="505.0" width="330.8" height="14.0" fill="#1baf7a" fill-opacity="0.85" rx="2"/>
+<text x="574.8060946575017" y="517" text-anchor="start" font-size="14" font-weight="700" fill="#1baf7a">0.79</text>
+<text x="220" y="556" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">憂鬱隔天還憂鬱</text>
+<rect x="236.0" y="536.0" width="294.0" height="14.0" fill="#6f6d68" fill-opacity="0.85" rx="2"/>
+<text x="538.0" y="548" text-anchor="start" font-size="14" font-weight="700" fill="#6f6d68">0.70</text>
+<rect x="236.0" y="553.0" width="312.7" height="14.0" fill="#1baf7a" fill-opacity="0.85" rx="2"/>
+<text x="556.7166503487924" y="565" text-anchor="start" font-size="14" font-weight="700" fill="#1baf7a">0.74</text>
+<text x="220" y="604" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">開心時微笑</text>
+<rect x="236.0" y="584.0" width="399.0" height="14.0" fill="#6f6d68" fill-opacity="0.85" rx="2"/>
+<text x="643.0" y="596" text-anchor="start" font-size="14" font-weight="700" fill="#6f6d68">0.95</text>
+<rect x="236.0" y="601.0" width="409.5" height="14.0" fill="#1baf7a" fill-opacity="0.85" rx="2"/>
+<text x="653.520927176951" y="613" text-anchor="start" font-size="14" font-weight="700" fill="#1baf7a">0.98</text>
+<text x="220" y="652" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">憂鬱時微笑</text>
+<rect x="236.0" y="632.0" width="84.0" height="14.0" fill="#6f6d68" fill-opacity="0.85" rx="2"/>
+<text x="328.0" y="644" text-anchor="start" font-size="14" font-weight="700" fill="#6f6d68">0.20</text>
+<rect x="236.0" y="649.0" width="112.4" height="14.0" fill="#1baf7a" fill-opacity="0.85" rx="2"/>
+<text x="356.37095693149286" y="661" text-anchor="start" font-size="14" font-weight="700" fill="#1baf7a">0.27</text>
+<text x="700" y="520" text-anchor="start" font-size="15" font-weight="700" fill="#6f6d68">灰：真的</text>
+<text x="700" y="546" text-anchor="start" font-size="15" font-weight="700" fill="#1baf7a">綠：學到的</text>
+<text x="410" y="706" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">電腦只分得出「兩群」，哪群叫開心要由人來命名</text>
+<text x="410" y="732" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">有一個起點學到的名字剛好對調</text>
+</g>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 750" width="820" height="750" font-family="system-ui,sans-serif">
+<rect width="820" height="750" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="388.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">不管今天天氣如何，幾天後機率都一樣</text>
+<rect x="80.0" y="66.0" width="430.0" height="260.0" fill="none" fill-opacity="1" rx="2" stroke="#d5d9df" stroke-width="1.5"/>
+<line x1="80.0" y1="326.0" x2="510.0" y2="326.0" stroke="#eceef1" stroke-width="1"/>
+<text x="72" y="331.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<line x1="80.0" y1="196.0" x2="510.0" y2="196.0" stroke="#eceef1" stroke-width="1"/>
+<text x="72" y="201.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0.5</text>
+<line x1="80.0" y1="66.0" x2="510.0" y2="66.0" stroke="#eceef1" stroke-width="1"/>
+<text x="72" y="71.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">1</text>
+<text x="80.0" y="346" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<text x="187.5" y="346" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">2</text>
+<text x="295.0" y="346" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">4</text>
+<text x="402.5" y="346" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">6</text>
+<text x="510.0" y="346" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">8</text>
+<line x1="80.0" y1="152.7" x2="510.0" y2="152.7" stroke="#1baf7a" stroke-width="2"/>
+<path d="M80.0 66.0L133.8 118.0L187.5 138.8L241.2 147.1L295.0 150.4L348.8 151.8L402.5 152.3L456.2 152.5L510.0 152.6" fill="none" stroke="#2a78d6" stroke-width="4" stroke-linejoin="round" />
+<circle cx="80.0" cy="66.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="133.8" cy="118.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="187.5" cy="138.8" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="241.2" cy="147.1" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="295.0" cy="150.4" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="348.8" cy="151.8" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="402.5" cy="152.3" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="456.2" cy="152.5" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="510.0" cy="152.6" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<path d="M80.0 326.0L133.8 222.0L187.5 180.4L241.2 163.8L295.0 157.1L348.8 154.4L402.5 153.4L456.2 153.0L510.0 152.8" fill="none" stroke="#eb6834" stroke-width="4" stroke-linejoin="round" />
+<circle cx="80.0" cy="326.0" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="133.8" cy="222.0" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="187.5" cy="180.4" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="241.2" cy="163.8" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="295.0" cy="157.1" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="348.8" cy="154.4" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="402.5" cy="153.4" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="456.2" cy="153.0" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="510.0" cy="152.8" r="5" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="540" y="96" text-anchor="start" font-size="17" font-weight="700" fill="#2a78d6">藍：今天是晴天</text>
+<text x="540" y="250" text-anchor="start" font-size="17" font-weight="700" fill="#eb6834">橘：今天是雨天</text>
+<text x="540" y="166.66666666666669" text-anchor="start" font-size="17" font-weight="700" fill="#1baf7a">綠：都走到 2/3</text>
+<text x="540" y="300" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">差距每天剩四成</text>
+<text x="540" y="324" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">5 天後只差 1%</text>
+<text x="410" y="376" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸：幾天後。縱軸：是晴天的機率</text>
+</g>
+<g transform="translate(0 -8.0)">
+<rect x="10" y="420" width="800" height="324.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="444" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">為什麼停在 2/3：進出剛好抵消</text>
+<circle cx="220.0" cy="570.0" r="74" fill="#2a78d622" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="220" y="574" text-anchor="middle" font-size="34" font-weight="700" fill="#2a78d6">200</text>
+<text x="220" y="602" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">個晴天的城市</text>
+<circle cx="600.0" cy="570.0" r="74" fill="#eb683422" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="600" y="574" text-anchor="middle" font-size="34" font-weight="700" fill="#eb6834">100</text>
+<text x="600" y="602" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">個雨天的城市</text>
+<line x1="306.0" y1="540.0" x2="514.0" y2="540.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="514.0" y1="540.0" x2="503.2" y2="534.8" stroke="#2a78d6" stroke-width="4"/>
+<line x1="514.0" y1="540.0" x2="503.2" y2="545.2" stroke="#2a78d6" stroke-width="4"/>
+<text x="410" y="526" text-anchor="middle" font-size="15" font-weight="700" fill="#2a78d6">40 個變雨（0.2）</text>
+<line x1="514.0" y1="600.0" x2="306.0" y2="600.0" stroke="#eb6834" stroke-width="4"/>
+<line x1="306.0" y1="600.0" x2="316.8" y2="605.2" stroke="#eb6834" stroke-width="4"/>
+<line x1="306.0" y1="600.0" x2="316.8" y2="594.8" stroke="#eb6834" stroke-width="4"/>
+<text x="410" y="628" text-anchor="middle" font-size="15" font-weight="700" fill="#eb6834">40 個放晴（0.4）</text>
+<text x="410" y="694" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">假想 300 個城市。每天都有城市換天氣</text>
+<text x="410" y="722" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">但兩邊的數量不變：這就是「平穩」</text>
+</g>
+</svg>

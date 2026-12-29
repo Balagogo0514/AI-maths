@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 458" width="820" height="458" font-family="system-ui,sans-serif">
+<rect width="820" height="458" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="434.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">心情會自己變；我們只看到表情</text>
+<rect x="120.0" y="66.0" width="660.0" height="128.0" fill="#eef1f5" fill-opacity="1" rx="10"/>
+<text x="66" y="136" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">看不見</text>
+<text x="66" y="300" text-anchor="middle" font-size="16" font-weight="700" fill="#6f6d68">看得見</text>
+<circle cx="200.0" cy="130.0" r="36" fill="#eb683433" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="200" y="136" text-anchor="middle" font-size="17" font-weight="700" fill="#eb6834">開心</text>
+<rect x="160.0" y="270.0" width="80.0" height="50.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="200" y="301" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">微笑</text>
+<line x1="200.0" y1="170.0" x2="200.0" y2="264.0" stroke="#1baf7a" stroke-width="3"/>
+<line x1="200.0" y1="264.0" x2="205.2" y2="253.2" stroke="#1baf7a" stroke-width="3"/>
+<line x1="200.0" y1="264.0" x2="194.8" y2="253.2" stroke="#1baf7a" stroke-width="3"/>
+<text x="200" y="354" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">第 1 天</text>
+<text x="210" y="232" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">0.95</text>
+<line x1="240.0" y1="130.0" x2="326.0" y2="130.0" stroke="#7c56c8" stroke-width="3"/>
+<line x1="326.0" y1="130.0" x2="315.2" y2="124.8" stroke="#7c56c8" stroke-width="3"/>
+<line x1="326.0" y1="130.0" x2="315.2" y2="135.2" stroke="#7c56c8" stroke-width="3"/>
+<text x="283.0" y="118" text-anchor="middle" font-size="16" font-weight="700" fill="#7c56c8">0.8</text>
+<circle cx="366.0" cy="130.0" r="36" fill="#eb683433" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="366" y="136" text-anchor="middle" font-size="17" font-weight="700" fill="#eb6834">開心</text>
+<rect x="326.0" y="270.0" width="80.0" height="50.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="366" y="301" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">微笑</text>
+<line x1="366.0" y1="170.0" x2="366.0" y2="264.0" stroke="#1baf7a" stroke-width="3"/>
+<line x1="366.0" y1="264.0" x2="371.2" y2="253.2" stroke="#1baf7a" stroke-width="3"/>
+<line x1="366.0" y1="264.0" x2="360.8" y2="253.2" stroke="#1baf7a" stroke-width="3"/>
+<text x="366" y="354" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">第 2 天</text>
+<text x="376" y="232" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">0.95</text>
+<line x1="406.0" y1="130.0" x2="492.0" y2="130.0" stroke="#7c56c8" stroke-width="3"/>
+<line x1="492.0" y1="130.0" x2="481.2" y2="124.8" stroke="#7c56c8" stroke-width="3"/>
+<line x1="492.0" y1="130.0" x2="481.2" y2="135.2" stroke="#7c56c8" stroke-width="3"/>
+<text x="449.0" y="118" text-anchor="middle" font-size="16" font-weight="700" fill="#7c56c8">0.2</text>
+<circle cx="532.0" cy="130.0" r="36" fill="#2a78d633" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="532" y="136" text-anchor="middle" font-size="17" font-weight="700" fill="#2a78d6">憂鬱</text>
+<rect x="492.0" y="270.0" width="80.0" height="50.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="532" y="301" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">沉默</text>
+<line x1="532.0" y1="170.0" x2="532.0" y2="264.0" stroke="#1baf7a" stroke-width="3"/>
+<line x1="532.0" y1="264.0" x2="537.2" y2="253.2" stroke="#1baf7a" stroke-width="3"/>
+<line x1="532.0" y1="264.0" x2="526.8" y2="253.2" stroke="#1baf7a" stroke-width="3"/>
+<text x="532" y="354" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">第 3 天</text>
+<text x="542" y="232" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">0.8</text>
+<line x1="572.0" y1="130.0" x2="658.0" y2="130.0" stroke="#7c56c8" stroke-width="3"/>
+<line x1="658.0" y1="130.0" x2="647.2" y2="124.8" stroke="#7c56c8" stroke-width="3"/>
+<line x1="658.0" y1="130.0" x2="647.2" y2="135.2" stroke="#7c56c8" stroke-width="3"/>
+<text x="615.0" y="118" text-anchor="middle" font-size="16" font-weight="700" fill="#7c56c8">0.3</text>
+<circle cx="698.0" cy="130.0" r="36" fill="#eb683433" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="698" y="136" text-anchor="middle" font-size="17" font-weight="700" fill="#eb6834">開心</text>
+<rect x="658.0" y="270.0" width="80.0" height="50.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="698" y="301" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">微笑</text>
+<line x1="698.0" y1="170.0" x2="698.0" y2="264.0" stroke="#1baf7a" stroke-width="3"/>
+<line x1="698.0" y1="264.0" x2="703.2" y2="253.2" stroke="#1baf7a" stroke-width="3"/>
+<line x1="698.0" y1="264.0" x2="692.8" y2="253.2" stroke="#1baf7a" stroke-width="3"/>
+<text x="698" y="354" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">第 4 天</text>
+<text x="708" y="232" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">0.95</text>
+<text x="410" y="394" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">紫：心情隔天怎麼變。綠：這種心情露出這個表情的機率</text>
+<text x="410" y="422" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">表情之間沒有箭頭：它們只透過心情互相影響</text>
+</g>
+</svg>

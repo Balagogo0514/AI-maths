@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 698" width="820" height="698" font-family="system-ui,sans-serif">
+<rect width="820" height="698" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="328.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">雨一定連下兩天：只記「今天下雨」不夠</text>
+<rect x="72.0" y="70.0" width="46.0" height="46.0" fill="#eb6834" fill-opacity="0.18" rx="6" stroke="#eb6834" stroke-width="1.5"/>
+<text x="95" y="100" text-anchor="middle" font-size="19" font-weight="700" fill="#eb6834">晴</text>
+<rect x="125.0" y="70.0" width="46.0" height="46.0" fill="#2a78d6" fill-opacity="0.18" rx="6" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="148" y="100" text-anchor="middle" font-size="19" font-weight="700" fill="#2a78d6">雨</text>
+<rect x="178.0" y="70.0" width="46.0" height="46.0" fill="#2a78d6" fill-opacity="0.18" rx="6" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="201" y="100" text-anchor="middle" font-size="19" font-weight="700" fill="#2a78d6">雨</text>
+<rect x="231.0" y="70.0" width="46.0" height="46.0" fill="#eb6834" fill-opacity="0.18" rx="6" stroke="#eb6834" stroke-width="1.5"/>
+<text x="254" y="100" text-anchor="middle" font-size="19" font-weight="700" fill="#eb6834">晴</text>
+<rect x="284.0" y="70.0" width="46.0" height="46.0" fill="#eb6834" fill-opacity="0.18" rx="6" stroke="#eb6834" stroke-width="1.5"/>
+<text x="307" y="100" text-anchor="middle" font-size="19" font-weight="700" fill="#eb6834">晴</text>
+<rect x="337.0" y="70.0" width="46.0" height="46.0" fill="#2a78d6" fill-opacity="0.18" rx="6" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="360" y="100" text-anchor="middle" font-size="19" font-weight="700" fill="#2a78d6">雨</text>
+<rect x="390.0" y="70.0" width="46.0" height="46.0" fill="#2a78d6" fill-opacity="0.18" rx="6" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="413" y="100" text-anchor="middle" font-size="19" font-weight="700" fill="#2a78d6">雨</text>
+<rect x="443.0" y="70.0" width="46.0" height="46.0" fill="#eb6834" fill-opacity="0.18" rx="6" stroke="#eb6834" stroke-width="1.5"/>
+<text x="466" y="100" text-anchor="middle" font-size="19" font-weight="700" fill="#eb6834">晴</text>
+<rect x="496.0" y="70.0" width="46.0" height="46.0" fill="#eb6834" fill-opacity="0.18" rx="6" stroke="#eb6834" stroke-width="1.5"/>
+<text x="519" y="100" text-anchor="middle" font-size="19" font-weight="700" fill="#eb6834">晴</text>
+<rect x="549.0" y="70.0" width="46.0" height="46.0" fill="#eb6834" fill-opacity="0.18" rx="6" stroke="#eb6834" stroke-width="1.5"/>
+<text x="572" y="100" text-anchor="middle" font-size="19" font-weight="700" fill="#eb6834">晴</text>
+<rect x="602.0" y="70.0" width="46.0" height="46.0" fill="#2a78d6" fill-opacity="0.18" rx="6" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="625" y="100" text-anchor="middle" font-size="19" font-weight="700" fill="#2a78d6">雨</text>
+<rect x="655.0" y="70.0" width="46.0" height="46.0" fill="#2a78d6" fill-opacity="0.18" rx="6" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="678" y="100" text-anchor="middle" font-size="19" font-weight="700" fill="#2a78d6">雨</text>
+<rect x="708.0" y="70.0" width="46.0" height="46.0" fill="#eb6834" fill-opacity="0.18" rx="6" stroke="#eb6834" stroke-width="1.5"/>
+<text x="731" y="100" text-anchor="middle" font-size="19" font-weight="700" fill="#eb6834">晴</text>
+<text x="72" y="156" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">今天下雨，明天呢？</text>
+<text x="100" y="192" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">只記今天</text>
+<text x="230" y="192" text-anchor="start" font-size="16" font-weight="400" fill="#0b0b0b">→　可能停也可能下，各一半：猜不準</text>
+<text x="100" y="226" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">分清第幾天</text>
+<text x="230" y="226" text-anchor="start" font-size="16" font-weight="400" fill="#0b0b0b">→　第 1 天：一定再下；第 2 天：一定停</text>
+<text x="72" y="276" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">解法：把「雨」拆成兩種狀態</text>
+<text x="72" y="302" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">（晴天隔天有 1/4 開始下雨）</text>
+<rect x="390.0" y="254.0" width="60.0" height="36.0" fill="#eb6834" fill-opacity="0.16" rx="8" stroke="#eb6834" stroke-width="1.5"/>
+<text x="420" y="278" text-anchor="middle" font-size="15" font-weight="700" fill="#eb6834">晴</text>
+<rect x="512.0" y="254.0" width="96.0" height="36.0" fill="#2a78d6" fill-opacity="0.16" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="560" y="278" text-anchor="middle" font-size="15" font-weight="700" fill="#2a78d6">雨第 1 天</text>
+<rect x="672.0" y="254.0" width="96.0" height="36.0" fill="#2a78d6" fill-opacity="0.16" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="720" y="278" text-anchor="middle" font-size="15" font-weight="700" fill="#2a78d6">雨第 2 天</text>
+<line x1="454.0" y1="272.0" x2="508.0" y2="272.0" stroke="#6f6d68" stroke-width="2.4"/>
+<line x1="508.0" y1="272.0" x2="497.2" y2="266.8" stroke="#6f6d68" stroke-width="2.4"/>
+<line x1="508.0" y1="272.0" x2="497.2" y2="277.2" stroke="#6f6d68" stroke-width="2.4"/>
+<line x1="612.0" y1="272.0" x2="668.0" y2="272.0" stroke="#6f6d68" stroke-width="2.4"/>
+<line x1="668.0" y1="272.0" x2="657.2" y2="266.8" stroke="#6f6d68" stroke-width="2.4"/>
+<line x1="668.0" y1="272.0" x2="657.2" y2="277.2" stroke="#6f6d68" stroke-width="2.4"/>
+<line x1="720.0" y1="292.0" x2="720.0" y2="316.0" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="720.0" y1="316.0" x2="420.0" y2="316.0" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="420.0" y1="316.0" x2="420.0" y2="294.0" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="420.0" y1="294.0" x2="414.8" y2="304.8" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="420.0" y1="294.0" x2="425.2" y2="304.8" stroke="#6f6d68" stroke-width="2.2"/>
+</g>
+<g transform="translate(0 2.0)">
+<rect x="10" y="350" width="800" height="332.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="374" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">一場雨下幾天？</text>
+<rect x="129.0" y="505.0" width="34.0" height="95.0" fill="#d94040" fill-opacity="0.75" rx="2"/>
+<text x="146" y="497.0" text-anchor="middle" font-size="14" font-weight="700" fill="#d94040">50%</text>
+<text x="146" y="624" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">1 天</text>
+<rect x="206.0" y="552.5" width="34.0" height="47.5" fill="#d94040" fill-opacity="0.75" rx="2"/>
+<rect x="244.0" y="410.0" width="34.0" height="190.0" fill="#1baf7a" fill-opacity="0.85" rx="2"/>
+<text x="223" y="544.5" text-anchor="middle" font-size="14" font-weight="700" fill="#d94040">25%</text>
+<text x="261" y="402" text-anchor="middle" font-size="14" font-weight="700" fill="#1baf7a">100%</text>
+<text x="242" y="624" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">2 天</text>
+<rect x="321.0" y="576.2" width="34.0" height="23.8" fill="#d94040" fill-opacity="0.75" rx="2"/>
+<text x="338" y="568.25" text-anchor="middle" font-size="14" font-weight="700" fill="#d94040">12.5%</text>
+<text x="338" y="624" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">3 天</text>
+<rect x="417.0" y="588.1" width="34.0" height="11.9" fill="#d94040" fill-opacity="0.75" rx="2"/>
+<text x="434" y="580.125" text-anchor="middle" font-size="14" font-weight="700" fill="#d94040">6.25%</text>
+<text x="434" y="624" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">4 天</text>
+<rect x="513.0" y="594.1" width="34.0" height="5.9" fill="#d94040" fill-opacity="0.75" rx="2"/>
+<text x="530" y="586.0625" text-anchor="middle" font-size="14" font-weight="700" fill="#d94040">3.12%</text>
+<text x="530" y="624" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">5 天</text>
+<line x1="90.0" y1="600.0" x2="570.0" y2="600.0" stroke="#999" stroke-width="1.4"/>
+<text x="590" y="450" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">綠：真實情形</text>
+<text x="590" y="490" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">紅：只記今天的模型</text>
+<text x="590" y="540" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">兩者的雨天比例</text>
+<text x="590" y="564" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">都是 1/3</text>
+<text x="410" y="660" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">比例算對了，但雨的長短全錯</text>
+</g>
+</svg>

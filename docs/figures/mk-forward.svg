@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 622" width="820" height="622" font-family="system-ui,sans-serif">
+<rect width="820" height="622" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="460.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">Forward：每天只留兩個數，不用列出每一條路</text>
+<text x="200" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">1. 微笑</text>
+<line x1="246.0" y1="160.0" x2="320.0" y2="160.0" stroke="#c9ced6" stroke-width="2"/>
+<line x1="246.0" y1="160.0" x2="320.0" y2="320.0" stroke="#c9ced6" stroke-width="2"/>
+<line x1="246.0" y1="320.0" x2="320.0" y2="160.0" stroke="#c9ced6" stroke-width="2"/>
+<line x1="246.0" y1="320.0" x2="320.0" y2="320.0" stroke="#c9ced6" stroke-width="2"/>
+<text x="366" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">2. 微笑</text>
+<line x1="412.0" y1="160.0" x2="486.0" y2="160.0" stroke="#c9ced6" stroke-width="2"/>
+<line x1="412.0" y1="160.0" x2="486.0" y2="320.0" stroke="#d94040" stroke-width="4"/>
+<line x1="412.0" y1="320.0" x2="486.0" y2="160.0" stroke="#c9ced6" stroke-width="2"/>
+<line x1="412.0" y1="320.0" x2="486.0" y2="320.0" stroke="#d94040" stroke-width="4"/>
+<text x="532" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">3. 沉默</text>
+<line x1="578.0" y1="160.0" x2="652.0" y2="160.0" stroke="#c9ced6" stroke-width="2"/>
+<line x1="578.0" y1="160.0" x2="652.0" y2="320.0" stroke="#c9ced6" stroke-width="2"/>
+<line x1="578.0" y1="320.0" x2="652.0" y2="160.0" stroke="#c9ced6" stroke-width="2"/>
+<line x1="578.0" y1="320.0" x2="652.0" y2="320.0" stroke="#c9ced6" stroke-width="2"/>
+<text x="698" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">4. 微笑</text>
+<rect x="154.0" y="134.0" width="92.0" height="52.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#eb6834" stroke-width="1.5"/>
+<text x="200" y="167" text-anchor="middle" font-size="17" font-weight="700" fill="#eb6834">0.4750</text>
+<rect x="154.0" y="294.0" width="92.0" height="52.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="200" y="327" text-anchor="middle" font-size="17" font-weight="700" fill="#2a78d6">0.1000</text>
+<rect x="320.0" y="134.0" width="92.0" height="52.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#eb6834" stroke-width="1.5"/>
+<text x="366" y="167" text-anchor="middle" font-size="17" font-weight="700" fill="#eb6834">0.3895</text>
+<rect x="320.0" y="294.0" width="92.0" height="52.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="366" y="327" text-anchor="middle" font-size="17" font-weight="700" fill="#2a78d6">0.0330</text>
+<rect x="486.0" y="134.0" width="92.0" height="52.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#eb6834" stroke-width="1.5"/>
+<text x="532" y="167" text-anchor="middle" font-size="17" font-weight="700" fill="#eb6834">0.0161</text>
+<rect x="486.0" y="294.0" width="92.0" height="52.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="532" y="327" text-anchor="middle" font-size="17" font-weight="700" fill="#2a78d6">0.0808</text>
+<rect x="652.0" y="134.0" width="92.0" height="52.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#eb6834" stroke-width="1.5"/>
+<text x="698" y="167" text-anchor="middle" font-size="17" font-weight="700" fill="#eb6834">0.0352</text>
+<rect x="652.0" y="294.0" width="92.0" height="52.0" fill="#ffffff" fill-opacity="1" rx="8" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="698" y="327" text-anchor="middle" font-size="17" font-weight="700" fill="#2a78d6">0.0120</text>
+<text x="66" y="166" text-anchor="middle" font-size="17" font-weight="700" fill="#eb6834">開心</text>
+<text x="66" y="326" text-anchor="middle" font-size="17" font-weight="700" fill="#2a78d6">憂鬱</text>
+<text x="410" y="396" text-anchor="middle" font-size="16" font-weight="700" fill="#d94040">紅線這一格：(0.3895×0.2 + 0.0330×0.7) × 0.8 = 0.0808</text>
+<text x="410" y="424" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">到達的總和 × 露出「沉默」的機率。最後兩格相加 = 0.0472</text>
+<text x="410" y="448" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">和一條一條列出 16 條路再相加，完全一樣</text>
+</g>
+<g transform="translate(0 14.0)">
+<rect x="10" y="470" width="800" height="124.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="494" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">天數一多，差別就大了</text>
+<text x="250" y="540" text-anchor="middle" font-size="26" font-weight="700" fill="#d94040">1,048,576 條路</text>
+<text x="250" y="572" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">20 天，一條一條列</text>
+<text x="570" y="540" text-anchor="middle" font-size="26" font-weight="700" fill="#1baf7a">40 格</text>
+<text x="570" y="572" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">20 天，Forward</text>
+</g>
+</svg>

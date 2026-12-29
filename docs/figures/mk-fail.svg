@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 424" width="820" height="424" font-family="system-ui,sans-serif">
+<rect width="820" height="424" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="400.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">有兩種鏈，走再久也不會「忘記起點」</text>
+<rect x="50.0" y="96.0" width="200.0" height="170.0" fill="none" fill-opacity="1" rx="2" stroke="#d5d9df" stroke-width="1.5"/>
+<line x1="50.0" y1="266.0" x2="250.0" y2="266.0" stroke="#eceef1" stroke-width="1"/>
+<text x="42" y="271.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<line x1="50.0" y1="96.0" x2="250.0" y2="96.0" stroke="#eceef1" stroke-width="1"/>
+<text x="42" y="101.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">1</text>
+<text x="50.0" y="286" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<text x="150.0" y="286" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">4</text>
+<text x="250.0" y="286" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">8</text>
+<text x="150" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">每天必換</text>
+<path d="M50.0 96.0L75.0 266.0L100.0 96.0L125.0 266.0L150.0 96.0L175.0 266.0L200.0 96.0L225.0 266.0L250.0 96.0" fill="none" stroke="#2a78d6" stroke-width="3.5" stroke-linejoin="round" />
+<circle cx="50.0" cy="96.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="75.0" cy="266.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="100.0" cy="96.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="125.0" cy="266.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="150.0" cy="96.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="175.0" cy="266.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="200.0" cy="96.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="225.0" cy="266.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="250.0" cy="96.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<path d="M50.0 266.0L75.0 96.0L100.0 266.0L125.0 96.0L150.0 266.0L175.0 96.0L200.0 266.0L225.0 96.0L250.0 266.0" fill="none" stroke="#eb6834" stroke-width="3.5" stroke-linejoin="round" />
+<circle cx="50.0" cy="266.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="75.0" cy="96.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="100.0" cy="266.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="125.0" cy="96.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="150.0" cy="266.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="175.0" cy="96.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="200.0" cy="266.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="225.0" cy="96.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="250.0" cy="266.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="150" y="320" text-anchor="middle" font-size="15" font-weight="700" fill="#d94040">永遠來回跳</text>
+<text x="150" y="344" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">單數天、雙數天不同</text>
+<rect x="310.0" y="96.0" width="200.0" height="170.0" fill="none" fill-opacity="1" rx="2" stroke="#d5d9df" stroke-width="1.5"/>
+<line x1="310.0" y1="266.0" x2="510.0" y2="266.0" stroke="#eceef1" stroke-width="1"/>
+<text x="302" y="271.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<line x1="310.0" y1="96.0" x2="510.0" y2="96.0" stroke="#eceef1" stroke-width="1"/>
+<text x="302" y="101.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">1</text>
+<text x="310.0" y="286" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<text x="410.0" y="286" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">4</text>
+<text x="510.0" y="286" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">8</text>
+<text x="410" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">兩區不相通</text>
+<path d="M310.0 96.0L335.0 96.0L360.0 96.0L385.0 96.0L410.0 96.0L435.0 96.0L460.0 96.0L485.0 96.0L510.0 96.0" fill="none" stroke="#2a78d6" stroke-width="3.5" stroke-linejoin="round" />
+<circle cx="310.0" cy="96.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="335.0" cy="96.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="360.0" cy="96.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="385.0" cy="96.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="410.0" cy="96.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="435.0" cy="96.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="460.0" cy="96.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="485.0" cy="96.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="510.0" cy="96.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<path d="M310.0 266.0L335.0 266.0L360.0 266.0L385.0 266.0L410.0 266.0L435.0 266.0L460.0 266.0L485.0 266.0L510.0 266.0" fill="none" stroke="#eb6834" stroke-width="3.5" stroke-linejoin="round" />
+<circle cx="310.0" cy="266.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="335.0" cy="266.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="360.0" cy="266.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="385.0" cy="266.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="410.0" cy="266.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="435.0" cy="266.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="460.0" cy="266.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="485.0" cy="266.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="510.0" cy="266.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="410" y="320" text-anchor="middle" font-size="15" font-weight="700" fill="#d94040">永遠分成兩邊</text>
+<text x="410" y="344" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">出不去，也進不來</text>
+<rect x="570.0" y="96.0" width="200.0" height="170.0" fill="none" fill-opacity="1" rx="2" stroke="#d5d9df" stroke-width="1.5"/>
+<line x1="570.0" y1="266.0" x2="770.0" y2="266.0" stroke="#eceef1" stroke-width="1"/>
+<text x="562" y="271.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<line x1="570.0" y1="96.0" x2="770.0" y2="96.0" stroke="#eceef1" stroke-width="1"/>
+<text x="562" y="101.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">1</text>
+<text x="570.0" y="286" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<text x="670.0" y="286" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">4</text>
+<text x="770.0" y="286" text-anchor="middle" font-size="13" font-weight="400" fill="#6f6d68">8</text>
+<text x="670" y="76" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">一般的情形</text>
+<path d="M570.0 96.0L595.0 130.0L620.0 143.6L645.0 149.0L670.0 151.2L695.0 152.1L720.0 152.4L745.0 152.6L770.0 152.6" fill="none" stroke="#2a78d6" stroke-width="3.5" stroke-linejoin="round" />
+<circle cx="570.0" cy="96.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="595.0" cy="130.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="620.0" cy="143.6" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="645.0" cy="149.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="670.0" cy="151.2" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="695.0" cy="152.1" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="720.0" cy="152.4" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="745.0" cy="152.6" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="770.0" cy="152.6" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<path d="M570.0 266.0L595.0 198.0L620.0 170.8L645.0 159.9L670.0 155.6L695.0 153.8L720.0 153.1L745.0 152.9L770.0 152.7" fill="none" stroke="#eb6834" stroke-width="3.5" stroke-linejoin="round" />
+<circle cx="570.0" cy="266.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="595.0" cy="198.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="620.0" cy="170.8" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="645.0" cy="159.9" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="670.0" cy="155.6" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="695.0" cy="153.8" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="720.0" cy="153.1" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="745.0" cy="152.9" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="770.0" cy="152.7" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="670" y="320" text-anchor="middle" font-size="15" font-weight="700" fill="#1baf7a">走到同一個值</text>
+<text x="670" y="344" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">走得通，又沒有固定節拍</text>
+<text x="410" y="388" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸：天數。藍、橘是兩種起點，縱軸是「待在第一種狀態（或第一區）」的機率</text>
+</g>
+</svg>
