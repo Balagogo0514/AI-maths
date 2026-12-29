@@ -113,14 +113,10 @@ $$
 - $\sin x$ 與 $\cos x$ 對所有 $x\in\mathbb{R}$ 都有定義。
 - $\tan x$ 在 $\cos x=0$ 時無定義，即
 
-  $$
-  x\neq \frac{\pi}{2}+k\pi,\qquad k\in\mathbb{Z}.
-  $$
+  $$x\neq \frac{\pi}{2}+k\pi,\qquad k\in\mathbb{Z}.$$
 - $\cot x$ 在 $\sin x=0$ 時無定義，即
 
-  $$
-  x\neq k\pi,\qquad k\in\mathbb{Z}.
-  $$
+  $$x\neq k\pi,\qquad k\in\mathbb{Z}.$$
 
 又因為單位圓上座標滿足 $-1\le x,y\le 1$，所以
 
