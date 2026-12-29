@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 518" width="820" height="518" font-family="system-ui,sans-serif">
+<rect width="820" height="518" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="494.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">機器人在走廊上，靠看門來猜自己在哪</text>
+<rect x="200.0" y="62.0" width="48.0" height="30.0" fill="#dcdcd6" fill-opacity="0.88" rx="3"/>
+<text x="224" y="83" text-anchor="middle" font-size="14" font-weight="700" fill="#6f6d68">0</text>
+<rect x="254.0" y="62.0" width="48.0" height="30.0" fill="#1baf7a" fill-opacity="0.88" rx="3"/>
+<text x="278" y="83" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">門</text>
+<rect x="308.0" y="62.0" width="48.0" height="30.0" fill="#1baf7a" fill-opacity="0.88" rx="3"/>
+<text x="332" y="83" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">門</text>
+<rect x="362.0" y="62.0" width="48.0" height="30.0" fill="#dcdcd6" fill-opacity="0.88" rx="3"/>
+<text x="386" y="83" text-anchor="middle" font-size="14" font-weight="700" fill="#6f6d68">3</text>
+<rect x="416.0" y="62.0" width="48.0" height="30.0" fill="#dcdcd6" fill-opacity="0.88" rx="3"/>
+<text x="440" y="83" text-anchor="middle" font-size="14" font-weight="700" fill="#6f6d68">4</text>
+<rect x="470.0" y="62.0" width="48.0" height="30.0" fill="#dcdcd6" fill-opacity="0.88" rx="3"/>
+<text x="494" y="83" text-anchor="middle" font-size="14" font-weight="700" fill="#6f6d68">5</text>
+<rect x="524.0" y="62.0" width="48.0" height="30.0" fill="#1baf7a" fill-opacity="0.88" rx="3"/>
+<text x="548" y="83" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">門</text>
+<rect x="578.0" y="62.0" width="48.0" height="30.0" fill="#dcdcd6" fill-opacity="0.88" rx="3"/>
+<text x="602" y="83" text-anchor="middle" font-size="14" font-weight="700" fill="#6f6d68">7</text>
+<rect x="632.0" y="62.0" width="48.0" height="30.0" fill="#dcdcd6" fill-opacity="0.88" rx="3"/>
+<text x="656" y="83" text-anchor="middle" font-size="14" font-weight="700" fill="#6f6d68">8</text>
+<rect x="686.0" y="62.0" width="48.0" height="30.0" fill="#dcdcd6" fill-opacity="0.88" rx="3"/>
+<text x="710" y="83" text-anchor="middle" font-size="14" font-weight="700" fill="#6f6d68">9</text>
+<text x="184" y="158" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">① 完全不知道</text>
+<line x1="196.0" y1="172.0" x2="740.0" y2="172.0" stroke="#bbb" stroke-width="1.2"/>
+<rect x="200.0" y="162.1" width="48.0" height="9.9" fill="#6f6d68" fill-opacity="0.88" rx="2"/>
+<rect x="254.0" y="162.1" width="48.0" height="9.9" fill="#6f6d68" fill-opacity="0.88" rx="2"/>
+<rect x="308.0" y="162.1" width="48.0" height="9.9" fill="#6f6d68" fill-opacity="0.88" rx="2"/>
+<rect x="362.0" y="162.1" width="48.0" height="9.9" fill="#6f6d68" fill-opacity="0.88" rx="2"/>
+<rect x="416.0" y="162.1" width="48.0" height="9.9" fill="#6f6d68" fill-opacity="0.88" rx="2"/>
+<rect x="470.0" y="162.1" width="48.0" height="9.9" fill="#6f6d68" fill-opacity="0.88" rx="2"/>
+<rect x="524.0" y="162.1" width="48.0" height="9.9" fill="#6f6d68" fill-opacity="0.88" rx="2"/>
+<rect x="578.0" y="162.1" width="48.0" height="9.9" fill="#6f6d68" fill-opacity="0.88" rx="2"/>
+<rect x="632.0" y="162.1" width="48.0" height="9.9" fill="#6f6d68" fill-opacity="0.88" rx="2"/>
+<rect x="686.0" y="162.1" width="48.0" height="9.9" fill="#6f6d68" fill-opacity="0.88" rx="2"/>
+<text x="184" y="240" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">② 看到一扇門</text>
+<line x1="196.0" y1="254.0" x2="740.0" y2="254.0" stroke="#bbb" stroke-width="1.2"/>
+<rect x="200.0" y="251.1" width="48.0" height="2.9" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="254.0" y="227.7" width="48.0" height="26.3" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="278" y="221.6888731396173" text-anchor="middle" font-size="15" font-weight="700" fill="#2a78d6">26%</text>
+<rect x="308.0" y="227.7" width="48.0" height="26.3" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="332" y="221.6888731396173" text-anchor="middle" font-size="15" font-weight="700" fill="#2a78d6">26%</text>
+<rect x="362.0" y="251.1" width="48.0" height="2.9" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="416.0" y="251.1" width="48.0" height="2.9" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="470.0" y="251.1" width="48.0" height="2.9" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="524.0" y="227.7" width="48.0" height="26.3" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="548" y="221.6888731396173" text-anchor="middle" font-size="15" font-weight="700" fill="#2a78d6">26%</text>
+<rect x="578.0" y="251.1" width="48.0" height="2.9" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="632.0" y="251.1" width="48.0" height="2.9" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="686.0" y="251.1" width="48.0" height="2.9" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="184" y="322" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">③ 往右走一格</text>
+<line x1="196.0" y1="336.0" x2="740.0" y2="336.0" stroke="#bbb" stroke-width="1.2"/>
+<rect x="200.0" y="333.1" width="48.0" height="2.9" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<rect x="254.0" y="333.1" width="48.0" height="2.9" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<rect x="308.0" y="309.7" width="48.0" height="26.3" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<rect x="362.0" y="309.7" width="48.0" height="26.3" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<rect x="416.0" y="333.1" width="48.0" height="2.9" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<rect x="470.0" y="333.1" width="48.0" height="2.9" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<rect x="524.0" y="333.1" width="48.0" height="2.9" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<rect x="578.0" y="309.7" width="48.0" height="26.3" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<rect x="632.0" y="333.1" width="48.0" height="2.9" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<rect x="686.0" y="333.1" width="48.0" height="2.9" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<text x="184" y="404" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">④ 又看到門</text>
+<line x1="196.0" y1="418.0" x2="740.0" y2="418.0" stroke="#bbb" stroke-width="1.2"/>
+<rect x="200.0" y="417.2" width="48.0" height="0.8" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="254.0" y="410.7" width="48.0" height="7.3" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="308.0" y="352.0" width="48.0" height="66.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<text x="366" y="374" text-anchor="start" font-size="15" font-weight="700" fill="#d94040">66%</text>
+<rect x="362.0" y="410.7" width="48.0" height="7.3" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="416.0" y="417.2" width="48.0" height="0.8" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="470.0" y="417.2" width="48.0" height="0.8" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="524.0" y="410.7" width="48.0" height="7.3" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="578.0" y="410.7" width="48.0" height="7.3" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="632.0" y="417.2" width="48.0" height="0.8" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="686.0" y="417.2" width="48.0" height="0.8" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<text x="410" y="458" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">只有「門的右邊還是門」的那一格，兩次都說得通</text>
+<text x="410" y="482" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">感測器九成準；走廊頭尾相接</text>
+</g>
+</svg>

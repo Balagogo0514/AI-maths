@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" width="820" height="460" font-family="system-ui,sans-serif">
+<rect width="820" height="460" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="436.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">把所有信放進一個正方形，機率就是面積</text>
+<rect x="150.0" y="80.0" width="60.0" height="300.0" fill="#d94040" fill-opacity="0.14" rx="0"/>
+<rect x="210.0" y="80.0" width="240.0" height="300.0" fill="#2a78d6" fill-opacity="0.12" rx="0"/>
+<rect x="150.0" y="170.0" width="60.0" height="210.0" fill="#d94040" fill-opacity="0.88" rx="0"/>
+<rect x="210.0" y="338.8" width="240.0" height="41.2" fill="#2a78d6" fill-opacity="0.88" rx="0"/>
+<text x="180.0" y="70" text-anchor="middle" font-size="15" font-weight="700" fill="#d94040">垃圾 20%</text>
+<text x="330.0" y="70" text-anchor="middle" font-size="15" font-weight="700" fill="#2a78d6">正常 80%</text>
+<text x="180.0" y="284.0" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">0.14</text>
+<text x="330.0" y="367" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">0.11</text>
+<text x="140" y="275.0" text-anchor="end" font-size="15" font-weight="700" fill="#d94040">70%</text>
+<text x="140" y="295.0" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">有 free</text>
+<text x="458" y="366" text-anchor="start" font-size="15" font-weight="700" fill="#2a78d6">13.75%</text>
+<text x="540" y="120" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">深色：信裡有 free</text>
+<text x="540" y="146" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">共 0.14 + 0.11 = 0.25</text>
+<text x="540" y="206" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">只看深色的部分，</text>
+<text x="540" y="230" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">紅色佔多少？</text>
+<text x="540" y="274" text-anchor="start" font-size="20" font-weight="700" fill="#d94040">0.14 ÷ 0.25 = 56%</text>
+<text x="410" y="424" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">看到證據，就是把淺色的部分丟掉，再重新算比例</text>
+</g>
+</svg>

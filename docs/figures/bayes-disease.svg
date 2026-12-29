@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 716" width="820" height="716" font-family="system-ui,sans-serif">
+<rect width="820" height="716" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="372.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">10 萬人做檢查，陽性的人裡面有多少真的有病</text>
+<rect x="50.0" y="76.0" width="200.0" height="48.0" fill="#d94040" fill-opacity="0.88" rx="7"/>
+<text x="150" y="106" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">有病 100 人</text>
+<line x1="262.0" y1="100.0" x2="352.0" y2="100.0" stroke="#6f6d68" stroke-width="2.6"/>
+<line x1="352.0" y1="100.0" x2="341.2" y2="94.8" stroke="#6f6d68" stroke-width="2.6"/>
+<line x1="352.0" y1="100.0" x2="341.2" y2="105.2" stroke="#6f6d68" stroke-width="2.6"/>
+<text x="307" y="90" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">99%</text>
+<rect x="360.0" y="76.0" width="160.0" height="48.0" fill="#d94040" fill-opacity="0.3" rx="7"/>
+<text x="440" y="106" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">99 人陽性</text>
+<rect x="50.0" y="146.0" width="200.0" height="48.0" fill="#2a78d6" fill-opacity="0.88" rx="7"/>
+<text x="150" y="176" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">健康 99,900 人</text>
+<line x1="262.0" y1="170.0" x2="352.0" y2="170.0" stroke="#6f6d68" stroke-width="2.6"/>
+<line x1="352.0" y1="170.0" x2="341.2" y2="164.8" stroke="#6f6d68" stroke-width="2.6"/>
+<line x1="352.0" y1="170.0" x2="341.2" y2="175.2" stroke="#6f6d68" stroke-width="2.6"/>
+<text x="307" y="160" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">1%</text>
+<rect x="360.0" y="146.0" width="160.0" height="48.0" fill="#2a78d6" fill-opacity="0.3" rx="7"/>
+<text x="440" y="176" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">999 人陽性</text>
+<text x="560" y="130" text-anchor="start" font-size="18" font-weight="700" fill="#0b0b0b">99 ÷ 1,098</text>
+<text x="560" y="160" text-anchor="start" font-size="26" font-weight="700" fill="#d94040">≈ 9%</text>
+<circle cx="100.0" cy="236.0" r="8" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="128.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="156.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="184.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="212.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="240.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="268.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="296.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="324.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="352.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="380.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="408.0" cy="236.0" r="8" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="436.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="464.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="492.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="520.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="548.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="576.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="604.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="632.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="660.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="688.0" cy="236.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="100.0" cy="258.0" r="8" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="128.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="156.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="184.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="212.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="240.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="268.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="296.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="324.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="352.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="380.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="408.0" cy="258.0" r="8" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="436.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="464.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="492.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="520.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="548.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="576.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="604.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="632.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="660.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="688.0" cy="258.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="100.0" cy="280.0" r="8" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="128.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="156.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="184.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="212.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="240.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="268.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="296.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="324.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="352.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="380.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="408.0" cy="280.0" r="8" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="436.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="464.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="492.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="520.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="548.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="576.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="604.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="632.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="660.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="688.0" cy="280.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="100.0" cy="302.0" r="8" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="128.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="156.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="184.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="212.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="240.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="268.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="296.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="324.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="352.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="380.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="408.0" cy="302.0" r="8" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="436.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="464.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="492.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="520.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="548.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="576.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="604.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="632.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="660.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="688.0" cy="302.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="100.0" cy="324.0" r="8" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="128.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="156.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="184.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="212.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="240.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="268.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="296.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="324.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="352.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="380.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="408.0" cy="324.0" r="8" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="436.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="464.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="492.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="520.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="548.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="576.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="604.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="632.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="660.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="688.0" cy="324.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="410" y="360" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">每個點約 10 個陽性的人；11 個點裡只有 1 個是紅的</text>
+</g>
+<g transform="translate(0 -4.0)">
+<rect x="10" y="400" width="800" height="306.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="424" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">再驗一次又是陽性，才真的該擔心</text>
+<text x="158" y="491.0" text-anchor="end" font-size="17" font-weight="400" fill="#0b0b0b">還沒驗</text>
+<rect x="170.0" y="470.0" width="2.0" height="32.0" fill="#6f6d68" fill-opacity="0.9" rx="3"/>
+<text x="181" y="491.0" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">0.1%</text>
+<text x="158" y="537.0" text-anchor="end" font-size="17" font-weight="400" fill="#0b0b0b">陽性 1 次</text>
+<rect x="170.0" y="516.0" width="41.5" height="32.0" fill="#2a78d6" fill-opacity="0.9" rx="3"/>
+<text x="220.49200000000002" y="537.0" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">9%</text>
+<text x="158" y="583.0" text-anchor="end" font-size="17" font-weight="400" fill="#0b0b0b">陽性 2 次</text>
+<rect x="170.0" y="562.0" width="417.4" height="32.0" fill="#eb6834" fill-opacity="0.9" rx="3"/>
+<text x="596.45" y="583.0" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">90.8%</text>
+<text x="158" y="629.0" text-anchor="end" font-size="17" font-weight="400" fill="#0b0b0b">陽性 3 次</text>
+<rect x="170.0" y="608.0" width="459.5" height="32.0" fill="#d94040" fill-opacity="0.9" rx="3"/>
+<text x="638.5262" y="629.0" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">99.9%</text>
+<text x="410" y="684" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">前提是每次檢查互相獨立；上一次的結論，就是下一次的起點</text>
+</g>
+</svg>

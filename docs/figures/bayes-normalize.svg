@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" font-family="system-ui,sans-serif">
+<rect width="820" height="470" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="446.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">先驗最大的，不一定最後會贏</text>
+<text x="132" y="82" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">原本的相信</text>
+<rect x="60.0" y="140.9" width="44.0" height="209.1" fill="#2a78d6" fill-opacity="0.88" rx="3"/>
+<text x="82" y="132.90909090909093" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.50</text>
+<text x="82" y="372" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">甲</text>
+<rect x="110.0" y="224.5" width="44.0" height="125.5" fill="#eb6834" fill-opacity="0.88" rx="3"/>
+<text x="132" y="216.54545454545456" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.30</text>
+<text x="132" y="372" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">乙</text>
+<rect x="160.0" y="266.4" width="44.0" height="83.6" fill="#1baf7a" fill-opacity="0.88" rx="3"/>
+<text x="182" y="258.3636363636364" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.20</text>
+<text x="182" y="372" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">丙</text>
+<text x="224" y="230" text-anchor="middle" font-size="22" font-weight="700" fill="#6f6d68">×</text>
+<text x="316" y="82" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">證據有多合</text>
+<rect x="244.0" y="308.2" width="44.0" height="41.8" fill="#2a78d6" fill-opacity="0.88" rx="3"/>
+<text x="266" y="300.1818181818182" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.10</text>
+<text x="266" y="372" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">甲</text>
+<rect x="294.0" y="182.7" width="44.0" height="167.3" fill="#eb6834" fill-opacity="0.88" rx="3"/>
+<text x="316" y="174.72727272727275" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.40</text>
+<text x="316" y="372" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">乙</text>
+<rect x="344.0" y="224.5" width="44.0" height="125.5" fill="#1baf7a" fill-opacity="0.88" rx="3"/>
+<text x="366" y="216.54545454545456" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.30</text>
+<text x="366" y="372" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">丙</text>
+<text x="408" y="230" text-anchor="middle" font-size="22" font-weight="700" fill="#6f6d68">→</text>
+<text x="500" y="82" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">相乘</text>
+<rect x="428.0" y="259.1" width="44.0" height="90.9" fill="#2a78d6" fill-opacity="0.88" rx="3"/>
+<text x="450" y="251.0909090909091" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.05</text>
+<text x="450" y="372" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">甲</text>
+<rect x="478.0" y="131.8" width="44.0" height="218.2" fill="#eb6834" fill-opacity="0.88" rx="3"/>
+<text x="500" y="123.81818181818184" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.12</text>
+<text x="500" y="372" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">乙</text>
+<rect x="528.0" y="240.9" width="44.0" height="109.1" fill="#1baf7a" fill-opacity="0.88" rx="3"/>
+<text x="550" y="232.90909090909093" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.06</text>
+<text x="550" y="372" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">丙</text>
+<text x="592" y="230" text-anchor="middle" font-size="22" font-weight="700" fill="#6f6d68">→</text>
+<text x="684" y="82" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">除以總和 0.23</text>
+<rect x="612.0" y="259.3" width="44.0" height="90.7" fill="#2a78d6" fill-opacity="0.88" rx="3"/>
+<text x="634" y="251.25454545454545" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">21.7%</text>
+<text x="634" y="372" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">甲</text>
+<rect x="662.0" y="131.7" width="44.0" height="218.3" fill="#eb6834" fill-opacity="0.88" rx="3"/>
+<text x="684" y="123.70909090909092" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">52.2%</text>
+<text x="684" y="372" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">乙</text>
+<rect x="712.0" y="240.9" width="44.0" height="109.1" fill="#1baf7a" fill-opacity="0.88" rx="3"/>
+<text x="734" y="232.85454545454547" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">26.1%</text>
+<text x="734" y="372" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">丙</text>
+<text x="410" y="408" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">相乘和除完的形狀一樣：分母只是讓加起來等於 1</text>
+<text x="410" y="434" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">相乘那組放大了約 4.3 倍來畫，方便比較形狀</text>
+</g>
+</svg>

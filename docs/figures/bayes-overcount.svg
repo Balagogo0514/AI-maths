@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 362" width="820" height="362" font-family="system-ui,sans-serif">
+<rect width="820" height="362" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="338.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">同一個線索重複算，模型就會太有自信</text>
+<text x="138" y="108.0" text-anchor="end" font-size="17" font-weight="400" fill="#0b0b0b">算 1 次</text>
+<rect x="150.0" y="84.0" width="246.4" height="38.0" fill="#1baf7a" fill-opacity="0.9" rx="3"/>
+<text x="405.40000000000003" y="108.0" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">56%，這才對</text>
+<text x="138" y="162.0" text-anchor="end" font-size="17" font-weight="400" fill="#0b0b0b">算 2 次</text>
+<rect x="150.0" y="138.0" width="381.0" height="38.0" fill="#eb6834" fill-opacity="0.9" rx="3"/>
+<text x="540.04" y="162.0" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">87%</text>
+<text x="138" y="216.0" text-anchor="end" font-size="17" font-weight="400" fill="#0b0b0b">算 3 次</text>
+<rect x="150.0" y="192.0" width="427.2" height="38.0" fill="#eb6834" fill-opacity="0.9" rx="3"/>
+<text x="586.24" y="216.0" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">97%</text>
+<text x="138" y="270.0" text-anchor="end" font-size="17" font-weight="400" fill="#0b0b0b">算 4 次</text>
+<rect x="150.0" y="246.0" width="437.4" height="38.0" fill="#d94040" fill-opacity="0.9" rx="3"/>
+<text x="596.36" y="270.0" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">99%</text>
+<text x="410" y="326" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">信裡的 free 沒有變多，只是被當成 4 個不同的證據</text>
+</g>
+</svg>
