@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 454" width="820" height="454" font-family="system-ui,sans-serif">
+<rect width="820" height="454" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="430.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">什麼時候不能把氣體當成流體</text>
+<rect x="70.0" y="150.0" width="408.0" height="70.0" fill="#2a78d6" fill-opacity="0.22" rx="0"/>
+<text x="274.0" y="138" text-anchor="middle" font-size="15" font-weight="700" fill="#2a78d6">當成流體就夠</text>
+<rect x="478.0" y="150.0" width="204.0" height="70.0" fill="#eb6834" fill-opacity="0.22" rx="0"/>
+<text x="580.0" y="138" text-anchor="middle" font-size="15" font-weight="700" fill="#eb6834">要用波茲曼方程</text>
+<rect x="682.0" y="150.0" width="68.0" height="70.0" fill="#1baf7a" fill-opacity="0.22" rx="0"/>
+<text x="716.0" y="138" text-anchor="middle" font-size="15" font-weight="700" fill="#1baf7a">幾乎不碰撞</text>
+<line x1="70.0" y1="220.0" x2="70.0" y2="227.0" stroke="#999" stroke-width="1.5"/>
+<text x="70.0" y="246" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">10⁻⁸</text>
+<line x1="206.0" y1="220.0" x2="206.0" y2="227.0" stroke="#999" stroke-width="1.5"/>
+<text x="206.0" y="246" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">10⁻⁶</text>
+<line x1="342.0" y1="220.0" x2="342.0" y2="227.0" stroke="#999" stroke-width="1.5"/>
+<text x="342.0" y="246" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">10⁻⁴</text>
+<line x1="478.0" y1="220.0" x2="478.0" y2="227.0" stroke="#999" stroke-width="1.5"/>
+<text x="478.0" y="246" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">0.01</text>
+<line x1="614.0" y1="220.0" x2="614.0" y2="227.0" stroke="#999" stroke-width="1.5"/>
+<text x="614.0" y="246" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">1</text>
+<line x1="682.0" y1="220.0" x2="682.0" y2="227.0" stroke="#999" stroke-width="1.5"/>
+<text x="682.0" y="246" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">10</text>
+<line x1="126.3" y1="185.0" x2="126.3" y2="272.0" stroke="#0b0b0b" stroke-width="1.5"/>
+<circle cx="126.3" cy="185.0" r="8" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="126.2611105676601" y="290" text-anchor="start" font-size="15" font-weight="700" fill="#0b0b0b">地面上，1 公尺的物體：6.7 × 10⁻⁸</text>
+<line x1="555.6" y1="185.0" x2="555.6" y2="297.0" stroke="#0b0b0b" stroke-width="1.5"/>
+<circle cx="555.6" cy="185.0" r="8" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="555.5759082474331" y="315" text-anchor="end" font-size="15" font-weight="700" fill="#0b0b0b">100 公里高空，1 公尺：0.14</text>
+<line x1="602.3" y1="185.0" x2="602.3" y2="327.0" stroke="#0b0b0b" stroke-width="1.5"/>
+<circle cx="602.3" cy="185.0" r="8" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="602.2611105676601" y="345" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">地面上，0.1 微米的縫：0.67</text>
+<text x="410" y="392" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">數字是 Knudsen 數：分子平均飛多遠才撞一次，除以物體大小</text>
+<text x="410" y="418" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">分界 0.01 與 10 是慣用的大約值</text>
+</g>
+</svg>
