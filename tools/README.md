@@ -117,7 +117,7 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/check6.py` 重算 [調和分析](../docs/Harmonic-Analysis.md)、[波茲曼方程](../docs/Boltzmann-Equation.md)、[Chain-of-Thought](../docs/Chain-of-Thought.md)、[擴散模型](../docs/Diffusion-Model.md) 標「已驗證」的敘述：取樣定理、循環卷積、球諧函數、有限平面的掛谷集、頻率偏好（小型網路訓練）、H 定理與倒放碰撞、多數投票、噪聲排程、取樣步數、CFG。需要 numpy、scipy，約 20 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
-`python3 tools/basics/check7.py` 重算 [深度學習演化史](../docs/Deep-Learning-History.md)、[群、環、域、模](../docs/Group-Theory.md) 標「已驗證」的敘述：感知機與 XOR、殘差與 RNN 的梯度大小、注意力的等變性、參數與記憶體的算術、Chinchilla 公式的最低點、小群的子群與共軛類、多項式模質數的分解型、判別式、Burnside 計數、卷積與群卷積的等變誤差。需要 numpy、sympy，約 3 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
+`python3 tools/basics/check7.py` 重算 [深度學習演化史](../docs/Deep-Learning-History.md)與群論四篇（[群論](../docs/Group-Theory.md)、[環、域、模](../docs/Ring-Field-Module.md)、[伽羅瓦理論](../docs/Galois-Theory.md)、[統一範例](../docs/Algebra-Examples.md)）標「已驗證」的敘述：感知機與 XOR、殘差與 RNN 的梯度大小、注意力的等變性、參數與記憶體的算術、Chinchilla 公式的最低點、小群的子群與共軛類、多項式模質數的分解型、判別式、Burnside 計數、卷積與群卷積的等變誤差。需要 numpy、sympy，約 3 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
 `python3 tools/basics/check8.py` 重算 [黎曼猜想](../docs/Riemann-Hypothesis.md) 的零點、函數方程、Robin／Mertens／Schoenfeld 的有限範圍檢查，以及 [KV Cache](../docs/KV-Cache.md) §13、§14.2、§16 的點積變異數、RoPE 與記憶體算術。需要 numpy、mpmath，約 3 秒；數字不符以非 0 結束。
 
@@ -163,7 +163,7 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 ### 流程圖（tools/mermaid/）
 
-`tools/mermaid/*.mmd` 是 [梯度下降](../docs/Gradient-Descent.md)、[群、環、域、模](../docs/Group-Theory.md)、[KV Cache](../docs/KV-Cache.md)、[最短路徑](../docs/Shortest-Path.md) 流程圖的原始碼。修改後重新產生 SVG：`npm i mermaid@11`，再執行 `MERMAID=<mermaid.min.js 的路徑> node tools/mermaid/render.js [名稱]`（需要 playwright）。
+`tools/mermaid/*.mmd` 是 [梯度下降](../docs/Gradient-Descent.md)、[環、域、模](../docs/Ring-Field-Module.md)等代數筆記、[KV Cache](../docs/KV-Cache.md)、[最短路徑](../docs/Shortest-Path.md) 流程圖的原始碼。修改後重新產生 SVG：`npm i mermaid@11`，再執行 `MERMAID=<mermaid.min.js 的路徑> node tools/mermaid/render.js [名稱]`（需要 playwright）。
 
 ### 雲端環境的 setup script
 

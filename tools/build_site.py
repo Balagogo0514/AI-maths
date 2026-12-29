@@ -71,7 +71,10 @@ CATS = [
     ]),
     ('線性代數與幾何', [
         ('Matrix', '向量運算的幾何意義與相對關係'),
-        ('Group-Theory', '代數結構與對稱性，含群論在 AI 的應用'),
+        ('Group-Theory', '對稱的數學：子群、商群、Sylow 定理，含群論在 AI 的應用'),
+        ('Ring-Field-Module', '群、環、域、模的階層，理想、有限域與模的結構定理'),
+        ('Galois-Theory', '伽羅瓦群、基本定理與五次方程不可解的證明'),
+        ('Algebra-Examples', '用 Z[√2] 與 Z12 走一遍群、環、域、模與伽羅瓦群'),
         ('Riemannian-Geometry', '流形、度量、測地線與曲率'),
         ('Fractal', '自相似性、碎形維度、IFS、Mandelbrot 集合、分岔圖與費根鮑姆常數、混沌密碼學'),
         ('SVD', ''),

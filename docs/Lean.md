@@ -405,7 +405,7 @@ example : ¬ ∃ inv : Nat → Nat, ∀ a, inv a + a = 0 := by
   omega
 ```
 
-同一個 `cancel` 立刻用在整數加法與真假值的 XOR 上，兩者除了「都是群」之外毫無關係。自然數的加法登記不了，最後一段證明了反元素不存在。（自然數的加法其實也能消去，只是理由不同，不能套用這個定理。）把共同性質抽象成群、只證明一次的想法見 [群、環、域、模](Group-Theory.md)；這裡由電腦確實執行。
+同一個 `cancel` 立刻用在整數加法與真假值的 XOR 上，兩者除了「都是群」之外毫無關係。自然數的加法登記不了，最後一段證明了反元素不存在。（自然數的加法其實也能消去，只是理由不同，不能套用這個定理。）把共同性質抽象成群、只證明一次的想法見 [群論](Group-Theory.md)；這裡由電腦確實執行。
 
 **Mathlib 的階層。** 代數結構在 Mathlib 排成階層：群包含幺半群，幺半群包含半群，登記了上層就自動擁有下層。粗略數關鍵字，約有 2,000 個類別、28,000 個登記（已驗證）。所以條件寫多少，定理就適用多廣：寫交換環 `CommRing` 時， `ring` 能證明 $(a+b)^2=a^2+2ab+b^2$；只寫環 `Ring` 時失敗（已驗證）。失敗才對，因為矩陣的 $ab$ 不一定等於 $ba$。
 
@@ -833,4 +833,4 @@ theorem filled (a b : Nat) (h : a ≤ b) : a * a ≤ b * b := by
 - Isabelle 的模組系統（locale）與程式碼產生，各家自動化的正式評比。
 - AI 證明系統的模型架構與花費比較、怎麼從 Mathlib 挑選相關定理。
 
-**相關筆記**：[NP 問題](NP.md)（找答案難、驗答案容易）、[Chain-of-Thought](Chain-of-Thought.md)（自然語言推理沒有逐步檢查）、[強化學習的數學](Reinforcement-Learning.md)（可驗證的獎勵）、[圖論](Graph-Theory.md)（四色定理）、[群、環、域、模](Group-Theory.md)（§8.2 的型別類別就在描述這些結構）。
+**相關筆記**：[NP 問題](NP.md)（找答案難、驗答案容易）、[Chain-of-Thought](Chain-of-Thought.md)（自然語言推理沒有逐步檢查）、[強化學習的數學](Reinforcement-Learning.md)（可驗證的獎勵）、[圖論](Graph-Theory.md)（四色定理）、[群論](Group-Theory.md)與[環、域、模](Ring-Field-Module.md)（§8.2 的型別類別就在描述這些結構）。

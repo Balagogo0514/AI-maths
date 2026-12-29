@@ -1,4 +1,4 @@
-"""舊筆記第七批的檢查：深度學習演化史，群、環、域、模。
+"""舊筆記第七批的檢查：深度學習演化史，群論四篇（群論、環域模、伽羅瓦理論、統一範例）。
 需要 numpy、sympy。用法： python3 tools/basics/check7.py [--json 輸出檔]
 """
 import itertools, json, math, multiprocessing, os, sys
