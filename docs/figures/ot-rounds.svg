@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 348" width="820" height="348" font-family="system-ui,sans-serif">
+<rect width="820" height="348" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="324.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">輪流調整：先管列，再管欄</text>
+<text x="130" y="66" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">起點 K</text>
+<text x="130" y="90" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">（ε = 1）</text>
+<rect x="46.0" y="108.0" width="62.0" height="52.0" fill="#2a78d6" fill-opacity="0.85" rx="4"/>
+<text x="77" y="140" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1.00</text>
+<rect x="112.0" y="108.0" width="62.0" height="52.0" fill="#2a78d6" fill-opacity="0.39590958087858175" rx="4"/>
+<text x="143" y="140" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">0.37</text>
+<rect x="46.0" y="164.0" width="62.0" height="52.0" fill="#2a78d6" fill-opacity="0.39590958087858175" rx="4"/>
+<text x="77" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">0.37</text>
+<rect x="112.0" y="164.0" width="62.0" height="52.0" fill="#2a78d6" fill-opacity="0.85" rx="4"/>
+<text x="143" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1.00</text>
+<text x="212" y="168" text-anchor="middle" font-size="26" font-weight="700" fill="#0b0b0b">→</text>
+<text x="392" y="66" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">第 1 輪：修正列</text>
+<text x="392" y="90" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">列對了、欄不對</text>
+<rect x="308.0" y="108.0" width="62.0" height="52.0" fill="#2a78d6" fill-opacity="0.4489763603835022" rx="4"/>
+<text x="339" y="140" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">0.44</text>
+<rect x="374.0" y="108.0" width="62.0" height="52.0" fill="#2a78d6" fill-opacity="0.2410236396164978" rx="4"/>
+<text x="405" y="140" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">0.16</text>
+<text x="450" y="140" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">0.60</text>
+<rect x="308.0" y="164.0" width="62.0" height="52.0" fill="#2a78d6" fill-opacity="0.20068242641099854" rx="4"/>
+<text x="339" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">0.11</text>
+<rect x="374.0" y="164.0" width="62.0" height="52.0" fill="#2a78d6" fill-opacity="0.33931757358900144" rx="4"/>
+<text x="405" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">0.29</text>
+<text x="450" y="196" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">0.40</text>
+<text x="339" y="246" text-anchor="middle" font-size="16" font-weight="700" fill="#d94040">0.55</text>
+<text x="405" y="246" text-anchor="middle" font-size="16" font-weight="700" fill="#d94040">0.45</text>
+<text x="518" y="168" text-anchor="middle" font-size="26" font-weight="700" fill="#0b0b0b">→</text>
+<text x="654" y="66" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">第 1 輪：修正欄</text>
+<text x="654" y="90" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">欄對了、列差一點</text>
+<rect x="570.0" y="108.0" width="62.0" height="52.0" fill="#2a78d6" fill-opacity="0.42114363250726056" rx="4"/>
+<text x="601" y="140" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">0.40</text>
+<rect x="636.0" y="108.0" width="62.0" height="52.0" fill="#2a78d6" fill-opacity="0.2533481315081983" rx="4"/>
+<text x="667" y="140" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">0.18</text>
+<text x="712" y="140" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">0.58</text>
+<rect x="570.0" y="164.0" width="62.0" height="52.0" fill="#2a78d6" fill-opacity="0.1938563674927395" rx="4"/>
+<text x="601" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">0.10</text>
+<rect x="636.0" y="164.0" width="62.0" height="52.0" fill="#2a78d6" fill-opacity="0.3616518684918017" rx="4"/>
+<text x="667" y="196" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">0.32</text>
+<text x="712" y="196" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">0.42</text>
+<text x="601" y="246" text-anchor="middle" font-size="16" font-weight="700" fill="#1baf7a">0.50</text>
+<text x="667" y="246" text-anchor="middle" font-size="16" font-weight="700" fill="#1baf7a">0.50</text>
+<text x="410" y="284" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">目標：列總和 0.6、0.4；欄總和 0.5、0.5</text>
+<text x="410" y="312" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">格子外的數字是總和：綠 = 已經正確，紅 = 還差一點</text>
+</g>
+</svg>

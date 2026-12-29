@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 462" width="820" height="462" font-family="system-ui,sans-serif">
+<rect width="820" height="462" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="438.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">WGAN 的 h：坡度不超過 1，把兩邊拉到最開</text>
+<rect x="80" y="60" width="480" height="310" fill="white" stroke="#d0d0d0"/>
+<line x1="80.0" y1="327.7" x2="560.0" y2="327.7" stroke="#999" stroke-width="1"/>
+<text x="72" y="332.72727272727275" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<line x1="80.0" y1="327.7" x2="560.0" y2="327.7" stroke="#eee" stroke-width="1"/>
+<text x="72" y="262.27272727272725" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">1</text>
+<line x1="80.0" y1="257.3" x2="560.0" y2="257.3" stroke="#eee" stroke-width="1"/>
+<text x="72" y="191.81818181818178" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">2</text>
+<line x1="80.0" y1="186.8" x2="560.0" y2="186.8" stroke="#eee" stroke-width="1"/>
+<text x="72" y="121.36363636363632" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">3</text>
+<line x1="80.0" y1="116.4" x2="560.0" y2="116.4" stroke="#eee" stroke-width="1"/>
+<text x="80.0" y="392" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="140.0" y="392" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<text x="200.0" y="392" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">2</text>
+<text x="260.0" y="392" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">3</text>
+<text x="320.0" y="392" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">4</text>
+<text x="380.0" y="392" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">5</text>
+<text x="440.0" y="392" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">6</text>
+<text x="500.0" y="392" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">7</text>
+<text x="560.0" y="392" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">8</text>
+<polyline fill="none" stroke="#1baf7a" stroke-width="4" opacity="1" points="140.0,327.7 320.0,116.4 380.0,116.4 500.0,257.3"/>
+<line x1="80.0" y1="139.8" x2="560.0" y2="139.8" stroke="#2a78d6" stroke-width="1.6"/>
+<text x="572" y="145.84848484848482" text-anchor="start" font-size="17" font-weight="700" fill="#2a78d6">平均 2.67</text>
+<circle cx="260.0" cy="186.8" r="9" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="320.0" cy="116.4" r="9" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="380.0" cy="116.4" r="9" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<line x1="80.0" y1="280.8" x2="560.0" y2="280.8" stroke="#eb6834" stroke-width="1.6"/>
+<text x="572" y="286.75757575757575" text-anchor="start" font-size="17" font-weight="700" fill="#eb6834">平均 0.67</text>
+<circle cx="140.0" cy="327.7" r="9" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="200.0" cy="257.3" r="9" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="500.0" cy="257.3" r="9" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<line x1="664.0" y1="272.8" x2="664.0" y2="147.8" stroke="#0b0b0b" stroke-width="2.4"/>
+<line x1="664.0" y1="147.8" x2="658.8" y2="158.7" stroke="#0b0b0b" stroke-width="2.4"/>
+<line x1="664.0" y1="147.8" x2="669.2" y2="158.7" stroke="#0b0b0b" stroke-width="2.4"/>
+<line x1="664.0" y1="147.8" x2="664.0" y2="272.8" stroke="#0b0b0b" stroke-width="2.4"/>
+<line x1="664.0" y1="272.8" x2="669.2" y2="262.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<line x1="664.0" y1="272.8" x2="658.8" y2="262.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<text x="680" y="208.43181818181816" text-anchor="start" font-size="18" font-weight="700" fill="#0b0b0b">相差 2</text>
+<text x="680" y="232.43181818181816" text-anchor="start" font-size="16" font-weight="400" fill="#0b0b0b">= 搬土距離</text>
+<text x="206.0" y="179.86363636363635" text-anchor="end" font-size="15" font-weight="700" fill="#1baf7a">坡度 1</text>
+<text x="452.0" y="169.77272727272722" text-anchor="start" font-size="15" font-weight="700" fill="#1baf7a">坡度 −1</text>
+<text x="410" y="426" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">藍：真資料 3、4、5；橘：假資料 1、2、7。橫軸：位置；縱軸：h</text>
+</g>
+</svg>

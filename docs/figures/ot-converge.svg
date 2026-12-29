@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" font-family="system-ui,sans-serif">
+<rect width="820" height="470" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="446.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">每修正一次，就確定更靠近答案</text>
+<rect x="100" y="60" width="470" height="320" fill="white" stroke="#d0d0d0"/>
+<line x1="100.0" y1="60.0" x2="570.0" y2="60.0" stroke="#eee" stroke-width="1"/>
+<text x="92" y="65.0" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<line x1="100.0" y1="131.1" x2="570.0" y2="131.1" stroke="#eee" stroke-width="1"/>
+<text x="92" y="136.11111111111111" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10⁻²</text>
+<line x1="100.0" y1="202.2" x2="570.0" y2="202.2" stroke="#eee" stroke-width="1"/>
+<text x="92" y="207.22222222222223" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10⁻⁴</text>
+<line x1="100.0" y1="273.3" x2="570.0" y2="273.3" stroke="#eee" stroke-width="1"/>
+<text x="92" y="278.33333333333337" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10⁻⁶</text>
+<line x1="100.0" y1="344.4" x2="570.0" y2="344.4" stroke="#eee" stroke-width="1"/>
+<text x="92" y="349.44444444444446" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10⁻⁸</text>
+<text x="100.0" y="402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="178.33333333333331" y="402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">2</text>
+<text x="256.66666666666663" y="402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">4</text>
+<text x="335.0" y="402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">6</text>
+<text x="413.3333333333333" y="402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">8</text>
+<text x="491.6666666666667" y="402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10</text>
+<text x="570.0" y="402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">12</text>
+<polyline fill="none" stroke="#9db7dd" stroke-width="3" opacity="1" points="100.0,79.8 139.2,105.9 178.3,128.4 217.5,152.0 256.7,175.0 295.8,198.0 335.0,220.7 374.2,243.3 413.3,265.8 452.5,288.3 491.7,310.7 530.8,333.0 570.0,355.4"/>
+<circle cx="100.0" cy="79.8" r="7" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="139.2" cy="105.9" r="7" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="178.3" cy="128.4" r="7" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="217.5" cy="152.0" r="7" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="256.7" cy="175.0" r="7" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="295.8" cy="198.0" r="7" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="335.0" cy="220.7" r="7" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="374.2" cy="243.3" r="7" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="413.3" cy="265.8" r="7" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="452.5" cy="288.3" r="7" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="491.7" cy="310.7" r="7" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="530.8" cy="333.0" r="7" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="570.0" cy="355.4" r="7" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="590" y="110" text-anchor="start" font-size="15" font-weight="700" fill="#eb6834">橘：剛修正完列</text>
+<text x="590" y="136" text-anchor="start" font-size="15" font-weight="700" fill="#2a78d6">藍：剛修正完欄</text>
+<text x="590" y="200" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">每一輪（兩步）</text>
+<text x="590" y="224" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">距離變成約 1/18</text>
+<text x="590" y="284" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">少掉多少？</text>
+<text x="590" y="308" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">剛好等於修正前</text>
+<text x="590" y="330" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">總和的誤差</text>
+<text x="410" y="434" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸：修正幾次；縱軸：離答案的 KL 距離。一題 5×7，ε = 0.2</text>
+</g>
+</svg>

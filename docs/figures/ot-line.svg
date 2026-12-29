@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 652" width="820" height="652" font-family="system-ui,sans-serif">
+<rect width="820" height="652" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="260.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">一條線上：由小到大排好，依序配對</text>
+<line x1="142.0" y1="76.0" x2="618.0" y2="76.0" stroke="#ccc" stroke-width="1.5"/>
+<line x1="142.0" y1="132.0" x2="618.0" y2="132.0" stroke="#ccc" stroke-width="1.5"/>
+<line x1="170.0" y1="86.0" x2="310.0" y2="122.0" stroke="#1baf7a" stroke-width="3"/>
+<line x1="310.0" y1="122.0" x2="300.8" y2="114.3" stroke="#1baf7a" stroke-width="3"/>
+<line x1="310.0" y1="122.0" x2="298.2" y2="124.4" stroke="#1baf7a" stroke-width="3"/>
+<line x1="240.0" y1="86.0" x2="520.0" y2="122.0" stroke="#1baf7a" stroke-width="3"/>
+<line x1="520.0" y1="122.0" x2="509.9" y2="115.4" stroke="#1baf7a" stroke-width="3"/>
+<line x1="520.0" y1="122.0" x2="508.6" y2="125.8" stroke="#1baf7a" stroke-width="3"/>
+<line x1="450.0" y1="86.0" x2="590.0" y2="122.0" stroke="#1baf7a" stroke-width="3"/>
+<line x1="590.0" y1="122.0" x2="580.8" y2="114.3" stroke="#1baf7a" stroke-width="3"/>
+<line x1="590.0" y1="122.0" x2="578.2" y2="124.4" stroke="#1baf7a" stroke-width="3"/>
+<circle cx="170.0" cy="76.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="240.0" cy="76.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="450.0" cy="76.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="310.0" cy="132.0" r="8" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="520.0" cy="132.0" r="8" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="590.0" cy="132.0" r="8" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="64" y="110" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">依序配對</text>
+<text x="636" y="110" text-anchor="start" font-size="18" font-weight="700" fill="#1baf7a">平均搬 2.67</text>
+<line x1="142.0" y1="184.0" x2="618.0" y2="184.0" stroke="#ccc" stroke-width="1.5"/>
+<line x1="142.0" y1="240.0" x2="618.0" y2="240.0" stroke="#ccc" stroke-width="1.5"/>
+<line x1="170.0" y1="194.0" x2="590.0" y2="230.0" stroke="#d94040" stroke-width="3"/>
+<line x1="590.0" y1="230.0" x2="579.7" y2="223.9" stroke="#d94040" stroke-width="3"/>
+<line x1="590.0" y1="230.0" x2="578.8" y2="234.3" stroke="#d94040" stroke-width="3"/>
+<line x1="240.0" y1="194.0" x2="520.0" y2="230.0" stroke="#d94040" stroke-width="3"/>
+<line x1="520.0" y1="230.0" x2="509.9" y2="223.4" stroke="#d94040" stroke-width="3"/>
+<line x1="520.0" y1="230.0" x2="508.6" y2="233.8" stroke="#d94040" stroke-width="3"/>
+<line x1="450.0" y1="194.0" x2="310.0" y2="230.0" stroke="#d94040" stroke-width="3"/>
+<line x1="310.0" y1="230.0" x2="321.8" y2="232.4" stroke="#d94040" stroke-width="3"/>
+<line x1="310.0" y1="230.0" x2="319.2" y2="222.3" stroke="#d94040" stroke-width="3"/>
+<circle cx="170.0" cy="184.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="240.0" cy="184.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="450.0" cy="184.0" r="8" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="310.0" cy="240.0" r="8" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="520.0" cy="240.0" r="8" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="590.0" cy="240.0" r="8" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="64" y="218" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">反過來配</text>
+<text x="636" y="218" text-anchor="start" font-size="18" font-weight="700" fill="#d94040">平均搬 4</text>
+</g>
+<g transform="translate(0 -6.0)">
+<rect x="10" y="290" width="800" height="354.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="314" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">同一個數字，也是兩條累積曲線之間的面積</text>
+<rect x="130" y="340" width="500" height="230" fill="white" stroke="#d0d0d0"/>
+<text x="122" y="575.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<line x1="130.0" y1="570.0" x2="630.0" y2="570.0" stroke="#eee" stroke-width="1"/>
+<text x="122" y="468.51851851851853" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0.5</text>
+<line x1="130.0" y1="463.5" x2="630.0" y2="463.5" stroke="#eee" stroke-width="1"/>
+<text x="122" y="362.03703703703707" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">1</text>
+<line x1="130.0" y1="357.0" x2="630.0" y2="357.0" stroke="#eee" stroke-width="1"/>
+<text x="130.0" y="592" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="192.5" y="592" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<text x="255.0" y="592" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">2</text>
+<text x="317.5" y="592" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">3</text>
+<text x="380.0" y="592" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">4</text>
+<text x="442.5" y="592" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">5</text>
+<text x="505.0" y="592" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">6</text>
+<text x="567.5" y="592" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">7</text>
+<text x="630.0" y="592" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">8</text>
+<rect x="192.5" y="499.0" width="62.5" height="71.0" fill="#1baf7a" fill-opacity="0.28" rx="0"/>
+<rect x="255.0" y="428.0" width="62.5" height="142.0" fill="#1baf7a" fill-opacity="0.28" rx="0"/>
+<rect x="317.5" y="428.0" width="125.0" height="71.0" fill="#1baf7a" fill-opacity="0.28" rx="0"/>
+<rect x="442.5" y="357.0" width="62.5" height="142.0" fill="#1baf7a" fill-opacity="0.28" rx="0"/>
+<rect x="505.0" y="357.0" width="62.5" height="71.0" fill="#1baf7a" fill-opacity="0.28" rx="0"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="4" opacity="1" points="130.0,570.0 317.5,570.0 317.5,499.0 505.0,499.0 505.0,428.0 567.5,428.0 567.5,357.0 630.0,357.0"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="4" opacity="1" points="130.0,570.0 192.5,570.0 192.5,499.0 255.0,499.0 255.0,428.0 442.5,428.0 442.5,357.0 630.0,357.0"/>
+<text x="364.375" y="469.51851851851853" text-anchor="middle" font-size="18" font-weight="700" fill="#0b0b0b">面積 2.67</text>
+<text x="650" y="383.03703703703707" text-anchor="start" font-size="15" font-weight="700" fill="#2a78d6">藍：出發的點</text>
+<text x="650" y="407.03703703703707" text-anchor="start" font-size="15" font-weight="700" fill="#eb6834">橘：目標的點</text>
+<text x="410" y="622" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">縱軸：到這個位置為止，累積了幾成的土</text>
+</g>
+</svg>

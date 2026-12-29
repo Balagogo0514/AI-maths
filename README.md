@@ -37,7 +37,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [資訊論](docs/Information-Theory.md) | Shannon 熵、互資訊、KL 散度、無損壓縮定理、Shannon-Hartley 通道容量；兩種 KL 的差別與 Huffman 碼長實測；深度學習影響（交叉熵損失、困惑度、IB 假說、SimCLR）；共十組圖示 |
 | [馬可夫鏈與 HMM](docs/Markov-Chain.md) | 狀態轉移與隱馬可夫模型；§13 卡爾曼濾波（合併預測與觀測、雜訊設錯的後果）與粒子濾波（預測、加權、重抽樣，與精確解對照；含兩組圖示） |
 | [布朗運動](docs/Brownian-Motion.md) | 定義、從隨機漫步來、路徑的自相似與二次變差、與熱方程的對應、用亂走解拉普拉斯方程、Itô 積分、反射原理與反正弦定律、OU 過程與幾何布朗運動、§8.1 Black–Scholes 選擇權定價、§8.2 Feynman–Kac 公式（含五組圖示） |
-| [最佳傳輸與 Sinkhorn](docs/Optimal-Transport.md) | 搬土問題與 Wasserstein 距離、加熵後的解、Sinkhorn 演算法與收斂證明、ε 的取捨、§6.1 對偶問題（定價格、強對偶的證明、WGAN）、softmax 是只有列限制的版本、與 DeepSeek mHC 殘差連接的關係（含三組圖示） |
+| [最佳傳輸與 Sinkhorn](docs/Optimal-Transport.md) | 搬土問題與 Wasserstein 距離、加熵後的解、Sinkhorn 演算法與收斂證明、ε 的取捨、§6.1 對偶問題（定價格、強對偶的證明、WGAN）、softmax 是只有列限制的版本、與 DeepSeek mHC 殘差連接的關係（含九組圖示） |
 | [波茲曼方程](docs/Boltzmann-Equation.md) | 非平衡氣體的演化：碰撞項、H 定理、馬克士威分布、流體方程、BGK；含「倒放碰撞可復原、隨機碰撞不行」的模擬圖；與 softmax、波茲曼機的關係；共十組圖示 |
 
 ## 微積分與分析

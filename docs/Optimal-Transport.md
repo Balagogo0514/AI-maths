@@ -28,7 +28,15 @@ $$\min_{P\ge 0}\ \sum_{ij}P_{ij}C_{ij},\qquad \sum_j P_{ij}=a_i,\quad \sum_i P_{
 - 兩個分布各集中在一點，相距 $\delta$。只要 $\delta\ne 0$，KL 散度就是無限大，JS 散度固定是 $\log 2$，都不隨 $\delta$ 改變。
 - 搬土距離剛好是 $\delta$，靠近一點就小一點，所以能當作訓練的方向。這是 WGAN 改用它的理由（記憶；GAN 的背景見 [擴散模型](Diffusion-Model.md)）。
 
+![兩個土堆拉開時，搬土距離跟著變大，JS 散度分開後就不動，KL 散度無限大](figures/ot-distance.svg)
+
+<i>圖：把「一點」換成寬度 1 的土堆，情況相同。還有重疊時 JS 會變化，一旦完全分開就停在 $\log2=0.693$，看不出是差一點還是差很多（已驗證）。</i>
+
 **一維特別簡單**：成本是距離時，把兩邊的點由小到大排好，依序配對就是最佳，也等於兩條累積分布曲線之間的面積。100 組各 6 點的隨機例子，和窮舉所有排列的結果完全一致（已驗證）。
+
+![一維的最佳傳輸：依序配對，以及兩條累積分布之間的面積](figures/ot-line.svg)
+
+<i>圖：從 1、2、5 搬到 3、6、7。上，依序配對平均搬 2.67，窮舉 6 種配法沒有更低的；反過來配要搬 4。下，兩條累積曲線之間的面積也是 2.67（已驗證）。</i>
 
 ## 3. 加上熵
 
@@ -64,6 +72,10 @@ $$P_{ij}=u_i\thinspace K_{ij}\thinspace v_j,\qquad K_{ij}=e^{-C_{ij}/\varepsilon
 
 **實作要在對數上計算**： $\varepsilon$ 很小時 $e^{-C/\varepsilon}$ 會小到變成 0，所以改存 $\log u$ 與 $\log v$。
 
+![Sinkhorn 的第一輪：先修正列，再修正欄](figures/ot-rounds.svg)
+
+<i>圖：上表的第 1 輪拆成兩步。修正欄會把剛調好的列弄歪一點，但歪得比原來少，所以一直輪流就會到位（已驗證）。</i>
+
 ## 5. 為什麼會收斂
 
 設目前的矩陣是 $P$，列總和是 $r_i$，修正列之後是 $P'_ {ij}=P_{ij}\thinspace a_i/r_i$。因為 $P^{\ast}$ 的列總和是 $a_i$：
@@ -80,6 +92,10 @@ $$KL(P^{\ast}\Vert P)-KL(P^{\ast}\Vert P')=\sum_{ij}P^{\ast}_{ij}\log\frac{a_i}{
 
 元素全為正數時還有更強的結論：誤差每輪至少縮小一個固定倍數，由 Birkhoff 的收縮定理給出（記憶）。同樣的 100 組中，每輪的縮小倍數都沒有違反這個上限（已驗證）。
 
+![每次修正後，離答案的 KL 距離](figures/ot-converge.svg)
+
+<i>圖：上面 100 組的其中一題。縱軸每一格是 100 倍，點幾乎排成直線，表示每輪都縮小差不多的倍數（已驗證）。縮小幾倍要看題目與 $\varepsilon$，1/18 只是這一題的結果。</i>
+
 ## 6. ε 的取捨
 
 比較 $P^{\ast}$ 與真正最佳解的目標函數。平均分配的 $n\times n$ 問題中，任何運法的熵都介於 $\log n$ 與 $2\log n$ 之間，所以多花的成本最多是 $\varepsilon\log n$。
@@ -94,6 +110,10 @@ $$KL(P^{\ast}\Vert P)-KL(P^{\ast}\Vert P')=\sum_{ij}P^{\ast}_{ij}\log\frac{a_i}{
 | 0.03 | 0.007 | 0.054 | 572 | 76 組 |
 
 $\varepsilon$ 越小越準，但越慢。最後一列的成本只統計有收斂的 76 組。
+
+![ε 變小時，多花的成本下降，需要的輪數上升](figures/ot-tradeoff.svg)
+
+<i>圖：同一張表。 $\varepsilon$ 從 0.1 降到 0.03，多花的成本再少 0.03 左右，輪數卻變成約 18 倍（已驗證）。</i>
 
 ### 6.1 對偶問題：換成定價格
 
@@ -139,6 +159,10 @@ $\varepsilon=1$ 時，差距比成本本身還大，下界沒有用處； $\vare
 $$W(a,b)=\max_h\ E_a[h]-E_b[h],\qquad \lvert h(x)-h(y)\rvert\le\lvert x-y\rvert$$
 
 也就是說， $h$ 的坡度不能超過 1。WGAN 用一個神經網路（critic）當 $h$，估計真假資料的距離。原本用裁切權重來限制坡度，後來 Gulrajani 等人指出裁切可能出問題，改成對梯度加懲罰（[搜尋](https://arxiv.org/pdf/1704.00028v1.pdf)）。
+
+![一維的 h：真資料放高、假資料放低，坡度不超過 1](figures/ot-critic.svg)
+
+<i>圖：真資料在 3、4、5，假資料在 1、2、7。 $h$ 想讓真的越高越好、假的越低越好，但坡度不能超過 1，平均最多只能差 2，正好是搬土距離（已驗證）。這個 $h$ 是照公式造的，不是訓練出來的網路。</i>
 
 ## 7. 和 softmax 的關係
 
@@ -193,7 +217,7 @@ $$W(a,b)=\max_h\ E_a[h]-E_b[h],\qquad \lvert h(x)-h(y)\rvert\le\lvert x-y\rvert$
 - 兩個倉庫的例子、一維依序配對、收斂的等式與收縮上限。
 - $6\times 6$ 分配問題多花的成本與輪數、softmax 的最佳性、60 層相乘的玩具實驗。
 - 對偶（§6.1）：最佳值相等、有運貨的路線價格等於運費、隨機定價都不超過最低成本、Sinkhorn 的目標只升不降、下界的差距、下界與運送成本夾住最低成本，以及一維時照公式造出的 $h$ 達到搬土距離（各 100 組）。
-- 程式在 [`sinkhorn.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/sinkhorn.py) 與 [`dual.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/dual.py)（§6.1），各約 1 秒跑完，數字不符會回報失敗。
+- 程式在 [`sinkhorn.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/sinkhorn.py) 與 [`dual.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/dual.py)（§6.1），各約 1 秒跑完，數字不符會回報失敗；§2 到 §6 新增的六張圖用 [`ot_figs.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/transport/ot_figs.py) 重算。
 
 **搜尋（只讀摘要）：**
 
