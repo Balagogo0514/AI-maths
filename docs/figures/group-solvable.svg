@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 426" width="820" height="426" font-family="system-ui,sans-serif">
+<rect width="820" height="426" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="402.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">能不能一層一層拆成「順序沒差」的小塊</text>
+<text x="90" y="116" text-anchor="middle" font-size="20" font-weight="700" fill="#0b0b0b">S₃</text>
+<rect x="140.0" y="80.0" width="86.0" height="56.0" fill="#2a78d6" fill-opacity="0.88" rx="8"/>
+<text x="183" y="116" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">6</text>
+<text x="258" y="107" text-anchor="middle" font-size="16" font-weight="700" fill="#1baf7a">÷2</text>
+<line x1="232.0" y1="116.0" x2="284.0" y2="116.0" stroke="#1baf7a" stroke-width="2.4"/>
+<rect x="290.0" y="80.0" width="86.0" height="56.0" fill="#2a78d6" fill-opacity="0.5" rx="8"/>
+<text x="333" y="116" text-anchor="middle" font-size="20" font-weight="700" fill="#0b0b0b">3</text>
+<text x="408" y="107" text-anchor="middle" font-size="16" font-weight="700" fill="#1baf7a">÷3</text>
+<line x1="382.0" y1="116.0" x2="434.0" y2="116.0" stroke="#1baf7a" stroke-width="2.4"/>
+<rect x="440.0" y="80.0" width="86.0" height="56.0" fill="#2a78d6" fill-opacity="0.5" rx="8"/>
+<text x="483" y="116" text-anchor="middle" font-size="20" font-weight="700" fill="#0b0b0b">1</text>
+<text x="546" y="116" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">拆完了</text>
+<text x="90" y="204" text-anchor="middle" font-size="20" font-weight="700" fill="#0b0b0b">S₄</text>
+<rect x="140.0" y="168.0" width="86.0" height="56.0" fill="#2a78d6" fill-opacity="0.88" rx="8"/>
+<text x="183" y="204" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">24</text>
+<text x="258" y="195" text-anchor="middle" font-size="16" font-weight="700" fill="#1baf7a">÷2</text>
+<line x1="232.0" y1="204.0" x2="284.0" y2="204.0" stroke="#1baf7a" stroke-width="2.4"/>
+<rect x="290.0" y="168.0" width="86.0" height="56.0" fill="#2a78d6" fill-opacity="0.5" rx="8"/>
+<text x="333" y="204" text-anchor="middle" font-size="20" font-weight="700" fill="#0b0b0b">12</text>
+<text x="408" y="195" text-anchor="middle" font-size="16" font-weight="700" fill="#1baf7a">÷3</text>
+<line x1="382.0" y1="204.0" x2="434.0" y2="204.0" stroke="#1baf7a" stroke-width="2.4"/>
+<rect x="440.0" y="168.0" width="86.0" height="56.0" fill="#2a78d6" fill-opacity="0.5" rx="8"/>
+<text x="483" y="204" text-anchor="middle" font-size="20" font-weight="700" fill="#0b0b0b">4</text>
+<text x="558" y="195" text-anchor="middle" font-size="16" font-weight="700" fill="#1baf7a">÷4</text>
+<line x1="532.0" y1="204.0" x2="584.0" y2="204.0" stroke="#1baf7a" stroke-width="2.4"/>
+<rect x="590.0" y="168.0" width="86.0" height="56.0" fill="#2a78d6" fill-opacity="0.5" rx="8"/>
+<text x="633" y="204" text-anchor="middle" font-size="20" font-weight="700" fill="#0b0b0b">1</text>
+<text x="696" y="204" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">拆完了</text>
+<text x="90" y="292" text-anchor="middle" font-size="20" font-weight="700" fill="#0b0b0b">S₅</text>
+<rect x="140.0" y="256.0" width="86.0" height="56.0" fill="#2a78d6" fill-opacity="0.88" rx="8"/>
+<text x="183" y="292" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">120</text>
+<text x="258" y="283" text-anchor="middle" font-size="16" font-weight="700" fill="#1baf7a">÷2</text>
+<line x1="232.0" y1="292.0" x2="284.0" y2="292.0" stroke="#1baf7a" stroke-width="2.4"/>
+<rect x="290.0" y="256.0" width="86.0" height="56.0" fill="#d94040" fill-opacity="0.88" rx="8"/>
+<text x="333" y="292" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">60</text>
+<text x="396" y="282" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">卡住：A₅ 拆不動，</text>
+<text x="396" y="306" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">裡面的順序又有差</text>
+<text x="410" y="362" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">S₃、S₄ 可解，S₅ 不可解</text>
+<text x="410" y="390" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">這就是五次方程沒有公式解的根源</text>
+</g>
+</svg>

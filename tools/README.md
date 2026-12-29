@@ -123,6 +123,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/riemann.py` 重算 [黎曼猜想](../docs/Riemann-Hypothesis.md) 四張圖的數字：前三個零點高度的 ζ、質數計數到 10⁸ 的誤差、零點的波、Robin 比值、高度 10,000 以內 10,142 個零點的間距。需要 numpy、mpmath，約 7 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
+`python3 tools/basics/group_figs.py` 重算 [群論](../docs/Group-Theory.md) 新圖中的內容：正三角形的六個動作與乘法表、左右陪集、A₄ 沒有 6 階子群、除以 4 的同態、輪換的階、項鍊計數、S₃ 到 S₅ 的換位子群。全部用小群窮舉，只用 Python 標準庫，不到 1 秒；結果不符以非 0 結束。
+
 `python3 tools/basics/cauchy.py` 重算 [柯西方程](../docs/Cauchy-Equation.md) 新圖中的數字：有理點的個數與空隙、輸入變小而輸出變大的例子、四種方程、解不唯一的初值問題、主值與挖法的關係。只用 Python 標準庫，不到 1 秒；數字不符以非 0 結束。
 
 `python3 tools/basics/np_figs.py` 重算 [NP 問題](../docs/NP.md) 新圖中的數字：真值表、最小頂點覆蓋、環路數、子集和的表格、隨機 3-SAT 的難易與有解比例、多試幾次的成功率。只用 Python 標準庫，4 核心約 10 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
