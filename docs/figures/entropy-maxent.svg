@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 878" width="820" height="878" font-family="system-ui,sans-serif">
+<rect width="820" height="878" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="334.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">只知道骰子平均是 4.5，該怎麼猜</text>
+<rect x="120.0" y="244.3" width="74.0" height="25.7" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="157.0" y="236.33322630415677" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.054</text>
+<text x="157.0" y="290" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<rect x="214.0" y="232.8" width="74.0" height="37.2" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="251.0" y="224.80232567328025" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.079</text>
+<text x="251.0" y="290" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">2</text>
+<rect x="308.0" y="216.1" width="74.0" height="53.9" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="345.0" y="208.0911218638753" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.114</text>
+<text x="345.0" y="290" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">3</text>
+<rect x="402.0" y="191.9" width="74.0" height="78.1" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="439.0" y="183.87234297580812" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.165</text>
+<text x="439.0" y="290" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">4</text>
+<rect x="496.0" y="156.8" width="74.0" height="113.2" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="533.0" y="148.77318090951945" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.240</text>
+<text x="533.0" y="290" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">5</text>
+<rect x="590.0" y="105.9" width="74.0" height="164.1" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="627.0" y="97.90558005113786" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.347</text>
+<text x="627.0" y="290" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">6</text>
+<line x1="114.0" y1="270.0" x2="670.0" y2="270.0" stroke="#999" stroke-width="1.4"/>
+<text x="410" y="322" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">最大熵的答案：越大的點數機率越高，每一點都留機會</text>
+</g>
+<g transform="translate(0 -2.0)">
+<rect x="10" y="360" width="800" height="288.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="384" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">平均都是 4.5，這兩個卻多講了話</text>
+<text x="107.0" y="560" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<text x="151.0" y="560" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">2</text>
+<text x="195.0" y="560" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">3</text>
+<rect x="222.0" y="430.0" width="34.0" height="110.0" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<text x="239.0" y="560" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">4</text>
+<rect x="266.0" y="430.0" width="34.0" height="110.0" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<text x="283.0" y="560" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">5</text>
+<text x="327.0" y="560" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">6</text>
+<line x1="84.0" y1="540.0" x2="350.0" y2="540.0" stroke="#999" stroke-width="1.4"/>
+<text x="467.0" y="560" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<text x="511.0" y="560" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">2</text>
+<rect x="538.0" y="430.0" width="34.0" height="110.0" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<text x="555.0" y="560" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">3</text>
+<text x="599.0" y="560" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">4</text>
+<text x="643.0" y="560" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">5</text>
+<rect x="670.0" y="430.0" width="34.0" height="110.0" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<text x="687.0" y="560" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">6</text>
+<line x1="444.0" y1="540.0" x2="710.0" y2="540.0" stroke="#999" stroke-width="1.4"/>
+<text x="217" y="592" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">「絕對不會有 1、2、3、6」</text>
+<text x="577" y="592" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">「只會出現 3 和 6」</text>
+<text x="410" y="626" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">題目沒說的事，就不要替它加上去</text>
+</g>
+<g transform="translate(0 -10.0)">
+<rect x="10" y="670" width="800" height="204.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="694" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">熵的大小</text>
+<text x="178" y="750.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">公平骰子</text>
+<rect x="190.0" y="730.0" width="300.0" height="30.0" fill="#6f6d68" fill-opacity="0.9" rx="3"/>
+<text x="499.0" y="750.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">1.792（平均是 3.5，不合條件）</text>
+<text x="178" y="796.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">最大熵解</text>
+<rect x="190.0" y="776.0" width="270.2" height="30.0" fill="#2a78d6" fill-opacity="0.9" rx="3"/>
+<text x="469.2008928571429" y="796.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">1.614</text>
+<text x="178" y="842.0" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">只有兩種點數</text>
+<rect x="190.0" y="822.0" width="116.0" height="30.0" fill="#eb6834" fill-opacity="0.9" rx="3"/>
+<text x="315.015625" y="842.0" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">0.693</text>
+</g>
+</svg>

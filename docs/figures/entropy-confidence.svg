@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 698" width="820" height="698" font-family="system-ui,sans-serif">
+<rect width="820" height="698" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="378.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">熵低只代表有把握，不代表答對</text>
+<text x="164" y="80" text-anchor="middle" font-size="16" font-weight="700" fill="#1baf7a">有把握，答對</text>
+<rect x="80.0" y="122.6" width="48.0" height="127.4" fill="#1baf7a" fill-opacity="0.88" rx="2"/>
+<text x="104.0" y="114.60000000000001" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.98</text>
+<text x="104.0" y="270" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">貓</text>
+<rect x="140.0" y="248.7" width="48.0" height="1.3" fill="#b5b5b0" fill-opacity="0.88" rx="2"/>
+<text x="164.0" y="240.7" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.01</text>
+<text x="164.0" y="270" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">狗</text>
+<rect x="200.0" y="248.7" width="48.0" height="1.3" fill="#b5b5b0" fill-opacity="0.88" rx="2"/>
+<text x="224.0" y="240.7" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.01</text>
+<text x="224.0" y="270" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">鳥</text>
+<line x1="74.0" y1="250.0" x2="254.0" y2="250.0" stroke="#999" stroke-width="1.4"/>
+<text x="164" y="302" text-anchor="middle" font-size="16" font-weight="400" fill="#6f6d68">熵 0.112</text>
+<text x="164" y="330" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">損失 0.020</text>
+<text x="399" y="80" text-anchor="middle" font-size="16" font-weight="700" fill="#d94040">有把握，答錯</text>
+<rect x="315.0" y="122.6" width="48.0" height="127.4" fill="#b5b5b0" fill-opacity="0.88" rx="2"/>
+<text x="339.0" y="114.60000000000001" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.98</text>
+<text x="339.0" y="270" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">貓</text>
+<rect x="375.0" y="248.7" width="48.0" height="1.3" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<text x="399.0" y="240.7" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.01</text>
+<text x="399.0" y="270" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">狗</text>
+<rect x="435.0" y="248.7" width="48.0" height="1.3" fill="#b5b5b0" fill-opacity="0.88" rx="2"/>
+<text x="459.0" y="240.7" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.01</text>
+<text x="459.0" y="270" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">鳥</text>
+<line x1="309.0" y1="250.0" x2="489.0" y2="250.0" stroke="#999" stroke-width="1.4"/>
+<text x="399" y="302" text-anchor="middle" font-size="16" font-weight="400" fill="#6f6d68">熵 0.112</text>
+<text x="399" y="330" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">損失 4.605</text>
+<text x="634" y="80" text-anchor="middle" font-size="16" font-weight="700" fill="#eb6834">拿不定主意，答對</text>
+<rect x="550.0" y="198.0" width="48.0" height="52.0" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<text x="574.0" y="190.0" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.4</text>
+<text x="574.0" y="270" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">貓</text>
+<rect x="610.0" y="204.5" width="48.0" height="45.5" fill="#b5b5b0" fill-opacity="0.88" rx="2"/>
+<text x="634.0" y="196.5" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.35</text>
+<text x="634.0" y="270" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">狗</text>
+<rect x="670.0" y="217.5" width="48.0" height="32.5" fill="#b5b5b0" fill-opacity="0.88" rx="2"/>
+<text x="694.0" y="209.5" text-anchor="middle" font-size="14" font-weight="700" fill="#0b0b0b">0.25</text>
+<text x="694.0" y="270" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">鳥</text>
+<line x1="544.0" y1="250.0" x2="724.0" y2="250.0" stroke="#999" stroke-width="1.4"/>
+<text x="634" y="302" text-anchor="middle" font-size="16" font-weight="400" fill="#6f6d68">熵 1.081</text>
+<text x="634" y="330" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">損失 0.916</text>
+<text x="410" y="366" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">有顏色的是正確答案；中間那個熵一樣低，損失卻是 200 多倍</text>
+</g>
+<g transform="translate(0 -8.0)">
+<rect x="10" y="410" width="800" height="282.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="434" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">困惑度：好像在幾個字裡面猜</text>
+<text x="168" y="502.0" text-anchor="end" font-size="17" font-weight="400" fill="#0b0b0b">很有把握</text>
+<rect x="180.0" y="480.0" width="123.9" height="34.0" fill="#1baf7a" fill-opacity="0.9" rx="3"/>
+<text x="312.9" y="502.0" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">1.18 個</text>
+<text x="168" y="556.0" text-anchor="end" font-size="17" font-weight="400" fill="#0b0b0b">有點猶豫</text>
+<rect x="180.0" y="534.0" width="338.1" height="34.0" fill="#eb6834" fill-opacity="0.9" rx="3"/>
+<text x="527.1" y="556.0" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">3.22 個</text>
+<text x="168" y="610.0" text-anchor="end" font-size="17" font-weight="400" fill="#0b0b0b">四個一樣</text>
+<rect x="180.0" y="588.0" width="420.0" height="34.0" fill="#d94040" fill-opacity="0.9" rx="3"/>
+<text x="609.0" y="610.0" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">4 個</text>
+<text x="410" y="670" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">下一個字有 4 個候選；把熵取指數，就是困惑度</text>
+</g>
+</svg>

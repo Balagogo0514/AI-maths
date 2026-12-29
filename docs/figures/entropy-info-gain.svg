@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 748" width="820" height="748" font-family="system-ui,sans-serif">
+<rect width="820" height="748" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="380.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">哪個問題最能分出垃圾信</text>
+<text x="110" y="100" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">切之前</text>
+<rect x="70.0" y="118.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="91.0" y="118.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="112.0" y="118.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="133.0" y="118.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="70.0" y="139.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="91.0" y="139.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="112.0" y="139.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="133.0" y="139.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="70.0" y="160.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="91.0" y="160.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="112.0" y="160.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="133.0" y="160.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="70.0" y="181.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="91.0" y="181.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="112.0" y="181.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="133.0" y="181.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="110" y="220" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">熵 1 bit</text>
+<text x="360" y="100" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">含可疑連結嗎？</text>
+<rect x="260.0" y="130.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="281.0" y="130.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="302.0" y="130.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="323.0" y="130.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="260.0" y="151.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="281.0" y="151.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="302.0" y="151.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="323.0" y="151.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="300" y="190" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">是</text>
+<rect x="380.0" y="130.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="401.0" y="130.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="422.0" y="130.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="443.0" y="130.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="380.0" y="151.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="401.0" y="151.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="422.0" y="151.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="443.0" y="151.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="420" y="190" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">不是</text>
+<text x="360" y="246" text-anchor="middle" font-size="16" font-weight="400" fill="#6f6d68">剩 0.544</text>
+<text x="360" y="274" text-anchor="middle" font-size="18" font-weight="700" fill="#1baf7a">少了 0.456</text>
+<text x="630" y="100" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">星期幾是單數嗎？</text>
+<rect x="530.0" y="130.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="551.0" y="130.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="572.0" y="130.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="593.0" y="130.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="530.0" y="151.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="551.0" y="151.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="572.0" y="151.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="593.0" y="151.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="570" y="190" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">是</text>
+<rect x="650.0" y="130.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="671.0" y="130.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="692.0" y="130.0" width="17.0" height="17.0" fill="#d94040" fill-opacity="0.88" rx="2"/>
+<rect x="713.0" y="130.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="650.0" y="151.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="671.0" y="151.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="692.0" y="151.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<rect x="713.0" y="151.0" width="17.0" height="17.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="690" y="190" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">不是</text>
+<text x="630" y="246" text-anchor="middle" font-size="16" font-weight="400" fill="#6f6d68">剩 0.954</text>
+<text x="630" y="274" text-anchor="middle" font-size="18" font-weight="700" fill="#d94040">只少 0.046</text>
+<rect x="260.0" y="314.0" width="14.0" height="14.0" fill="#d94040" fill-opacity="0.9" rx="3"/>
+<text x="280" y="326" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">垃圾信</text>
+<rect x="430.0" y="314.0" width="14.0" height="14.0" fill="#2a78d6" fill-opacity="0.9" rx="3"/>
+<text x="450" y="326" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">正常信</text>
+<text x="410" y="368" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">少掉的不確定性就是「資訊增益」，越多越好</text>
+</g>
+<g transform="translate(0 -26.0)">
+<rect x="10" y="430" width="800" height="330.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="454" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">但「信件編號」會騙到資訊增益</text>
+<text x="150" y="520" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">可疑連結</text>
+<rect x="165.0" y="490.0" width="200.8" height="19.0" fill="#6f6d68" fill-opacity="0.88" rx="2"/>
+<text x="375.8316449921776" y="505" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">0.456</text>
+<rect x="165.0" y="512.0" width="200.8" height="19.0" fill="#1baf7a" fill-opacity="0.88" rx="2"/>
+<text x="375.8316449921776" y="527" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">0.456</text>
+<text x="150" y="586" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">單數日</text>
+<rect x="165.0" y="556.0" width="20.0" height="19.0" fill="#6f6d68" fill-opacity="0.88" rx="2"/>
+<text x="195.04903871301536" y="571" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">0.046</text>
+<rect x="165.0" y="578.0" width="20.0" height="19.0" fill="#1baf7a" fill-opacity="0.88" rx="2"/>
+<text x="195.04903871301536" y="593" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">0.046</text>
+<text x="150" y="652" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">信件編號</text>
+<rect x="165.0" y="622.0" width="440.0" height="19.0" fill="#6f6d68" fill-opacity="0.88" rx="2"/>
+<text x="615.0" y="637" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="165.0" y="644.0" width="110.0" height="19.0" fill="#1baf7a" fill-opacity="0.88" rx="2"/>
+<text x="285.0" y="659" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">0.25</text>
+<rect x="230.0" y="688.0" width="14.0" height="14.0" fill="#6f6d68" fill-opacity="0.9" rx="3"/>
+<text x="250" y="700" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">資訊增益（ID3）</text>
+<rect x="430.0" y="688.0" width="14.0" height="14.0" fill="#1baf7a" fill-opacity="0.9" rx="3"/>
+<text x="450" y="700" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">增益率（C4.5）</text>
+<text x="410" y="738" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">編號把每封信各分一堆，看似完美，其實沒學到東西</text>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 544" width="820" height="544" font-family="system-ui,sans-serif">
+<rect width="820" height="544" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="268.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">四種結果，先分兩群再細分</text>
+<rect x="90.0" y="170.0" width="317.0" height="46.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="250.0" y="198" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0.5</text>
+<rect x="410.0" y="170.0" width="157.0" height="46.0" fill="#2a78d6" fill-opacity="0.6" rx="2"/>
+<text x="490.0" y="198" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0.25</text>
+<rect x="570.0" y="170.0" width="77.0" height="46.0" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<text x="610.0" y="198" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0.125</text>
+<rect x="650.0" y="170.0" width="77.0" height="46.0" fill="#eb6834" fill-opacity="0.6" rx="2"/>
+<text x="690.0" y="198" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0.125</text>
+<rect x="90.0" y="90.0" width="477.0" height="46.0" fill="#2a78d6" fill-opacity="0.18" rx="2"/>
+<rect x="570.0" y="90.0" width="157.0" height="46.0" fill="#eb6834" fill-opacity="0.18" rx="2"/>
+<text x="330.0" y="118" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">A 群 0.75</text>
+<text x="650.0" y="118" text-anchor="middle" font-size="16" font-weight="700" fill="#eb6834">B 群 0.25</text>
+<text x="410" y="256" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">先問是哪一群，再問是群裡的哪一個</text>
+</g>
+<g transform="translate(0 -38.0)">
+<rect x="10" y="330" width="800" height="238.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="354" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">分兩步問，總不確定性不變</text>
+<text x="120" y="422" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">直接算</text>
+<rect x="135.0" y="396.0" width="523.0" height="40.0" fill="#0b0b0b" fill-opacity="0.88" rx="2"/>
+<text x="397.5" y="422" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1.75 bit</text>
+<text x="120" y="488" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">分兩步</text>
+<rect x="135.0" y="462.0" width="241.4" height="40.0" fill="#7c56c8" fill-opacity="0.88" rx="2"/>
+<text x="256.695" y="488" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">哪一群 0.811</text>
+<rect x="378.4" y="462.0" width="204.6" height="40.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="481.695" y="488" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">A 群內 0.689</text>
+<rect x="585.0" y="462.0" width="73.0" height="40.0" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<text x="622.5" y="488" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">0.25</text>
+<text x="670.0" y="488" text-anchor="start" font-size="15" font-weight="700" fill="#0b0b0b">共 1.75 bit</text>
+<text x="410" y="546" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橘色是 B 群內；群內的部分要乘上「走進那一群」的機率</text>
+</g>
+</svg>
