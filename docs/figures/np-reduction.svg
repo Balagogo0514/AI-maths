@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 538" width="820" height="538" font-family="system-ui,sans-serif">
+<rect width="820" height="538" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="514.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">把「公式能不能成立」變成「四個點蓋不蓋得住」</text>
+<line x1="150.0" y1="140.0" x2="300.0" y2="140.0" stroke="#0b0b0b" stroke-width="2.6"/>
+<line x1="480.0" y1="140.0" x2="630.0" y2="140.0" stroke="#0b0b0b" stroke-width="2.6"/>
+<line x1="225.0" y1="360.0" x2="400.0" y2="280.0" stroke="#0b0b0b" stroke-width="2.6"/>
+<line x1="400.0" y1="280.0" x2="560.0" y2="360.0" stroke="#0b0b0b" stroke-width="2.6"/>
+<line x1="225.0" y1="360.0" x2="560.0" y2="360.0" stroke="#0b0b0b" stroke-width="2.6"/>
+<line x1="225.0" y1="360.0" x2="150.0" y2="140.0" stroke="#6f6d68" stroke-width="2.2" stroke-dasharray="6 5"/>
+<line x1="400.0" y1="280.0" x2="480.0" y2="140.0" stroke="#6f6d68" stroke-width="2.2" stroke-dasharray="6 5"/>
+<line x1="560.0" y1="360.0" x2="630.0" y2="140.0" stroke="#6f6d68" stroke-width="2.2" stroke-dasharray="6 5"/>
+<circle cx="150.0" cy="140.0" r="24" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="150" y="146" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">x₁</text>
+<circle cx="300.0" cy="140.0" r="24" fill="#fff" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="300" y="146" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">¬x₁</text>
+<circle cx="480.0" cy="140.0" r="24" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="480" y="146" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">x₂</text>
+<circle cx="630.0" cy="140.0" r="24" fill="#fff" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="630" y="146" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">¬x₂</text>
+<circle cx="225.0" cy="360.0" r="24" fill="#fff" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="225" y="366" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">x₁</text>
+<circle cx="400.0" cy="280.0" r="24" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="400" y="286" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">x₂</text>
+<circle cx="560.0" cy="360.0" r="24" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="560" y="366" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">¬x₂</text>
+<text x="225" y="96" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">變數 1</text>
+<text x="555" y="96" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">變數 2</text>
+<text x="395" y="408" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">一個子句 = 一個三角形</text>
+<text x="410" y="446" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">公式：x₁ 或 x₂ 或 ¬x₂。橘色 4 個點碰到了每一條線</text>
+<text x="410" y="474" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">上排選「為真」的那個；三角形留下被真的文字連到的那點不選</text>
+<text x="410" y="502" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">最少就是要 4 個，3 個蓋不住</text>
+</g>
+</svg>

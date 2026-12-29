@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 862" width="820" height="862" font-family="system-ui,sans-serif">
+<rect width="820" height="862" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="414.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">題目太鬆或太緊都好解，難的在中間</text>
+<rect x="90" y="60" width="480" height="290" fill="white" stroke="#d0d0d0"/>
+<text x="82" y="355.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<line x1="90.0" y1="350.0" x2="570.0" y2="350.0" stroke="#eee" stroke-width="1"/>
+<text x="82" y="243.46153846153845" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">100</text>
+<line x1="90.0" y1="238.5" x2="570.0" y2="238.5" stroke="#eee" stroke-width="1"/>
+<text x="82" y="131.9230769230769" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">200</text>
+<line x1="90.0" y1="126.9" x2="570.0" y2="126.9" stroke="#eee" stroke-width="1"/>
+<text x="90.0" y="376" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<text x="158.57142857142856" y="376" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">2</text>
+<text x="227.14285714285714" y="376" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">3</text>
+<text x="316.2857142857143" y="376" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">4.3</text>
+<text x="432.8571428571429" y="376" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">6</text>
+<text x="501.4285714285714" y="376" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">7</text>
+<text x="570.0" y="376" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">8</text>
+<rect x="288.9" y="60" width="82.3" height="290" fill="#d94040" fill-opacity=".07"/>
+<polyline fill="none" stroke="#d94040" stroke-width="3.6" opacity="1" points="90.0,314.3 158.6,309.8 227.1,317.7 261.4,322.7 295.7,296.5 316.3,155.9 336.9,102.9 364.3,158.7 432.9,254.6 501.4,294.2 570.0,312.1"/>
+<circle cx="90.0" cy="314.3" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="158.6" cy="309.8" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="227.1" cy="317.7" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="261.4" cy="322.7" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="295.7" cy="296.5" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="316.3" cy="155.9" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="336.9" cy="102.9" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="364.3" cy="158.7" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="432.9" cy="254.6" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="501.4" cy="294.2" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="570.0" cy="312.1" r="5" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="600" y="130" text-anchor="start" font-size="15" font-weight="400" fill="#6f6d68">最難的地方</text>
+<text x="600" y="158" text-anchor="start" font-size="18" font-weight="700" fill="#d94040">約 220 次</text>
+<text x="600" y="206" text-anchor="start" font-size="15" font-weight="400" fill="#6f6d68">兩邊</text>
+<text x="600" y="234" text-anchor="start" font-size="18" font-weight="700" fill="#2a78d6">約 30 次</text>
+<text x="410" y="402" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸：平均一個變數有幾句；縱軸：分支次數的中位數</text>
+</g>
+<g transform="translate(0 -2.0)">
+<rect x="10" y="440" width="800" height="410.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="464" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">難的地方，剛好是「有解」變「無解」的交界</text>
+<rect x="90" y="500" width="480" height="250" fill="white" stroke="#d0d0d0"/>
+<text x="82" y="755.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<line x1="90.0" y1="750.0" x2="570.0" y2="750.0" stroke="#eee" stroke-width="1"/>
+<text x="82" y="639.2592592592592" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">50</text>
+<line x1="90.0" y1="634.3" x2="570.0" y2="634.3" stroke="#eee" stroke-width="1"/>
+<text x="82" y="523.5185185185185" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">100</text>
+<line x1="90.0" y1="518.5" x2="570.0" y2="518.5" stroke="#eee" stroke-width="1"/>
+<text x="90.0" y="776" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<text x="158.57142857142856" y="776" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">2</text>
+<text x="227.14285714285714" y="776" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">3</text>
+<text x="316.2857142857143" y="776" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">4.3</text>
+<text x="432.8571428571429" y="776" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">6</text>
+<text x="501.4285714285714" y="776" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">7</text>
+<text x="570.0" y="776" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">8</text>
+<rect x="288.9" y="500" width="82.3" height="250" fill="#d94040" fill-opacity=".07"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="3.6" opacity="1" points="90.0,518.5 158.6,518.5 227.1,518.5 261.4,518.5 295.7,548.6 316.3,625.0 336.9,715.3 364.3,750.0 432.9,750.0 501.4,750.0 570.0,750.0"/>
+<circle cx="90.0" cy="518.5" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="158.6" cy="518.5" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="227.1" cy="518.5" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="261.4" cy="518.5" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="295.7" cy="548.6" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="316.3" cy="625.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="336.9" cy="715.3" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="364.3" cy="750.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="432.9" cy="750.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="501.4" cy="750.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="570.0" cy="750.0" r="5" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="600" y="560" text-anchor="start" font-size="15" font-weight="400" fill="#6f6d68">左邊：幾乎都有解</text>
+<text x="600" y="590" text-anchor="start" font-size="15" font-weight="400" fill="#6f6d68">右邊：幾乎都無解</text>
+<text x="600" y="640" text-anchor="start" font-size="15" font-weight="400" fill="#6f6d68">全部試一次要</text>
+<text x="600" y="666" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">2⁸⁰ ≈ 10²⁴ 次</text>
+<text x="410" y="802" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">縱軸：有解的比例（%）</text>
+<text x="410" y="828" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">80 個變數的隨機 3-SAT，每點 100 題，用最基本的分支搜尋</text>
+</g>
+</svg>

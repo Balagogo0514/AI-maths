@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 428" width="820" height="428" font-family="system-ui,sans-serif">
+<rect width="820" height="428" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="404.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">三個假設，一個比一個強</text>
+<text x="270" y="92" text-anchor="middle" font-size="20" font-weight="700" fill="#0b0b0b">n³</text>
+<text x="270" y="116" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">解 3-SAT</text>
+<text x="460" y="92" text-anchor="middle" font-size="20" font-weight="700" fill="#0b0b0b">2^√n</text>
+<text x="460" y="116" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">解 3-SAT</text>
+<text x="650" y="92" text-anchor="middle" font-size="20" font-weight="700" fill="#0b0b0b">1.9ⁿ</text>
+<text x="650" y="116" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">同時適用所有 k-SAT</text>
+<text x="160" y="170" text-anchor="end" font-size="18" font-weight="700" fill="#0b0b0b">P ≠ NP</text>
+<rect x="180.0" y="136.0" width="180.0" height="52.0" fill="#d94040" fill-opacity="0.85" rx="6"/>
+<text x="270" y="169" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">說不可能</text>
+<rect x="370.0" y="136.0" width="180.0" height="52.0" fill="#6f6d68" fill-opacity="0.18" rx="6"/>
+<text x="460" y="169" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">沒有表態</text>
+<rect x="560.0" y="136.0" width="180.0" height="52.0" fill="#6f6d68" fill-opacity="0.18" rx="6"/>
+<text x="650" y="169" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">沒有表態</text>
+<text x="160" y="236" text-anchor="end" font-size="18" font-weight="700" fill="#0b0b0b">ETH</text>
+<rect x="180.0" y="202.0" width="180.0" height="52.0" fill="#d94040" fill-opacity="0.85" rx="6"/>
+<text x="270" y="235" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">說不可能</text>
+<rect x="370.0" y="202.0" width="180.0" height="52.0" fill="#d94040" fill-opacity="0.85" rx="6"/>
+<text x="460" y="235" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">說不可能</text>
+<rect x="560.0" y="202.0" width="180.0" height="52.0" fill="#6f6d68" fill-opacity="0.18" rx="6"/>
+<text x="650" y="235" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">沒有表態</text>
+<text x="160" y="302" text-anchor="end" font-size="18" font-weight="700" fill="#0b0b0b">SETH</text>
+<rect x="180.0" y="268.0" width="180.0" height="52.0" fill="#d94040" fill-opacity="0.85" rx="6"/>
+<text x="270" y="301" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">說不可能</text>
+<rect x="370.0" y="268.0" width="180.0" height="52.0" fill="#d94040" fill-opacity="0.85" rx="6"/>
+<text x="460" y="301" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">說不可能</text>
+<rect x="560.0" y="268.0" width="180.0" height="52.0" fill="#d94040" fill-opacity="0.85" rx="6"/>
+<text x="650" y="301" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">說不可能</text>
+<text x="410" y="364" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">每往下一列，就多排除一種更慢的演算法</text>
+<text x="410" y="392" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">三個都是假設，不是定理；ETH 已有人宣稱推翻，見 11.6</text>
+</g>
+</svg>
