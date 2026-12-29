@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" font-family="system-ui,sans-serif">
+<rect width="820" height="470" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="446.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">權重一開始放多大，決定梯度撐不撐得住</text>
+<rect x="110" y="60" width="450" height="320" fill="white" stroke="#d0d0d0"/>
+<line x1="110.0" y1="220.0" x2="560.0" y2="220.0" stroke="#999" stroke-width="1"/>
+<line x1="110.0" y1="82.9" x2="560.0" y2="82.9" stroke="#eee" stroke-width="1"/>
+<text x="102" y="87.85714285714283" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">1,000</text>
+<line x1="110.0" y1="128.6" x2="560.0" y2="128.6" stroke="#eee" stroke-width="1"/>
+<text x="102" y="133.57142857142858" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">100</text>
+<line x1="110.0" y1="174.3" x2="560.0" y2="174.3" stroke="#eee" stroke-width="1"/>
+<text x="102" y="179.28571428571428" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10</text>
+<line x1="110.0" y1="220.0" x2="560.0" y2="220.0" stroke="#eee" stroke-width="1"/>
+<text x="102" y="225.0" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<line x1="110.0" y1="265.7" x2="560.0" y2="265.7" stroke="#eee" stroke-width="1"/>
+<text x="102" y="270.7142857142857" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">0.1</text>
+<line x1="110.0" y1="311.4" x2="560.0" y2="311.4" stroke="#eee" stroke-width="1"/>
+<text x="102" y="316.42857142857144" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">0.01</text>
+<line x1="110.0" y1="357.1" x2="560.0" y2="357.1" stroke="#eee" stroke-width="1"/>
+<text x="102" y="362.14285714285717" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">0.001</text>
+<text x="110.0" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">20</text>
+<text x="228.42105263157896" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">15</text>
+<text x="346.8421052631579" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10</text>
+<text x="465.2631578947368" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">5</text>
+<text x="560.0" y="404" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<polyline fill="none" stroke="#d94040" stroke-width="4" opacity="1" points="110.0,220.0 133.7,212.6 157.4,206.2 181.1,200.0 204.7,193.2 228.4,184.5 252.1,178.6 275.8,173.4 299.5,166.9 323.2,160.0 346.8,153.8 370.5,146.6 394.2,139.2 417.9,133.9 441.6,126.1 465.3,119.5 488.9,112.5 512.6,105.6 536.3,99.2 560.0,92.5"/>
+<text x="574" y="88.46232553082768" text-anchor="start" font-size="15" font-weight="700" fill="#d94040">變異數 4/n</text>
+<text x="574" y="110.46232553082768" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">616 倍</text>
+<polyline fill="none" stroke="#1baf7a" stroke-width="4" opacity="1" points="110.0,220.0 133.7,219.5 157.4,220.0 181.1,220.7 204.7,220.7 228.4,219.0 252.1,219.8 275.8,221.5 299.5,222.0 323.2,221.9 346.8,222.6 370.5,222.3 394.2,221.8 417.9,223.3 441.6,222.5 465.3,222.7 488.9,222.6 512.6,222.6 536.3,223.0 560.0,223.2"/>
+<text x="574" y="219.19535221918525" text-anchor="start" font-size="15" font-weight="700" fill="#1baf7a">變異數 2/n（He）</text>
+<text x="574" y="241.19535221918525" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">0.85 倍</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="4" opacity="1" points="110.0,220.0 133.7,226.3 157.4,233.7 181.1,241.3 204.7,248.3 228.4,253.4 252.1,261.1 275.8,269.7 299.5,277.0 323.2,283.8 346.8,291.4 370.5,298.0 394.2,304.4 417.9,312.8 441.6,318.8 465.3,325.9 488.9,332.6 512.6,339.6 536.3,346.9 560.0,353.9"/>
+<text x="574" y="349.92837890754276" text-anchor="start" font-size="15" font-weight="700" fill="#2a78d6">變異數 1/n</text>
+<text x="574" y="371.92837890754276" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">0.0012 倍</text>
+<text x="410" y="434" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸：第幾層（往回走）；縱軸：δ 的長度。ReLU、寬 128，20 次的中位數</text>
+</g>
+</svg>

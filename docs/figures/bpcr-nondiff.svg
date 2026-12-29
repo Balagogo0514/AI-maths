@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 456" width="820" height="456" font-family="system-ui,sans-serif">
+<rect width="820" height="456" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="432.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">轉折還能用，階梯就不行</text>
+<rect x="60" y="80" width="300" height="250" fill="white" stroke="#d0d0d0"/>
+<line x1="210.0" y1="80.0" x2="210.0" y2="330.0" stroke="#999" stroke-width="1"/>
+<line x1="60.0" y1="290.0" x2="360.0" y2="290.0" stroke="#999" stroke-width="1"/>
+<polyline fill="none" stroke="#2a78d6" stroke-width="5" opacity="1" points="60.0,290.0 210.0,290.0 360.0,90.0"/>
+<circle cx="210.0" cy="290.0" r="8" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<rect x="460" y="80" width="300" height="250" fill="white" stroke="#d0d0d0"/>
+<line x1="485.0" y1="80.0" x2="485.0" y2="330.0" stroke="#999" stroke-width="1"/>
+<line x1="460.0" y1="309.7" x2="760.0" y2="309.7" stroke="#999" stroke-width="1"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="5" opacity="1" points="460.0,309.7 526.7,309.7"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="5" opacity="1" points="526.7,242.2 610.0,242.2"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="5" opacity="1" points="610.0,174.6 693.3,174.6"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="5" opacity="1" points="693.3,107.0 760.0,107.0"/>
+<circle cx="510.0" cy="309.7" r="8" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="514.0" y="293.72972972972974" text-anchor="middle" font-size="15" font-weight="700" fill="#d94040">w = 0.3</text>
+<text x="210" y="64" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">ReLU</text>
+<text x="610" y="64" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">四捨五入</text>
+<text x="135.0" y="276.0" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">斜率 0</text>
+<text x="266.25" y="165.00000000000003" text-anchor="end" font-size="16" font-weight="700" fill="#2a78d6">斜率 1</text>
+<text x="210.0" y="314.0" text-anchor="middle" font-size="14" font-weight="700" fill="#d94040">只有這一點沒有斜率</text>
+<text x="210" y="366" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">約定一個值就好</text>
+<text x="610" y="366" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">斜率幾乎到處是 0，走 50 步還是 0.3</text>
+<text x="410" y="420" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">右圖想讓四捨五入後變成 2；梯度一直是 0，所以不會動</text>
+</g>
+</svg>

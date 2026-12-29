@@ -123,6 +123,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/riemann.py` 重算 [黎曼猜想](../docs/Riemann-Hypothesis.md) 四張圖的數字：前三個零點高度的 ζ、質數計數到 10⁸ 的誤差、零點的波、Robin 比值、高度 10,000 以內 10,142 個零點的間距。需要 numpy、mpmath，約 7 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
+`python3 tools/basics/bpcr_figs.py` 重算 [反向傳播與鏈式法則](../docs/Backpropagation-Chain-Rule.md) 新圖中的數字：數值微分的步子、殘差塊的路徑、前向與反向的乘法次數、checkpointing、初始化大小、四捨五入的零梯度。需要 numpy，約 1 秒；數字不符以非 0 結束。
+
 `python3 tools/basics/boltz_figs.py` 重算 [波茲曼方程](../docs/Boltzmann-Equation.md) 新圖中的數字：速度矩、相空間的面積、一次碰撞的守恆量、氣體分子的速率、BGK 的弛豫、Knudsen 數、三個神經元的波茲曼機、模擬退火的成功率。只用 Python 標準庫，約 1 秒；數字不符以非 0 結束。
 
 `python3 tools/basics/info_figs.py` 重算 [資訊論](../docs/Information-Theory.md) 新圖中的數字：三種分布的微分熵、看天空猜下雨、相關係數 0 的互資訊、一手傳一手、用錯的碼、Huffman 樹與分組、重複傳送的錯誤率。只用 Python 標準庫，不到 1 秒；數字不符以非 0 結束。

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 426" width="820" height="426" font-family="system-ui,sans-serif">
+<rect width="820" height="426" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="402.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">往回算一整套梯度，只要前向的 1.25 倍</text>
+<text x="98" y="126" text-anchor="end" font-size="18" font-weight="700" fill="#0b0b0b">前向</text>
+<rect x="110.0" y="90.0" width="331.6" height="56.0" fill="#2a78d6" fill-opacity="0.85" rx="3"/>
+<text x="276.8085106382979" y="116" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">第 1 層</text>
+<text x="276.8085106382979" y="136" text-anchor="middle" font-size="14" font-weight="400" fill="#fff">200,704</text>
+<rect x="443.6" y="90.0" width="106.9" height="56.0" fill="#5b8fd6" fill-opacity="0.85" rx="3"/>
+<text x="498.0851063829787" y="116" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">第 2 層</text>
+<text x="498.0851063829787" y="136" text-anchor="middle" font-size="14" font-weight="400" fill="#fff">65,536</text>
+<rect x="552.6" y="90.0" width="3.0" height="56.0" fill="#5b8fd6" fill-opacity="0.85" rx="3"/>
+<text x="566.8085106382979" y="124" text-anchor="start" font-size="18" font-weight="700" fill="#0b0b0b">268,800</text>
+<text x="98" y="236" text-anchor="end" font-size="18" font-weight="700" fill="#0b0b0b">反向</text>
+<rect x="110.0" y="200.0" width="444.8" height="56.0" fill="#eb6834" fill-opacity="0.85" rx="3"/>
+<text x="333.40425531914894" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">算權重的梯度</text>
+<text x="333.40425531914894" y="246" text-anchor="middle" font-size="14" font-weight="400" fill="#fff">268,800</text>
+<rect x="556.8" y="200.0" width="111.2" height="56.0" fill="#7c56c8" fill-opacity="0.85" rx="3"/>
+<text x="613.404255319149" y="226" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">把 δ 往前傳</text>
+<text x="613.404255319149" y="246" text-anchor="middle" font-size="14" font-weight="400" fill="#fff">68,096</text>
+<text x="680.0" y="234" text-anchor="start" font-size="18" font-weight="700" fill="#0b0b0b">336,896</text>
+<text x="410" y="304" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">網路 784 → 256 → 256 → 10；只數矩陣的乘法，沒有計時</text>
+<text x="410" y="350" text-anchor="middle" font-size="17" font-weight="700" fill="#d94040">數值微分要 269,322 個參數，每個做 2 次前向</text>
+<text x="410" y="390" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">所以它只拿來檢查，不拿來訓練</text>
+</g>
+</svg>

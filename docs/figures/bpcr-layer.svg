@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 428" width="820" height="428" font-family="system-ui,sans-serif">
+<rect width="820" height="428" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="404.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">每一層只要兩樣東西，就能往回傳</text>
+<rect x="90.0" y="80.0" width="160.0" height="64.0" fill="#2a78d6" fill-opacity="0.15" rx="8"/>
+<text x="170.0" y="110.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0b0b0b">第 1 層</text>
+<text x="170.0" y="132.0" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">前向</text>
+<rect x="90.0" y="250.0" width="160.0" height="64.0" fill="#eb6834" fill-opacity="0.15" rx="8"/>
+<text x="170.0" y="280.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0b0b0b">第 1 層</text>
+<text x="170.0" y="302.0" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">反向</text>
+<line x1="170.0" y1="150.0" x2="170.0" y2="244.0" stroke="#1baf7a" stroke-width="3"/>
+<line x1="170.0" y1="244.0" x2="175.2" y2="233.2" stroke="#1baf7a" stroke-width="3"/>
+<line x1="170.0" y1="244.0" x2="164.8" y2="233.2" stroke="#1baf7a" stroke-width="3"/>
+<text x="182" y="202" text-anchor="start" font-size="15" font-weight="700" fill="#1baf7a">存下來的值</text>
+<rect x="330.0" y="80.0" width="160.0" height="64.0" fill="#2a78d6" fill-opacity="0.15" rx="8"/>
+<text x="410.0" y="110.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0b0b0b">第 2 層</text>
+<text x="410.0" y="132.0" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">前向</text>
+<rect x="330.0" y="250.0" width="160.0" height="64.0" fill="#eb6834" fill-opacity="0.15" rx="8"/>
+<text x="410.0" y="280.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0b0b0b">第 2 層</text>
+<text x="410.0" y="302.0" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">反向</text>
+<line x1="410.0" y1="150.0" x2="410.0" y2="244.0" stroke="#1baf7a" stroke-width="3"/>
+<line x1="410.0" y1="244.0" x2="415.2" y2="233.2" stroke="#1baf7a" stroke-width="3"/>
+<line x1="410.0" y1="244.0" x2="404.8" y2="233.2" stroke="#1baf7a" stroke-width="3"/>
+<text x="422" y="202" text-anchor="start" font-size="15" font-weight="700" fill="#1baf7a">存下來的值</text>
+<rect x="570.0" y="80.0" width="160.0" height="64.0" fill="#2a78d6" fill-opacity="0.15" rx="8"/>
+<text x="650.0" y="110.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0b0b0b">第 3 層</text>
+<text x="650.0" y="132.0" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">前向</text>
+<rect x="570.0" y="250.0" width="160.0" height="64.0" fill="#eb6834" fill-opacity="0.15" rx="8"/>
+<text x="650.0" y="280.0" text-anchor="middle" font-size="18" font-weight="700" fill="#0b0b0b">第 3 層</text>
+<text x="650.0" y="302.0" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">反向</text>
+<line x1="650.0" y1="150.0" x2="650.0" y2="244.0" stroke="#1baf7a" stroke-width="3"/>
+<line x1="650.0" y1="244.0" x2="655.2" y2="233.2" stroke="#1baf7a" stroke-width="3"/>
+<line x1="650.0" y1="244.0" x2="644.8" y2="233.2" stroke="#1baf7a" stroke-width="3"/>
+<text x="662" y="202" text-anchor="start" font-size="15" font-weight="700" fill="#1baf7a">存下來的值</text>
+<line x1="254.0" y1="112.0" x2="326.0" y2="112.0" stroke="#2a78d6" stroke-width="3.4"/>
+<line x1="326.0" y1="112.0" x2="315.2" y2="106.8" stroke="#2a78d6" stroke-width="3.4"/>
+<line x1="326.0" y1="112.0" x2="315.2" y2="117.2" stroke="#2a78d6" stroke-width="3.4"/>
+<line x1="326.0" y1="282.0" x2="254.0" y2="282.0" stroke="#eb6834" stroke-width="3.4"/>
+<line x1="254.0" y1="282.0" x2="264.8" y2="287.2" stroke="#eb6834" stroke-width="3.4"/>
+<line x1="254.0" y1="282.0" x2="264.8" y2="276.8" stroke="#eb6834" stroke-width="3.4"/>
+<text x="290" y="270" text-anchor="middle" font-size="19" font-weight="700" fill="#eb6834">δ</text>
+<text x="290" y="100" text-anchor="middle" font-size="19" font-weight="700" fill="#2a78d6">a</text>
+<line x1="494.0" y1="112.0" x2="566.0" y2="112.0" stroke="#2a78d6" stroke-width="3.4"/>
+<line x1="566.0" y1="112.0" x2="555.2" y2="106.8" stroke="#2a78d6" stroke-width="3.4"/>
+<line x1="566.0" y1="112.0" x2="555.2" y2="117.2" stroke="#2a78d6" stroke-width="3.4"/>
+<line x1="566.0" y1="282.0" x2="494.0" y2="282.0" stroke="#eb6834" stroke-width="3.4"/>
+<line x1="494.0" y1="282.0" x2="504.8" y2="287.2" stroke="#eb6834" stroke-width="3.4"/>
+<line x1="494.0" y1="282.0" x2="504.8" y2="276.8" stroke="#eb6834" stroke-width="3.4"/>
+<text x="530" y="270" text-anchor="middle" font-size="19" font-weight="700" fill="#eb6834">δ</text>
+<text x="530" y="100" text-anchor="middle" font-size="19" font-weight="700" fill="#2a78d6">a</text>
+<line x1="30.0" y1="112.0" x2="86.0" y2="112.0" stroke="#2a78d6" stroke-width="3.4"/>
+<line x1="86.0" y1="112.0" x2="75.2" y2="106.8" stroke="#2a78d6" stroke-width="3.4"/>
+<line x1="86.0" y1="112.0" x2="75.2" y2="117.2" stroke="#2a78d6" stroke-width="3.4"/>
+<text x="56" y="100" text-anchor="middle" font-size="19" font-weight="700" fill="#2a78d6">x</text>
+<line x1="790.0" y1="282.0" x2="734.0" y2="282.0" stroke="#eb6834" stroke-width="3.4"/>
+<line x1="734.0" y1="282.0" x2="744.8" y2="287.2" stroke="#eb6834" stroke-width="3.4"/>
+<line x1="734.0" y1="282.0" x2="744.8" y2="276.8" stroke="#eb6834" stroke-width="3.4"/>
+<text x="764" y="270" text-anchor="middle" font-size="15" font-weight="700" fill="#eb6834">損失</text>
+<text x="410" y="352" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">後面傳來的 δ ＋ 自己存的值 → 這一層的梯度，和交給前一層的 δ</text>
+<text x="410" y="392" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">不用知道整個網路長什麼樣子</text>
+</g>
+</svg>
