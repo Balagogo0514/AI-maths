@@ -70,7 +70,7 @@
 <rect x="120" y="684" width="76.4" height="16" fill="#2a78d6" opacity="0.88"/>
 <text x="204.3796983777903" y="697" text-anchor="start" font-size="11.5" font-weight="700" fill="#2a78d6">0.36787963（誤差 1.9e-07）</text>
 <text x="26" y="722" text-anchor="start" font-size="10.5" font-weight="400" fill="#6f6d68">（長條長度對應誤差的對數，越短越準）</text>
-<text x="26" y="748" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">Laplace 的解是複平面上的一條積分線，積分 Fourier 變換就是 σ = 0 的特例。</text>
+<text x="26" y="748" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">反變換是複平面上的一條積分線；Fourier 反變換就是 σ = 0 的特例。</text>
 <rect x="10" y="780" width="800" height="420" fill="white" rx="8" stroke="#e0e0e0"/>
 <text x="410" y="804" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">③ 常用變換對（s = 3 的數值檢查）</text>
 <text x="26" y="826" text-anchor="start" font-size="11.5" font-weight="700" fill="#6f6d68">f(t)（t ≥ 0）</text>

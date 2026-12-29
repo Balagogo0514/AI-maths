@@ -126,6 +126,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/riemann.py` 重算 [黎曼猜想](../docs/Riemann-Hypothesis.md) 四張圖的數字：前三個零點高度的 ζ、質數計數到 10⁸ 的誤差、零點的波、Robin 比值、高度 10,000 以內 10,142 個零點的間距。需要 numpy、mpmath，約 7 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
+`python3 tools/basics/lap_figs.py` 重算 [Laplace 變換](../docs/Laplace-Transform.md) 後來新增六張圖的數字：衰減因子、沿直線看 |F|、阻尼與極點、解微分方程的路線、卷積、Bromwich 積分。需要 numpy，約 2 秒。
+
 `python3 tools/basics/svd_figs.py` 重算 [奇異值分解](../docs/SVD.md) 新圖中的數字：各方向的拉伸倍率、字母 T 的兩層、條件數與嶺迴歸、SVD 與法方程的誤差、PCA、LSA 小例子。需要 numpy，約 2 秒。
 
 `python3 tools/basics/bpcr_figs.py` 重算 [反向傳播與鏈式法則](../docs/Backpropagation-Chain-Rule.md) 新圖中的數字：數值微分的步子、殘差塊的路徑、前向與反向的乘法次數、checkpointing、初始化大小、四捨五入的零梯度。需要 numpy，約 1 秒；數字不符以非 0 結束。
