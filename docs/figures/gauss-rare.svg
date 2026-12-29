@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 752" width="820" height="752" font-family="system-ui,sans-serif">
+<rect width="820" height="752" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="348.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">超出幾個標準差，多久才遇到一次？</text>
+<text x="120" y="94" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">超過 1σ</text>
+<rect x="136.0" y="70.0" width="38.9" height="32.0" fill="#2a78d6" fill-opacity="0.8" rx="3"/>
+<text x="184.88421257458316" y="93" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">3 次遇到一次</text>
+<text x="120" y="142" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">超過 2σ</text>
+<rect x="136.0" y="118.0" width="104.7" height="32.0" fill="#2a78d6" fill-opacity="0.8" rx="3"/>
+<text x="250.67491458920253" y="141" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">22 次遇到一次</text>
+<text x="120" y="190" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">超過 3σ</text>
+<rect x="136.0" y="166.0" width="200.4" height="32.0" fill="#2a78d6" fill-opacity="0.8" rx="3"/>
+<text x="346.3561851407002" y="189" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">370 次遇到一次</text>
+<text x="120" y="238" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">超過 4σ</text>
+<rect x="136.0" y="214.0" width="327.5" height="32.0" fill="#2a78d6" fill-opacity="0.8" rx="3"/>
+<text x="473.4677831276148" y="237" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">15,787 次遇到一次</text>
+<text x="120" y="286" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">超過 5σ</text>
+<rect x="136.0" y="262.0" width="486.8" height="32.0" fill="#2a78d6" fill-opacity="0.8" rx="3"/>
+<text x="632.8460227846804" y="285" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">1,744,278 次遇到一次</text>
+<text x="410" y="336" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">兩邊都算。長條是對數刻度：每多一格標準差，難得的程度越跳越快</text>
+</g>
+<g transform="translate(0 12.0)">
+<rect x="10" y="360" width="800" height="366.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="384" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">但真實資料的尾巴可能比較厚</text>
+<text x="120" y="450" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">超過 1σ</text>
+<rect x="136.0" y="426.0" width="57.8" height="32.0" fill="#eb6834" fill-opacity="0.8" rx="3"/>
+<text x="203.77215883610583" y="449" text-anchor="start" font-size="16" font-weight="700" fill="#eb6834">5.5 次遇到一次</text>
+<text x="120" y="498" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">超過 2σ</text>
+<rect x="136.0" y="474.0" width="108.6" height="32.0" fill="#eb6834" fill-opacity="0.8" rx="3"/>
+<text x="254.60234711534264" y="497" text-anchor="start" font-size="16" font-weight="700" fill="#eb6834">25 次遇到一次</text>
+<text x="120" y="546" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">超過 3σ</text>
+<rect x="136.0" y="522.0" width="145.0" height="32.0" fill="#eb6834" fill-opacity="0.8" rx="3"/>
+<text x="290.974664582621" y="545" text-anchor="start" font-size="16" font-weight="700" fill="#eb6834">72 次遇到一次</text>
+<text x="120" y="594" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">超過 4σ</text>
+<rect x="136.0" y="570.0" width="172.4" height="32.0" fill="#eb6834" fill-opacity="0.8" rx="3"/>
+<text x="318.38316945467955" y="593" text-anchor="start" font-size="16" font-weight="700" fill="#eb6834">162 次遇到一次</text>
+<text x="120" y="642" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">超過 5σ</text>
+<rect x="136.0" y="618.0" width="194.2" height="32.0" fill="#eb6834" fill-opacity="0.8" rx="3"/>
+<text x="340.18755829366717" y="641" text-anchor="start" font-size="16" font-weight="700" fill="#eb6834">309 次遇到一次</text>
+<text x="560" y="560" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">標準差一樣大</text>
+<text x="560" y="586" text-anchor="start" font-size="16" font-weight="400" fill="#0b0b0b">5σ 的意外</text>
+<text x="560" y="612" text-anchor="start" font-size="17" font-weight="700" fill="#d94040">多了約 5,650 倍</text>
+<text x="410" y="704" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">例子：自由度 3 的 t 分布。套用鐘形會嚴重低估意外</text>
+</g>
+</svg>

@@ -32,7 +32,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [抽樣與變分推論](docs/Sampling-Variational.md) | 算不出來的機率怎麼辦：蒙地卡羅、拒絕與重要性抽樣、Metropolis 與細緻平衡、怎麼看有沒有走夠、Gibbs、Langevin 與 HMC、ELBO、變分為什麼低估不確定、EM、VAE 與重參數化、語言模型的溫度與投機解碼（含五組圖示，數字已驗證） |
 | [學習理論](docs/Learning-Theory.md) | 為什麼看過一些例子就能答對沒看過的：沒有免費午餐、挑選的代價與 PAC、VC 維、Rademacher 與間隔、偏差與變異、交叉驗證、隨機標籤、雙重下降、良性過擬合、梯度下降的隱性偏好、分布改變（含五組圖示，數字已驗證） |
 | [強化學習的數學](docs/Reinforcement-Learning.md) | 沒有標準答案只有分數時怎麼學：拉霸機與探索、MDP、Bellman 方程與收斂證明、TD、Q 學習與 SARSA、致命三角、策略梯度定理、基準線、PPO、獎勵塑形、KL 正則與 DPO、評分過度最佳化（含四組圖示，數字已驗證） |
-| [高斯分布](docs/Gaussian-distribution.md) | 常態分布的定義、性質與證明；§7.4 用傅立葉變換看中心極限定理（特徵函數、高斯是不動點、收斂速度、Cauchy 反例；含一組圖示） |
+| [高斯分布](docs/Gaussian-distribution.md) | 常態分布的定義、性質與證明；§7.4 用傅立葉變換看中心極限定理（特徵函數、高斯是不動點、收斂速度、Cauchy 反例）；含九組圖示 |
 | [熵](docs/Entropy.md) | 資訊量、交叉熵與 KL 散度的基礎；含分組公理、決策樹的資訊增益、熵獎勵、困惑度、最大熵的圖解，共八組圖示 |
 | [資訊論](docs/Information-Theory.md) | Shannon 熵、互資訊、KL 散度、無損壓縮定理、Shannon-Hartley 通道容量；兩種 KL 的差別與 Huffman 碼長實測；深度學習影響（交叉熵損失、困惑度、IB 假說、SimCLR）；共十組圖示 |
 | [馬可夫鏈與 HMM](docs/Markov-Chain.md) | 狀態轉移、平穩分布與隱馬可夫模型（Forward、Baum–Welch 的例子）；§13 卡爾曼濾波（合併預測與觀測、雜訊設錯的後果）與粒子濾波（預測、加權、重抽樣，與精確解對照）；含九組圖示 |

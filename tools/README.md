@@ -126,6 +126,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/riemann.py` 重算 [黎曼猜想](../docs/Riemann-Hypothesis.md) 四張圖的數字：前三個零點高度的 ζ、質數計數到 10⁸ 的誤差、零點的波、Robin 比值、高度 10,000 以內 10,142 個零點的間距。需要 numpy、mpmath，約 7 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
+`python3 tools/basics/gauss_figs.py` 重算 [高斯分布](../docs/Gaussian-distribution.md) 後來新增六張圖的數字：極座標的圓環、標準化、變異數的來源、罕見程度與厚尾、相加與換單位、什麼時候不是鐘形。需要 numpy，約 1 秒。
+
 `python3 tools/basics/markov_figs.py` 重算 [馬可夫鏈](../docs/Markov-Chain.md) 後來新增六張圖的數字：走向平穩分布、不會穩定的鏈、狀態定義不夠好、心情 HMM、Forward、Baum–Welch。需要 numpy，約 4 秒。
 
 `python3 tools/basics/comb_figs.py` 重算 [組合數學](../docs/Combinatorics.md) 後來新增六張圖的數字：走格子、容斥的加減、括號的反射、整除的 6 串、生日的 253 對、六人必有同色三角形。只用標準庫，約 1 秒。
