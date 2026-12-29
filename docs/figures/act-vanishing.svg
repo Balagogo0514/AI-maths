@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 494" width="820" height="494" font-family="system-ui,sans-serif">
+<rect width="820" height="494" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="470.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">誤差訊號往回傳 20 層，還剩多少</text>
+<rect x="100" y="60" width="470" height="320" fill="white" stroke="#d0d0d0"/>
+<line x1="100.0" y1="82.1" x2="570.0" y2="82.1" stroke="#999" stroke-width="1"/>
+<text x="100.0" y="402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="217.5" y="402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">5</text>
+<text x="335.0" y="402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10</text>
+<text x="452.5" y="402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">15</text>
+<text x="570.0" y="402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">20</text>
+<line x1="100.0" y1="82.1" x2="570.0" y2="82.1" stroke="#eee" stroke-width="1.2"/>
+<text x="92" y="87.0689655172414" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<line x1="100.0" y1="148.3" x2="570.0" y2="148.3" stroke="#eee" stroke-width="1.2"/>
+<text x="92" y="153.27586206896552" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10⁻³</text>
+<line x1="100.0" y1="214.5" x2="570.0" y2="214.5" stroke="#eee" stroke-width="1.2"/>
+<text x="92" y="219.48275862068965" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10⁻⁶</text>
+<line x1="100.0" y1="280.7" x2="570.0" y2="280.7" stroke="#eee" stroke-width="1.2"/>
+<text x="92" y="285.6896551724138" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10⁻⁹</text>
+<line x1="100.0" y1="346.9" x2="570.0" y2="346.9" stroke="#eee" stroke-width="1.2"/>
+<text x="92" y="351.8965517241379" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">10⁻¹²</text>
+<polyline fill="none" stroke="#d94040" stroke-width="3.4" opacity="1" points="100.0,82.1 123.5,96.0 147.0,109.8 170.5,123.6 194.0,137.5 217.5,151.2 241.0,165.0 264.5,179.1 288.0,192.8 311.5,206.6 335.0,220.5 358.5,234.4 382.0,248.2 405.5,262.1 429.0,275.7 452.5,289.6 476.0,303.3 499.5,317.3 523.0,331.2 546.5,344.9 570.0,360.0"/>
+<polyline fill="none" stroke="#7c56c8" stroke-width="3.4" opacity="1" points="100.0,82.1 123.5,82.4 147.0,82.6 170.5,82.8 194.0,83.1 217.5,83.3 241.0,83.4 264.5,83.9 288.0,84.2 311.5,84.4 335.0,84.9 358.5,85.4 382.0,86.0 405.5,86.5 429.0,87.0 452.5,87.8 476.0,88.5 499.5,89.9 523.0,91.6 546.5,93.5 570.0,97.2"/>
+<polyline fill="none" stroke="#1baf7a" stroke-width="3.4" opacity="1" points="100.0,82.1 123.5,85.2 147.0,88.1 170.5,90.8 194.0,93.4 217.5,95.5 241.0,97.6 264.5,99.9 288.0,101.7 311.5,103.0 335.0,104.0 358.5,104.8 382.0,105.1 405.5,105.6 429.0,106.1 452.5,106.4 476.0,106.7 499.5,106.6 523.0,106.8 546.5,106.8 570.0,106.7"/>
+<polyline fill="none" stroke="#0b0b0b" stroke-width="3.4" opacity="1" points="100.0,82.1 123.5,82.3 147.0,82.4 170.5,82.6 194.0,83.1 217.5,83.3 241.0,83.2 264.5,83.3 288.0,83.2 311.5,83.2 335.0,83.0 358.5,83.1 382.0,82.9 405.5,83.0 429.0,82.8 452.5,82.9 476.0,82.9 499.5,83.3 523.0,83.6 546.5,84.1 570.0,84.2"/>
+<rect x="600.0" y="108.0" width="14.0" height="14.0" fill="#0b0b0b" fill-opacity="0.9" rx="3"/>
+<text x="620" y="120" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">ReLU：0.80</text>
+<rect x="600.0" y="144.0" width="14.0" height="14.0" fill="#7c56c8" fill-opacity="0.9" rx="3"/>
+<text x="620" y="156" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">Tanh：0.21</text>
+<rect x="600.0" y="180.0" width="14.0" height="14.0" fill="#1baf7a" fill-opacity="0.9" rx="3"/>
+<text x="620" y="192" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">GELU：0.08</text>
+<rect x="600.0" y="216.0" width="14.0" height="14.0" fill="#d94040" fill-opacity="0.9" rx="3"/>
+<text x="620" y="228" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">Sigmoid</text>
+<text x="620" y="258" text-anchor="start" font-size="15" font-weight="700" fill="#d94040">剩四兆分之一</text>
+<text x="410" y="432" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸是往回傳了幾層，縱軸是訊號大小（每格差一千倍）</text>
+<text x="410" y="458" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">隨機權重、每層 200 個神經元，10 次平均；不是訓練好的模型</text>
+</g>
+</svg>

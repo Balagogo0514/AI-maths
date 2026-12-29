@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 806" width="820" height="806" font-family="system-ui,sans-serif">
+<rect width="820" height="806" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="384.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">同樣三個分數，兩種問法</text>
+<text x="230" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">sigmoid：各自回答</text>
+<rect x="100.0" y="141.3" width="64.0" height="149.7" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="132" y="133.26449674376002" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">0.88</text>
+<text x="132" y="312" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">貓</text>
+<rect x="190.0" y="166.7" width="64.0" height="124.3" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="222" y="158.72004163289915" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">0.73</text>
+<text x="222" y="312" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">狗</text>
+<rect x="280.0" y="201.8" width="64.0" height="89.2" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="312" y="193.7535381285802" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">0.52</text>
+<text x="312" y="312" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">鳥</text>
+<line x1="92.0" y1="291.0" x2="354.0" y2="291.0" stroke="#999" stroke-width="1.4"/>
+<text x="230" y="342" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">加起來 2.14，可以同時成立</text>
+<text x="590" y="86" text-anchor="middle" font-size="16" font-weight="700" fill="#eb6834">softmax：互相競爭</text>
+<rect x="460.0" y="179.0" width="64.0" height="112.0" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<text x="492" y="170.96980638938544" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">0.66</text>
+<text x="492" y="312" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">貓</text>
+<rect x="550.0" y="249.8" width="64.0" height="41.2" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<text x="582" y="241.78639498019862" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">0.24</text>
+<text x="582" y="312" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">狗</text>
+<rect x="640.0" y="274.2" width="64.0" height="16.8" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<text x="672" y="266.2437986304159" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">0.10</text>
+<text x="672" y="312" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">鳥</text>
+<line x1="452.0" y1="291.0" x2="714.0" y2="291.0" stroke="#999" stroke-width="1.4"/>
+<text x="590" y="342" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">加起來一定是 1</text>
+<text x="410" y="372" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">分數是貓 2、狗 1、鳥 0.1</text>
+</g>
+<g transform="translate(0 -2.0)">
+<rect x="10" y="410" width="800" height="384.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="434" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">只把貓的分數從 2 改成 4</text>
+<text x="230" y="486" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">sigmoid</text>
+<rect x="100.0" y="524.1" width="64.0" height="166.9" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="132" y="516.0576556935556" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">0.98</text>
+<text x="132" y="712" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">貓</text>
+<rect x="190.0" y="566.7" width="64.0" height="124.3" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="222" y="558.7200416328992" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">0.73</text>
+<text x="222" y="712" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">狗</text>
+<rect x="280.0" y="601.8" width="64.0" height="89.2" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="312" y="593.7535381285802" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">0.52</text>
+<text x="312" y="712" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">鳥</text>
+<line x1="92.0" y1="691.0" x2="354.0" y2="691.0" stroke="#999" stroke-width="1.4"/>
+<text x="230" y="742" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">狗和鳥完全不變</text>
+<text x="590" y="486" text-anchor="middle" font-size="16" font-weight="700" fill="#eb6834">softmax</text>
+<rect x="460.0" y="532.1" width="64.0" height="158.9" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<text x="492" y="524.1257982661336" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">0.93</text>
+<text x="492" y="712" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">貓</text>
+<rect x="550.0" y="683.1" width="64.0" height="7.9" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<text x="582" y="675.0901192563862" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">0.05</text>
+<text x="582" y="712" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">狗</text>
+<rect x="640.0" y="687.8" width="64.0" height="3.2" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<text x="672" y="679.7840824774802" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">0.02</text>
+<text x="672" y="712" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">鳥</text>
+<line x1="452.0" y1="691.0" x2="714.0" y2="691.0" stroke="#999" stroke-width="1.4"/>
+<text x="590" y="742" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">狗從 0.24 掉到 0.05</text>
+<text x="410" y="772" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">所以一張圖同時有貓和狗時，要用 sigmoid</text>
+</g>
+</svg>

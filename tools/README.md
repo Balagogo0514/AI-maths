@@ -123,6 +123,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/riemann.py` 重算 [黎曼猜想](../docs/Riemann-Hypothesis.md) 四張圖的數字：前三個零點高度的 ζ、質數計數到 10⁸ 的誤差、零點的波、Robin 比值、高度 10,000 以內 10,142 個零點的間距。需要 numpy、mpmath，約 7 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
+`python3 tools/basics/activations.py` 重算 [激活函數](../docs/Activation-Function.md) 新圖中的數字：XOR 與 ReLU 折線、負半軸的斜率、20 層的梯度大小、Dead ReLU 的兩個小實驗、sigmoid 與 softmax 的對照。只需要 numpy，約 8 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
+
 `python3 tools/basics/losses.py` 重算 [損失函數](../docs/Loss-Function.md) 圖中的數字：離群值對最佳猜測的影響、交叉熵與 MSE 的梯度和步數、溢位門檻、Focal Loss 的占比、交叉熵拆成熵加 KL、label smoothing 的最低點、損失與準確率不一致的例子。只需要 numpy，不到 1 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
 `python3 tools/basics/series.py` 重算 [泰勒展開](../docs/Taylor.md) 與 [傅立葉級數](../docs/Fourier-Series.md) 圖中的數字：各階誤差與拉格朗日上限、$e^{-20}$ 的捨入誤差、正交性、Gibbs 過衝、能量占比、Dirichlet kernel。只需要 numpy，約 1 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
