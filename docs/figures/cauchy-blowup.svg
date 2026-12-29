@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 466" width="820" height="466" font-family="system-ui,sans-serif">
+<rect width="820" height="466" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="442.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">輸入越來越接近 0，輸出卻越來越大</text>
+<text x="395" y="84" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">1</text>
+<line x1="395.0" y1="94.0" x2="395.0" y2="372.0" stroke="#999" stroke-width="1.6"/>
+<text x="140" y="127" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">3 − 2√2</text>
+<rect x="347.5" y="104.0" width="47.5" height="34.0" fill="#2a78d6" fill-opacity="0.85" rx="2"/>
+<rect x="395.0" y="104.0" width="47.5" height="34.0" fill="#d94040" fill-opacity="0.85" rx="2"/>
+<text x="339.535815018105" y="127" text-anchor="end" font-size="14" font-weight="700" fill="#2a78d6">0.1716</text>
+<text x="450.464184981895" y="127" text-anchor="start" font-size="15" font-weight="700" fill="#d94040">5.83</text>
+<text x="140" y="181" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">17 − 12√2</text>
+<rect x="300.1" y="158.0" width="94.9" height="34.0" fill="#2a78d6" fill-opacity="0.85" rx="2"/>
+<rect x="395.0" y="158.0" width="94.9" height="34.0" fill="#d94040" fill-opacity="0.85" rx="2"/>
+<text x="292.07163003620997" y="181" text-anchor="end" font-size="14" font-weight="700" fill="#2a78d6">0.0294</text>
+<text x="497.92836996379003" y="181" text-anchor="start" font-size="15" font-weight="700" fill="#d94040">33.97</text>
+<text x="140" y="235" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">99 − 70√2</text>
+<rect x="252.6" y="212.0" width="142.4" height="34.0" fill="#2a78d6" fill-opacity="0.85" rx="2"/>
+<rect x="395.0" y="212.0" width="142.4" height="34.0" fill="#d94040" fill-opacity="0.85" rx="2"/>
+<text x="244.60744505431495" y="235" text-anchor="end" font-size="14" font-weight="700" fill="#2a78d6">0.0051</text>
+<text x="545.3925549456851" y="235" text-anchor="start" font-size="15" font-weight="700" fill="#d94040">197.99</text>
+<text x="140" y="289" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">577 − 408√2</text>
+<rect x="205.1" y="266.0" width="189.9" height="34.0" fill="#2a78d6" fill-opacity="0.85" rx="2"/>
+<rect x="395.0" y="266.0" width="189.9" height="34.0" fill="#d94040" fill-opacity="0.85" rx="2"/>
+<text x="300.07163003620997" y="289" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">0.00087</text>
+<text x="592.8567399275801" y="289" text-anchor="start" font-size="15" font-weight="700" fill="#d94040">1,154</text>
+<text x="140" y="343" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">3363 − 2378√2</text>
+<rect x="157.7" y="320.0" width="237.3" height="34.0" fill="#2a78d6" fill-opacity="0.85" rx="2"/>
+<rect x="395.0" y="320.0" width="237.3" height="34.0" fill="#d94040" fill-opacity="0.85" rx="2"/>
+<text x="276.33953754526243" y="343" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">0.00015</text>
+<text x="640.3209249094751" y="343" text-anchor="start" font-size="15" font-weight="700" fill="#d94040">6,726</text>
+<text x="290" y="398" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">輸入</text>
+<text x="500" y="398" text-anchor="middle" font-size="16" font-weight="700" fill="#d94040">輸出</text>
+<text x="410" y="430" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">對數刻度，中線是 1；輸入 × 輸出永遠等於 1</text>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 472" width="820" height="472" font-family="system-ui,sans-serif">
+<rect width="820" height="472" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="448.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">只要有一小段不超過 M，靠近 0 就會被壓扁</text>
+<rect x="90" y="60" width="480" height="320" fill="white" stroke="#d0d0d0"/>
+<line x1="330.0" y1="60.0" x2="330.0" y2="380.0" stroke="#999" stroke-width="1"/>
+<line x1="90.0" y1="220.0" x2="570.0" y2="220.0" stroke="#999" stroke-width="1"/>
+<line x1="90.0" y1="220.0" x2="570.0" y2="220.0" stroke="#999" stroke-width="1.3"/>
+<line x1="330.0" y1="60.0" x2="330.0" y2="380.0" stroke="#999" stroke-width="1.3"/>
+<rect x="111.8" y="92.0" width="436.4" height="256.0" fill="#cfe0f6" fill-opacity="1" rx="2"/>
+<rect x="220.9" y="156.0" width="218.2" height="128.0" fill="#9fc1ee" fill-opacity="1" rx="2"/>
+<rect x="257.3" y="177.3" width="145.5" height="85.3" fill="#6fa2e4" fill-opacity="1" rx="2"/>
+<rect x="293.6" y="198.7" width="72.7" height="42.7" fill="#3d7fd6" fill-opacity="1" rx="2"/>
+<polyline fill="none" stroke="#0b0b0b" stroke-width="3" opacity="1" points="111.8,322.4 548.2,117.6"/>
+<text x="82" y="97.0" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">M</text>
+<text x="82" y="161.0" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">M/2</text>
+<text x="82" y="182.33333333333334" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">M/3</text>
+<text x="330.0" y="402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="548.1818181818181" y="402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">δ</text>
+<text x="439.0909090909091" y="402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">δ/2</text>
+<text x="111.81818181818184" y="402" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">−δ</text>
+<text x="600" y="130" text-anchor="start" font-size="16" font-weight="400" fill="#0b0b0b">範圍縮成 1/n，</text>
+<text x="600" y="156" text-anchor="start" font-size="16" font-weight="400" fill="#0b0b0b">高度也縮成 1/n</text>
+<text x="600" y="206" text-anchor="start" font-size="15" font-weight="400" fill="#6f6d68">因為 f(nx) = n f(x)</text>
+<text x="600" y="262" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">盒子縮到一點</text>
+<text x="600" y="288" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">= 在 0 連續</text>
+<text x="410" y="436" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">函數一定待在每一個盒子裡，所以只能是直線</text>
+</g>
+</svg>

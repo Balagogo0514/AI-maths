@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 634" width="820" height="634" font-family="system-ui,sans-serif">
+<rect width="820" height="634" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="262.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">先加再算，和先算再加，一樣嗎</text>
+<text x="196" y="99" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">3x：先加再算</text>
+<rect x="210.0" y="76.0" width="466.0" height="34.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="444.0" y="99" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">f(3) = 9</text>
+<text x="196" y="139" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">先算再加</text>
+<rect x="210.0" y="116.0" width="154.0" height="34.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="288.0" y="139" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">3</text>
+<rect x="366.0" y="116.0" width="310.0" height="34.0" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<text x="522.0" y="139" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">6</text>
+<text x="690" y="139" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">剛好一樣</text>
+<text x="196" y="199" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">x²：先加再算</text>
+<rect x="210.0" y="176.0" width="466.0" height="34.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="444.0" y="199" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">f(3) = 9</text>
+<text x="196" y="239" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">先算再加</text>
+<rect x="210.0" y="216.0" width="50.0" height="34.0" fill="#2a78d6" fill-opacity="0.88" rx="2"/>
+<text x="236.0" y="239" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">1</text>
+<rect x="262.0" y="216.0" width="206.0" height="34.0" fill="#eb6834" fill-opacity="0.88" rx="2"/>
+<text x="366.0" y="239" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">4</text>
+<text x="482" y="239" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">少了 4</text>
+</g>
+<g transform="translate(0 -14.0)">
+<rect x="10" y="300" width="800" height="334.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="324" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">x² 少掉的，就是中間那兩塊</text>
+<rect x="130.0" y="356.0" width="71.0" height="71.0" fill="#2a78d6" fill-opacity="0.85" rx="2"/>
+<text x="167.0" y="399.0" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">1</text>
+<rect x="204.0" y="356.0" width="145.0" height="71.0" fill="#d94040" fill-opacity="0.85" rx="2"/>
+<text x="278.0" y="399.0" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">2</text>
+<rect x="130.0" y="430.0" width="71.0" height="145.0" fill="#d94040" fill-opacity="0.85" rx="2"/>
+<text x="167.0" y="510.0" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">2</text>
+<rect x="204.0" y="430.0" width="145.0" height="145.0" fill="#eb6834" fill-opacity="0.85" rx="2"/>
+<text x="278.0" y="510.0" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">4</text>
+<text x="420" y="410" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">整個正方形：3² = 9</text>
+<text x="420" y="446" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">藍 + 橘：1² + 2² = 5</text>
+<text x="420" y="482" text-anchor="start" font-size="17" font-weight="700" fill="#d94040">紅：2 × 1 × 2 = 4</text>
+<text x="410" y="612" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">這裡用 x = 1、y = 2</text>
+</g>
+</svg>
