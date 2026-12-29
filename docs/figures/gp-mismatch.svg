@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 412" width="820" height="412" font-family="system-ui,sans-serif">
+<rect width="820" height="412" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="388.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">核選錯時，它會很有自信地錯</text>
+<text x="210" y="122" text-anchor="end" font-size="17" font-weight="700" fill="#0b0b0b">長度選對（0.5）</text>
+<rect x="230.0" y="90.0" width="475.0" height="50.0" fill="#1baf7a" fill-opacity="0.85" rx="4"/>
+<text x="717.0" y="123" text-anchor="start" font-size="20" font-weight="700" fill="#1baf7a">95%</text>
+<text x="210" y="198" text-anchor="end" font-size="17" font-weight="700" fill="#0b0b0b">長度選成 1</text>
+<rect x="230.0" y="166.0" width="280.0" height="50.0" fill="#eb6834" fill-opacity="0.85" rx="4"/>
+<text x="522.0" y="199" text-anchor="start" font-size="20" font-weight="700" fill="#eb6834">56%</text>
+<text x="210" y="274" text-anchor="end" font-size="17" font-weight="700" fill="#0b0b0b">長度選成 2</text>
+<rect x="230.0" y="242.0" width="125.0" height="50.0" fill="#d94040" fill-opacity="0.85" rx="4"/>
+<text x="367.0" y="275" text-anchor="start" font-size="20" font-weight="700" fill="#d94040">25%</text>
+<line x1="705.0" y1="76.0" x2="705.0" y2="310.0" stroke="#6f6d68" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="410" y="350" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">宣稱「95% 會包住」的範圍，實際包住真值的比例</text>
+<text x="410" y="376" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">資料真的來自長度 0.5 的高斯過程，每次 12 個點</text>
+</g>
+</svg>

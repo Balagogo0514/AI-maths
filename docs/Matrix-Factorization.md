@@ -94,7 +94,7 @@ $$
 \begin{pmatrix}4&2\cr2&3\end{pmatrix}=\begin{pmatrix}2&0\cr1&\sqrt2\end{pmatrix}\begin{pmatrix}2&1\cr0&\sqrt2\end{pmatrix}.
 $$
 
-**最常見的用途是造出有相關的亂數**： $z$ 是獨立的標準常態，則 $Lz$ 的共變異數是 $E[Lzz^\top L^\top]=LL^\top=A$。∎（用 40 萬個樣本驗證過。）擴散模型、高斯過程與 [抽樣](Sampling-Variational.md) 都用得到。
+**最常見的用途是造出有相關的亂數**： $z$ 是獨立的標準常態，則 $Lz$ 的共變異數是 $E[Lzz^\top L^\top]=LL^\top=A$。∎（用 40 萬個樣本驗證過。）擴散模型、[高斯過程](Gaussian-Process.md) 與 [抽樣](Sampling-Variational.md) 都用得到。
 
 ## 4. QR：換成互相垂直的座標
 
