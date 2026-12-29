@@ -13,7 +13,7 @@
 
 因此，損失函數的選擇不是附屬細節，而是模型設計的一部分。
 
-> 標示「（已驗證）」者，是我用程式 [`tools/basics/check2.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check2.py) 算過的結果（隨機例子與數值計算，不是證明，也不是真實的 LLM 訓練）；「搜尋」為查過來源、只讀搜尋摘要；其餘未標示的是標準說法，依記憶整理。更正紀錄與沒有涵蓋的部分見文末。
+> 標示「（已驗證）」者，是我用程式 [`tools/basics/check2.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check2.py) 與 [`losses.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/losses.py) 算過的結果（隨機例子與數值計算，不是證明，也不是真實的 LLM 訓練）；「搜尋」為查過來源、只讀搜尋摘要；其餘未標示的是標準說法，依記憶整理。更正紀錄與沒有涵蓋的部分見文末。
 
 ## 1. 損失函數、目標函數與經驗風險
 
@@ -181,6 +181,10 @@ $$
 
 所以選 MSE 等於在學**條件平均**，選 MAE 等於在學**條件中位數**，兩者回答的是不同的問題。
 
+![MSE、MAE、Huber 的損失與梯度；離群值越大，MSE 的最佳猜測被拉得越遠，MAE 與 Huber 維持在 3](figures/loss-regression.svg)
+
+*圖：上兩格是損失與梯度（Huber 取 $\delta=1$）。下格把離群值從 5 加大到 100：MSE 的最佳猜測從 3 變成 22，另外兩種一直是 3（已驗證）。*
+
 ## 4. 常見分類損失函數
 
 分類問題的核心不是「數值誤差差多少」，而是「真實類別的機率是否足夠高」。因此分類 loss 通常來自機率模型與最大概似估計。
@@ -206,6 +210,10 @@ p = \sigma(z)=\frac{1}{1+e^{-z}}
 $$
 
 則 BCE 可視為對 sigmoid 後機率的對數懲罰。
+
+![正確答案是 1 時，交叉熵在錯得離譜處仍有接近 1 的梯度，sigmoid 加 MSE 則幾乎為 0；訓練步數 15 對 70](figures/loss-bce-gradient.svg)
+
+*圖：同樣從 $z=-4$ 出發、步長 1，正確類別的機率到 0.9，交叉熵要 15 步，sigmoid 加 MSE 要 70 步（已驗證；只有一筆資料的小實驗）。*
 
 ### 4.2 BCEWithLogitsLoss 的重要性
 
@@ -344,6 +352,10 @@ $$
 - 當樣本很容易、 $p_t$ 很高時， $(1-p_t)^\gamma$ 會讓 loss 變小；取 $\gamma=2$ 時， $p_t=0.5,0.9,0.99$ 的損失分別乘上 0.25、0.01、0.0001（已驗證）
 - 當樣本很難時，loss 保持較大
 
+![Focal Loss 的曲線隨 γ 變大而壓低簡單樣本；一萬題簡單、十題難的例子中，簡單題占總損失的比例從 86.2% 降到 0.1%](figures/loss-focal.svg)
+
+*圖：下格假設有 10,000 個簡單樣本（ $p_t=0.99$）和 10 個難樣本（ $p_t=0.2$）。用交叉熵時，簡單樣本占總損失的 86.2%； $\gamma=2$ 時只剩 0.1%（已驗證；不含 $\alpha$）。*
+
 適用情境：
 
 - 極端類別不平衡
@@ -458,6 +470,10 @@ $$
 
 也就是說，分類任務中常見的 `CrossEntropyLoss`，本質上是在強迫模型把正確類別的機率拉高。
 
+![交叉熵拆成固定的熵與會變小的 KL；KL 兩個方向的曲線不同](figures/loss-ce-kl.svg)
+
+*圖：用 §6.1 的例子。真實機率是 0.9，熵固定是 0.325；模型猜 0.6、0.85、0.9 時，交叉熵是 0.551、0.336、0.325（已驗證）。兩個方向的 KL 用來配雙峰分布時，差別更明顯，見 [抽樣與變分推論](Sampling-Variational.md)。*
+
 ## 7. Label Smoothing
 
 標準 one-hot 標籤會把正確類別機率設為 1，其餘設為 0。這會鼓勵模型變得非常自信，有時造成：
@@ -474,6 +490,10 @@ Label smoothing 會把目標分布稍微攤平，例如：
 細節有兩種寫法：一種是正確類別 $1-\varepsilon$、其餘平分 $\varepsilon$；另一種是把 one-hot 與均勻分布混合，正確類別變成 $1-\varepsilon+\varepsilon/C$。兩種都有人用（搜尋：例如[這份實作](https://smp.readthedocs.io/en/latest/_modules/segmentation_models_pytorch/losses/soft_ce.html)是第一種），比較數字前先確認是哪一種。
 
 以第二種、 $\varepsilon=0.1$、 $C=10$ 為例（已驗證）：正確類別的目標是 0.91；損失最低是 0.500，**不會到 0**；最好的 logit 差距是 4.511，不再像 one-hot 那樣想推到無限大。
+
+![label smoothing 把標籤從 1 與 0 改成 0.91 與 0.01；logit 差距超過 4.511 之後損失反而上升](figures/loss-smoothing.svg)
+
+*圖：下格的橫軸是正確類別比其他類別高多少。一般標籤的損失一直下降；label smoothing 過了 4.511 就開始上升，等於懲罰過度自信（已驗證）。*
 
 其效果通常包括：
 
@@ -612,6 +632,10 @@ $$
 
 因此，實務上應盡量使用框架提供的整合版 loss，而不是自己把 activation 與 log 拆開硬接。
 
+![手算 sigmoid 再取 log，32 位元在 z 約 16.7 就變成無限大；直接算 softmax 則在約 88.8 出錯](figures/loss-stability.svg)
+
+*圖：手算 $-\log(1-\sigma(z))$，32 位元在 $z\approx16.7$、64 位元在 $z\approx36.8$ 變成無限大；直接用 $e^{z}$ 算 softmax，分別在 88.8 與 709.8 溢位（已驗證）。更低精度的訓練格式會更早出問題（推論，沒有測）。*
+
 ## 11. 損失函數與評估指標不一定相同
 
 這是一個常見但很重要的觀念。
@@ -637,6 +661,10 @@ $$
 - 偵測任務可能同時優化 classification loss 與 box regression loss
 
 重點是：loss 是訓練時的優化代理，不一定等於最終商業指標。
+
+![兩個模型的例子：損失較低的那個準確率反而較差；資料不平衡時，永遠猜沒問題也有 99% 準確率](figures/loss-vs-metric.svg)
+
+*圖：上格是刻意挑的四題例子。乙的平均損失 0.561 低於甲的 1.081，卻只答對 1 題，甲答對 3 題：損失看的是機率，準確率只看有沒有過 0.5。下格對應 §12.1（已驗證）。*
 
 ## 12. 常見實務陷阱
 
