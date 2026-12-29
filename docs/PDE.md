@@ -527,4 +527,4 @@ def pde_residual(model, x, t, alpha=0.01):
 
 **§6、§7 沒有涵蓋**：score 怎麼訓練、FNO 與 DeepONet 的架構、各方法在相同成本下的完整比較、弱解與激波、解的存在與唯一性。
 
-**相關筆記**：[擴散模型](Diffusion-Model.md)、[流匹配](Flow-Matching.md)、[布朗運動](Brownian-Motion.md)、[微分方程數值解](Numerical-ODE.md)、[波茲曼方程](Boltzmann-Equation.md)、[調和分析](Harmonic-Analysis.md)（圖傅立葉）。
+**相關筆記**：[向量微積分](Vector-Calculus.md)（梯度、散度、旋度）、[擴散模型](Diffusion-Model.md)、[流匹配](Flow-Matching.md)、[布朗運動](Brownian-Motion.md)、[微分方程數值解](Numerical-ODE.md)、[波茲曼方程](Boltzmann-Equation.md)、[調和分析](Harmonic-Analysis.md)（圖傅立葉）。

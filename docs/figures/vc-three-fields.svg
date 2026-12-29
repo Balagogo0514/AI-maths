@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 462" width="820" height="462" font-family="system-ui,sans-serif">
+<rect width="820" height="462" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="438.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">三種水流</text>
+<rect x="30.0" y="66.0" width="240.0" height="240.0" fill="#ffffff" fill-opacity="1" rx="4" stroke="#ddd" stroke-width="1.5"/>
+<line x1="81.1" y1="254.9" x2="50.1" y2="285.9" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M44.4 291.6L46.9 282.8L53.2 289.1Z" fill="#eb6834"/>
+<line x1="81.1" y1="220.5" x2="51.6" y2="235.2" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M44.4 238.8L49.6 231.3L53.5 239.2Z" fill="#eb6834"/>
+<line x1="81.1" y1="186.0" x2="52.4" y2="186.0" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M44.4 186.0L52.4 181.6L52.4 190.4Z" fill="#eb6834"/>
+<line x1="81.1" y1="151.5" x2="51.6" y2="136.8" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M44.4 133.2L53.5 132.8L49.6 140.7Z" fill="#eb6834"/>
+<line x1="81.1" y1="117.1" x2="50.1" y2="86.1" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M44.4 80.4L53.2 82.9L46.9 89.2Z" fill="#eb6834"/>
+<line x1="115.5" y1="254.9" x2="100.8" y2="284.4" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M97.2 291.6L96.8 282.5L104.7 286.4Z" fill="#eb6834"/>
+<line x1="115.5" y1="220.5" x2="102.9" y2="233.1" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M97.2 238.8L99.7 230.0L106.0 236.3Z" fill="#eb6834"/>
+<line x1="115.5" y1="186.0" x2="105.2" y2="186.0" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M97.2 186.0L105.2 181.6L105.2 190.4Z" fill="#eb6834"/>
+<line x1="115.5" y1="151.5" x2="102.9" y2="138.9" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M97.2 133.2L106.0 135.7L99.7 142.0Z" fill="#eb6834"/>
+<line x1="115.5" y1="117.1" x2="100.8" y2="87.6" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M97.2 80.4L104.7 85.6L96.8 89.5Z" fill="#eb6834"/>
+<line x1="150.0" y1="254.9" x2="150.0" y2="283.6" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M150.0 291.6L145.6 283.6L154.4 283.6Z" fill="#eb6834"/>
+<line x1="150.0" y1="220.5" x2="150.0" y2="230.8" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M150.0 238.8L145.6 230.8L154.4 230.8Z" fill="#eb6834"/>
+<line x1="150.0" y1="151.5" x2="150.0" y2="141.2" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M150.0 133.2L154.4 141.2L145.6 141.2Z" fill="#eb6834"/>
+<line x1="150.0" y1="117.1" x2="150.0" y2="88.4" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M150.0 80.4L154.4 88.4L145.6 88.4Z" fill="#eb6834"/>
+<line x1="184.5" y1="254.9" x2="199.2" y2="284.4" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M202.8 291.6L195.3 286.4L203.2 282.5Z" fill="#eb6834"/>
+<line x1="184.5" y1="220.5" x2="197.1" y2="233.1" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M202.8 238.8L194.0 236.3L200.3 230.0Z" fill="#eb6834"/>
+<line x1="184.5" y1="186.0" x2="194.8" y2="186.0" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M202.8 186.0L194.8 190.4L194.8 181.6Z" fill="#eb6834"/>
+<line x1="184.5" y1="151.5" x2="197.1" y2="138.9" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M202.8 133.2L200.3 142.0L194.0 135.7Z" fill="#eb6834"/>
+<line x1="184.5" y1="117.1" x2="199.2" y2="87.6" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M202.8 80.4L203.2 89.5L195.3 85.6Z" fill="#eb6834"/>
+<line x1="218.9" y1="254.9" x2="249.9" y2="285.9" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M255.6 291.6L246.8 289.1L253.1 282.8Z" fill="#eb6834"/>
+<line x1="218.9" y1="220.5" x2="248.4" y2="235.2" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M255.6 238.8L246.5 239.2L250.4 231.3Z" fill="#eb6834"/>
+<line x1="218.9" y1="186.0" x2="247.6" y2="186.0" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M255.6 186.0L247.6 190.4L247.6 181.6Z" fill="#eb6834"/>
+<line x1="218.9" y1="151.5" x2="248.4" y2="136.8" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M255.6 133.2L250.4 140.7L246.5 132.8Z" fill="#eb6834"/>
+<line x1="218.9" y1="117.1" x2="249.9" y2="86.1" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M255.6 80.4L253.1 89.2L246.8 82.9Z" fill="#eb6834"/>
+<text x="150" y="338" text-anchor="middle" font-size="18" font-weight="700" fill="#eb6834">往外噴</text>
+<text x="150" y="366" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">散度 2</text>
+<text x="150" y="390" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">旋度 0</text>
+<rect x="288.0" y="66.0" width="240.0" height="240.0" fill="#ffffff" fill-opacity="1" rx="4" stroke="#ddd" stroke-width="1.5"/>
+<line x1="302.4" y1="254.9" x2="333.4" y2="285.9" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M339.1 291.6L330.3 289.1L336.5 282.8Z" fill="#2a78d6"/>
+<line x1="311.6" y1="211.3" x2="326.3" y2="240.8" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M329.9 248.0L322.4 242.8L330.2 238.8Z" fill="#2a78d6"/>
+<line x1="320.7" y1="167.7" x2="320.7" y2="196.3" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M320.7 204.3L316.3 196.3L325.1 196.3Z" fill="#2a78d6"/>
+<line x1="329.9" y1="124.0" x2="315.1" y2="153.5" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M311.6 160.7L311.2 151.6L319.1 155.5Z" fill="#2a78d6"/>
+<line x1="339.1" y1="80.4" x2="308.1" y2="111.4" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M302.4 117.1L304.9 108.3L311.2 114.5Z" fill="#2a78d6"/>
+<line x1="346.0" y1="264.1" x2="375.5" y2="278.9" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M382.7 282.4L373.6 282.8L377.5 274.9Z" fill="#2a78d6"/>
+<line x1="355.2" y1="220.5" x2="367.9" y2="233.1" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M373.5 238.8L364.8 236.3L371.0 230.0Z" fill="#2a78d6"/>
+<line x1="364.4" y1="176.8" x2="364.4" y2="187.2" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M364.4 195.2L360.0 187.2L368.8 187.2Z" fill="#2a78d6"/>
+<line x1="373.5" y1="133.2" x2="360.9" y2="145.9" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M355.2 151.5L357.7 142.8L364.0 149.0Z" fill="#2a78d6"/>
+<line x1="382.7" y1="89.6" x2="353.2" y2="104.3" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M346.0 107.9L351.2 100.4L355.2 108.2Z" fill="#2a78d6"/>
+<line x1="389.7" y1="273.3" x2="418.3" y2="273.3" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M426.3 273.3L418.3 277.7L418.3 268.9Z" fill="#2a78d6"/>
+<line x1="398.8" y1="229.6" x2="409.2" y2="229.6" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M417.2 229.6L409.2 234.0L409.2 225.2Z" fill="#2a78d6"/>
+<line x1="417.2" y1="142.4" x2="406.8" y2="142.4" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M398.8 142.4L406.8 138.0L406.8 146.8Z" fill="#2a78d6"/>
+<line x1="426.3" y1="98.7" x2="397.7" y2="98.7" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M389.7 98.7L397.7 94.3L397.7 103.1Z" fill="#2a78d6"/>
+<line x1="433.3" y1="282.4" x2="462.8" y2="267.7" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M470.0 264.1L464.8 271.6L460.8 263.8Z" fill="#2a78d6"/>
+<line x1="442.5" y1="238.8" x2="455.1" y2="226.1" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M460.8 220.5L458.3 229.2L452.0 223.0Z" fill="#2a78d6"/>
+<line x1="451.6" y1="195.2" x2="451.6" y2="184.8" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M451.6 176.8L456.0 184.8L447.2 184.8Z" fill="#2a78d6"/>
+<line x1="460.8" y1="151.5" x2="448.1" y2="138.9" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M442.5 133.2L451.2 135.7L445.0 142.0Z" fill="#2a78d6"/>
+<line x1="470.0" y1="107.9" x2="440.5" y2="93.1" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M433.3 89.6L442.4 89.2L438.5 97.1Z" fill="#2a78d6"/>
+<line x1="476.9" y1="291.6" x2="507.9" y2="260.6" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M513.6 254.9L511.1 263.7L504.8 257.5Z" fill="#2a78d6"/>
+<line x1="486.1" y1="248.0" x2="500.9" y2="218.5" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M504.4 211.3L504.8 220.4L496.9 216.5Z" fill="#2a78d6"/>
+<line x1="495.3" y1="204.3" x2="495.3" y2="175.7" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M495.3 167.7L499.7 175.7L490.9 175.7Z" fill="#2a78d6"/>
+<line x1="504.4" y1="160.7" x2="489.7" y2="131.2" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M486.1 124.0L493.6 129.2L485.8 133.2Z" fill="#2a78d6"/>
+<line x1="513.6" y1="117.1" x2="482.6" y2="86.1" stroke="#2a78d6" stroke-width="2.4"/>
+<path d="M476.9 80.4L485.7 82.9L479.5 89.2Z" fill="#2a78d6"/>
+<text x="408" y="338" text-anchor="middle" font-size="18" font-weight="700" fill="#2a78d6">繞圈</text>
+<text x="408" y="366" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">散度 0</text>
+<text x="408" y="390" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">旋度 2</text>
+<rect x="546.0" y="66.0" width="240.0" height="240.0" fill="#ffffff" fill-opacity="1" rx="4" stroke="#ddd" stroke-width="1.5"/>
+<line x1="597.1" y1="273.3" x2="568.4" y2="273.3" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M560.4 273.3L568.4 268.9L568.4 277.7Z" fill="#1baf7a"/>
+<line x1="587.9" y1="229.6" x2="577.6" y2="229.6" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M569.6 229.6L577.6 225.2L577.6 234.0Z" fill="#1baf7a"/>
+<line x1="569.6" y1="142.4" x2="579.9" y2="142.4" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M587.9 142.4L579.9 146.8L579.9 138.0Z" fill="#1baf7a"/>
+<line x1="560.4" y1="98.7" x2="589.1" y2="98.7" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M597.1 98.7L589.1 103.1L589.1 94.3Z" fill="#1baf7a"/>
+<line x1="640.7" y1="273.3" x2="612.0" y2="273.3" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M604.0 273.3L612.0 268.9L612.0 277.7Z" fill="#1baf7a"/>
+<line x1="631.5" y1="229.6" x2="621.2" y2="229.6" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M613.2 229.6L621.2 225.2L621.2 234.0Z" fill="#1baf7a"/>
+<line x1="613.2" y1="142.4" x2="623.5" y2="142.4" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M631.5 142.4L623.5 146.8L623.5 138.0Z" fill="#1baf7a"/>
+<line x1="604.0" y1="98.7" x2="632.7" y2="98.7" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M640.7 98.7L632.7 103.1L632.7 94.3Z" fill="#1baf7a"/>
+<line x1="684.3" y1="273.3" x2="655.7" y2="273.3" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M647.7 273.3L655.7 268.9L655.7 277.7Z" fill="#1baf7a"/>
+<line x1="675.2" y1="229.6" x2="664.8" y2="229.6" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M656.8 229.6L664.8 225.2L664.8 234.0Z" fill="#1baf7a"/>
+<line x1="656.8" y1="142.4" x2="667.2" y2="142.4" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M675.2 142.4L667.2 146.8L667.2 138.0Z" fill="#1baf7a"/>
+<line x1="647.7" y1="98.7" x2="676.3" y2="98.7" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M684.3 98.7L676.3 103.1L676.3 94.3Z" fill="#1baf7a"/>
+<line x1="728.0" y1="273.3" x2="699.3" y2="273.3" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M691.3 273.3L699.3 268.9L699.3 277.7Z" fill="#1baf7a"/>
+<line x1="718.8" y1="229.6" x2="708.5" y2="229.6" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M700.5 229.6L708.5 225.2L708.5 234.0Z" fill="#1baf7a"/>
+<line x1="700.5" y1="142.4" x2="710.8" y2="142.4" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M718.8 142.4L710.8 146.8L710.8 138.0Z" fill="#1baf7a"/>
+<line x1="691.3" y1="98.7" x2="720.0" y2="98.7" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M728.0 98.7L720.0 103.1L720.0 94.3Z" fill="#1baf7a"/>
+<line x1="771.6" y1="273.3" x2="742.9" y2="273.3" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M734.9 273.3L742.9 268.9L742.9 277.7Z" fill="#1baf7a"/>
+<line x1="762.4" y1="229.6" x2="752.1" y2="229.6" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M744.1 229.6L752.1 225.2L752.1 234.0Z" fill="#1baf7a"/>
+<line x1="744.1" y1="142.4" x2="754.4" y2="142.4" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M762.4 142.4L754.4 146.8L754.4 138.0Z" fill="#1baf7a"/>
+<line x1="734.9" y1="98.7" x2="763.6" y2="98.7" stroke="#1baf7a" stroke-width="2.4"/>
+<path d="M771.6 98.7L763.6 103.1L763.6 94.3Z" fill="#1baf7a"/>
+<text x="666" y="338" text-anchor="middle" font-size="18" font-weight="700" fill="#1baf7a">直流，上下方向相反</text>
+<text x="666" y="366" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">散度 0</text>
+<text x="666" y="390" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">旋度 −1</text>
+<text x="410" y="426" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">右圖的水走直線，但放一個小水車仍然會轉（順時針）</text>
+</g>
+</svg>
