@@ -751,10 +751,10 @@ $$
 點積具有「相對位置性質」：
 
 $$
-\tilde{q}_i^\top \tilde{k}_j = q^\top R_{i-j}\, k
+\tilde{q}_i^\top \tilde{k}_j = q^\top R_{j-i}\, k
 $$
 
-即點積只依賴相對位置 $(i-j)$，絕對位置消失。
+即點積只依賴兩者的相對位置，絕對位置消失（因為 $R_i^\top R_j=R_{j-i}$；已驗證）。
 
 **優點**：外推到訓練長度之外表現更好（YaRN、LongRoPE 等進一步延伸）。
 
@@ -885,3 +885,35 @@ KV Cache（1 層，float32）：
 ```
 
 **每層節省**： $O(n^2 d) \to O(nd)$， $n$ 越大節省越顯著。
+
+---
+
+## 17. 小結與標註
+
+一句話：**KV cache 用記憶體換時間。舊 token 的 `K/V` 不再重算，但每一步仍要把它們全部讀一遍。**
+
+記住四件事：
+
+1. **能快取，是因為看不到未來**：causal attention 下，前面 token 的 `K/V` 不受後面影響（§6、§12.7）。
+2. **省的是計算，付出的是容量與頻寬**：假設的 70B 等級模型，每個 token 約 320 KB，13 萬個 token 就要 43 GB（§5.1）。
+3. **兩個階段的瓶頸不同**：prefill 卡在計算，decode 卡在讀記憶體（§12.6、§15.3）。
+4. **省記憶體的手段各管一件事**：GQA 縮小每個 token、量化縮小每個數、滑動視窗限制 token 數、分頁減少浪費、前綴共享避免重複（§5.1 的表）。
+
+**已驗證（小型例子、算術或玩具模擬，不是真實系統的實測）：**
+
+- 用 [kvcache.py](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/kvcache.py) 重算：§5.1 的記憶體帳、§7.3 與 §12.8 的分頁與排程、§12.7 的前綴重用、§12.9 的分段合併、§15.3 的分塊 softmax。
+- 用 [check8.py](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check8.py) 重算：§13.1 點積的變異數等於 $d_k$、§14.2 的 RoPE 只看相對位置、§16 的參數與記憶體算術。
+
+**記憶（沒有查證）：**
+
+- §12.1 到 §12.6 的系統做法，§7.3、§12.7 到 §12.9 標「記憶」的各項。
+- §13.2 各個頭學到什麼、§14 各模型採用哪種位置編碼與長度外推的好壞、§15.1 與 §15.2 的 SRAM 倍率和「快 2 到 4 倍」。
+- §14.1 說 Sinusoidal 能泛化到訓練長度以外，那是設計上的期望；實際外推效果普通，以 §14.3 的表為準。
+
+**沒有涵蓋：**
+
+- 任何真實模型或 GPU 上的速度與品質測試，包括量化 KV cache 對品質的影響。
+- 壓縮 `K/V` 的注意力變體（如 DeepSeek 的 MLA）、推測解碼（speculative decoding）的 cache 處理、挑選重要 token 的方法。
+- 各推論引擎的實際佈局與設定方式，以及多模態輸入的 cache。
+
+**相關筆記**：[LLM 的記憶體](LLM-Memory.md)（HBM 與切分）、[Transformer](Transformer.md)（整體架構）、[三角函數](Trigonometric-Functions.md)（位置編碼的數學）、[反向傳播](Backpropagation.md)（訓練時的記憶體）、[深度學習演化史](Deep-Learning-History.md)。

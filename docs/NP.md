@@ -596,6 +596,38 @@ SETH 則推出多項式時間問題的二次下界：
 - ETH 比 P ≠ NP 更強（SETH ⇒ ETH ⇒ P ≠ NP）；推翻 ETH 不等於證明 P = NP。
 - P vs NP 仍是開放問題，AI 並未提供證明。
 
+## 15. 標註與相關筆記
+
+**已驗證（小型例子，不是證明；用 [check5.py](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check5.py) 重算）：**
+
+- §2.1 的真值表、§2.2 的歸約（200 個隨機公式）、§2.3 的三條環路、§2.4 的子集和。
+- §5 隨機賦值平均滿足 $7/8$ 的子句、§11.7 的 $2^{\sqrt n}$ 在 $n\approx853$ 才超過 $n^3$。
+
+**這裡有說明：** §11.2 的 ETH ⇒ P ≠ NP、§11.3 為什麼推翻 ETH 不等於 P = NP。
+
+**搜尋（多半只讀摘要或二手報導）：** §11.6 關於推翻 ETH 的全部內容，最後更新是 2026 年 12 月底。這件事變動快，引用前請回到原始論文。
+
+**記憶（沒有查證）：**
+
+- §1.3 的 Cook–Levin 定理與歷史、§3 的類別包含關係、§4 各問題的難度、§5 的近似比與 Håstad 的結果。
+- §6 與 §7 對各種 AI 方法的描述、§8 的 $\mathrm{TC}^0$ 與 CoT 結果、§9 的量子部分、§10 的證明障礙、§11.4 的條件式下界。
+
+**沒有涵蓋：**
+
+- Cook–Levin 定理、PCP 定理與稀疏化引理的證明；§2.2 的歸約為什麼一定正確，也只有例子與窮舉核對。
+- 平均情況的難度與密碼學假設（單向函數）、多項式階層、近似難度的系統理論。
+- 用真實 solver 或 AI 模型做的實測比較。
+
+**相關筆記**：
+
+- [最短路徑 §9.1](Shortest-Path.md#91-走完所有點旅行推銷員)：旅行推銷員的動態規劃與「走最近」的誤差
+- [圖論 §5](Graph-Theory.md#5-著色)：著色問題
+- [組合數學](Combinatorics.md)：選項為什麼爆炸
+- [凸優化](Convex-Optimization.md)：哪些問題反而有保證
+- [量子演算法與後量子密碼](Quantum-Algorithms.md)：Shor 與 Grover 能做到哪裡（補充 §9）
+- [整數分解演算法](Factoring-Algorithms.md)：在 NP 裡，但不被認為是 NP-complete 的例子
+- [Chain-of-Thought](Chain-of-Thought.md)、[強化學習的數學](Reinforcement-Learning.md)、[Lean](Lean.md)：怎麼利用「驗證容易」
+
 ## 參考資料
 
 - Cook, S. (1971). The complexity of theorem-proving procedures.

@@ -119,6 +119,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/check7.py` 重算 [深度學習演化史](../docs/Deep-Learning-History.md)、[群、環、域、模](../docs/Group-Theory.md) 標「已驗證」的敘述：感知機與 XOR、殘差與 RNN 的梯度大小、注意力的等變性、參數與記憶體的算術、Chinchilla 公式的最低點、小群的子群與共軛類、多項式模質數的分解型、判別式、Burnside 計數、卷積與群卷積的等變誤差。需要 numpy、sympy，約 3 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
+`python3 tools/basics/check8.py` 重算 [黎曼猜想](../docs/Riemann-Hypothesis.md) 的零點、函數方程、Robin／Mertens／Schoenfeld 的有限範圍檢查，以及 [KV Cache](../docs/KV-Cache.md) §13、§14.2、§16 的點積變異數、RoPE 與記憶體算術。需要 numpy、mpmath，約 3 秒；數字不符以非 0 結束。
+
 `python3 tools/basics/convex.py` 重算 [凸優化](../docs/Convex-Optimization.md) 標「已驗證」的敘述：凸性抽樣、步長門檻、四種方法的步數、最壞例子與下界、重球法繞圈、牛頓法、LASSO、注水與線性規劃的影子價格、對偶間隙、SVM、SGD 的誤差地板、Adam 反例、鞍點。需要 numpy、scipy，約 3 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
 `python3 tools/basics/inference.py` 重算 [統計推斷](../docs/Statistical-Inference.md) 標「已驗證」的敘述：變異數除數、標準誤、最大概似與下界、t 與 Wilson 區間的涵蓋率、p 值、檢定力、自助法、多重比較、偷看、Beta 後驗、James–Stein、模型評測的誤差。需要 numpy、scipy，約 4 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
