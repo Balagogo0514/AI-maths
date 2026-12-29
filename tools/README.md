@@ -123,6 +123,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/riemann.py` 重算 [黎曼猜想](../docs/Riemann-Hypothesis.md) 四張圖的數字：前三個零點高度的 ζ、質數計數到 10⁸ 的誤差、零點的波、Robin 比值、高度 10,000 以內 10,142 個零點的間距。需要 numpy、mpmath，約 7 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
+`python3 tools/basics/algebra_figs.py` 重算 [代數統一範例](../docs/Algebra-Examples.md) 新圖中的內容：Z[√2] 的單位、100 以內質數的三種命運、理想的格子、F₉ 的乘法與立方、Z₁₂ 的餘數表與乘法表、2 的次方除以 13 的餘數。只用 Python 標準庫，不到 1 秒；結果不符以非 0 結束。
+
 `python3 tools/basics/galois_figs.py` 重算 [伽羅瓦理論](../docs/Galois-Theory.md) 新圖中的內容：S₃ 的子群、x³−3x+1 的根輪一圈、可作圖的正多邊形、A₅ 的共軛類、兩個五次方程的根、卡爾達諾公式的例子。只用 Python 標準庫，不到 1 秒；結果不符以非 0 結束。
 
 `python3 tools/basics/group_figs.py` 重算 [群論](../docs/Group-Theory.md) 新圖中的內容：正三角形的六個動作與乘法表、左右陪集、A₄ 沒有 6 階子群、除以 4 的同態、輪換的階、項鍊計數、S₃ 到 S₅ 的換位子群。全部用小群窮舉，只用 Python 標準庫，不到 1 秒；結果不符以非 0 結束。

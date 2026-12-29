@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 468" width="820" height="468" font-family="system-ui,sans-serif">
+<rect width="820" height="468" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="444.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">9 個元素的域：一直乘 1 + t，走遍 8 個非零的數</text>
+<line x1="303.3" y1="108.8" x2="335.7" y2="122.2" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="335.7" y1="122.2" x2="327.7" y2="113.3" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="335.7" y1="122.2" x2="323.8" y2="122.9" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="382.8" y1="169.3" x2="396.2" y2="201.7" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="396.2" y1="201.7" x2="396.9" y2="189.8" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="396.2" y1="201.7" x2="387.3" y2="193.8" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="396.2" y1="268.3" x2="382.8" y2="300.7" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="382.8" y1="300.7" x2="391.7" y2="292.7" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="382.8" y1="300.7" x2="382.1" y2="288.8" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="335.7" y1="347.8" x2="303.3" y2="361.2" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="303.3" y1="361.2" x2="315.2" y2="361.9" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="303.3" y1="361.2" x2="311.2" y2="352.3" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="236.7" y1="361.2" x2="204.3" y2="347.8" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="204.3" y1="347.8" x2="212.3" y2="356.7" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="204.3" y1="347.8" x2="216.2" y2="347.1" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="157.2" y1="300.7" x2="143.8" y2="268.3" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="143.8" y1="268.3" x2="143.1" y2="280.2" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="143.8" y1="268.3" x2="152.7" y2="276.2" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="143.8" y1="201.7" x2="157.2" y2="169.3" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="157.2" y1="169.3" x2="148.3" y2="177.3" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="157.2" y1="169.3" x2="157.9" y2="181.2" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="204.3" y1="122.2" x2="236.7" y2="108.8" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="236.7" y1="108.8" x2="224.8" y2="108.1" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="236.7" y1="108.8" x2="228.8" y2="117.7" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="369.0" y1="136.0" x2="369.0" y2="334.0" stroke="#7c56c8" stroke-width="2.6" stroke-dasharray="6 5"/>
+<line x1="410.0" y1="235.0" x2="130.0" y2="235.0" stroke="#7c56c8" stroke-width="2.6" stroke-dasharray="6 5"/>
+<line x1="171.0" y1="334.0" x2="171.0" y2="136.0" stroke="#7c56c8" stroke-width="2.6" stroke-dasharray="6 5"/>
+<circle cx="270.0" cy="95.0" r="30" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<text x="270.0" y="101.0" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1</text>
+<circle cx="369.0" cy="136.0" r="30" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="368.99494936611666" y="142.00505063388334" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1+t</text>
+<circle cx="410.0" cy="235.0" r="30" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="410.0" y="241.0" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2t</text>
+<circle cx="369.0" cy="334.0" r="30" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="368.99494936611666" y="339.99494936611666" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1+2t</text>
+<circle cx="270.0" cy="375.0" r="30" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<text x="270.0" y="381.0" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2</text>
+<circle cx="171.0" cy="334.0" r="30" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="171.00505063388334" y="339.99494936611666" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2+2t</text>
+<circle cx="130.0" cy="235.0" r="30" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="130.0" y="241.00000000000003" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">t</text>
+<circle cx="171.0" cy="136.0" r="30" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="171.00505063388334" y="142.00505063388337" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2+t</text>
+<line x1="490.0" y1="140.0" x2="540.0" y2="140.0" stroke="#6f6d68" stroke-width="2.6"/>
+<line x1="540.0" y1="140.0" x2="529.2" y2="134.8" stroke="#6f6d68" stroke-width="2.6"/>
+<line x1="540.0" y1="140.0" x2="529.2" y2="145.2" stroke="#6f6d68" stroke-width="2.6"/>
+<text x="556" y="146" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">乘 1 + t</text>
+<line x1="490.0" y1="190.0" x2="540.0" y2="190.0" stroke="#7c56c8" stroke-width="2.6" stroke-dasharray="6 5"/>
+<text x="556" y="196" text-anchor="start" font-size="16" font-weight="700" fill="#7c56c8">立方後對調</text>
+<circle cx="515.0" cy="240.0" r="13" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<text x="556" y="246" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">立方後不動</text>
+<text x="490" y="306" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">立方 = 把 t 換成 −t</text>
+<text x="490" y="332" text-anchor="start" font-size="15" font-weight="400" fill="#6f6d68">和 √2 換成 −√2 是同一招</text>
+<text x="410" y="432" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">係數只用 0、1、2，而且 t² = 2</text>
+</g>
+</svg>

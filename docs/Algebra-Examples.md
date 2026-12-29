@@ -2,7 +2,7 @@
 
 > 用兩個具體對象，把群、環、域、模與伽羅瓦群串在一起：第 1 節是**無限**範例 Z[√2]，第 2 節是**有限**範例 Z12（12 小時制的時鐘）。
 
-> 標示說明：**已驗證**＝用 [`tools/basics/check7.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check7.py) 重算過；**搜尋**＝查過出處，但只讀到摘要；**記憶**＝沒有逐一查證。定理與證明是標準內容， $\mathbb{Z}[\sqrt2]$ 與 $\mathbb{Z}_{12}$ 的數值大多已驗證；沒有標的歷史與人名屬記憶。
+> 標示說明：**已驗證**＝用 [`tools/basics/check7.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check7.py) 或 [`algebra_figs.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/algebra_figs.py) 重算過；**搜尋**＝查過出處，但只讀到摘要；**記憶**＝沒有逐一查證。定理與證明是標準內容， $\mathbb{Z}[\sqrt2]$ 與 $\mathbb{Z}_{12}$ 的數值大多已驗證；沒有標的歷史與人名屬記憶。
 
 > 這一系列由四篇組成：[群論](Group-Theory.md) → [環、域、模](Ring-Field-Module.md) → [伽羅瓦理論與五次方程](Galois-Theory.md) → **統一範例**（本篇）。
 
@@ -63,6 +63,10 @@ $R$ 的元素可逆，當且僅當其**範數** $N(a + b\sqrt2) = a^2 - 2b^2$ �
   $$R^\times \big/ \{\pm\varepsilon^{2n}\} \;\cong\; \{\pm 1\}.$$
 - **Pell 方程式** $x^2 - 2y^2 = 1$ 的正整數解就是 $\varepsilon^{2n}$ 的係數： $(3, 2),\ (17, 12),\ (99, 70), \dots$，因為 $\varepsilon^2 = 3 + 2\sqrt2$、 $\varepsilon^4 = 17 + 12\sqrt2$、 $\varepsilon^6 = 99 + 70\sqrt2$。
 
+![單位 1、ε、ε²、ε³ 輪流落在 a²−2b²=1 與 a²−2b²=−1 兩條曲線上](figures/algex-units.svg)
+
+*圖：只畫 $a$、 $b$ 不為負的部分。這個範圍有 63 個格點，只有 $1$、 $\varepsilon$、 $\varepsilon^2$、 $\varepsilon^3$ 可逆（已驗證）。藍線上的點就是 Pell 方程式的解。*
+
 **（三）有限商環的單位群給出各種有限群**
 
 | 商環 $R/I$ | 單位群 | 結構 |
@@ -95,6 +99,10 @@ $$\lvert R/(\alpha) \rvert = \lvert N(\alpha) \rvert.$$
 | 17 | $(x-6)(x+6)$ | $\mathbb{F}_{17} \times \mathbb{F}_{17}$ | 分裂： $17 = (5+2\sqrt2)(5-2\sqrt2)$ | ✘ | ✘ |
 
 **規律**： $p \equiv \pm 1 \pmod 8$ 時分裂； $p \equiv \pm 3 \pmod 8$ 時惰性； $p = 2$ 時分歧。
+
+![100 以內的質數依除以 8 的餘數分組，餘 1、7 分裂，餘 3、5 惰性](figures/algex-primes.svg)
+
+*圖：100 以內的 25 個質數全部符合（已驗證）。能拆開的質數，也剛好是能寫成 $\pm(a^2-2b^2)$ 的質數。*
 
 這張表同時展示了[環、域、模 §3](Ring-Field-Module.md#3-理想商環與環同態)的三件事：
 
@@ -138,7 +146,7 @@ $$\det \rho(\alpha) = a^2 - 2b^2 = N(\alpha),\qquad \mathrm{tr}\rho(\alpha) = 2a
 
 **（二）理想是子模，商是商模，結構定理給出商群**
 
-理想 $(\alpha)$ 是 $R$ 的子模（即 $\mathbb{Z}^2$ 的子格），對應矩陣 $\rho(\alpha)$ 的列空間。商群 $R/(\alpha)$ 的結構可由矩陣的**史密斯標準型**（PID 上模的結構定理，[環、域、模 §7](Ring-Field-Module.md#7-模的結構定理pid-上)）讀出：
+理想 $(\alpha)$ 是 $R$ 的子模（即 $\mathbb{Z}^2$ 的子格），對應矩陣 $\rho(\alpha)$ 的欄空間（各欄的整係數組合）。商群 $R/(\alpha)$ 的結構可由矩陣的**史密斯標準型**（PID 上模的結構定理，[環、域、模 §7](Ring-Field-Module.md#7-模的結構定理pid-上)）讀出：
 
 | $\alpha$ | 矩陣 $\rho(\alpha)$ | 標準型 | $R/(\alpha)$ 作為加法群 | 階 $= \lvert N(\alpha)\rvert$ |
 |----------|---------------------|--------|-------------------------|:---:|
@@ -149,6 +157,10 @@ $$\det \rho(\alpha) = a^2 - 2b^2 = N(\alpha),\qquad \mathrm{tr}\rho(\alpha) = 2a
 | $2\sqrt2$ | $\begin{pmatrix}0&4\\2&0\end{pmatrix}$ | $\mathrm{diag}(2,4)$ | $\mathbb{Z}_2 \times \mathbb{Z}_4$ | 8 |
 
 > 例如 $R/(2\sqrt2)$ 的階為 8，卻同構於 $\mathbb{Z}_2 \times \mathbb{Z}_4$ 而不是 $\mathbb{Z}_8$——階相同的群未必同構，史密斯標準型能分辨它們。
+
+![2 的倍數與 3+√2 的倍數各是一張格子，單位格面積 4 與 7，陪集各有 4 種與 7 種](figures/algex-ideals.svg)
+
+*圖：橫軸 $a$、縱軸 $b$。右圖的黑框由 $3+\sqrt2$ 和 $-1+2\sqrt2$ 圍成；換別組基，面積還是 7，也就是 $\lvert N(3+\sqrt2)\rvert$（已驗證）。*
 
 **（三）同一個集合，換了環就是不同的模**
 
@@ -181,6 +193,10 @@ $\mathbb{F}_9/\mathbb{F}_3$ 的伽羅瓦群是 $\langle \mathrm{Frob} \rangle \c
 $$\mathrm{Frob}(t) = t^3 = t \cdot t^2 = 2t = -t = \bar\sigma(t),$$
 
 即弗羅貝尼烏斯恰好就是 $\sigma$ 在模 3 後的像。
+
+![F₉ 的 8 個非零元素由 1+t 的次方排成一圈，立方把其中三對互換、兩個不動](figures/algex-f9.svg)
+
+*圖：沿箭頭一直乘 $1+t$，走 8 步回到 1，這就是 1.2 說的 $\mathbb{Z}_8$。立方只留下 $1$ 和 $2$ 不動，加上 $0$ 就是 $\mathbb{F}_3$（已驗證）。*
 
 - **惰性**（ $3, 5$）：分解群是整個 $\mathbb{Z}_2$，剩餘域擴張 $\mathbb{F}_9/\mathbb{F}_3$ 的伽羅瓦群 $=\langle\sigma\rangle$。
 - **分裂**（ $7, 17$）：分解群平凡，兩個素理想被 $\sigma$ 互換。
@@ -262,6 +278,10 @@ $$\mathbb{Z}_{12} \;\cong\; \mathbb{Z}_4 \times \mathbb{Z}_3,\qquad x \mapsto (x
 
 例如 $5 \mapsto (1, 2)$， $11 \mapsto (3, 2)$。但 $\mathbb{Z}_{12} \not\cong \mathbb{Z}_2 \times \mathbb{Z}_6$，因為後者沒有 12 階元素（最大階為 6）。
 
+![0 到 11 依除以 4 與除以 3 的餘數填進 4×3 的表格，剛好填滿](figures/algex-crt.svg)
+
+*圖：每個數有自己的一格。加法可以兩邊分開算，乘法也可以，所以 2.3 的環同構用的是同一張表（已驗證）。*
+
 **（二）乘法群 $\mathbb{Z}_{12}^\times = \{1, 5, 7, 11\}$：同樣是交換群，結構卻不同**
 
 $5^2 = 25 = 1$、 $7^2 = 49 = 1$、 $11^2 = 121 = 1$，所以除了 1 以外，每個元素的階都是 2，故
@@ -322,6 +342,10 @@ $$\mathbb{Z}_{12}^\times \cong \mathbb{Z}_2 \times \mathbb{Z}_2 = V_4\ (\text{Kl
 
 **消去律失效**： $2 \cdot 3 = 6 = 2 \cdot 9$，但 $3 \ne 9$。這正是「有零因子」的後果，對照 $\mathbb{Z}$ 或域中的消去律。
 
+![Z₁₂ 的乘法表，1、5、7、11 的列含有 1，其他非零列含有多餘的 0](figures/algex-z12-mul.svg)
+
+*圖：144 格全部重算過（已驗證）。最上面和最左邊的 0 是乘以 0 得到的，不算在內。*
+
 **（二）理想與商環**
 
 $\mathbb{Z}_{12}$ 的理想恰為 $(d)$， $d \mid 12$，與子群一一對應（因為環的理想 $=$ 加法子群且乘封閉，而 $\mathbb{Z}_{12}$ 的每個加法子群自動乘封閉）：
@@ -368,6 +392,10 @@ $$(\mathbb{Z}_{12}, +) \;\xrightarrow{\ \cong\ }\; (\mathbb{Z}_{13}^\times, \cdo
 | $2^k \bmod 13$ | 1 | 2 | 4 | 8 | 3 | 6 | 12 | 11 | 9 | 5 | 10 | 7 |
 
 這個同構的反方向就是**離散對數**，是 Diffie–Hellman 等密碼學方案的基礎（[群論 §13](Group-Theory.md#13-應用)）。
+
+![左邊 Z₁₂ 的加法鐘與右邊 Z₁₃ 乘法群的鐘，位置互相對應](figures/algex-log.svg)
+
+*圖：左邊走幾格，右邊就乘幾次 2。144 組 $(i,j)$ 都滿足 $2^{i+j}=2^i\cdot2^j$（已驗證）。這裡只有 12 個數，反查很容易；密碼學用的數大到無法列表。*
 
 ### 2.5 作為模
 
@@ -516,5 +544,7 @@ $$\mathrm{Gal}(\mathbb{Q}(\zeta_{13})/\mathbb{Q}) \cong (\mathbb{Z}/13\mathbb{Z}
 - [群論](Group-Theory.md)、[環、域、模](Ring-Field-Module.md)、[伽羅瓦理論與五次方程](Galois-Theory.md)：本文用到的定義與定理
 - [群論與密碼學](Group-Theory-Cryptography.md)：離散對數在密碼學的用途
 - [質數理論](Prime-Theory.md)：質數在整數裡的行為
+
+更正紀錄：第 1.5 節原本寫理想對應 $\rho(\alpha)$ 的「列空間」，應為**欄空間**。以 $3+\sqrt2$ 為例，兩欄都在理想裡，兩列都不在（已驗證）。標準型與商群的表格不受影響。
 
 沒有涵蓋：一般二次域的類數與理想類群（ $\mathbb{Z}[\sqrt2]$ 剛好有唯一分解，看不到這一層）。
