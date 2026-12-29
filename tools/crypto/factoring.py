@@ -188,6 +188,17 @@ def rho_split(n):
             return g, k
 
 
+# §6.36 難度隨金鑰長度的成長：rho 是指數（每位元固定倍數），數域篩是次指數
+step = lambda b: nfs(b + 1) - nfs(b)
+size = (1024, 2048, 4096, 15360)
+check("NFS：1024、2048、4096、15360", [round(nfs(b)) for b in size], [87, 117, 156, 269], 1)
+check("每多 1 位元的倍數", [2**step(b) for b in size], [1.026, 1.017, 1.011, 1.005], 6e-4)
+check("難度加倍要加長幾位元", [1 / step(b) for b in size], [27, 41, 63, 141], 0.6)
+check("RSA-1024 是 RSA-260（862 位元）的幾倍；RSA-2048 是 2 的幾次方倍", [2**(nfs(1024) - nfs(862)), nfs(2048) - nfs(862)], [77.7, 36.4], 0.06)
+med = [sorted(rho_split((v := semiprime(h, h))[0] * v[1])[1] for _ in range(151))[75] for h in (10, 14, 18, 22, 24)]
+near("rho 步數：20、28、36、44、48 位元", med, [18, 72, 288, 1160, 2115], 0.35)
+near("rho 每位元的倍數", 2 ** (log2(med[-1] / med[0]) / 28), 1.19, 0.03)
+
 xs = [2]
 for _ in range(7):
     xs.append((xs[-1]**2 + 1) % 8051)
