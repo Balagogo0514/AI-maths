@@ -65,7 +65,7 @@ UCB 的想法是**樂觀**：沒把握的，先當它很好。結果真的好，
 把總分拆成「這一步」與「之後」：
 
 $$
-V^*(s)=\max_a\Big[r(s,a)+\gamma\sum_{s'}P(s'\mid s,a)\,V^*(s')\Big].
+V^{\ast}(s)=\max_a\Big[r(s,a)+\gamma\sum_{s'}P(s'\mid s,a)\thinspace V^{\ast}(s')\Big].
 $$
 
 它和 [最短路徑](Shortest-Path.md) 的 Bellman 方程是同一條，只是多了運氣與折扣。
@@ -74,7 +74,7 @@ $$
 
 隨便猜一組 $V$，把它代進右邊得到新的 $V$，一直重複。右邊這個動作記為 $T$。
 
-**定理。** 不管從哪裡開始，都會收斂到唯一的 $V^*$。
+**定理。** 不管從哪裡開始，都會收斂到唯一的 $V^{\ast}$。
 
 **證明。** 兩個最大值的差，不會超過各項差的最大值，所以
 
@@ -82,7 +82,7 @@ $$
 \max_s\lvert TV-TU\rvert\le\gamma\max_s\lvert V-U\rvert.
 $$
 
-每做一次，任兩組數的差距至少縮成 $\gamma$ 倍。取 $U=V^*$（ $TV^*=V^*$），差距以 $\gamma^k$ 的速度趨近 0。唯一性與存在性同樣由這個壓縮性得到（Banach 不動點定理）。∎
+每做一次，任兩組數的差距至少縮成 $\gamma$ 倍。取 $U=V^{\ast}$（ $TV^{\ast}=V^{\ast}$），差距以 $\gamma^k$ 的速度趨近 0。唯一性與存在性同樣由這個壓縮性得到（Banach 不動點定理）。∎
 
 ### 3.2 解法二：策略迭代
 
@@ -164,7 +164,7 @@ $$
 ### 5.2 策略梯度定理
 
 $$
-\nabla J(\theta)=E_{\pi_\theta}\Big[\sum_t\gamma^t\,\nabla\log\pi_\theta(a_t\mid s_t)\,A^{\pi_\theta}(s_t,a_t)\Big].
+\nabla J(\theta)=E_{\pi_\theta}\Big[\sum_t\gamma^t\thinspace\nabla\log\pi_\theta(a_t\mid s_t)\thinspace A^{\pi_\theta}(s_t,a_t)\Big].
 $$
 
 **不需要知道環境的規則，也不需要對「走到哪裡」微分。**
@@ -184,7 +184,7 @@ $$
 把 $A$ 換成 $Q-b(s)$， $b$ 是任何只看狀態的數，平均都不變：
 
 $$
-E_a[\nabla\log\pi(a\mid s)\,b(s)]=b(s)\,\nabla\sum_a\pi(a\mid s)=b(s)\,\nabla1=0.\qquad∎
+E_a[\nabla\log\pi(a\mid s)\thinspace b(s)]=b(s)\thinspace\nabla\sum_a\pi(a\mid s)=b(s)\thinspace\nabla1=0.\qquad∎
 $$
 
 但雜訊差非常多。**已驗證**：三個動作的獎勵是 100、101、102 左右，單一樣本的梯度：
@@ -233,20 +233,20 @@ $$
 把提示當狀態、整段回答當動作 $y$，獎勵 $r(y)$ 由評分模型或驗證程式給。直接最大化 $r$ 會讓模型跑偏，所以要求不要離原來的模型 $\pi_0$ 太遠：
 
 $$
-\max_\pi\ E_\pi[r(y)]-\beta\,D_{\mathrm{KL}}(\pi\,\Vert\,\pi_0).
+\max_\pi\ E_\pi[r(y)]-\beta\thinspace D_{\mathrm{KL}}(\pi\thinspace\Vert\thinspace\pi_0).
 $$
 
 **這個問題有現成的解**：
 
 $$
-\pi^*(y)=\frac{\pi_0(y)\,e^{r(y)/\beta}}{Z},\qquad Z=\sum_y\pi_0(y)e^{r(y)/\beta}.
+\pi^{\ast}(y)=\frac{\pi_0(y)\thinspace e^{r(y)/\beta}}{Z},\qquad Z=\sum_y\pi_0(y)e^{r(y)/\beta}.
 $$
 
-**證明。** 把 $r=\beta\log\frac{\pi^*}{\pi_0}+\beta\log Z$ 代回目標，整理得 $\beta\log Z-\beta D_{\mathrm{KL}}(\pi\Vert\pi^*)$。KL 不小於 0，在 $\pi=\pi^*$ 時最大。∎
+**證明。** 把 $r=\beta\log\frac{\pi^{\ast}}{\pi_0}+\beta\log Z$ 代回目標，整理得 $\beta\log Z-\beta D_{\mathrm{KL}}(\pi\Vert\pi^{\ast})$。KL 不小於 0，在 $\pi=\pi^{\ast}$ 時最大。∎
 
 形式和 [Boltzmann 分布](Boltzmann-Equation.md) 一樣， $\beta$ 就是溫度。**已驗證**（5 個回答， $\pi_0$ 是 0.50、0.25、0.15、0.07、0.03，獎勵 0、1、0.5、2、4）：
 
-| $\beta$ | $\pi^*$ | 意思 |
+| $\beta$ | $\pi^{\ast}$ | 意思 |
 |:-:|---|---|
 | 100 | 0.50、0.25、0.15、0.07、0.03 | 幾乎不動 |
 | 1 | 0.14、0.19、0.07、0.14、0.46 | 折衷 |
@@ -259,7 +259,7 @@ $$
 人類只說「A 比 B 好」。常用的 Bradley–Terry 模型假設機率是 $\sigma(r(A)-r(B))$， $\sigma$ 是 sigmoid。把上面的解反過來寫：
 
 $$
-r(y)=\beta\log\frac{\pi^*(y)}{\pi_0(y)}+\beta\log Z.
+r(y)=\beta\log\frac{\pi^{\ast}(y)}{\pi_0(y)}+\beta\log Z.
 $$
 
 兩個回答相減， **$Z$ 消掉了**。於是可以直接訓練 $\pi_\theta$ 去符合偏好，變成普通的分類問題：
@@ -268,7 +268,7 @@ $$
 -\log\sigma\Big(\beta\log\frac{\pi_\theta(A)}{\pi_0(A)}-\beta\log\frac{\pi_\theta(B)}{\pi_0(B)}\Big).
 $$
 
-這是 Rafailov 等人的 **DPO**（搜尋：[論文](https://arxiv.org/abs/2305.18290)）。**已驗證**：給它精確的偏好機率（相當於無限多筆資料），上例學出來的策略等於 $\pi^*$。真實情況下資料有限，沒看過的回答也沒有這個保證。
+這是 Rafailov 等人的 **DPO**（搜尋：[論文](https://arxiv.org/abs/2305.18290)）。**已驗證**：給它精確的偏好機率（相當於無限多筆資料），上例學出來的策略等於 $\pi^{\ast}$。真實情況下資料有限，沒看過的回答也沒有這個保證。
 
 ### 7.2 評分器不是真理
 
