@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 664" width="820" height="664" font-family="system-ui,sans-serif">
+<rect width="820" height="664" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="288.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">題目：從 0 出發，照表連續查 8 次，會到哪裡？</text>
+<text x="92" y="78" text-anchor="middle" font-size="17" font-weight="700" fill="#6f6d68">0</text>
+<line x1="92.0" y1="86.0" x2="92.0" y2="104.0" stroke="#6f6d68" stroke-width="2"/>
+<line x1="92.0" y1="104.0" x2="97.2" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<line x1="92.0" y1="104.0" x2="86.8" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<rect x="70.0" y="107.0" width="44.0" height="34.0" fill="#0b0b0b" fill-opacity="0.05" rx="7" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="92" y="130.12" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">3</text>
+<text x="162" y="78" text-anchor="middle" font-size="17" font-weight="700" fill="#6f6d68">1</text>
+<line x1="162.0" y1="86.0" x2="162.0" y2="104.0" stroke="#6f6d68" stroke-width="2"/>
+<line x1="162.0" y1="104.0" x2="167.2" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<line x1="162.0" y1="104.0" x2="156.8" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<rect x="140.0" y="107.0" width="44.0" height="34.0" fill="#0b0b0b" fill-opacity="0.05" rx="7" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="162" y="130.12" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">7</text>
+<text x="232" y="78" text-anchor="middle" font-size="17" font-weight="700" fill="#6f6d68">2</text>
+<line x1="232.0" y1="86.0" x2="232.0" y2="104.0" stroke="#6f6d68" stroke-width="2"/>
+<line x1="232.0" y1="104.0" x2="237.2" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<line x1="232.0" y1="104.0" x2="226.8" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<rect x="210.0" y="107.0" width="44.0" height="34.0" fill="#0b0b0b" fill-opacity="0.05" rx="7" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="232" y="130.12" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">5</text>
+<text x="302" y="78" text-anchor="middle" font-size="17" font-weight="700" fill="#6f6d68">3</text>
+<line x1="302.0" y1="86.0" x2="302.0" y2="104.0" stroke="#6f6d68" stroke-width="2"/>
+<line x1="302.0" y1="104.0" x2="307.2" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<line x1="302.0" y1="104.0" x2="296.8" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<rect x="280.0" y="107.0" width="44.0" height="34.0" fill="#0b0b0b" fill-opacity="0.05" rx="7" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="302" y="130.12" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">8</text>
+<text x="372" y="78" text-anchor="middle" font-size="17" font-weight="700" fill="#6f6d68">4</text>
+<line x1="372.0" y1="86.0" x2="372.0" y2="104.0" stroke="#6f6d68" stroke-width="2"/>
+<line x1="372.0" y1="104.0" x2="377.2" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<line x1="372.0" y1="104.0" x2="366.8" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<rect x="350.0" y="107.0" width="44.0" height="34.0" fill="#0b0b0b" fill-opacity="0.05" rx="7" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="372" y="130.12" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">0</text>
+<text x="442" y="78" text-anchor="middle" font-size="17" font-weight="700" fill="#6f6d68">5</text>
+<line x1="442.0" y1="86.0" x2="442.0" y2="104.0" stroke="#6f6d68" stroke-width="2"/>
+<line x1="442.0" y1="104.0" x2="447.2" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<line x1="442.0" y1="104.0" x2="436.8" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<rect x="420.0" y="107.0" width="44.0" height="34.0" fill="#0b0b0b" fill-opacity="0.05" rx="7" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="442" y="130.12" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">9</text>
+<text x="512" y="78" text-anchor="middle" font-size="17" font-weight="700" fill="#6f6d68">6</text>
+<line x1="512.0" y1="86.0" x2="512.0" y2="104.0" stroke="#6f6d68" stroke-width="2"/>
+<line x1="512.0" y1="104.0" x2="517.2" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<line x1="512.0" y1="104.0" x2="506.8" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<rect x="490.0" y="107.0" width="44.0" height="34.0" fill="#0b0b0b" fill-opacity="0.05" rx="7" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="512" y="130.12" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">2</text>
+<text x="582" y="78" text-anchor="middle" font-size="17" font-weight="700" fill="#6f6d68">7</text>
+<line x1="582.0" y1="86.0" x2="582.0" y2="104.0" stroke="#6f6d68" stroke-width="2"/>
+<line x1="582.0" y1="104.0" x2="587.2" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<line x1="582.0" y1="104.0" x2="576.8" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<rect x="560.0" y="107.0" width="44.0" height="34.0" fill="#0b0b0b" fill-opacity="0.05" rx="7" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="582" y="130.12" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">4</text>
+<text x="652" y="78" text-anchor="middle" font-size="17" font-weight="700" fill="#6f6d68">8</text>
+<line x1="652.0" y1="86.0" x2="652.0" y2="104.0" stroke="#6f6d68" stroke-width="2"/>
+<line x1="652.0" y1="104.0" x2="657.2" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<line x1="652.0" y1="104.0" x2="646.8" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<rect x="630.0" y="107.0" width="44.0" height="34.0" fill="#0b0b0b" fill-opacity="0.05" rx="7" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="652" y="130.12" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">6</text>
+<text x="722" y="78" text-anchor="middle" font-size="17" font-weight="700" fill="#6f6d68">9</text>
+<line x1="722.0" y1="86.0" x2="722.0" y2="104.0" stroke="#6f6d68" stroke-width="2"/>
+<line x1="722.0" y1="104.0" x2="727.2" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<line x1="722.0" y1="104.0" x2="716.8" y2="93.2" stroke="#6f6d68" stroke-width="2"/>
+<rect x="700.0" y="107.0" width="44.0" height="34.0" fill="#0b0b0b" fill-opacity="0.05" rx="7" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="722" y="130.12" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">1</text>
+<text x="66" y="186" text-anchor="start" font-size="17" font-weight="700" fill="#d94040">直接回答</text>
+<text x="66" y="210" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">假設有 4 層，每層只查一次</text>
+<circle cx="380.0" cy="196.0" r="17" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<text x="380" y="202" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">0</text>
+<line x1="399.0" y1="196.0" x2="426.0" y2="196.0" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="426.0" y1="196.0" x2="415.2" y2="190.8" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="426.0" y1="196.0" x2="415.2" y2="201.2" stroke="#6f6d68" stroke-width="2.2"/>
+<circle cx="446.0" cy="196.0" r="17" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<text x="446" y="202" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">3</text>
+<line x1="465.0" y1="196.0" x2="492.0" y2="196.0" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="492.0" y1="196.0" x2="481.2" y2="190.8" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="492.0" y1="196.0" x2="481.2" y2="201.2" stroke="#6f6d68" stroke-width="2.2"/>
+<circle cx="512.0" cy="196.0" r="17" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<text x="512" y="202" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">8</text>
+<line x1="531.0" y1="196.0" x2="558.0" y2="196.0" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="558.0" y1="196.0" x2="547.2" y2="190.8" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="558.0" y1="196.0" x2="547.2" y2="201.2" stroke="#6f6d68" stroke-width="2.2"/>
+<circle cx="578.0" cy="196.0" r="17" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<text x="578" y="202" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">6</text>
+<line x1="597.0" y1="196.0" x2="624.0" y2="196.0" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="624.0" y1="196.0" x2="613.2" y2="190.8" stroke="#6f6d68" stroke-width="2.2"/>
+<line x1="624.0" y1="196.0" x2="613.2" y2="201.2" stroke="#6f6d68" stroke-width="2.2"/>
+<circle cx="644.0" cy="196.0" r="17" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="644" y="202" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2</text>
+<text x="720" y="190" text-anchor="middle" font-size="17" font-weight="700" fill="#d94040">只到 2</text>
+<text x="720" y="212" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">還差 4 步</text>
+<text x="410" y="276" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">查完一次，才知道下一次要查哪裡</text>
+</g>
+<g transform="translate(0 2.0)">
+<rect x="10" y="310" width="800" height="338.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="334" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">把每一步寫出來：每寫一個字，就能再查一次</text>
+<rect x="74.0" y="470.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.55" rx="3"/>
+<rect x="74.0" y="450.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<rect x="74.0" y="430.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<rect x="74.0" y="410.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<line x1="100.0" y1="408.0" x2="100.0" y2="398.0" stroke="#2a78d6" stroke-width="2.2"/>
+<circle cx="100.0" cy="380.0" r="17" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="100" y="386" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">3</text>
+<text x="100" y="512" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">第 1 字</text>
+<path d="M119.0 380.0L144.0 380.0L144.0 478.0L158.0 478.0" fill="none" stroke="#eb6834" stroke-width="2.2" stroke-linejoin="round" />
+<rect x="162.0" y="470.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.55" rx="3"/>
+<rect x="162.0" y="450.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<rect x="162.0" y="430.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<rect x="162.0" y="410.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<line x1="188.0" y1="408.0" x2="188.0" y2="398.0" stroke="#2a78d6" stroke-width="2.2"/>
+<circle cx="188.0" cy="380.0" r="17" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="188" y="386" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">8</text>
+<text x="188" y="512" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">第 2 字</text>
+<path d="M207.0 380.0L232.0 380.0L232.0 478.0L246.0 478.0" fill="none" stroke="#eb6834" stroke-width="2.2" stroke-linejoin="round" />
+<rect x="250.0" y="470.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.55" rx="3"/>
+<rect x="250.0" y="450.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<rect x="250.0" y="430.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<rect x="250.0" y="410.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<line x1="276.0" y1="408.0" x2="276.0" y2="398.0" stroke="#2a78d6" stroke-width="2.2"/>
+<circle cx="276.0" cy="380.0" r="17" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="276" y="386" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">6</text>
+<text x="276" y="512" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">第 3 字</text>
+<path d="M295.0 380.0L320.0 380.0L320.0 478.0L334.0 478.0" fill="none" stroke="#eb6834" stroke-width="2.2" stroke-linejoin="round" />
+<rect x="338.0" y="470.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.55" rx="3"/>
+<rect x="338.0" y="450.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<rect x="338.0" y="430.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<rect x="338.0" y="410.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<line x1="364.0" y1="408.0" x2="364.0" y2="398.0" stroke="#2a78d6" stroke-width="2.2"/>
+<circle cx="364.0" cy="380.0" r="17" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="364" y="386" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2</text>
+<text x="364" y="512" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">第 4 字</text>
+<path d="M383.0 380.0L408.0 380.0L408.0 478.0L422.0 478.0" fill="none" stroke="#eb6834" stroke-width="2.2" stroke-linejoin="round" />
+<rect x="426.0" y="470.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.55" rx="3"/>
+<rect x="426.0" y="450.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<rect x="426.0" y="430.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<rect x="426.0" y="410.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<line x1="452.0" y1="408.0" x2="452.0" y2="398.0" stroke="#2a78d6" stroke-width="2.2"/>
+<circle cx="452.0" cy="380.0" r="17" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="452" y="386" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">5</text>
+<text x="452" y="512" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">第 5 字</text>
+<path d="M471.0 380.0L496.0 380.0L496.0 478.0L510.0 478.0" fill="none" stroke="#eb6834" stroke-width="2.2" stroke-linejoin="round" />
+<rect x="514.0" y="470.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.55" rx="3"/>
+<rect x="514.0" y="450.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<rect x="514.0" y="430.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<rect x="514.0" y="410.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<line x1="540.0" y1="408.0" x2="540.0" y2="398.0" stroke="#2a78d6" stroke-width="2.2"/>
+<circle cx="540.0" cy="380.0" r="17" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="540" y="386" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">9</text>
+<text x="540" y="512" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">第 6 字</text>
+<path d="M559.0 380.0L584.0 380.0L584.0 478.0L598.0 478.0" fill="none" stroke="#eb6834" stroke-width="2.2" stroke-linejoin="round" />
+<rect x="602.0" y="470.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.55" rx="3"/>
+<rect x="602.0" y="450.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<rect x="602.0" y="430.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<rect x="602.0" y="410.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<line x1="628.0" y1="408.0" x2="628.0" y2="398.0" stroke="#2a78d6" stroke-width="2.2"/>
+<circle cx="628.0" cy="380.0" r="17" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="628" y="386" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1</text>
+<text x="628" y="512" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">第 7 字</text>
+<path d="M647.0 380.0L672.0 380.0L672.0 478.0L686.0 478.0" fill="none" stroke="#eb6834" stroke-width="2.2" stroke-linejoin="round" />
+<rect x="690.0" y="470.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.55" rx="3"/>
+<rect x="690.0" y="450.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<rect x="690.0" y="430.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<rect x="690.0" y="410.0" width="52.0" height="16.0" fill="#2a78d6" fill-opacity="0.16" rx="3"/>
+<line x1="716.0" y1="408.0" x2="716.0" y2="398.0" stroke="#2a78d6" stroke-width="2.2"/>
+<circle cx="716.0" cy="380.0" r="17" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<text x="716" y="386" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">7</text>
+<text x="716" y="512" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">第 8 字</text>
+<text x="410" y="556" text-anchor="middle" font-size="19" font-weight="700" fill="#1baf7a">寫了 8 個字，查到 7，答對</text>
+<text x="410" y="598" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橘線：上一個字變成下一次的輸入。藍色方塊：每個字都重新跑一次 4 層</text>
+<text x="410" y="626" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">每次只用到一層就夠；代價是要多寫 7 個字</text>
+</g>
+</svg>

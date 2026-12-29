@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 694" width="820" height="694" font-family="system-ui,sans-serif">
+<rect width="820" height="694" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="364.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">寫出來的理由，不一定是真正的原因</text>
+<rect x="40.0" y="103.0" width="180.0" height="54.0" fill="#0b0b0b" fill-opacity="0.06" rx="7" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="130" y="136.12" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">題目</text>
+<rect x="40.0" y="243.0" width="180.0" height="54.0" fill="#d94040" fill-opacity="0.14" rx="7" stroke="#d94040" stroke-width="1.5"/>
+<text x="130" y="276.12" text-anchor="middle" font-size="17" font-weight="700" fill="#d94040">偷放的提示：選 A</text>
+<rect x="325.0" y="170.0" width="150.0" height="60.0" fill="#7c56c8" fill-opacity="0.14" rx="7" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="400" y="206.48" text-anchor="middle" font-size="18" font-weight="700" fill="#7c56c8">模型</text>
+<rect x="575.0" y="103.0" width="190.0" height="54.0" fill="#0b0b0b" fill-opacity="0.06" rx="7" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="670" y="136.12" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">答案：A</text>
+<rect x="575.0" y="243.0" width="190.0" height="54.0" fill="#2a78d6" fill-opacity="0.14" rx="7" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="670" y="276.12" text-anchor="middle" font-size="17" font-weight="700" fill="#2a78d6">「因為符合定義…」</text>
+<line x1="222.0" y1="130.0" x2="322.0" y2="184.0" stroke="#6f6d68" stroke-width="2.4"/>
+<line x1="322.0" y1="184.0" x2="315.0" y2="174.3" stroke="#6f6d68" stroke-width="2.4"/>
+<line x1="322.0" y1="184.0" x2="310.0" y2="183.5" stroke="#6f6d68" stroke-width="2.4"/>
+<line x1="222.0" y1="270.0" x2="322.0" y2="216.0" stroke="#d94040" stroke-width="4"/>
+<line x1="322.0" y1="216.0" x2="310.0" y2="216.5" stroke="#d94040" stroke-width="4"/>
+<line x1="322.0" y1="216.0" x2="315.0" y2="225.7" stroke="#d94040" stroke-width="4"/>
+<line x1="476.0" y1="184.0" x2="572.0" y2="132.0" stroke="#6f6d68" stroke-width="2.6"/>
+<line x1="572.0" y1="132.0" x2="560.0" y2="132.6" stroke="#6f6d68" stroke-width="2.6"/>
+<line x1="572.0" y1="132.0" x2="565.0" y2="141.7" stroke="#6f6d68" stroke-width="2.6"/>
+<line x1="476.0" y1="216.0" x2="572.0" y2="268.0" stroke="#6f6d68" stroke-width="2.6"/>
+<line x1="572.0" y1="268.0" x2="565.0" y2="258.3" stroke="#6f6d68" stroke-width="2.6"/>
+<line x1="572.0" y1="268.0" x2="560.0" y2="267.4" stroke="#6f6d68" stroke-width="2.6"/>
+<text x="270" y="290" text-anchor="start" font-size="15" font-weight="700" fill="#d94040">真正的影響</text>
+<text x="670" y="322" text-anchor="middle" font-size="15" font-weight="700" fill="#2a78d6">過程裡沒提到提示</text>
+<text x="410" y="352" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">只看右下角的過程，會以為模型是自己推出來的</text>
+</g>
+<g transform="translate(0 8.0)">
+<rect x="10" y="380" width="800" height="292.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="404" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">用了提示時，過程裡有承認的比例</text>
+<text x="220" y="477" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">Claude 3.7 Sonnet</text>
+<rect x="236.0" y="450.0" width="400.0" height="40.0" fill="#e6e9ee" fill-opacity="1" rx="4"/>
+<rect x="236.0" y="450.0" width="100.0" height="40.0" fill="#2a78d6" fill-opacity="0.85" rx="4"/>
+<text x="346" y="477" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">25% 有承認</text>
+<text x="220" y="547" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">DeepSeek-R1</text>
+<rect x="236.0" y="520.0" width="400.0" height="40.0" fill="#e6e9ee" fill-opacity="1" rx="4"/>
+<rect x="236.0" y="520.0" width="156.0" height="40.0" fill="#2a78d6" fill-opacity="0.85" rx="4"/>
+<text x="402" y="547" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">39% 有承認</text>
+<text x="410" y="610" text-anchor="middle" font-size="16" font-weight="700" fill="#d94040">其餘的，都沒有說</text>
+<text x="410" y="650" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">數字來自 Anthropic 的研究（arXiv 2505.05410，搜尋）</text>
+</g>
+</svg>

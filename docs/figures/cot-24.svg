@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 664" width="820" height="664" font-family="system-ui,sans-serif">
+<rect width="820" height="664" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="362.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">24 點：用 4、9、10、13 各一次，算出 24</text>
+<rect x="45.0" y="162.0" width="170.0" height="56.0" fill="#0b0b0b" fill-opacity="0.06" rx="7" stroke="#0b0b0b" stroke-width="1.5"/>
+<text x="130" y="196.48" text-anchor="middle" font-size="18" font-weight="700" fill="#0b0b0b">4  9  10  13</text>
+<line x1="215.0" y1="190.0" x2="268.0" y2="100.0" stroke="#6f6d68" stroke-width="2"/>
+<rect x="270.0" y="70.0" width="190.0" height="60.0" fill="#1baf7a" fill-opacity="0.12" rx="7" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="365" y="96" text-anchor="middle" font-size="17" font-weight="700" fill="#1baf7a">10 − 4 = 6</text>
+<text x="365" y="119" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">剩 6、9、13</text>
+<line x1="215.0" y1="190.0" x2="268.0" y2="190.0" stroke="#6f6d68" stroke-width="2"/>
+<rect x="270.0" y="160.0" width="190.0" height="60.0" fill="#1baf7a" fill-opacity="0.12" rx="7" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="365" y="186" text-anchor="middle" font-size="17" font-weight="700" fill="#1baf7a">13 − 9 = 4</text>
+<text x="365" y="209" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">剩 4、4、10</text>
+<line x1="215.0" y1="190.0" x2="268.0" y2="280.0" stroke="#6f6d68" stroke-width="2"/>
+<rect x="270.0" y="250.0" width="190.0" height="60.0" fill="#d94040" fill-opacity="0.12" rx="7" stroke="#d94040" stroke-width="1.5"/>
+<text x="365" y="276" text-anchor="middle" font-size="17" font-weight="700" fill="#d94040">10 + 13 = 23</text>
+<text x="365" y="299" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">剩 4、9、23</text>
+<line x1="460.0" y1="100.0" x2="508.0" y2="145.0" stroke="#1baf7a" stroke-width="2.4"/>
+<line x1="460.0" y1="190.0" x2="508.0" y2="145.0" stroke="#1baf7a" stroke-width="2.4"/>
+<rect x="508.0" y="120.0" width="124.0" height="50.0" fill="#1baf7a" fill-opacity="0.14" rx="7" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="570" y="151.12" text-anchor="middle" font-size="17" font-weight="700" fill="#1baf7a">剩 4、6</text>
+<line x1="632.0" y1="145.0" x2="668.0" y2="145.0" stroke="#1baf7a" stroke-width="2.6"/>
+<line x1="668.0" y1="145.0" x2="657.2" y2="139.8" stroke="#1baf7a" stroke-width="2.6"/>
+<line x1="668.0" y1="145.0" x2="657.2" y2="150.2" stroke="#1baf7a" stroke-width="2.6"/>
+<rect x="670.0" y="120.0" width="112.0" height="50.0" fill="#1baf7a" fill-opacity="0.14" rx="7" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="726" y="151.12" text-anchor="middle" font-size="17" font-weight="700" fill="#1baf7a">4×6=24</text>
+<text x="480" y="286" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">× 再怎麼算都到不了 24</text>
+<text x="410" y="350" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">第一步有 36 種走法，只有 7 種還救得回來</text>
+</g>
+<g transform="translate(0 -4.0)">
+<rect x="10" y="390" width="800" height="264.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="414" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">差別在哪裡</text>
+<rect x="60.0" y="426.0" width="700.0" height="52.0" fill="#d94040" fill-opacity="0.08" rx="8"/>
+<text x="80" y="458" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">每一步都隨便選，一條走到底</text>
+<text x="740" y="458" text-anchor="end" font-size="17" font-weight="700" fill="#d94040">平均 436 次才成功 1 次（0.23%）</text>
+<rect x="60.0" y="494.0" width="700.0" height="52.0" fill="#1baf7a" fill-opacity="0.08" rx="8"/>
+<text x="80" y="526" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">先評估、剪掉沒希望的，再往下</text>
+<text x="740" y="526" text-anchor="end" font-size="17" font-weight="700" fill="#1baf7a">第二步要看的從 347 種變成 90 種</text>
+<text x="410" y="604" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">這裡用窮舉來評估，每次都判斷正確</text>
+<text x="410" y="632" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">Tree of Thoughts 請語言模型評估，會判斷錯，但道理相同</text>
+</g>
+</svg>
