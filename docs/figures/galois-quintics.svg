@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 464" width="820" height="464" font-family="system-ui,sans-serif">
+<rect width="820" height="464" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="440.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">同樣是五次方程，根的排法差很多</text>
+<line x1="79.0" y1="238.0" x2="351.0" y2="238.0" stroke="#aaa" stroke-width="1.3"/>
+<line x1="215.0" y1="108.8" x2="215.0" y2="367.2" stroke="#aaa" stroke-width="1.3"/>
+<text x="215" y="82" text-anchor="middle" font-size="19" font-weight="700" fill="#0b0b0b">x⁵ − 6x + 3</text>
+<circle cx="101.4" cy="238.0" r="11" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="249.4" cy="238.0" r="11" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="310.3" cy="238.0" r="11" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="207.0" cy="130.1" r="11" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="207.0" cy="345.9" r="11" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<line x1="181.0" y1="238.0" x2="181.0" y2="136.0" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="181.0" y1="136.0" x2="175.8" y2="146.8" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="181.0" y1="136.0" x2="186.2" y2="146.8" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="181.0" y1="238.0" x2="181.0" y2="340.0" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="181.0" y1="340.0" x2="186.2" y2="329.2" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="181.0" y1="340.0" x2="175.8" y2="329.2" stroke="#7c56c8" stroke-width="2.6"/>
+<text x="168.976" y="190" text-anchor="end" font-size="15" font-weight="700" fill="#7c56c8">對調</text>
+<polygon points="683.1,238.0 629.1,163.7 541.8,192.1 541.8,283.9 629.1,312.3" fill="none" stroke="#1baf7a" stroke-width="2"/>
+<line x1="469.0" y1="238.0" x2="741.0" y2="238.0" stroke="#aaa" stroke-width="1.3"/>
+<line x1="605.0" y1="108.8" x2="605.0" y2="367.2" stroke="#aaa" stroke-width="1.3"/>
+<text x="605" y="82" text-anchor="middle" font-size="19" font-weight="700" fill="#0b0b0b">x⁵ − 2</text>
+<circle cx="683.1" cy="238.0" r="11" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="629.1" cy="163.7" r="11" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="541.8" cy="192.1" r="11" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="541.8" cy="283.9" r="11" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<circle cx="629.1" cy="312.3" r="11" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="215" y="398" text-anchor="middle" font-size="16" font-weight="700" fill="#d94040">群是 S₅：120 種，沒有根式解</text>
+<text x="605" y="398" text-anchor="middle" font-size="16" font-weight="700" fill="#1baf7a">群是 F₂₀：20 種，有根式解</text>
+<text x="410" y="428" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">藍色是實數根，橘色是複數根；右邊是正五邊形</text>
+</g>
+</svg>

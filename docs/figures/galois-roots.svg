@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 430" width="820" height="430" font-family="system-ui,sans-serif">
+<rect width="820" height="430" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="406.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">x³ = 2 的三個根，剛好排成正三角形</text>
+<line x1="45.0" y1="190.0" x2="267.6" y2="190.0" stroke="#bbb" stroke-width="1.2"/>
+<line x1="150.0" y1="85.0" x2="150.0" y2="295.0" stroke="#bbb" stroke-width="1.2"/>
+<line x1="234.0" y1="190.0" x2="108.0" y2="117.3" stroke="#0b0b0b" stroke-width="2"/>
+<line x1="108.0" y1="117.3" x2="108.0" y2="262.7" stroke="#0b0b0b" stroke-width="2"/>
+<line x1="108.0" y1="262.7" x2="234.0" y2="190.0" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="234.0" cy="190.0" r="18" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="234.0" y="196.0" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1</text>
+<circle cx="108.0" cy="117.3" r="18" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="108.00000000000003" y="123.25386608210715" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2</text>
+<circle cx="108.0" cy="262.7" r="18" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<text x="107.99999999999997" y="268.74613391789285" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">3</text>
+<line x1="305.0" y1="190.0" x2="527.6" y2="190.0" stroke="#bbb" stroke-width="1.2"/>
+<line x1="410.0" y1="85.0" x2="410.0" y2="295.0" stroke="#bbb" stroke-width="1.2"/>
+<line x1="494.0" y1="190.0" x2="368.0" y2="117.3" stroke="#0b0b0b" stroke-width="2"/>
+<line x1="368.0" y1="117.3" x2="368.0" y2="262.7" stroke="#0b0b0b" stroke-width="2"/>
+<line x1="368.0" y1="262.7" x2="494.0" y2="190.0" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="494.0" cy="190.0" r="18" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="494.0" y="196.0" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1</text>
+<circle cx="368.0" cy="117.3" r="18" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="368.0" y="123.25386608210715" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2</text>
+<circle cx="368.0" cy="262.7" r="18" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<text x="367.99999999999994" y="268.74613391789285" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">3</text>
+<line x1="555.0" y1="190.0" x2="777.6" y2="190.0" stroke="#bbb" stroke-width="1.2"/>
+<line x1="660.0" y1="85.0" x2="660.0" y2="295.0" stroke="#bbb" stroke-width="1.2"/>
+<line x1="744.0" y1="190.0" x2="618.0" y2="117.3" stroke="#0b0b0b" stroke-width="2"/>
+<line x1="618.0" y1="117.3" x2="618.0" y2="262.7" stroke="#0b0b0b" stroke-width="2"/>
+<line x1="618.0" y1="262.7" x2="744.0" y2="190.0" stroke="#0b0b0b" stroke-width="2"/>
+<circle cx="744.0" cy="190.0" r="18" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="744.0" y="196.0" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">1</text>
+<circle cx="618.0" cy="117.3" r="18" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="618.0" y="123.25386608210715" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">2</text>
+<circle cx="618.0" cy="262.7" r="18" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<text x="618.0" y="268.74613391789285" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">3</text>
+<text x="238" y="163" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">∛2</text>
+<text x="150" y="332" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">三個根</text>
+<text x="150" y="357" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">2 和 3 是複數</text>
+<text x="410" y="332" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">輪一圈</text>
+<text x="410" y="357" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">1 → 2 → 3 → 1</text>
+<text x="660" y="332" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">上下翻</text>
+<text x="660" y="357" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">2 ↔ 3，1 不動</text>
+<path d="M507.4 159.9L505.4 153.9L502.9 148.0L500.2 142.3L497.0 136.8L493.5 131.5L489.7 126.4L485.6 121.5L481.2 117.0L476.5 112.7L471.6 108.7L466.4 105.0L461.0 101.7L455.4 98.7L449.6 96.0L443.7 93.7L437.7 91.8L431.5 90.3L425.2 89.1L418.9 88.4L412.6 88.0L406.2 88.1L399.9 88.5L393.6 89.3L387.4 90.5" fill="none" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="387.4" y1="90.5" x2="398.7" y2="94.5" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="387.4" y1="90.5" x2="396.9" y2="83.2" stroke="#7c56c8" stroke-width="2.6"/>
+<path d="M335.2 120.7L331.0 125.5L327.1 130.5L323.6 135.8L320.4 141.3L317.5 146.9L315.0 152.8L312.9 158.8L311.1 164.9L309.8 171.1L308.8 177.3L308.2 183.7L308.0 190.0L308.2 196.3L308.8 202.7L309.8 208.9L311.1 215.1L312.9 221.2L315.0 227.2L317.5 233.1L320.4 238.7L323.6 244.2L327.1 249.5L331.0 254.5L335.2 259.3" fill="none" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="335.2" y1="259.3" x2="333.0" y2="247.5" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="335.2" y1="259.3" x2="324.1" y2="254.8" stroke="#7c56c8" stroke-width="2.6"/>
+<path d="M387.4 289.5L393.6 290.7L399.9 291.5L406.2 291.9L412.6 292.0L418.9 291.6L425.2 290.9L431.5 289.7L437.7 288.2L443.7 286.3L449.6 284.0L455.4 281.3L461.0 278.3L466.4 275.0L471.6 271.3L476.5 267.3L481.2 263.0L485.6 258.5L489.7 253.6L493.5 248.5L497.0 243.2L500.2 237.7L502.9 232.0L505.4 226.1L507.4 220.1" fill="none" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="507.4" y1="220.1" x2="498.3" y2="228.0" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="507.4" y1="220.1" x2="509.1" y2="232.0" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="584.0" y1="190.0" x2="584.0" y2="121.3" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="584.0" y1="121.3" x2="578.8" y2="132.1" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="584.0" y1="121.3" x2="589.2" y2="132.1" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="584.0" y1="190.0" x2="584.0" y2="258.7" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="584.0" y1="258.7" x2="589.2" y2="247.9" stroke="#7c56c8" stroke-width="2.6"/>
+<line x1="584.0" y1="258.7" x2="578.8" y2="247.9" stroke="#7c56c8" stroke-width="2.6"/>
+<text x="410" y="394" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">這兩招組合起來有 6 種，正是正三角形的對稱群 S₃</text>
+</g>
+</svg>

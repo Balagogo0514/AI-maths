@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" width="820" height="520" font-family="system-ui,sans-serif">
+<rect width="820" height="520" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="496.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">群越小，管得越少，留下的域就越大</text>
+<text x="215" y="80" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">子群（越上面越大）</text>
+<text x="605" y="80" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">不動的數（越上面越小）</text>
+<line x1="215.0" y1="120.0" x2="347.0" y2="210.0" stroke="#999" stroke-width="2"/>
+<line x1="347.0" y1="210.0" x2="215.0" y2="410.0" stroke="#999" stroke-width="2"/>
+<line x1="215.0" y1="120.0" x2="83.0" y2="310.0" stroke="#999" stroke-width="2"/>
+<line x1="83.0" y1="310.0" x2="215.0" y2="410.0" stroke="#999" stroke-width="2"/>
+<line x1="215.0" y1="120.0" x2="171.0" y2="310.0" stroke="#999" stroke-width="2"/>
+<line x1="171.0" y1="310.0" x2="215.0" y2="410.0" stroke="#999" stroke-width="2"/>
+<line x1="215.0" y1="120.0" x2="259.0" y2="310.0" stroke="#999" stroke-width="2"/>
+<line x1="259.0" y1="310.0" x2="215.0" y2="410.0" stroke="#999" stroke-width="2"/>
+<rect x="170.0" y="99.0" width="90.0" height="42.0" fill="#2a78d6" fill-opacity="1" rx="7"/>
+<text x="215" y="126" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">S₃：6</text>
+<rect x="306.0" y="189.0" width="82.0" height="42.0" fill="#1baf7a" fill-opacity="1" rx="7"/>
+<text x="347.0" y="216" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">A₃：3</text>
+<rect x="43.0" y="289.0" width="80.0" height="42.0" fill="#eb6834" fill-opacity="1" rx="7"/>
+<text x="83.0" y="316" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">翻：2</text>
+<rect x="131.0" y="289.0" width="80.0" height="42.0" fill="#eb6834" fill-opacity="1" rx="7"/>
+<text x="171.0" y="316" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">翻：2</text>
+<rect x="219.0" y="289.0" width="80.0" height="42.0" fill="#eb6834" fill-opacity="1" rx="7"/>
+<text x="259.0" y="316" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">翻：2</text>
+<rect x="160.0" y="389.0" width="110.0" height="42.0" fill="#2a78d6" fill-opacity="1" rx="7"/>
+<text x="215" y="416" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">不動：1</text>
+<line x1="605.0" y1="120.0" x2="746.0" y2="210.0" stroke="#999" stroke-width="2"/>
+<line x1="746.0" y1="210.0" x2="605.0" y2="410.0" stroke="#999" stroke-width="2"/>
+<line x1="605.0" y1="120.0" x2="464.0" y2="310.0" stroke="#999" stroke-width="2"/>
+<line x1="464.0" y1="310.0" x2="605.0" y2="410.0" stroke="#999" stroke-width="2"/>
+<line x1="605.0" y1="120.0" x2="558.0" y2="310.0" stroke="#999" stroke-width="2"/>
+<line x1="558.0" y1="310.0" x2="605.0" y2="410.0" stroke="#999" stroke-width="2"/>
+<line x1="605.0" y1="120.0" x2="652.0" y2="310.0" stroke="#999" stroke-width="2"/>
+<line x1="652.0" y1="310.0" x2="605.0" y2="410.0" stroke="#999" stroke-width="2"/>
+<rect x="560.0" y="99.0" width="90.0" height="42.0" fill="#2a78d6" fill-opacity="1" rx="7"/>
+<text x="605" y="126" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Q</text>
+<rect x="705.0" y="189.0" width="82.0" height="42.0" fill="#1baf7a" fill-opacity="1" rx="7"/>
+<text x="746.0" y="216" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Q(ω)</text>
+<rect x="424.0" y="289.0" width="80.0" height="42.0" fill="#eb6834" fill-opacity="1" rx="7"/>
+<text x="464.0" y="316" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Q(∛2)</text>
+<rect x="518.0" y="289.0" width="80.0" height="42.0" fill="#eb6834" fill-opacity="1" rx="7"/>
+<text x="558.0" y="316" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Q(ω∛2)</text>
+<rect x="612.0" y="289.0" width="80.0" height="42.0" fill="#eb6834" fill-opacity="1" rx="7"/>
+<text x="652.0" y="316" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">Q(ω²∛2)</text>
+<rect x="550.0" y="389.0" width="110.0" height="42.0" fill="#2a78d6" fill-opacity="1" rx="7"/>
+<text x="605" y="416" text-anchor="middle" font-size="16" font-weight="700" fill="#fff">全部的根</text>
+<text x="410" y="462" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">數字是子群的大小；例如「翻轉 2、3」只留下 ∛2，所以對到 Q(∛2)</text>
+<text x="410" y="484" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">綠色是正規子群，對應的域本身也是伽羅瓦擴張；橘色不是</text>
+</g>
+</svg>

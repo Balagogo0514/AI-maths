@@ -2,7 +2,7 @@
 
 > 伽羅瓦理論把域與群連結起來：一個方程式能不能用根式解，只要看它的伽羅瓦群。第 1 節講基本理論，第 2 節完整推導五次方程為何沒有通用根式解。
 
-> 標示說明：**已驗證**＝用 [`tools/basics/check7.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check7.py) 重算過；**搜尋**＝查過出處，但只讀到摘要；**記憶**＝沒有逐一查證。定理與證明是標準內容，判別式、伽羅瓦群與質數分解的比例大多已驗證；沒有標的歷史與人名屬記憶。
+> 標示說明：**已驗證**＝用 [`tools/basics/check7.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/check7.py) 或 [`galois_figs.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/galois_figs.py) 重算過；**搜尋**＝查過出處，但只讀到摘要；**記憶**＝沒有逐一查證。定理與證明是標準內容，判別式、伽羅瓦群與質數分解的比例大多已驗證；沒有標的歷史與人名屬記憶。
 
 > 這一系列由四篇組成：[群論](Group-Theory.md) → [環、域、模](Ring-Field-Module.md) → **伽羅瓦理論與五次方程**（本篇） → [統一範例](Algebra-Examples.md)。
 
@@ -113,6 +113,10 @@ $[K:\mathbb{Q}] = 4$。自同構由 $\sqrt2 \mapsto \pm\sqrt2$、 $\sqrt3 \mapst
 | $A_3$ | 3 | ✔ | $\mathbb{Q}(\omega)$ |
 | $S_3$ | 6 | ✔ | $\mathbb{Q}$ |
 
+![x³=2 的三個根在複數平面上排成正三角形，兩種基本對稱是輪一圈與上下翻](figures/galois-roots.svg)
+
+*圖：「輪一圈」是 $\sqrt[3]2\mapsto\omega\sqrt[3]2$（ $\omega$ 不動），「上下翻」是複數共軛。伽羅瓦群只負責搬動根，不是真的旋轉整個平面。這和[群論 §1](Group-Theory.md#1-動機什麼是對稱) 的正三角形是同一個群。*
+
 注意： $\mathbb{Q}(\sqrt[3]2)/\mathbb{Q}$ **不是**伽羅瓦擴張（它只含 $x^3 - 2$ 的一個根），對應的 2 階子群也**不是**正規子群；而 $\mathbb{Q}(\omega)/\mathbb{Q}$ 是伽羅瓦擴張，對應 $A_3 \trianglelefteq S_3$，且 $\mathrm{Gal}(\mathbb{Q}(\omega)/\mathbb{Q}) \cong S_3/A_3 \cong \mathbb{Z}_2$。
 
 **例 4：分圓域 $\mathbb{Q}(\zeta_n)/\mathbb{Q}$， $\zeta_n = e^{2\pi i/n}$**
@@ -155,6 +159,10 @@ $$\mathrm{Gal}(\mathbb{F}_{p^n}/\mathbb{F}_p) = \langle \mathrm{Frob} \rangle \c
 | $E/F$ 為伽羅瓦擴張 | $H$ 為正規子群 |
 | $\mathrm{Gal}(E/F)$ | 商群 $G/H$ |
 | 共軛的中間域 $\sigma(E)$ | 共軛的子群 $\sigma H \sigma^{-1}$ |
+
+![x³−2 的六個子群與六個中間域，形狀相同而大小順序相反](figures/galois-correspondence.svg)
+
+*圖：1.5 例 3 的完整對應。左右位置相同的方框互相對應；左邊往上變大，右邊往上變小。 $S_3$ 的六個子群與哪些是正規子群已驗證。*
 
 > 這就是[群論 §6](Group-Theory.md#6-正規子群與商群)「正規子群 ↔ 商群」與[群論 §7](Group-Theory.md#7-群同態與同構定理)「同構定理」的真正歸屬：正規子群對應「本身也是伽羅瓦擴張」的子擴張。
 
@@ -206,6 +214,10 @@ $$f \text{ 可用根式求解} \iff \mathrm{Gal}(f) \text{ 為可解群}。$$
 **例**　$x^3 - 3x + 1$：首先在 $\mathbb{Q}$ 上不可約（ $\pm1$ 都不是根）； $\Delta = -4(-3)^3 - 27(1)^2 = 81 = 9^2$，為平方，故 $\mathrm{Gal} \cong A_3 \cong \mathbb{Z}_3$。
 $x^3 - 2$： $\Delta = -27 \cdot 4 = -108$，不是平方，故 $\mathrm{Gal} \cong S_3$，與例 3 一致。
 
+![x³−3x+1 的三個根可以用「平方減 2」輪一圈；x³−2 的實根算不出另外兩個複數根](figures/galois-cubic.svg)
+
+*圖：左邊知道一個根 $r$，算 $r^2-2$ 就得到下一個根，三次之後回到原來的根（已驗證）。右邊只用有理數和 $\sqrt[3]2$ 做四則運算，結果都是實數，不可能得到複數根。*
+
 ### 1.9 尺規作圖
 
 **可作數**：從單位長 $1$ 出發，用直尺與圓規所能作出的長度。
@@ -226,6 +238,10 @@ $x^3 - 2$： $\Delta = -27 \cdot 4 = -108$，不是平方，故 $\mathrm{Gal} \c
 
 - 正 17 邊形可作（ $\varphi(17) = 16 = 2^4$，高斯 1796 年 3 月 30 日發現，當時差一個月滿 19 歲；搜尋：[Berkeley 講義](https://mathcircle.berkeley.edu/sites/default/files/archivedocs/2009_2010/lectures/0910lecturespdf/HeptadecagonBMC10.pdf)）。
 - 正 7 邊形、正 9 邊形**不可作**（ $\varphi(7) = 6$、 $\varphi(9) = 6$）。
+
+![正 3 到 20 邊形的 φ 值，其中 11 種可以用尺規作圖](figures/galois-polygons.svg)
+
+*圖：3 到 20 之間可作的有 3、4、5、6、8、10、12、15、16、17、20，共 11 種（已驗證 $\varphi$ 的值）。*
 
 ### 1.10 延伸話題
 
@@ -425,6 +441,10 @@ $$1+12+12+15 = 40,\ 1+12+12+20 = 45,\ 1+12+15+20 = 48,$$
 
 這些數都**不整除 60**（60 的因數是 $1,2,3,4,5,6,10,12,15,20,30,60$）。只有 $1$ 與 $60$ 可以，所以 $A_5$ 單。
 
+![A₅ 的五個共軛類，以及各種拼法的大小與 60 的因數對照](figures/galois-a5.svg)
+
+*圖：上面試算的樣子。60 個元素逐一算過共軛類，所有拼法的大小共 12 種，和 60 的因數只在兩端重合（已驗證）。*
+
 **推論 2.9**　$n \ge 5$ 時， $S_n$ **不可解**。
 
 **證明**　$A_n \le S_n$。若 $S_n$ 可解，由引理 2.5（1） $A_n$ 可解；而 $A_n$ 是單群，由引理 2.5（4）它必為交換群。但 $A_n$ 含 $(1\,2\,3)$ 與 $(1\,2\,4)$，兩者不交換，矛盾。 $\blacksquare$
@@ -498,6 +518,10 @@ $$\mathrm{Gal} \cong \mathbb{Z}_5 \rtimes \mathbb{Z}_4 = F_{20}\ \text{（階 20
 
 這是可解群（ $\mathbb{Z}_5$ 與 $\mathbb{Z}_4$ 皆交換），所以根可用根式表示： $\sqrt[5]2\,\zeta_5^k$。
 
+![x⁵−6x+3 有三個實根和一對共軛複根；x⁵−2 的五個根排成正五邊形](figures/galois-quintics.svg)
+
+*圖：左邊的三個實根約為 −1.671、0.506、1.402，複根約為 $-0.118\pm1.587i$（已驗證）；紫色箭頭就是例 1 第 3 步的對換。排得整齊只是幫助想像，能不能用根式解仍要看群。*
+
 **不可約五次多項式的完整判別**
 
 $S_5$ 的**傳遞子群**共 5 個：
@@ -562,6 +586,10 @@ $$x = \sqrt[3]{-\tfrac q2 + \sqrt{\tfrac{q^2}{4} + \tfrac{p^3}{27}}} + \sqrt[3]{
 | 3 | $S_3 \triangleright A_3 \triangleright \{e\}$ | 平方根（ $S_3/A_3$） $\to$ 立方根（ $A_3 \cong \mathbb{Z}_3$） |
 | 4 | $S_4 \triangleright A_4 \triangleright V_4 \triangleright \{e\}$ | 預解三次方程（ $S_4/V_4 \cong S_3$ 可解） $\to$ 平方根 $\to$ 平方根（ $V_4 = \mathbb{Z}_2^2$） |
 | **5** | $S_5 \triangleright A_5 \triangleright \{e\}$ | 平方根（ $S_5/A_5$） $\to$ **卡住**： $A_5$ 除了 $\{e\}$ 與自己之外沒有正規子群，不存在「再開一次根號」就能縮小對稱性的方法 |
+
+![三次方程先開平方由 S₃ 降到 A₃，再開立方降到只剩不動](figures/galois-cardano.svg)
+
+*圖：上排是**一般**三次方程的群鏈，下排用 $x^3-6x-9=0$ 示範計算，得到 $x=3$（已驗證）。這個例子有有理根，它自己的伽羅瓦群其實比 $S_3$ 小，選它只是因為數字漂亮；也是第 4 節第 13 題的答案。*
 
 > 每個根號（開 $n$ 次方）只能把對稱群切掉一個**交換商**（ $\mathbb{Z}_p$ 或其乘積）。要把 $S_5$ 一路切到 $\{e\}$，就必須一路都有交換商；但 $A_5$ 是單群，唯一的商是它自己，而它不是交換的。
 
@@ -672,5 +700,7 @@ $$x = \sqrt[3]{-\tfrac q2 + \sqrt{\tfrac{q^2}{4} + \tfrac{p^3}{27}}} + \sqrt[3]{
 - [環、域、模](Ring-Field-Module.md)：域、有限域與域擴張
 - [代數統一範例](Algebra-Examples.md)：以 $\mathbb{Z}_2$ 與 $\mathbb{Z}_{12}$ 為伽羅瓦群的完整例子
 - [矩陣分解](Matrix-Factorization.md)：大矩陣的特徵值因此只能反覆逼近
+
+更正紀錄：第 2.7 節流程圖裡的定理編號原本停留在拆檔前的 22.2、22.9、22.10，已改成 2.2、2.9、2.10，內容不變。
 
 沒有涵蓋：逆伽羅瓦問題、無窮伽羅瓦理論與微分伽羅瓦理論（第 1.10 節只簡述），以及「伽羅瓦群可解 $\Rightarrow$ 可用根式求解」的完整證明（留作練習）。

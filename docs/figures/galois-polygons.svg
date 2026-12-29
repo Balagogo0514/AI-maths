@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 462" width="820" height="462" font-family="system-ui,sans-serif">
+<rect width="820" height="462" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="438.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">哪些正多邊形能用直尺和圓規畫出來</text>
+<rect x="62.0" y="70.0" width="106.0" height="88.0" fill="#1baf7a" fill-opacity="0.16" rx="8"/>
+<polygon points="92.0,94.0 109.3,124.0 74.7,124.0" fill="none" stroke="#1baf7a" stroke-width="2.4"/>
+<text x="138" y="112" text-anchor="middle" font-size="22" font-weight="700" fill="#0b0b0b">3</text>
+<text x="138" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#1baf7a">φ = 2</text>
+<rect x="178.0" y="70.0" width="106.0" height="88.0" fill="#1baf7a" fill-opacity="0.16" rx="8"/>
+<polygon points="208.0,94.0 228.0,114.0 208.0,134.0 188.0,114.0" fill="none" stroke="#1baf7a" stroke-width="2.4"/>
+<text x="254" y="112" text-anchor="middle" font-size="22" font-weight="700" fill="#0b0b0b">4</text>
+<text x="254" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#1baf7a">φ = 2</text>
+<rect x="294.0" y="70.0" width="106.0" height="88.0" fill="#1baf7a" fill-opacity="0.16" rx="8"/>
+<polygon points="324.0,94.0 343.0,107.8 335.8,130.2 312.2,130.2 305.0,107.8" fill="none" stroke="#1baf7a" stroke-width="2.4"/>
+<text x="370" y="112" text-anchor="middle" font-size="22" font-weight="700" fill="#0b0b0b">5</text>
+<text x="370" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#1baf7a">φ = 4</text>
+<rect x="410.0" y="70.0" width="106.0" height="88.0" fill="#1baf7a" fill-opacity="0.16" rx="8"/>
+<polygon points="440.0,94.0 457.3,104.0 457.3,124.0 440.0,134.0 422.7,124.0 422.7,104.0" fill="none" stroke="#1baf7a" stroke-width="2.4"/>
+<text x="486" y="112" text-anchor="middle" font-size="22" font-weight="700" fill="#0b0b0b">6</text>
+<text x="486" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#1baf7a">φ = 2</text>
+<rect x="526.0" y="70.0" width="106.0" height="88.0" fill="#b9b9b4" fill-opacity="0.22" rx="8"/>
+<polygon points="556.0,94.0 571.6,101.5 575.5,118.5 564.7,132.0 547.3,132.0 536.5,118.5 540.4,101.5" fill="none" stroke="#6f6d68" stroke-width="2.4"/>
+<text x="602" y="112" text-anchor="middle" font-size="22" font-weight="700" fill="#6f6d68">7</text>
+<text x="602" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#6f6d68">φ = 6</text>
+<rect x="642.0" y="70.0" width="106.0" height="88.0" fill="#1baf7a" fill-opacity="0.16" rx="8"/>
+<polygon points="672.0,94.0 686.1,99.9 692.0,114.0 686.1,128.1 672.0,134.0 657.9,128.1 652.0,114.0 657.9,99.9" fill="none" stroke="#1baf7a" stroke-width="2.4"/>
+<text x="718" y="112" text-anchor="middle" font-size="22" font-weight="700" fill="#0b0b0b">8</text>
+<text x="718" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#1baf7a">φ = 4</text>
+<rect x="62.0" y="170.0" width="106.0" height="88.0" fill="#b9b9b4" fill-opacity="0.22" rx="8"/>
+<polygon points="92.0,194.0 104.9,198.7 111.7,210.5 109.3,224.0 98.8,232.8 85.2,232.8 74.7,224.0 72.3,210.5 79.1,198.7" fill="none" stroke="#6f6d68" stroke-width="2.4"/>
+<text x="138" y="212" text-anchor="middle" font-size="22" font-weight="700" fill="#6f6d68">9</text>
+<text x="138" y="238" text-anchor="middle" font-size="14" font-weight="700" fill="#6f6d68">φ = 6</text>
+<rect x="178.0" y="170.0" width="106.0" height="88.0" fill="#1baf7a" fill-opacity="0.16" rx="8"/>
+<polygon points="208.0,194.0 219.8,197.8 227.0,207.8 227.0,220.2 219.8,230.2 208.0,234.0 196.2,230.2 189.0,220.2 189.0,207.8 196.2,197.8" fill="none" stroke="#1baf7a" stroke-width="2.4"/>
+<text x="254" y="212" text-anchor="middle" font-size="22" font-weight="700" fill="#0b0b0b">10</text>
+<text x="254" y="238" text-anchor="middle" font-size="14" font-weight="700" fill="#1baf7a">φ = 4</text>
+<rect x="294.0" y="170.0" width="106.0" height="88.0" fill="#b9b9b4" fill-opacity="0.22" rx="8"/>
+<polygon points="324.0,194.0 334.8,197.2 342.2,205.7 343.8,216.8 339.1,227.1 329.6,233.2 318.4,233.2 308.9,227.1 304.2,216.8 305.8,205.7 313.2,197.2" fill="none" stroke="#6f6d68" stroke-width="2.4"/>
+<text x="370" y="212" text-anchor="middle" font-size="22" font-weight="700" fill="#6f6d68">11</text>
+<text x="370" y="238" text-anchor="middle" font-size="14" font-weight="700" fill="#6f6d68">φ = 10</text>
+<rect x="410.0" y="170.0" width="106.0" height="88.0" fill="#1baf7a" fill-opacity="0.16" rx="8"/>
+<polygon points="440.0,194.0 450.0,196.7 457.3,204.0 460.0,214.0 457.3,224.0 450.0,231.3 440.0,234.0 430.0,231.3 422.7,224.0 420.0,214.0 422.7,204.0 430.0,196.7" fill="none" stroke="#1baf7a" stroke-width="2.4"/>
+<text x="486" y="212" text-anchor="middle" font-size="22" font-weight="700" fill="#0b0b0b">12</text>
+<text x="486" y="238" text-anchor="middle" font-size="14" font-weight="700" fill="#1baf7a">φ = 4</text>
+<rect x="526.0" y="170.0" width="106.0" height="88.0" fill="#b9b9b4" fill-opacity="0.22" rx="8"/>
+<polygon points="556.0,194.0 565.3,196.3 572.5,202.6 575.9,211.6 574.7,221.1 569.3,229.0 560.8,233.4 551.2,233.4 542.7,229.0 537.3,221.1 536.1,211.6 539.5,202.6 546.7,196.3" fill="none" stroke="#6f6d68" stroke-width="2.4"/>
+<text x="602" y="212" text-anchor="middle" font-size="22" font-weight="700" fill="#6f6d68">13</text>
+<text x="602" y="238" text-anchor="middle" font-size="14" font-weight="700" fill="#6f6d68">φ = 12</text>
+<rect x="642.0" y="170.0" width="106.0" height="88.0" fill="#b9b9b4" fill-opacity="0.22" rx="8"/>
+<polygon points="672.0,194.0 680.7,196.0 687.6,201.5 691.5,209.5 691.5,218.5 687.6,226.5 680.7,232.0 672.0,234.0 663.3,232.0 656.4,226.5 652.5,218.5 652.5,209.5 656.4,201.5 663.3,196.0" fill="none" stroke="#6f6d68" stroke-width="2.4"/>
+<text x="718" y="212" text-anchor="middle" font-size="22" font-weight="700" fill="#6f6d68">14</text>
+<text x="718" y="238" text-anchor="middle" font-size="14" font-weight="700" fill="#6f6d68">φ = 6</text>
+<rect x="62.0" y="270.0" width="106.0" height="88.0" fill="#1baf7a" fill-opacity="0.16" rx="8"/>
+<polygon points="92.0,294.0 100.1,295.7 106.9,300.6 111.0,307.8 111.9,316.1 109.3,324.0 103.8,330.2 96.2,333.6 87.8,333.6 80.2,330.2 74.7,324.0 72.1,316.1 73.0,307.8 77.1,300.6 83.9,295.7" fill="none" stroke="#1baf7a" stroke-width="2.4"/>
+<text x="138" y="312" text-anchor="middle" font-size="22" font-weight="700" fill="#0b0b0b">15</text>
+<text x="138" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#1baf7a">φ = 8</text>
+<rect x="178.0" y="270.0" width="106.0" height="88.0" fill="#1baf7a" fill-opacity="0.16" rx="8"/>
+<polygon points="208.0,294.0 215.7,295.5 222.1,299.9 226.5,306.3 228.0,314.0 226.5,321.7 222.1,328.1 215.7,332.5 208.0,334.0 200.3,332.5 193.9,328.1 189.5,321.7 188.0,314.0 189.5,306.3 193.9,299.9 200.3,295.5" fill="none" stroke="#1baf7a" stroke-width="2.4"/>
+<text x="254" y="312" text-anchor="middle" font-size="22" font-weight="700" fill="#0b0b0b">16</text>
+<text x="254" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#1baf7a">φ = 8</text>
+<rect x="294.0" y="270.0" width="106.0" height="88.0" fill="#1baf7a" fill-opacity="0.16" rx="8"/>
+<polygon points="324.0,294.0 331.2,295.4 337.5,299.2 341.9,305.1 343.9,312.2 343.2,319.5 340.0,326.1 334.5,331.0 327.7,333.7 320.3,333.7 313.5,331.0 308.0,326.1 304.8,319.5 304.1,312.2 306.1,305.1 310.5,299.2 316.8,295.4" fill="none" stroke="#1baf7a" stroke-width="2.4"/>
+<text x="370" y="312" text-anchor="middle" font-size="22" font-weight="700" fill="#0b0b0b">17</text>
+<text x="370" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#1baf7a">φ = 16</text>
+<rect x="410.0" y="270.0" width="106.0" height="88.0" fill="#b9b9b4" fill-opacity="0.22" rx="8"/>
+<polygon points="440.0,294.0 446.8,295.2 452.9,298.7 457.3,304.0 459.7,310.5 459.7,317.5 457.3,324.0 452.9,329.3 446.8,332.8 440.0,334.0 433.2,332.8 427.1,329.3 422.7,324.0 420.3,317.5 420.3,310.5 422.7,304.0 427.1,298.7 433.2,295.2" fill="none" stroke="#6f6d68" stroke-width="2.4"/>
+<text x="486" y="312" text-anchor="middle" font-size="22" font-weight="700" fill="#6f6d68">18</text>
+<text x="486" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#6f6d68">φ = 6</text>
+<rect x="526.0" y="270.0" width="106.0" height="88.0" fill="#b9b9b4" fill-opacity="0.22" rx="8"/>
+<polygon points="556.0,294.0 562.5,295.1 568.3,298.2 572.7,303.1 575.4,309.1 575.9,315.7 574.3,322.0 570.7,327.5 565.5,331.6 559.3,333.7 552.7,333.7 546.5,331.6 541.3,327.5 537.7,322.0 536.1,315.7 536.6,309.1 539.3,303.1 543.7,298.2 549.5,295.1" fill="none" stroke="#6f6d68" stroke-width="2.4"/>
+<text x="602" y="312" text-anchor="middle" font-size="22" font-weight="700" fill="#6f6d68">19</text>
+<text x="602" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#6f6d68">φ = 18</text>
+<rect x="642.0" y="270.0" width="106.0" height="88.0" fill="#1baf7a" fill-opacity="0.16" rx="8"/>
+<polygon points="672.0,294.0 678.2,295.0 683.8,297.8 688.2,302.2 691.0,307.8 692.0,314.0 691.0,320.2 688.2,325.8 683.8,330.2 678.2,333.0 672.0,334.0 665.8,333.0 660.2,330.2 655.8,325.8 653.0,320.2 652.0,314.0 653.0,307.8 655.8,302.2 660.2,297.8 665.8,295.0" fill="none" stroke="#1baf7a" stroke-width="2.4"/>
+<text x="718" y="312" text-anchor="middle" font-size="22" font-weight="700" fill="#0b0b0b">20</text>
+<text x="718" y="338" text-anchor="middle" font-size="14" font-weight="700" fill="#1baf7a">φ = 8</text>
+<text x="410" y="398" text-anchor="middle" font-size="16" font-weight="700" fill="#1baf7a">綠色：φ 是 2、4、8、16，可以畫</text>
+<text x="410" y="426" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">灰色：φ 裡含有 3 或 5 這種奇數因數，畫不出來</text>
+</g>
+</svg>
