@@ -455,7 +455,9 @@ $\gcd$ 的分布：等於 1 有 0 次、2 有 14 次、3 到 10 有 94 次、11 
 | [`Prime-Theory.md` §13](Prime-Theory.md#13-密碼學與計算複雜度) | RSA、Diffie–Hellman、離散對數、 $p=23$ 的小例子 |
 | [`Elliptic-Curve-Cryptography.md`](Elliptic-Curve-Cryptography.md) | 橢圓曲線群、§4 離散對數的通用攻擊（BSGS、rho）、§6 為什麼難破解 |
 | [`Blockchain.md`](Blockchain.md) | 簽章（ECDSA、Schnorr、Ed25519）建立在橢圓曲線群上 |
-| [`Factoring-Algorithms.md`](Factoring-Algorithms.md)、[`Cycle-Detection.md`](Cycle-Detection.md)、[`Quantum-Algorithms.md`](Quantum-Algorithms.md) | 由本文 §6 拆出的三篇 |
+| [`Factoring-Algorithms.md`](Factoring-Algorithms.md) | 由本文 §6 拆出：整數分解的各種方法 |
+| [`Cycle-Detection.md`](Cycle-Detection.md) | 由本文 §6 拆出：Pollard rho 怎麼發現碰撞 |
+| [`Quantum-Algorithms.md`](Quantum-Algorithms.md) | 由本文 §6 拆出：Shor、後量子密碼與其他量子演算法 |
 
 ---
 
