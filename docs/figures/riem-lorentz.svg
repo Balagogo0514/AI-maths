@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 474" width="820" height="474" font-family="system-ui,sans-serif">
+<rect width="820" height="474" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="450.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">相對論的度量：長度平方可以是 0，也可以是負的</text>
+<rect x="70" y="90" width="280" height="280" fill="white" stroke="#d0d0d0"/>
+<line x1="210.0" y1="90.0" x2="210.0" y2="370.0" stroke="#999" stroke-width="1"/>
+<line x1="70.0" y1="230.0" x2="350.0" y2="230.0" stroke="#999" stroke-width="1"/>
+<text x="210" y="76" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">黎曼：x² + t²</text>
+<rect x="70.0" y="90.0" width="280.0" height="280.0" fill="#2a78d6" fill-opacity="0.12" rx="0"/>
+<line x1="70.0" y1="230.0" x2="350.0" y2="230.0" stroke="#aaa" stroke-width="1"/>
+<line x1="210.0" y1="370.0" x2="210.0" y2="90.0" stroke="#aaa" stroke-width="1"/>
+<line x1="210.0" y1="230.0" x2="326.7" y2="171.7" stroke="#2a78d6" stroke-width="3.6"/>
+<line x1="326.7" y1="171.7" x2="314.7" y2="171.8" stroke="#2a78d6" stroke-width="3.6"/>
+<line x1="326.7" y1="171.7" x2="319.3" y2="181.2" stroke="#2a78d6" stroke-width="3.6"/>
+<text x="324.6666666666667" y="161.66666666666666" text-anchor="middle" font-size="18" font-weight="700" fill="#2a78d6">5</text>
+<line x1="210.0" y1="230.0" x2="268.3" y2="171.7" stroke="#2a78d6" stroke-width="3.6"/>
+<line x1="268.3" y1="171.7" x2="257.0" y2="175.6" stroke="#2a78d6" stroke-width="3.6"/>
+<line x1="268.3" y1="171.7" x2="264.4" y2="183.0" stroke="#2a78d6" stroke-width="3.6"/>
+<text x="282.33333333333337" y="187.66666666666666" text-anchor="middle" font-size="18" font-weight="700" fill="#2a78d6">2</text>
+<line x1="210.0" y1="230.0" x2="268.3" y2="113.3" stroke="#2a78d6" stroke-width="3.6"/>
+<line x1="268.3" y1="113.3" x2="258.8" y2="120.7" stroke="#2a78d6" stroke-width="3.6"/>
+<line x1="268.3" y1="113.3" x2="268.2" y2="125.3" stroke="#2a78d6" stroke-width="3.6"/>
+<text x="266.33333333333337" y="103.33333333333331" text-anchor="middle" font-size="18" font-weight="700" fill="#2a78d6">5</text>
+<rect x="470" y="90" width="280" height="280" fill="white" stroke="#d0d0d0"/>
+<line x1="610.0" y1="90.0" x2="610.0" y2="370.0" stroke="#999" stroke-width="1"/>
+<line x1="470.0" y1="230.0" x2="750.0" y2="230.0" stroke="#999" stroke-width="1"/>
+<text x="610" y="76" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">時空：x² − t²</text>
+<polygon points="610.0,230.0 470.0,90.0 750.0,90.0" fill="#d94040" fill-opacity=".12"/>
+<polygon points="610.0,230.0 750.0,370.0 750.0,90.0" fill="#2a78d6" fill-opacity=".12"/>
+<polygon points="610.0,230.0 470.0,370.0 750.0,370.0" fill="#d94040" fill-opacity=".12"/>
+<polygon points="610.0,230.0 470.0,370.0 470.0,90.0" fill="#2a78d6" fill-opacity=".12"/>
+<polyline fill="none" stroke="#0b0b0b" stroke-width="2" opacity="1" points="470.0,370.0 750.0,90.0"/>
+<polyline fill="none" stroke="#0b0b0b" stroke-width="2" opacity="1" points="470.0,90.0 750.0,370.0"/>
+<line x1="470.0" y1="230.0" x2="750.0" y2="230.0" stroke="#aaa" stroke-width="1"/>
+<line x1="610.0" y1="370.0" x2="610.0" y2="90.0" stroke="#aaa" stroke-width="1"/>
+<line x1="610.0" y1="230.0" x2="726.7" y2="171.7" stroke="#2a78d6" stroke-width="3.6"/>
+<line x1="726.7" y1="171.7" x2="714.7" y2="171.8" stroke="#2a78d6" stroke-width="3.6"/>
+<line x1="726.7" y1="171.7" x2="719.3" y2="181.2" stroke="#2a78d6" stroke-width="3.6"/>
+<text x="724.6666666666667" y="161.66666666666666" text-anchor="middle" font-size="18" font-weight="700" fill="#2a78d6">3</text>
+<line x1="610.0" y1="230.0" x2="668.3" y2="171.7" stroke="#0b0b0b" stroke-width="3.6"/>
+<line x1="668.3" y1="171.7" x2="657.0" y2="175.6" stroke="#0b0b0b" stroke-width="3.6"/>
+<line x1="668.3" y1="171.7" x2="664.4" y2="183.0" stroke="#0b0b0b" stroke-width="3.6"/>
+<text x="682.3333333333334" y="187.66666666666666" text-anchor="middle" font-size="18" font-weight="700" fill="#0b0b0b">0</text>
+<line x1="610.0" y1="230.0" x2="668.3" y2="113.3" stroke="#d94040" stroke-width="3.6"/>
+<line x1="668.3" y1="113.3" x2="658.8" y2="120.7" stroke="#d94040" stroke-width="3.6"/>
+<line x1="668.3" y1="113.3" x2="668.2" y2="125.3" stroke="#d94040" stroke-width="3.6"/>
+<text x="666.3333333333334" y="103.33333333333331" text-anchor="middle" font-size="18" font-weight="700" fill="#d94040">−3</text>
+<text x="410" y="412" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸 x 是空間，縱軸 t 是時間；藍色為正，紅色為負</text>
+<text x="410" y="438" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">斜線上是 0：光走的方向（單位取成光速 = 1）</text>
+</g>
+</svg>

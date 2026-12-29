@@ -70,7 +70,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [環、域、模](docs/Ring-Field-Module.md) | 群、環、域、模的完整階層圖、理想與商環、整環的階層、有限域、模的結構定理，以及三者的對照 |
 | [伽羅瓦理論與五次方程](docs/Galois-Theory.md) | 伽羅瓦群與基本定理、尺規作圖，以及五次方程不可解的完整證明（並用質數分解「看見」伽羅瓦群）；共九組圖示 |
 | [代數統一範例](docs/Algebra-Examples.md) | 用 Z[√2] 與 Z12 兩個對象，把群、環、域、模與伽羅瓦群從頭走一遍；共八組圖示 |
-| [黎曼幾何](docs/Riemannian-Geometry.md) | 流形、度量、測地線與曲率；球面測地線、平行移動、常態分布的幾何；含圖示 |
+| [黎曼幾何](docs/Riemannian-Geometry.md) | 流形、度量、測地線與曲率；球面測地線、平行移動、常態分布的幾何；共十組圖示 |
 | [碎形幾何](docs/Fractal.md) | 自相似性、碎形維度、IFS、Mandelbrot 集合、分岔圖與費根鮑姆常數、混沌密碼學；§8.6 實測 Logistic Map keystream 為何不可靠（週期變短、r=4 時位元是種子位數的 XOR、r=3.9999 看 40 位元就能還原種子）與 §8.7 和 Pollard rho 的二次映射連結、§8.8 實測 x²+c 的入度分布與 rho 長度（c=0、−2 是壞參數） |
 | [奇異值分解](docs/SVD.md) | $A=U\Sigma V^\top$ 幾何直覺；Eckart-Young 定理；PCA、推薦系統、LSA、LoRA 微調、譜正規化 |
 | [特徵值與矩陣分解](docs/Matrix-Factorization.md) | 特徵值的意義與陷阱、譜定理、LU 與換列、Cholesky、QR 與數值誤差、冪迭代與 PageRank、QR 演算法、SVD 存在與 Eckart–Young 的證明、隨機化 SVD、PCA 的雜訊門檻、極分解與 Muon（含四組圖示，數字已驗證） |

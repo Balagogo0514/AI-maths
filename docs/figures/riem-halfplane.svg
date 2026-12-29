@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 472" width="820" height="472" font-family="system-ui,sans-serif">
+<rect width="820" height="472" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="448.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">雙曲半平面：繞高一點反而比較近</text>
+<rect x="90" y="60" width="440" height="330" fill="white" stroke="#d0d0d0"/>
+<line x1="310.0" y1="60.0" x2="310.0" y2="390.0" stroke="#999" stroke-width="1"/>
+<text x="82" y="315.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">1</text>
+<line x1="90.0" y1="310.0" x2="530.0" y2="310.0" stroke="#eee" stroke-width="1"/>
+<text x="82" y="235.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">2</text>
+<line x1="90.0" y1="230.0" x2="530.0" y2="230.0" stroke="#eee" stroke-width="1"/>
+<text x="82" y="155.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">3</text>
+<line x1="90.0" y1="150.0" x2="530.0" y2="150.0" stroke="#eee" stroke-width="1"/>
+<text x="82" y="75.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">4</text>
+<line x1="90.0" y1="70.0" x2="530.0" y2="70.0" stroke="#eee" stroke-width="1"/>
+<text x="150.0" y="406" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">-2</text>
+<text x="230.0" y="406" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">-1</text>
+<text x="310.0" y="406" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="390.0" y="406" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<text x="470.0" y="406" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">2</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="4.5" opacity="1" points="470.0,310.0 468.2,306.4 466.3,302.9 464.3,299.5 462.2,296.0 460.1,292.6 457.9,289.3 455.6,286.0 453.2,282.8 450.8,279.6 448.3,276.5 445.7,273.4 443.1,270.4 440.3,267.5 437.6,264.6 434.7,261.8 431.8,259.0 428.9,256.3 425.9,253.7 422.8,251.1 419.7,248.7 416.5,246.2 413.2,243.9 409.9,241.6 406.6,239.4 403.2,237.3 399.8,235.3 396.3,233.3 392.7,231.4 389.2,229.6 385.6,227.9 381.9,226.2 378.2,224.6 374.5,223.2 370.8,221.8 367.0,220.4 363.2,219.2 359.4,218.1 355.5,217.0 351.6,216.0 347.7,215.1 343.8,214.3 339.9,213.6 335.9,213.0 332.0,212.5 328.0,212.0 324.0,211.7 320.0,211.4 316.0,211.2 312.0,211.1 308.0,211.1 304.0,211.2 300.0,211.4 296.0,211.7 292.0,212.0 288.0,212.5 284.1,213.0 280.1,213.6 276.2,214.3 272.3,215.1 268.4,216.0 264.5,217.0 260.6,218.1 256.8,219.2 253.0,220.4 249.2,221.8 245.5,223.2 241.8,224.6 238.1,226.2 234.4,227.9 230.8,229.6 227.3,231.4 223.7,233.3 220.2,235.3 216.8,237.3 213.4,239.4 210.1,241.6 206.8,243.9 203.5,246.2 200.3,248.7 197.2,251.1 194.1,253.7 191.1,256.3 188.2,259.0 185.3,261.8 182.4,264.6 179.7,267.5 176.9,270.4 174.3,273.4 171.7,276.5 169.2,279.6 166.8,282.8 164.4,286.0 162.1,289.3 159.9,292.6 157.8,296.0 155.7,299.5 153.7,302.9 151.8,306.4 150.0,310.0"/>
+<polyline fill="none" stroke="#d94040" stroke-width="4.5" opacity="1" points="150.0,310.0 470.0,310.0"/>
+<circle cx="150.0" cy="310.0" r="8" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<circle cx="470.0" cy="310.0" r="8" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="310.0" y="197.11999999999998" text-anchor="middle" font-size="20" font-weight="700" fill="#2a78d6">2.89</text>
+<text x="310.0" y="338.0" text-anchor="middle" font-size="20" font-weight="700" fill="#d94040">4</text>
+<rect x="560.0" y="108.0" width="14.0" height="14.0" fill="#2a78d6" fill-opacity="0.9" rx="3"/>
+<text x="580" y="120" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">半圓弧：測地線</text>
+<rect x="560.0" y="144.0" width="14.0" height="14.0" fill="#d94040" fill-opacity="0.9" rx="3"/>
+<text x="580" y="156" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">水平線</text>
+<text x="560" y="230" text-anchor="start" font-size="15" font-weight="400" fill="#6f6d68">高度 y 的地方</text>
+<text x="560" y="254" text-anchor="start" font-size="15" font-weight="400" fill="#6f6d68">長度要除以 y</text>
+<text x="560" y="278" text-anchor="start" font-size="15" font-weight="400" fill="#6f6d68">越高，走起來越短</text>
+<text x="410" y="436" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">底邊 y = 0 在無限遠，走不到</text>
+</g>
+</svg>
