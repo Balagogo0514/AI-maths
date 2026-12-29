@@ -232,7 +232,7 @@ $$p(x,t)=\frac{1}{\sqrt{2\pi t}}\thinspace e^{-x^2/2t}$$
 
 ### 6.1 擴散模型（Diffusion Models）⭐
 
-Stable Diffusion、DDPM 的理論基礎是**隨機熱方程**。
+Stable Diffusion、DDPM 的連續時間版本，可以用 §5 的 **SDE 與 Fokker-Planck 方程**描述。（舊文寫「隨機熱方程」，那是另一種東西：對溫度場本身加上隨機擾動的方程，已改正。）
 
 **前向過程**（加噪）：
 
@@ -255,6 +255,44 @@ $$dx = \left[-\frac{\beta(t)}{2}x - \beta(t)\nabla_x \log p_t(x)\right]dt + \sqr
 | 加噪（前向） | Fokker-Planck，拋物型 |
 | 去噪（逆向） | 逆向 SDE，score matching |
 | 採樣器 | 數值求解 SDE（Euler-Maruyama / DPM-Solver） |
+
+#### 把「抹平」改寫成「搬動」
+
+為什麼去噪可以完全不加亂數（DDIM 一類的取樣法）？答案就在 PDE 裡。上面的 SDE 對應的 Fokker-Planck 方程，在多維時是
+
+$$
+\frac{\partial p}{\partial t}=\underbrace{-\nabla\cdot(f\thinspace p)}_ {\text{搬動}}+\underbrace{\tfrac12g^2\thinspace\Delta p}_ {\text{抹平}} .
+$$
+
+因為 $\nabla\log p=\nabla p/p$，所以 $\nabla p=p\thinspace\nabla\log p$，再取一次散度就是 $\Delta p=\nabla\cdot(p\thinspace\nabla\log p)$。代回去，抹平項也變成搬動項：
+
+$$
+\boxed{\ \frac{\partial p}{\partial t}=-\nabla\cdot(v\thinspace p),\qquad v=f-\tfrac12g^2\thinspace\nabla\log p\ }
+$$
+
+這叫**連續性方程**，描述「一群點都照速度 $v$ 移動」時密度怎麼變。所以讓每個點走**沒有亂數**的 $dx/dt=v(x,t)$，每一刻的分布都和隨機版相同。∎（假設 $p\gt0$ 且夠平滑，速度也夠規矩，使解存在且唯一。）這條方程稱為 **probability flow ODE**（[Song et al., 2020](https://arxiv.org/abs/2011.13456)，搜尋，只讀摘要與搜尋結果的說明）。
+
+![同樣的起點，隨機版與確定版的路徑完全不同，但每一刻的分布相同](figures/pde-probability-flow.svg)
+
+<i>圖：資料是自編的一維分布，左邊一群佔七成、右邊一群佔三成，score 有精確公式，不需要神經網路。</i>
+
+用 4 萬個點檢查（已驗證， [`tools/basics/pde_ai.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/pde_ai.py)）：
+
+- **分布相同**：三個時刻，兩種版本和正確分布的差距都在 0.02 以內，和兩組正確樣本彼此的差距同一等級。
+- **路徑不同**：走到最後，隨機版的位置和起點幾乎無關（排名相關 0.06）；確定版的先後順序完全不變（1.00）。所以確定版可以把圖片對應到唯一的雜訊，再走回來。
+
+**兩種倒著走的方法，對誤差的反應不同。** 生成時從標準常態出發，但真正的 $p_T$ 只是**接近**標準常態。各走 200 步（已驗證；兩組正確樣本彼此的差距約 0.02）：
+
+| 起點 | 隨機版的差距 | 確定版的差距 |
+|---|:---:|:---:|
+| 標準常態 | 0.02 | **0.08** |
+| 真正的 $p_T$ | 0.02 | 0.03 |
+
+確定版把起點的誤差一路帶到終點，右邊那群的比例變成 31%，正確是 30%；隨機版每一步都重新加雜訊，會慢慢忘掉起點的誤差。
+
+**score 不可少。** 只把漂移項倒過來、不用 score，標準差會變成 20，資料其實是 1.6（已驗證）。
+
+[流匹配](Flow-Matching.md) 走得更遠：直接從連續性方程出發，讓神經網路學速度 $v$，完全不提雜訊的 SDE。
 
 ### 6.2 Physics-Informed Neural Networks（PINN）
 
@@ -283,16 +321,33 @@ $$\frac{\partial H}{\partial t} = \mathcal{F}_\theta(H, \nabla H, \nabla^2 H, t)
 
 ### 6.4 圖神經網路與圖熱擴散
 
-GNN 的訊息傳遞等價於圖上的**熱方程**：
+GNN 的訊息傳遞和圖上的**熱方程**很像：
 
 $$\frac{dH}{dt} = -\mathbf{L} H$$
 
-$\mathbf{L} = D - A$ 是**圖拉普拉斯矩陣**（ $D$：度數矩陣， $A$：鄰接矩陣）。
+$\mathbf{L} = D - A$ 是**圖拉普拉斯矩陣**（ $D$：度數矩陣， $A$：鄰接矩陣），解為 $H(t) = e^{-\mathbf{L}t} H(0)$。
 
-解為 $H(t) = e^{-\mathbf{L}t} H(0)$， $K$ 層 GNN 對應時間步長為 $1/K$ 的離散熱擴散。
+**一層就是走一步。** 用步長 $\tau$ 的歐拉法：
 
-- 層數多 → 熱擴散更充分 → **過平滑（over-smoothing）** 問題
-- 圖 Transformer 在頻域調控擴散，改善此問題
+$$
+H_{k+1}=H_k-\tau\thinspace\mathbf{L}H_k .
+$$
+
+實際的 GNN 多半用除過度數的版本 $\mathbf{L}=I-D^{-1}A$，此時每一層就是「往鄰居的平均靠近一點」。不除度數時， $\tau$ 要小於 $2/\lambda_{\max}$，否則數值會爆掉，和熱方程的步長限制是同一件事（見 [微分方程數值解 §5](Numerical-ODE.md#5-偏微分方程空間也要切)）。
+
+**層數多為什麼會過平滑（over-smoothing）。** 熱方程走得夠久，相連的節點溫度會全部相同。20 個節點分成兩群，取 $\tau=0.5$（已驗證， [`tools/basics/pde_ai.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/pde_ai.py)）：
+
+| 層數 | 0 | 4 | 16 | 64 |
+|---|:---:|:---:|:---:|:---:|
+| 最大與最小的差 | 6.13 | 2.42 | 0.68 | 0.005 |
+
+前幾層有幫助：同群的雜訊互相抵消，照數值從中間切成兩半，分對的比例由 90% 變成 100%。再往下，兩群也被抹成幾乎一樣，稍有誤差就分不出來。
+
+![20 個節點的數值隨層數變化：先聚成兩群，再全部變成一樣](figures/pde-gnn-smoothing.svg)
+
+> **更正**：舊文說「 $K$ 層對應時間步長 $1/K$」，又說「層數多，擴散更充分」，兩句互相矛盾。步長是 $1/K$ 時，總時間永遠是 1，64 層的差距仍有 3.58，不會越來越平（已驗證）。過平滑發生在**每層步長固定**的時候。
+
+**這是類比，不是等式。** 真正的 GNN 每層還有可訓練的權重、非線性與殘差連接，會改變平滑的程度。圖 Transformer 等架構讓每個節點不只看鄰居，是常見的緩解方向（記憶）。
 
 ### 6.5 訓練動態：連續時間分析
 
@@ -303,7 +358,7 @@ $$d\theta = -\nabla\mathcal{L}(\theta)\thinspace dt + \sqrt{\eta \cdot \text{Cov
 參數分布 $\rho(\theta, t)$ 的演化由 Fokker-Planck 方程描述，分析：
 
 - 損失地形中的平衡點與鞍點
-- 逃出 sharp minima → 廣闊極小值（泛化更好）
+- 逃出 sharp minima → 廣闊極小值（常被認為泛化更好，但有爭議；記憶）
 - 學習率調度的 PDE 解讀
 
 ### 6.6 注意力機制的 Mean-Field PDE
@@ -312,19 +367,57 @@ Transformer 的 Self-Attention 在序列長度 $N \to \infty$ 時，token 演化
 
 $$\frac{\partial \mu}{\partial t} + \nabla \cdot (\mu V[\mu]) = 0$$
 
-$\mu(x,t)$ 是 token 的概率測度， $V[\mu]$ 是 Attention 誘導的速度場（依賴整體分布 → mean-field 耦合）。此為連續深度 Transformer 的理論基礎（研究前沿，2023–2024）。
+$\mu(x,t)$ 是 token 的概率測度， $V[\mu]$ 是 Attention 誘導的速度場（依賴整體分布 → mean-field 耦合）。這是用來分析連續深度 Transformer 的理論框架之一（[Geshkovski et al., 2023](https://arxiv.org/abs/2312.10794)，搜尋，只讀摘要），分析的是簡化模型，不是實際訓練中的 LLM。
+
+### 6.7 對學 AI 的人，要懂多少 PDE
+
+先分清楚三種關係：
+
+| 關係 | 例子 | PDE 的角色 |
+|---|---|---|
+| **地基** | 擴散模型、流匹配 | 取樣法直接由方程推導出來（§6.1） |
+| **類比** | GNN、殘差網路、寬網路、注意力 | 幫助理解與證明，訓練時不會真的去解（§6.3–6.6） |
+| **反過來** | PINN、神經算子、天氣預報 | 用 AI 解方程，或取代方程（§6.2、§7） |
+
+依目標決定要學多深（這是整理的建議，不是查來的標準）：
+
+| 你的目標 | 需要的 PDE |
+|---|---|
+| 使用或微調 LLM | 幾乎不需要 |
+| 看懂擴散模型、流匹配的論文 | 熱方程、連續性方程、Fokker-Planck |
+| 改良取樣器 | 再加上 [ODE 與 SDE 的數值解](Numerical-ODE.md) |
+| 科學計算 AI | 完整的 PDE 理論與數值方法 |
 
 ---
 
 ## 7. 求解 PDE 的 AI 加速
 
+![傳統解法、PINN、神經算子、直接從資料學，各自需要什麼、換一題要做什麼](figures/pde-ai-solvers.svg)
+
 | 方法 | 核心思想 | 代表工作 |
 |---|---|---|
-| **FNO**（Fourier Neural Operator） | 在頻域學習算子 $\mathcal{G}: u_0 \mapsto u$ | Kovachki et al., 2021 |
-| **DeepONet** | 分支網路 + 主幹網路逼近算子 | Lu et al., 2021 |
-| **PINN** | PDE 殘差進損失 | Raissi et al., 2019 |
-| **AlphaFold** | 蛋白折疊 ≈ 能量極小化（橢圓型 PDE） | DeepMind, 2020 |
-| **GraphCast** | GNN 求解大氣 PDE | Google DeepMind, 2023 |
+| **FNO**（Fourier Neural Operator） | 在頻域學習算子 $\mathcal{G}: u_0 \mapsto u$ | [Li et al., 2020](https://arxiv.org/abs/2010.08895)（ICLR 2021） |
+| **DeepONet** | 分支網路 + 主幹網路逼近算子 | Lu et al., 2021（記憶） |
+| **PINN** | PDE 殘差進損失 | Raissi et al., 2019（記憶） |
+| **GraphCast** | 用 GNN 直接從歷史天氣資料學預報，**沒有去解方程** | [Google DeepMind, 2023](https://arxiv.org/abs/2212.12794) |
+
+> **更正**：舊表把 FNO 的第一作者寫成 Kovachki（實際是第二作者）；說 GraphCast「求解大氣 PDE」，但摘要寫的是直接用再分析資料訓練；又把 AlphaFold 說成「橢圓型 PDE」，它是從序列與已知結構學習的神經網路，並不解 PDE，已移出表格（AlphaFold 的部分是記憶）。
+
+**真的比較快嗎？要看怎麼比**（搜尋，只讀摘要）：
+
+- **FNO**：摘要說比傳統解法快，最多三個數量級。這是訓練好之後每次求解的時間，準備資料與訓練要另外算。
+- **PINN**：一項和有限元素法的比較（[Grossmann et al., 2024](https://arxiv.org/abs/2302.04107)）發現，以求解時間與準確度來看，PINN **沒有**勝過有限元素法；只有訓練完後的查值，在部分實驗中較快。測的是 Poisson、Allen-Cahn、Schrödinger 等幾個方程，不能代表全部。
+- **GraphCast**：摘要說在 1380 個項目中，有九成優於當時最準的確定性業務系統。但它的訓練資料，是傳統數值模式結合觀測做出來的，所以不算完全擺脫 PDE。
+
+**高維才是抽樣法的主場。** 每一維切 100 格，10 維就要 $100^{10}=10^{20}$ 格，記不下。改用抽樣就不需要格子：熱方程在一點的解，等於從那一點隨機亂走後的平均。例如 $u_t=\frac12\Delta u$，各取 1 萬個樣本，在 $t=1$ 時（已驗證， [`tools/basics/pde_ai.py`](https://github.com/Balagogo0514/AI-maths/blob/master/tools/basics/pde_ai.py)）：
+
+| 維度 | 1 | 10 | 100 |
+|---|:---:|:---:|:---:|
+| 典型誤差 | 0.005 | 0.005 | 0.005 |
+
+維度增加，誤差不變。代價是一次只得到一個點的值，而且要準 10 倍就要 100 倍的樣本。原理見 [布朗運動](Brownian-Motion.md) 的 Feynman–Kac 公式。用神經網路把許多點的答案記起來，就是高維 PDE 深度學習方法的出發點（記憶）。
+
+**共同的弱點**：遇到訓練時沒見過的條件，可能錯得很離譜，而且通常沒有誤差保證。
 
 ---
 
@@ -370,5 +463,12 @@ def pde_residual(model, x, t, alpha=0.01):
 | Fokker-Planck | SDE 的機率密度演化 PDE，擴散模型的理論核心 |
 | 擴散模型 | 加噪 = 前向 SDE；去噪 = 逆向 SDE；score function ≈ $\nabla \log p$ |
 | PINN | 神經網路 + PDE 殘差損失，無網格求解 |
-| GNN | 訊息傳遞 ≡ 圖上熱擴散（圖拉普拉斯） |
+| 機率流 ODE | 抹平項可改寫成搬動項，所以能不加亂數就得到相同的分布 |
+| GNN | 訊息傳遞近似圖上熱擴散（圖拉普拉斯）；每層步長固定時，層數多會過平滑 |
 | 訓練動態 | SGD → SDE → Fokker-Planck，分析泛化與逃逸 |
+
+**標註**：§6.1 的改寫有推導；標明「已驗證」的數字是模擬或直接計算，不是證明；標明「搜尋」的只讀了摘要；§6 與 §7 其餘沒有標示的說法是標準內容或記憶，沒有逐條查證。
+
+**§6、§7 沒有涵蓋**：score 怎麼訓練、FNO 與 DeepONet 的架構、各方法在相同成本下的完整比較、弱解與激波、解的存在與唯一性。
+
+**相關筆記**：[擴散模型](Diffusion-Model.md)、[流匹配](Flow-Matching.md)、[布朗運動](Brownian-Motion.md)、[微分方程數值解](Numerical-ODE.md)、[波茲曼方程](Boltzmann-Equation.md)、[調和分析](Harmonic-Analysis.md)（圖傅立葉）。
