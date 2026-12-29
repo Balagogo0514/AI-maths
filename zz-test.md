@@ -1,30 +1,30 @@
-A1 *圖：斜體 $a+b$ 中*
+B1 前 $`\begin{pmatrix}0&1\\2&3\end{pmatrix}`$ 完
 
-A2 <em>圖：斜體 $a+b$ 中</em>
+B2 top-$`k`$ 與（$`z`$）與[連結 $`a+b`$ 中](x.md)
 
-A3 **粗體 $a+b$ 中**
+B3 前 $\begin{smallmatrix}0&1\cr 2&3\end{smallmatrix}$ 完
 
-A4 <i>圖 $a+b$ 中</i>
+B4 前 $a & b$ 與 $a\&b$ 完
 
-A5 圖：前*字 $a+b$* 中
+| 甲 | $`p\,q`$ |
+|---|---|
+| $`\{a\}`$ | $`\lvert a\rvert <1`$ |
 
-A6 top-$k$ 與 top- $k$ 與（$z$）與（ $z$）、$w$。
+B5 <a href="x.md">連結 $a+b$ 中</a>
 
-A7 $\begin{pmatrix}0&1\cr 2&3\end{pmatrix}$ 完
+- *圖：$`x`$ 與 $`\{a\}`$*
 
-A8 $68\text{%}$ 與 $\text{#}A$ 與 $a\mkern5mu b$ 完
+B6 <i>圖：甲 $a_{1}$，**粗 $b$**、`碼`、[連結](x.md)。</i>
 
-A9 $\mathbb{F}_ {p}$ 與 $\mathbb{F}_ {q}$ 完
+B7 [連結](x.md)（ $a$ ） 與「 $a$ 」 與 $a$-SAT 與 $a$的 與 $a$） 與 $a$x 與 ( $a$ )
 
-A10 <sub>圖 $a+b$ 中</sub>
+B8 $90^\circ$ 與 $68\text{%}$ 與 $a\gt b$ 與 $\text{state_before}$ 與 $\text{max_len}$
 
-A11 [連結 $a+b$ 中](x.md)
+#### B9 標題 top- $k$ 與（ $a$）與 $`k`$
 
-A12 *圖： $`a+b`$ 中*
+B10 ($a$) 與 "$a$" 與 -$a$ 與 /$a$ 與 =$a$ 與 *甲*$a$ 與 **$a$** 與 **甲 $a$**
 
-A13 （$z$）
+B11 ***圖 $a$ 乙***
 
-A14 *甲* $a+b$ *乙*
-
-> A15 引用 $a+b$ 完
+B12 **粗 *斜 $a$ 斜* 粗**
 
