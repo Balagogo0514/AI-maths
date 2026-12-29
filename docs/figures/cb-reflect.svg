@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 630" width="820" height="630" font-family="system-ui,sans-serif">
+<rect width="820" height="630" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="416.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">數「壞掉的括號」：把後半段翻過去</text>
+<line x1="80.0" y1="148.0" x2="548.0" y2="148.0" stroke="#e3e6ea" stroke-width="1.2"/>
+<line x1="80.0" y1="200.0" x2="548.0" y2="200.0" stroke="#e3e6ea" stroke-width="1.2"/>
+<line x1="80.0" y1="252.0" x2="548.0" y2="252.0" stroke="#d94040" stroke-width="2.4"/>
+<line x1="80.0" y1="304.0" x2="548.0" y2="304.0" stroke="#e3e6ea" stroke-width="1.2"/>
+<text x="66" y="205" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="66" y="257" text-anchor="end" font-size="14" font-weight="400" fill="#d94040">−1</text>
+<text x="66" y="309" text-anchor="end" font-size="14" font-weight="400" fill="#6f6d68">−2</text>
+<path d="M80.0 200.0L158.0 148.0L236.0 200.0L314.0 252.0L392.0 200.0L470.0 148.0L548.0 200.0" fill="none" stroke="#2a78d6" stroke-width="5" stroke-linejoin="round" />
+<path d="M314.0 252.0L392.0 304.0L470.0 356.0L548.0 304.0" fill="none" stroke="#eb6834" stroke-width="5" stroke-linejoin="round" stroke-dasharray="9 6"/>
+<circle cx="314.0" cy="252.0" r="9" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="548.0" cy="200.0" r="7" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="548.0" cy="304.0" r="7" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="119" y="360" text-anchor="middle" font-size="24" font-weight="700" fill="#0b0b0b">(</text>
+<text x="197" y="360" text-anchor="middle" font-size="24" font-weight="700" fill="#0b0b0b">)</text>
+<text x="275" y="360" text-anchor="middle" font-size="24" font-weight="700" fill="#d94040">)</text>
+<text x="353" y="360" text-anchor="middle" font-size="24" font-weight="700" fill="#0b0b0b">(</text>
+<text x="431" y="360" text-anchor="middle" font-size="24" font-weight="700" fill="#0b0b0b">(</text>
+<text x="509" y="360" text-anchor="middle" font-size="24" font-weight="700" fill="#0b0b0b">)</text>
+<text x="566" y="196" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">原來：回到 0</text>
+<text x="566" y="254" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">第一次掉到 −1</text>
+<text x="566" y="276" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">這裡就壞了</text>
+<text x="566" y="316" text-anchor="start" font-size="16" font-weight="700" fill="#eb6834">翻過去：到 −2</text>
+<text x="410" y="404" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">「(」往上一格，「)」往下一格；紅點之後上下對調</text>
+</g>
+<g transform="translate(0 0.0)">
+<rect x="10" y="440" width="800" height="176.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="464" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">所以可以直接相減</text>
+<text x="160" y="520" text-anchor="middle" font-size="38" font-weight="700" fill="#2a78d6">20</text>
+<text x="160" y="552" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">3 上 3 下，全部</text>
+<text x="410" y="520" text-anchor="middle" font-size="38" font-weight="700" fill="#eb6834">15</text>
+<text x="410" y="552" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">2 上 4 下 = 壞的</text>
+<text x="660" y="520" text-anchor="middle" font-size="38" font-weight="700" fill="#1baf7a">5</text>
+<text x="660" y="552" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">合法的</text>
+<text x="285" y="516" text-anchor="middle" font-size="30" font-weight="700" fill="#0b0b0b">−</text>
+<text x="535" y="516" text-anchor="middle" font-size="30" font-weight="700" fill="#0b0b0b">=</text>
+<text x="410" y="594" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">每條壞的路對應一條到 −2 的路，不多不少（1 到 7 對括號都檢查過）</text>
+</g>
+</svg>

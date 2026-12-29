@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" width="820" height="460" font-family="system-ui,sans-serif">
+<rect width="820" height="460" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="436.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">為什麼 6 個人一定躲不掉</text>
+<text x="140" y="72" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">1. 看甲的 5 條線</text>
+<line x1="140.0" y1="110.0" x2="44.0" y2="180.0" stroke="#2a78d6" stroke-width="4"/>
+<circle cx="44.0" cy="180.0" r="13" fill="#fff" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<line x1="140.0" y1="110.0" x2="74.0" y2="262.0" stroke="#2a78d6" stroke-width="4"/>
+<circle cx="74.0" cy="262.0" r="13" fill="#fff" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<line x1="140.0" y1="110.0" x2="140.0" y2="300.0" stroke="#2a78d6" stroke-width="4"/>
+<circle cx="140.0" cy="300.0" r="13" fill="#fff" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<line x1="140.0" y1="110.0" x2="206.0" y2="262.0" stroke="#eb6834" stroke-width="4"/>
+<circle cx="206.0" cy="262.0" r="13" fill="#fff" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<line x1="140.0" y1="110.0" x2="236.0" y2="180.0" stroke="#eb6834" stroke-width="4"/>
+<circle cx="236.0" cy="180.0" r="13" fill="#fff" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<circle cx="140.0" cy="110.0" r="16" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="140" y="116" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">甲</text>
+<text x="140" y="354" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">兩種顏色分 5 條</text>
+<text x="140" y="378" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">一定有 3 條同色</text>
+<text x="410" y="72" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">2. 乙丙丁之間有藍線</text>
+<line x1="410.0" y1="110.0" x2="330.0" y2="250.0" stroke="#2a78d6" stroke-width="6"/>
+<line x1="410.0" y1="110.0" x2="410.0" y2="300.0" stroke="#2a78d6" stroke-width="6"/>
+<line x1="410.0" y1="110.0" x2="490.0" y2="250.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="330.0" y1="250.0" x2="410.0" y2="300.0" stroke="#2a78d6" stroke-width="6"/>
+<line x1="410.0" y1="300.0" x2="490.0" y2="250.0" stroke="#c9ced6" stroke-width="2.5"/>
+<line x1="330.0" y1="250.0" x2="490.0" y2="250.0" stroke="#c9ced6" stroke-width="2.5"/>
+<circle cx="330.0" cy="250.0" r="16" fill="#fff" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="330" y="256" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">乙</text>
+<circle cx="410.0" cy="300.0" r="16" fill="#fff" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="410" y="306" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">丙</text>
+<circle cx="490.0" cy="250.0" r="16" fill="#fff" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="490" y="256" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">丁</text>
+<circle cx="410.0" cy="110.0" r="16" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="410" y="116" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">甲</text>
+<text x="410" y="354" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">和甲湊成</text>
+<text x="410" y="378" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">藍色三角形</text>
+<text x="680" y="72" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">3. 完全沒有藍線</text>
+<line x1="680.0" y1="110.0" x2="600.0" y2="250.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="680.0" y1="110.0" x2="680.0" y2="300.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="680.0" y1="110.0" x2="760.0" y2="250.0" stroke="#2a78d6" stroke-width="4"/>
+<line x1="600.0" y1="250.0" x2="680.0" y2="300.0" stroke="#eb6834" stroke-width="6"/>
+<line x1="680.0" y1="300.0" x2="760.0" y2="250.0" stroke="#eb6834" stroke-width="6"/>
+<line x1="600.0" y1="250.0" x2="760.0" y2="250.0" stroke="#eb6834" stroke-width="6"/>
+<circle cx="600.0" cy="250.0" r="16" fill="#fff" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="600" y="256" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">乙</text>
+<circle cx="680.0" cy="300.0" r="16" fill="#fff" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="680" y="306" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">丙</text>
+<circle cx="760.0" cy="250.0" r="16" fill="#fff" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="760" y="256" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">丁</text>
+<circle cx="680.0" cy="110.0" r="16" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="680" y="116" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">甲</text>
+<text x="680" y="354" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">那三條全是橘</text>
+<text x="680" y="378" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橘色三角形</text>
+<text x="410" y="424" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">藍 = 認識，橘 = 不認識。顏色對調，道理一樣</text>
+</g>
+</svg>

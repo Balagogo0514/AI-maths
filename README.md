@@ -90,7 +90,7 @@ AI 所需數學的中文筆記集，涵蓋深度學習核心、機率統計、�
 | [黎曼猜想](docs/Riemann-Hypothesis.md) | zeta 函數、零點與素數分布；§14 應用與條件結果（RH 的等價陳述、GRH 條件結果、與物理的類比、一萬個零點的間距檢查）；含四組圖示 |
 | [NP 問題](docs/NP.md) | P/NP、NP-complete 與 AI 的關係，含逐步範例；類別關係圖、歸約窮舉核對、ETH 的最新進展；驗證與求解、歸約、難題集中在哪裡的圖解，共九組圖示 |
 | [Lean](docs/Lean.md) | 寫證明的程式語言：歸納法與根號 2 的完整證明、命題即型別、從零造自然數、保證與不保證的範圍、與 AI 的關係；§8.1 Mathlib 怎麼用（自動策略、尋找定理）；§8.2 型別類別；§8.3 自訂策略；§8.4 Lake；§3.1 依值型別；§8.5 與 Coq 的關係；§8.6 與 Isabelle 的關係；§9.1 AI 怎麼寫證明（Lean 程式碼皆實際執行；含九組圖示） |
-| [組合數學](docs/Combinatorics.md) | 排列組合與隔板法、Pascal 三角與二項式定理、Stirling 近似、容斥與錯排（→1/e）、Fibonacci 與 Catalan、鴿籠原理與 Ramsey 數 R(3,3)=6、組合爆炸；多為窮舉驗證（含示意圖）|
+| [組合數學](docs/Combinatorics.md) | 排列組合與隔板法、Pascal 三角與二項式定理、Stirling 近似、容斥與錯排（→1/e）、Fibonacci 與 Catalan、鴿籠原理與 Ramsey 數 R(3,3)=6、組合爆炸；多為窮舉驗證（含九組圖示）|
 | [生成函數](docs/Generating-Functions.md) | 把計數序列打包成冪級數：組合操作對應乘法／加法／1/(1−xᵏ)；二項式、骰子、找零錢（292 種）、整數分拆、Fibonacci、Catalan、錯排（指數型）；與機率論的關係（機率生成函數、Poisson、zeta 分佈）、奇點決定增長速度（含示意圖）|
 | [圖論](docs/Graph-Theory.md) | 圖與組合數學：圖的計數（同構類）、Cayley 公式與矩陣樹定理、握手引理與歐拉迴路、Hall 定理、著色與 §5.1 Brooks 定理、§5.2 邊著色與 Vizing 定理、§5.3 Kőnig 定理、§5.4 Galvin 定理、§5.5 Birkhoff–von Neumann 定理、鄰接矩陣數步行、Turán／Ramsey、平面圖與四色定理（Euler 公式、Kuratowski、對偶圖、嵌入、曲面上的嵌入與 §8.8 曲面著色、色多項式、Tutte 多項式、證明骨架與 Tait 等價的證明、§8.12 怎麼用 Coq 證明四色定理、放電法的規則與可約構形的檢查、§8.13 五色定理與 5 色清單定理的證明、§8.14 平面圖的 3 著色與 Grötzsch 定理的證明、Kostochka–Yancey 定理）、複雜度對比；多為窮舉驗證（含二十七張示意圖）|
 | [最短路徑](docs/Shortest-Path.md) | 最佳路徑怎麼算：Bellman 方程、Dijkstra 的逐步例子與正確性證明、負成本與 Bellman–Ford、負循環與換匯套利、A* 與估計的條件、所有點對、對偶下界、Viterbi 就是最短路徑、和旅行推銷員及隨機問題的差別、選擇流程（含五組圖示）|

@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 486" width="820" height="486" font-family="system-ui,sans-serif">
+<rect width="820" height="486" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="462.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">多扣了再加回來：只剩「全部放錯」的</text>
+<text x="250" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#6f6d68">全部算一次</text>
+<text x="370" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#6f6d68">扣放對 1 封</text>
+<text x="490" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#6f6d68">加回 2 封</text>
+<text x="610" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#6f6d68">再扣 3 封</text>
+<text x="730" y="72" text-anchor="middle" font-size="15" font-weight="700" fill="#6f6d68">剩下</text>
+<rect x="56.0" y="82.0" width="34.0" height="34.0" fill="#1baf7a" fill-opacity="0.8" rx="4"/>
+<text x="73" y="105" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<rect x="94.0" y="82.0" width="34.0" height="34.0" fill="#1baf7a" fill-opacity="0.8" rx="4"/>
+<text x="111" y="105" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">2</text>
+<rect x="132.0" y="82.0" width="34.0" height="34.0" fill="#1baf7a" fill-opacity="0.8" rx="4"/>
+<text x="149" y="105" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">3</text>
+<text x="250" y="106" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">+1</text>
+<text x="370" y="106" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">−3</text>
+<text x="490" y="106" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">+3</text>
+<text x="610" y="106" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">−1</text>
+<text x="730" y="106" text-anchor="middle" font-size="20" font-weight="700" fill="#6f6d68">0</text>
+<rect x="56.0" y="128.0" width="34.0" height="34.0" fill="#1baf7a" fill-opacity="0.8" rx="4"/>
+<text x="73" y="151" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">1</text>
+<rect x="94.0" y="128.0" width="34.0" height="34.0" fill="#e9eef5" fill-opacity="1" rx="4"/>
+<text x="111" y="151" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">3</text>
+<rect x="132.0" y="128.0" width="34.0" height="34.0" fill="#e9eef5" fill-opacity="1" rx="4"/>
+<text x="149" y="151" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">2</text>
+<text x="250" y="152" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">+1</text>
+<text x="370" y="152" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">−1</text>
+<text x="730" y="152" text-anchor="middle" font-size="20" font-weight="700" fill="#6f6d68">0</text>
+<rect x="56.0" y="174.0" width="34.0" height="34.0" fill="#e9eef5" fill-opacity="1" rx="4"/>
+<text x="73" y="197" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">2</text>
+<rect x="94.0" y="174.0" width="34.0" height="34.0" fill="#e9eef5" fill-opacity="1" rx="4"/>
+<text x="111" y="197" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="132.0" y="174.0" width="34.0" height="34.0" fill="#1baf7a" fill-opacity="0.8" rx="4"/>
+<text x="149" y="197" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">3</text>
+<text x="250" y="198" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">+1</text>
+<text x="370" y="198" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">−1</text>
+<text x="730" y="198" text-anchor="middle" font-size="20" font-weight="700" fill="#6f6d68">0</text>
+<rect x="56.0" y="220.0" width="34.0" height="34.0" fill="#e9eef5" fill-opacity="1" rx="4"/>
+<text x="73" y="243" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">2</text>
+<rect x="94.0" y="220.0" width="34.0" height="34.0" fill="#e9eef5" fill-opacity="1" rx="4"/>
+<text x="111" y="243" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">3</text>
+<rect x="132.0" y="220.0" width="34.0" height="34.0" fill="#e9eef5" fill-opacity="1" rx="4"/>
+<text x="149" y="243" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">1</text>
+<text x="250" y="244" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">+1</text>
+<text x="730" y="244" text-anchor="middle" font-size="20" font-weight="700" fill="#eb6834">1</text>
+<rect x="56.0" y="266.0" width="34.0" height="34.0" fill="#e9eef5" fill-opacity="1" rx="4"/>
+<text x="73" y="289" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">3</text>
+<rect x="94.0" y="266.0" width="34.0" height="34.0" fill="#e9eef5" fill-opacity="1" rx="4"/>
+<text x="111" y="289" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">1</text>
+<rect x="132.0" y="266.0" width="34.0" height="34.0" fill="#e9eef5" fill-opacity="1" rx="4"/>
+<text x="149" y="289" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">2</text>
+<text x="250" y="290" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">+1</text>
+<text x="730" y="290" text-anchor="middle" font-size="20" font-weight="700" fill="#eb6834">1</text>
+<rect x="56.0" y="312.0" width="34.0" height="34.0" fill="#e9eef5" fill-opacity="1" rx="4"/>
+<text x="73" y="335" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">3</text>
+<rect x="94.0" y="312.0" width="34.0" height="34.0" fill="#1baf7a" fill-opacity="0.8" rx="4"/>
+<text x="111" y="335" text-anchor="middle" font-size="17" font-weight="700" fill="#fff">2</text>
+<rect x="132.0" y="312.0" width="34.0" height="34.0" fill="#e9eef5" fill-opacity="1" rx="4"/>
+<text x="149" y="335" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">1</text>
+<text x="250" y="336" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">+1</text>
+<text x="370" y="336" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">−1</text>
+<text x="730" y="336" text-anchor="middle" font-size="20" font-weight="700" fill="#6f6d68">0</text>
+<line x1="50.0" y1="362.0" x2="770.0" y2="362.0" stroke="#bbb" stroke-width="1.3"/>
+<text x="56" y="390" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">合計</text>
+<text x="250" y="390" text-anchor="middle" font-size="19" font-weight="700" fill="#0b0b0b">6</text>
+<text x="370" y="390" text-anchor="middle" font-size="19" font-weight="700" fill="#0b0b0b">−6</text>
+<text x="490" y="390" text-anchor="middle" font-size="19" font-weight="700" fill="#0b0b0b">+3</text>
+<text x="610" y="390" text-anchor="middle" font-size="19" font-weight="700" fill="#0b0b0b">−1</text>
+<text x="730" y="390" text-anchor="middle" font-size="19" font-weight="700" fill="#eb6834">2</text>
+<text x="410" y="424" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">3 封信。綠格：放對的信</text>
+<text x="410" y="450" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">放對越多，越會被重複扣，後面剛好補回來，淨值是 0</text>
+</g>
+</svg>
