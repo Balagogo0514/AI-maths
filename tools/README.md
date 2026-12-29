@@ -123,6 +123,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/riemann.py` 重算 [黎曼猜想](../docs/Riemann-Hypothesis.md) 四張圖的數字：前三個零點高度的 ζ、質數計數到 10⁸ 的誤差、零點的波、Robin 比值、高度 10,000 以內 10,142 個零點的間距。需要 numpy、mpmath，約 7 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
+`python3 tools/basics/chain_figs.py` 重算 [鏈式法則](../docs/Chain-Rule.md) 新圖中的數字：齒輪的圈數、割線的倍率、Δg=0 的點、剝兩層的例子、二階導數漏項、倍率連乘 50 層、代回微分方程。只用 Python 標準庫，不到 1 秒；數字不符以非 0 結束。
+
 `python3 tools/basics/bayes_figs.py` 重算 [貝式定理](../docs/Bayes.md) 新圖中的數字：垃圾郵件的面積、三類別的正規化、10 萬人檢查、盛行率、灑水器、走廊機器人、兩種先驗、重複特徵。只用 Python 標準庫，不到 1 秒；數字不符以非 0 結束。
 
 `python3 tools/basics/algebra_figs.py` 重算 [代數統一範例](../docs/Algebra-Examples.md) 新圖中的內容：Z[√2] 的單位、100 以內質數的三種命運、理想的格子、F₉ 的乘法與立方、Z₁₂ 的餘數表與乘法表、2 的次方除以 13 的餘數。只用 Python 標準庫，不到 1 秒；結果不符以非 0 結束。
