@@ -194,6 +194,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/mgf.py` 重算 [矩母函數](../docs/Moment-Generating-Function.md) 的數字：骰子、累積量、尾端機率的四種估計、傾斜抽樣、最大值、對數常態的反例、softmax、隱私記帳。只需要 numpy，約 1 秒；不符時以非 0 結束。
 
+`python3 tools/basics/branching.py` 重算 [分支過程](../docs/Branching-Process.md) 的數字：滅絕機率、臨界存活、總人數、超級傳播、隨機圖的最大群、深網路的倍率。只需要 numpy，約 1 秒；不符時以非 0 結束。
+
 `python3 tools/basics/sampling.py` 重算 [抽樣與變分推論](../docs/Sampling-Variational.md) 標「已驗證」的敘述：蒙地卡羅誤差、重要性抽樣、Metropolis 步伐、R-hat、Gibbs、Langevin 偏差、HMC、平均場、ELBO、EM、梯度雜訊、投機解碼。需要 numpy、scipy，約 4 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
 `python3 tools/basics/learning.py` 重算 [學習理論](../docs/Learning-Theory.md) 標「已驗證」的敘述：Hoeffding、挑選的代價、直線的分法數、Rademacher、偏差與變異、交叉驗證、隨機標籤、雙重下降、良性過擬合、最短解與最大間隔、分布改變。需要 numpy、scipy，約 6 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
