@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 488" width="820" height="488" font-family="system-ui,sans-serif">
+<rect width="820" height="488" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="464.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">同一份資料，三種看法</text>
+<rect x="70.0" y="147.9" width="56.0" height="224.1" fill="#2a78d6" fill-opacity="1" rx="3"/>
+<text x="98" y="138.88000000000002" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">93.1%</text>
+<text x="98" y="392" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">開刀</text>
+<rect x="134.0" y="181.2" width="56.0" height="190.8" fill="#eb6834" fill-opacity="0.45" rx="3"/>
+<text x="162" y="172.15999999999997" text-anchor="middle" font-size="16" font-weight="700" fill="#eb6834">86.7%</text>
+<text x="162" y="392" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">微創</text>
+<text x="130" y="420" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">小結石</text>
+<rect x="252.0" y="252.4" width="56.0" height="119.6" fill="#2a78d6" fill-opacity="1" rx="3"/>
+<text x="280" y="243.39999999999998" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">73%</text>
+<text x="280" y="392" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">開刀</text>
+<rect x="316.0" y="274.2" width="56.0" height="97.8" fill="#eb6834" fill-opacity="0.45" rx="3"/>
+<text x="344" y="265.24" text-anchor="middle" font-size="16" font-weight="700" fill="#eb6834">68.8%</text>
+<text x="344" y="392" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">微創</text>
+<text x="312" y="420" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">大結石</text>
+<rect x="432.0" y="58.0" width="172.0" height="374.0" fill="#d94040" fill-opacity="0.07" rx="8"/>
+<rect x="454.0" y="226.4" width="56.0" height="145.6" fill="#2a78d6" fill-opacity="0.45" rx="3"/>
+<text x="482" y="217.4" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">78%</text>
+<text x="482" y="392" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">開刀</text>
+<rect x="518.0" y="202.5" width="56.0" height="169.5" fill="#eb6834" fill-opacity="1" rx="3"/>
+<text x="546" y="193.48000000000002" text-anchor="middle" font-size="16" font-weight="700" fill="#eb6834">82.6%</text>
+<text x="546" y="392" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">微創</text>
+<text x="514" y="420" text-anchor="middle" font-size="17" font-weight="700" fill="#d94040">直接合計</text>
+<rect x="614.0" y="58.0" width="172.0" height="374.0" fill="#1baf7a" fill-opacity="0.07" rx="8"/>
+<rect x="636.0" y="198.8" width="56.0" height="173.2" fill="#2a78d6" fill-opacity="1" rx="3"/>
+<text x="664" y="189.84" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">83.3%</text>
+<text x="664" y="392" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">開刀</text>
+<rect x="700.0" y="226.9" width="56.0" height="145.1" fill="#eb6834" fill-opacity="0.45" rx="3"/>
+<text x="728" y="217.91999999999996" text-anchor="middle" font-size="16" font-weight="700" fill="#eb6834">77.9%</text>
+<text x="728" y="392" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">微創</text>
+<text x="696" y="420" text-anchor="middle" font-size="17" font-weight="700" fill="#1baf7a">調整後</text>
+<line x1="48.0" y1="372.0" x2="775.0" y2="372.0" stroke="#6f6d68" stroke-width="1.5"/>
+<text x="48" y="80" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">成功率（由 50% 畫起）</text>
+<text x="410" y="452" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">開刀接了比較多的大結石，直接合計不公平</text>
+</g>
+</svg>

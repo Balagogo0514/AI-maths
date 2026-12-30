@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 564" width="820" height="564" font-family="system-ui,sans-serif">
+<rect width="820" height="564" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="540.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">重複 600 次，每種方法算出的效果（正確是 1）</text>
+<line x1="385.0" y1="58.0" x2="385.0" y2="478.0" stroke="#1baf7a" stroke-width="3"/>
+<text x="300.0" y="500" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0.5</text>
+<text x="385.0" y="500" text-anchor="middle" font-size="14" font-weight="700" fill="#1baf7a">1</text>
+<text x="470.0" y="500" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1.5</text>
+<text x="555.0" y="500" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">2</text>
+<text x="640.0" y="500" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">2.5</text>
+<text x="725.0" y="500" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">3</text>
+<rect x="610.4" y="79.0" width="102.4" height="26.0" fill="#d94040" fill-opacity="0.35" rx="5"/>
+<circle cx="660.9" cy="92.0" r="7" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="280" y="98" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">直接相減</text>
+<rect x="393.3" y="139.0" width="66.4" height="26.0" fill="#d94040" fill-opacity="0.35" rx="5"/>
+<circle cx="426.7" cy="152.0" r="7" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="280" y="158" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">迴歸，形狀設錯</text>
+<rect x="359.6" y="199.0" width="52.0" height="26.0" fill="#2a78d6" fill-opacity="0.35" rx="5"/>
+<circle cx="386.2" cy="212.0" r="7" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="280" y="218" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">迴歸，形狀正確</text>
+<rect x="348.1" y="259.0" width="71.9" height="26.0" fill="#2a78d6" fill-opacity="0.35" rx="5"/>
+<circle cx="386.3" cy="272.0" r="7" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="280" y="278" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">傾向分數加權</text>
+<rect x="339.0" y="319.0" width="95.6" height="26.0" fill="#2a78d6" fill-opacity="0.35" rx="5"/>
+<circle cx="384.4" cy="332.0" r="7" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="280" y="338" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">雙重穩健，迴歸錯</text>
+<rect x="359.6" y="379.0" width="52.0" height="26.0" fill="#2a78d6" fill-opacity="0.35" rx="5"/>
+<circle cx="386.2" cy="392.0" r="7" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="280" y="398" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">雙重穩健，分數錯</text>
+<rect x="393.3" y="439.0" width="66.4" height="26.0" fill="#d94040" fill-opacity="0.35" rx="5"/>
+<circle cx="426.7" cy="452.0" r="7" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="280" y="458" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">雙重穩健，兩個都錯</text>
+<text x="410" y="528" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">色帶是中間 95% 的結果，圓點是平均；紅色的都偏了</text>
+</g>
+</svg>

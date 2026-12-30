@@ -350,6 +350,6 @@ $$
 
 **記憶：** MLE 的漸近性質、中位數的 $\pi/2$、James–Stein 定理。
 
-**沒有涵蓋：** 因果推論（相關不等於因果）、迴歸係數的檢定、充分統計量與 Neyman–Pearson 引理的證明、無母數檢定、真實評測資料。後驗的抽樣（MCMC）與變分推論另見 [抽樣與變分推論](Sampling-Variational.md)。
+**沒有涵蓋：** 因果推論（相關不等於因果，見 [因果推論](Causal-Inference.md)）、迴歸係數的檢定、充分統計量與 Neyman–Pearson 引理的證明、無母數檢定、真實評測資料。後驗的抽樣（MCMC）與變分推論另見 [抽樣與變分推論](Sampling-Variational.md)。
 
 **相關筆記**：[貝氏定理](Bayes.md)、[高斯分布](Gaussian-distribution.md)（中央極限定理）、[損失函數](Loss-Function.md)、[資訊論](Information-Theory.md)、[熵](Entropy.md)、[凸優化](Convex-Optimization.md)（L1 正則）、[黎曼幾何](Riemannian-Geometry.md)（Fisher 資訊當距離）、[Chain-of-Thought](Chain-of-Thought.md)（多數投票）。
