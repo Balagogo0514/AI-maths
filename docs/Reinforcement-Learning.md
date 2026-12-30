@@ -206,7 +206,7 @@ $$
 \max_\theta\ E\big[\min(\rho A,\ \mathrm{clip}(\rho,1-\varepsilon,1+\varepsilon)A)\big].
 $$
 
-取 $\min$ 使它成為保守的估計（搜尋：[Schulman 等人](https://arxiv.org/abs/1707.06347)）。它是實用的作法，不是保證每步進步的定理。
+取 $\min$ 使它成為保守的估計（搜尋：[Schulman 等人](https://arxiv.org/abs/1707.06347)）。它是實用的作法，不是保證每步進步的定理。推理模型常用的 [GRPO](GRPO.md) 沿用這個截斷，但把評論家換成「同組平均」。
 
 ## 6. 獎勵怎麼給
 
@@ -323,6 +323,6 @@ Gao 等人（2022）用一個固定的評分模型扮演人類，也看到對代
 
 **記憶：** Double Q-learning 與 DQN 的作法、方法地圖的分類。
 
-**沒有涵蓋：** 連續動作與控制理論、看不到完整狀態的情形（POMDP）、多個玩家（見 [賽局理論](Game-Theory.md)）、探索的進階理論、蒙地卡羅樹搜尋的細節、GRPO 的公式、任何真實語言模型或遊戲的訓練。
+**沒有涵蓋：** 連續動作與控制理論、看不到完整狀態的情形（POMDP）、多個玩家（見 [賽局理論](Game-Theory.md)）、探索的進階理論、蒙地卡羅樹搜尋的細節、GRPO 的公式（見 [推理模型的訓練](GRPO.md)）、任何真實語言模型或遊戲的訓練。
 
 **相關筆記**：[馬可夫鏈](Markov-Chain.md)、[最短路徑](Shortest-Path.md)、[學習理論](Learning-Theory.md)、[統計推斷](Statistical-Inference.md)、[抽樣與變分推論](Sampling-Variational.md)、[熵](Entropy.md)（探索的熵獎勵）、[賽局理論](Game-Theory.md)、[Chain-of-Thought](Chain-of-Thought.md)（推理模型的訓練）、[深度學習演化史](Deep-Learning-History.md)（RLHF）。

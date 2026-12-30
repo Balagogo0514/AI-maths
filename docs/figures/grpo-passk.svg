@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 474" width="820" height="474" font-family="system-ui,sans-serif">
+<rect width="820" height="474" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="450.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">試越多次，誰比較會</text>
+<rect x="110" y="66" width="600" height="300" fill="white" stroke="#d0d0d0"/>
+<text x="102" y="371.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0%</text>
+<line x1="110.0" y1="366.0" x2="710.0" y2="366.0" stroke="#eee" stroke-width="1"/>
+<text x="102" y="298.18446601941747" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">25%</text>
+<line x1="110.0" y1="293.2" x2="710.0" y2="293.2" stroke="#eee" stroke-width="1"/>
+<text x="102" y="225.36893203883494" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">50%</text>
+<line x1="110.0" y1="220.4" x2="710.0" y2="220.4" stroke="#eee" stroke-width="1"/>
+<text x="102" y="152.5533980582524" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">75%</text>
+<line x1="110.0" y1="147.6" x2="710.0" y2="147.6" stroke="#eee" stroke-width="1"/>
+<text x="102" y="79.73786407766988" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">100%</text>
+<line x1="110.0" y1="74.7" x2="710.0" y2="74.7" stroke="#eee" stroke-width="1"/>
+<text x="110.0" y="388" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<text x="150.0" y="388" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">2</text>
+<text x="230.0" y="388" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">4</text>
+<text x="270.0" y="388" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">5</text>
+<text x="390.0" y="388" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">8</text>
+<text x="550.0" y="388" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">12</text>
+<text x="710.0" y="388" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">16</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="4" opacity="1" points="110.0,278.6 150.0,217.5 190.0,174.6 230.0,144.7 270.0,123.7 310.0,109.0 350.0,98.7 390.0,91.5 430.0,86.5 470.0,83.0 510.0,80.5 550.0,78.8 590.0,77.6 630.0,76.7 670.0,76.1 710.0,75.7"/>
+<polyline fill="none" stroke="#d94040" stroke-width="4" opacity="1" points="110.0,156.3 150.0,135.3 190.0,133.2 230.0,133.0 270.0,133.0 310.0,133.0 350.0,133.0 390.0,133.0 430.0,133.0 470.0,133.0 510.0,133.0 550.0,133.0 590.0,133.0 630.0,133.0 670.0,133.0 710.0,133.0"/>
+<circle cx="110.0" cy="278.6" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="110.0" cy="156.3" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="150.0" cy="217.5" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="150.0" cy="135.3" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="190.0" cy="174.6" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="190.0" cy="133.2" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="230.0" cy="144.7" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="230.0" cy="133.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="270.0" cy="123.7" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="270.0" cy="133.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="310.0" cy="109.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="310.0" cy="133.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="350.0" cy="98.7" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="350.0" cy="133.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="390.0" cy="91.5" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="390.0" cy="133.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="430.0" cy="86.5" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="430.0" cy="133.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="470.0" cy="83.0" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="470.0" cy="133.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="510.0" cy="80.5" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="510.0" cy="133.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="550.0" cy="78.8" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="550.0" cy="133.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="590.0" cy="77.6" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="590.0" cy="133.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="630.0" cy="76.7" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="630.0" cy="133.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="670.0" cy="76.1" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="670.0" cy="133.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<circle cx="710.0" cy="75.7" r="4" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<circle cx="710.0" cy="133.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="118.0" y="313.5728155339806" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">訓練前：每題都有 30% 機會</text>
+<text x="390.0" y="167.94174757281553" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">訓練後：八成題目 90%，兩成題目 0%</text>
+<text x="410" y="412" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">試幾次；縱軸是至少對一次的比例</text>
+<text x="410" y="438" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">只試一次，訓練後好得多；試 5 次以上，訓練前反而較高</text>
+</g>
+</svg>

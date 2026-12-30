@@ -194,6 +194,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/rl.py` 重算 [強化學習的數學](../docs/Reinforcement-Learning.md) 標「已驗證」的敘述：拉霸機的遺憾、懸崖格子的最佳路線、壓縮性、TD 與蒙地卡羅、Q 學習與 SARSA、高估、發散例子、策略梯度、基準線、獎勵塑形、KL 正則與 DPO、評分過度最佳化。需要 numpy、scipy，約 5 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
+`python3 tools/basics/grpo.py` 重算 [推理模型的訓練：GRPO](../docs/GRPO.md) 的數字：組平均基準線（窮舉）、標準差與長度的偏差、有訊號的機率、截斷、KL 估計、玩具訓練、pass@k。只需要 numpy，約 3 秒；沒有用到真實的語言模型，不符時以非 0 結束。
+
 `python3 tools/basics/matfac.py` 重算 [特徵值與矩陣分解](../docs/Matrix-Factorization.md) 標「已驗證」的敘述：對角化、擾動、LU 換列、三種正交化、Cholesky、冪迭代、QR 演算法、PageRank、低秩近似、隨機化 SVD、PCA 門檻、Newton–Schulz。需要 numpy、scipy，約 3 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
 `python3 tools/basics/ode.py` 重算 [微分方程數值解](../docs/Numerical-ODE.md) 標「已驗證」的敘述：各方法的階數、剛性、自動步長、能量、混沌、熱方程、對流方程、隨機微分方程、擴散取樣、倒著解。需要 numpy、scipy，約 5 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
