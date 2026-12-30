@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 470" width="820" height="470" font-family="system-ui,sans-serif">
+<rect width="820" height="470" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="446.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">剛好等於 1：斷得很慢，偶爾很大</text>
+<rect x="80" y="84" width="290" height="280" fill="white" stroke="#d0d0d0"/>
+<line x1="80.0" y1="84.0" x2="80.0" y2="364.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="80.0" y="386" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">1</text>
+<line x1="176.7" y1="84.0" x2="176.7" y2="364.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="176.66666666666666" y="386" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">10</text>
+<line x1="273.3" y1="84.0" x2="273.3" y2="364.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="273.3333333333333" y="386" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">100</text>
+<line x1="370.0" y1="84.0" x2="370.0" y2="364.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="370.0" y="386" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">1000</text>
+<line x1="80.0" y1="84.0" x2="370.0" y2="84.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="72" y="89.0" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">1</text>
+<line x1="80.0" y1="140.0" x2="370.0" y2="140.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="72" y="145.0" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻¹</text>
+<line x1="80.0" y1="196.0" x2="370.0" y2="196.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="72" y="201.0" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻²</text>
+<line x1="80.0" y1="252.0" x2="370.0" y2="252.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="72" y="257.0" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻³</text>
+<line x1="80.0" y1="308.0" x2="370.0" y2="308.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="72" y="313.0" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻⁴</text>
+<line x1="80.0" y1="364.0" x2="370.0" y2="364.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="72" y="369.0" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻⁵</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="4" opacity="1" points="80.0,98.5 109.1,109.1 126.1,117.9 138.2,125.7 147.6,132.9 155.2,139.6 161.7,146.0 167.3,152.2 172.2,158.2 176.7,164.1 184.3,175.6 187.7,181.2 193.7,192.4 198.9,203.5 203.6,214.4 207.8,225.4 213.4,241.7 218.4,258.0 222.8,274.3 228.0,296.1 232.7,317.8 236.9,339.5"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="4" opacity="1" points="80.0,95.2 109.1,102.4 126.1,107.9 138.2,112.3 147.6,116.0 155.2,119.2 161.7,122.0 167.3,124.5 172.2,126.8 176.7,128.8 184.3,132.5 187.7,134.1 193.7,137.1 198.9,139.7 203.6,142.1 207.8,144.3 213.4,147.2 218.4,149.8 222.8,152.2 228.0,155.0 232.7,157.5 236.9,159.8 242.5,162.8 247.5,165.5 251.9,168.0 257.1,170.9 261.8,173.5 267.0,176.4 271.6,179.0 276.6,181.8 281.7,184.6 286.5,187.4 291.5,190.2 296.3,193.0 301.2,195.7 306.1,198.5 311.0,201.3 316.0,204.2 320.8,206.9 325.8,209.8 330.7,212.6 335.6,215.4 340.5,218.2 345.4,221.1 350.3,223.9 355.3,226.7 360.2,229.6 365.1,232.4 370.0,235.2"/>
+<polyline fill="none" stroke="#d94040" stroke-width="4" opacity="1" points="80.0,90.1 109.1,93.1 126.1,94.7 138.2,95.7 147.6,96.2 155.2,96.6 161.7,96.8 167.3,96.9 172.2,97.0 176.7,97.0 184.3,97.1 187.7,97.1 193.7,97.1 198.9,97.1 203.6,97.1 207.8,97.1 213.4,97.1 218.4,97.1 222.8,97.1 228.0,97.1 232.7,97.1 236.9,97.1 242.5,97.1 247.5,97.1 251.9,97.1 257.1,97.1 261.8,97.1 267.0,97.1 271.6,97.1 276.6,97.1 281.7,97.1 286.5,97.1 291.5,97.1 296.3,97.1 301.2,97.1 306.1,97.1 311.0,97.1 316.0,97.1 320.8,97.1 325.8,97.1 330.7,97.1 335.6,97.1 340.5,97.1 345.4,97.1 350.3,97.1 355.3,97.1 360.2,97.1 365.1,97.1 370.0,97.1"/>
+<text x="225" y="68" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">撐過第 n 代的機率</text>
+<text x="246.26666666666668" y="319.2" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">平均 0.8</text>
+<text x="365.1666666666667" y="182.0" text-anchor="end" font-size="16" font-weight="700" fill="#eb6834">平均 1</text>
+<text x="365.1666666666667" y="115.36000000000001" text-anchor="end" font-size="16" font-weight="700" fill="#d94040">平均 1.5</text>
+<rect x="480" y="84" width="290" height="280" fill="white" stroke="#d0d0d0"/>
+<line x1="480.0" y1="84.0" x2="480.0" y2="364.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="480.0" y="386" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">1</text>
+<line x1="576.7" y1="84.0" x2="576.7" y2="364.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="576.6666666666666" y="386" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">10</text>
+<line x1="673.3" y1="84.0" x2="673.3" y2="364.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="673.3333333333333" y="386" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">100</text>
+<line x1="770.0" y1="84.0" x2="770.0" y2="364.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="770.0" y="386" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">1000</text>
+<line x1="480.0" y1="84.0" x2="770.0" y2="84.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="472" y="89.0" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">1</text>
+<line x1="480.0" y1="140.0" x2="770.0" y2="140.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="472" y="145.0" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻¹</text>
+<line x1="480.0" y1="196.0" x2="770.0" y2="196.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="472" y="201.0" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻²</text>
+<line x1="480.0" y1="252.0" x2="770.0" y2="252.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="472" y="257.0" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻³</text>
+<line x1="480.0" y1="308.0" x2="770.0" y2="308.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="472" y="313.0" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻⁴</text>
+<line x1="480.0" y1="364.0" x2="770.0" y2="364.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="472" y="369.0" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻⁵</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="4" opacity="1" points="480.0,84.0 509.1,98.5 526.1,107.0 538.2,113.1 547.6,118.1 555.2,122.3 561.7,125.9 567.3,129.2 572.2,132.3 576.7,135.0 584.3,140.1 587.7,142.4 593.7,146.7 598.9,150.6 603.6,154.3 607.8,157.8 613.4,162.6 618.4,167.1 622.8,171.4 628.0,176.8 632.7,181.9 636.9,186.7 642.5,193.6 647.5,200.1 651.9,206.4 657.1,214.3 661.8,222.0 667.0,231.1 671.6,239.9 676.6,250.2 681.7,261.7 686.5,273.6 691.5,286.8 696.3,301.1 701.2,316.5 706.1,333.7 711.0,352.7"/>
+<polyline fill="none" stroke="#eb6834" stroke-width="4" opacity="1" points="480.0,84.0 509.1,95.2 526.1,101.0 538.2,105.0 547.6,108.0 555.2,110.4 561.7,112.4 567.3,114.1 572.2,115.6 576.7,116.9 584.3,119.3 587.7,120.3 593.7,122.1 598.9,123.6 603.6,125.0 607.8,126.3 613.4,127.9 618.4,129.4 622.8,130.7 628.0,132.2 632.7,133.6 636.9,134.8 642.5,136.5 647.5,137.9 651.9,139.2 657.1,140.7 661.8,142.1 667.0,143.6 671.6,144.9 676.6,146.4 681.7,147.9 686.5,149.3 691.5,150.7 696.3,152.1 701.2,153.5 706.1,154.9 711.0,156.4 716.0,157.8 720.8,159.2 725.8,160.7 730.7,162.1 735.6,163.5 740.5,164.9 745.4,166.4 750.3,167.8 755.3,169.2 760.2,170.6 765.1,172.1 770.0,173.5"/>
+<text x="625" y="68" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">總人數至少 n 的機率</text>
+<text x="673.3333333333333" y="319.2" text-anchor="end" font-size="16" font-weight="700" fill="#2a78d6">平均 0.8</text>
+<text x="765.1666666666667" y="126.0" text-anchor="end" font-size="16" font-weight="700" fill="#eb6834">平均 1</text>
+<text x="225" y="408" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">n</text>
+<text x="625" y="408" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">n</text>
+<text x="410" y="434" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">在對數座標上是直線，就是冪律；平均 0.8 的則急速往下掉</text>
+</g>
+</svg>

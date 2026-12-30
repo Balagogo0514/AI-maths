@@ -560,7 +560,7 @@ $$
 ### 梯度消失
 
 當激活函數在某些區域的導數很小，反向傳播時梯度會越傳越小，導致前面層幾乎學不到東西。  
-Sigmoid 與 Tanh 比較容易出現這個問題。
+Sigmoid 與 Tanh 比較容易出現這個問題。「每層平均倍率要停在 1」和家族會不會斷掉是同一種臨界，見 [分支過程 §9](Branching-Process.md)。
 
 ![誤差訊號往回傳 20 層：sigmoid 約剩四兆分之一，ReLU、Tanh、GELU 仍在 0.08 以上](figures/act-vanishing.svg)
 

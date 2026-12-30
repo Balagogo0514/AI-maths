@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 438" width="820" height="438" font-family="system-ui,sans-serif">
+<rect width="820" height="438" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="414.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">12 個家族的命運：每人平均生幾個</text>
+<rect x="60" y="84" width="220" height="250" fill="white" stroke="#d0d0d0"/>
+<text x="52" y="339.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<line x1="60.0" y1="334.0" x2="280.0" y2="334.0" stroke="#eee" stroke-width="1"/>
+<text x="52" y="255.66666666666669" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">20</text>
+<line x1="60.0" y1="250.7" x2="280.0" y2="250.7" stroke="#eee" stroke-width="1"/>
+<text x="52" y="172.33333333333334" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">40</text>
+<line x1="60.0" y1="167.3" x2="280.0" y2="167.3" stroke="#eee" stroke-width="1"/>
+<text x="52" y="89.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">60</text>
+<line x1="60.0" y1="84.0" x2="280.0" y2="84.0" stroke="#eee" stroke-width="1"/>
+<text x="60.0" y="356" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="138.57142857142856" y="356" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">5</text>
+<text x="217.14285714285714" y="356" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10</text>
+<path d="M60.0 329.8L75.7 334.0" fill="none" stroke="#6f6d68" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="75.7" cy="334.0" r="4" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<path d="M60.0 329.8L75.7 329.8L91.4 329.8L107.1 329.8L122.9 334.0" fill="none" stroke="#6f6d68" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="122.9" cy="334.0" r="4" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<path d="M60.0 329.8L75.7 334.0" fill="none" stroke="#6f6d68" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="75.7" cy="334.0" r="4" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<path d="M60.0 329.8L75.7 334.0" fill="none" stroke="#6f6d68" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="75.7" cy="334.0" r="4" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<path d="M60.0 329.8L75.7 329.8L91.4 329.8L107.1 334.0" fill="none" stroke="#6f6d68" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="107.1" cy="334.0" r="4" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<path d="M60.0 329.8L75.7 334.0" fill="none" stroke="#6f6d68" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="75.7" cy="334.0" r="4" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<path d="M60.0 329.8L75.7 325.7L91.4 325.7L107.1 329.8L122.9 334.0" fill="none" stroke="#6f6d68" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="122.9" cy="334.0" r="4" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<path d="M60.0 329.8L75.7 329.8L91.4 325.7L107.1 329.8L122.9 329.8L138.6 329.8L154.3 334.0" fill="none" stroke="#6f6d68" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="154.3" cy="334.0" r="4" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<path d="M60.0 329.8L75.7 334.0" fill="none" stroke="#6f6d68" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="75.7" cy="334.0" r="4" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<path d="M60.0 329.8L75.7 334.0" fill="none" stroke="#6f6d68" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="75.7" cy="334.0" r="4" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<path d="M60.0 329.8L75.7 325.7L91.4 329.8L107.1 334.0" fill="none" stroke="#6f6d68" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="107.1" cy="334.0" r="4" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<path d="M60.0 329.8L75.7 329.8L91.4 334.0" fill="none" stroke="#6f6d68" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="91.4" cy="334.0" r="4" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<text x="170" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">0.8 個：很快斷掉</text>
+<text x="170" y="378" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">14 代內斷掉 12 個</text>
+<rect x="310" y="84" width="220" height="250" fill="white" stroke="#d0d0d0"/>
+<text x="310.0" y="356" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="388.57142857142856" y="356" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">5</text>
+<text x="467.1428571428571" y="356" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10</text>
+<path d="M310.0 329.8L325.7 334.0" fill="none" stroke="#eb6834" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="325.7" cy="334.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<path d="M310.0 329.8L325.7 325.7L341.4 325.7L357.1 321.5L372.9 317.3L388.6 325.7L404.3 317.3L420.0 317.3L435.7 321.5L451.4 329.8L467.1 325.7L482.9 329.8L498.6 329.8L514.3 334.0" fill="none" stroke="#eb6834" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="514.3" cy="334.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<path d="M310.0 329.8L325.7 334.0" fill="none" stroke="#eb6834" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="325.7" cy="334.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<path d="M310.0 329.8L325.7 334.0" fill="none" stroke="#eb6834" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="325.7" cy="334.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<path d="M310.0 329.8L325.7 325.7L341.4 325.7L357.1 329.8L372.9 329.8L388.6 325.7L404.3 329.8L420.0 334.0" fill="none" stroke="#eb6834" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="420.0" cy="334.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<path d="M310.0 329.8L325.7 334.0" fill="none" stroke="#eb6834" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="325.7" cy="334.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<path d="M310.0 329.8L325.7 334.0" fill="none" stroke="#eb6834" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="325.7" cy="334.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<path d="M310.0 329.8L325.7 334.0" fill="none" stroke="#eb6834" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="325.7" cy="334.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<path d="M310.0 329.8L325.7 334.0" fill="none" stroke="#eb6834" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="325.7" cy="334.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<path d="M310.0 329.8L325.7 325.7L341.4 334.0" fill="none" stroke="#eb6834" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="341.4" cy="334.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<path d="M310.0 329.8L325.7 329.8L341.4 334.0" fill="none" stroke="#eb6834" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="341.4" cy="334.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<path d="M310.0 329.8L325.7 334.0" fill="none" stroke="#eb6834" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="325.7" cy="334.0" r="4" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="420" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#eb6834">1 個：拖一陣子，還是會斷</text>
+<text x="420" y="378" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">14 代內斷掉 12 個</text>
+<rect x="560" y="84" width="220" height="250" fill="white" stroke="#d0d0d0"/>
+<text x="560.0" y="356" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="638.5714285714286" y="356" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">5</text>
+<text x="717.1428571428571" y="356" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">10</text>
+<path d="M560.0 329.8L575.7 334.0" fill="none" stroke="#d94040" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="575.7" cy="334.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<path d="M560.0 329.8L575.7 325.7L591.4 321.5L607.1 321.5L622.9 317.3L638.6 296.5L654.3 284.0L670.0 259.0L685.7 242.3L701.4 209.0L717.1 184.0L732.9 179.8L748.6 96.5L750.0 84.0" fill="none" stroke="#d94040" stroke-width="2.4" stroke-linejoin="round" />
+<path d="M560.0 329.8L575.7 325.7L591.4 321.5L607.1 304.8L622.9 292.3L638.6 296.5L654.3 275.7L670.0 250.7L685.7 238.2L701.4 179.8L717.1 134.0L723.4 84.0" fill="none" stroke="#d94040" stroke-width="2.4" stroke-linejoin="round" />
+<path d="M560.0 329.8L575.7 329.8L591.4 329.8L607.1 334.0" fill="none" stroke="#d94040" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="607.1" cy="334.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<path d="M560.0 329.8L575.7 329.8L591.4 325.7L607.1 317.3L622.9 313.2L638.6 288.2L654.3 250.7L670.0 196.5L685.7 142.3L690.8 84.0" fill="none" stroke="#d94040" stroke-width="2.4" stroke-linejoin="round" />
+<path d="M560.0 329.8L575.7 334.0" fill="none" stroke="#d94040" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="575.7" cy="334.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<path d="M560.0 329.8L575.7 317.3L591.4 309.0L607.1 300.7L622.9 309.0L638.6 288.2L654.3 263.2L670.0 225.7L685.7 134.0L692.4 84.0" fill="none" stroke="#d94040" stroke-width="2.4" stroke-linejoin="round" />
+<path d="M560.0 329.8L575.7 325.7L591.4 334.0" fill="none" stroke="#d94040" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="591.4" cy="334.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<path d="M560.0 329.8L575.7 329.8L591.4 334.0" fill="none" stroke="#d94040" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="591.4" cy="334.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<path d="M560.0 329.8L575.7 317.3L591.4 292.3L607.1 300.7L622.9 296.5L638.6 296.5L654.3 284.0L670.0 263.2L685.7 250.7L701.4 229.8L717.1 225.7L732.9 196.5L748.6 146.5L764.3 88.2L764.7 84.0" fill="none" stroke="#d94040" stroke-width="2.4" stroke-linejoin="round" />
+<path d="M560.0 329.8L575.7 329.8L591.4 317.3L607.1 313.2L622.9 317.3L638.6 325.7L654.3 325.7L670.0 334.0" fill="none" stroke="#d94040" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="670.0" cy="334.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<path d="M560.0 329.8L575.7 334.0" fill="none" stroke="#d94040" stroke-width="2.4" stroke-linejoin="round" />
+<circle cx="575.7" cy="334.0" r="4" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="670" y="68" text-anchor="middle" font-size="15" font-weight="700" fill="#d94040">1.5 個：斷掉或爆開</text>
+<text x="670" y="378" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">14 代內斷掉 7 個</text>
+<text x="410" y="402" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">橫軸是第幾代，縱軸是人數；圓點表示斷掉</text>
+</g>
+</svg>
