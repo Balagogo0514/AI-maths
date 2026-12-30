@@ -194,6 +194,7 @@ $$
 | [`Complex-Analysis.md`](Complex-Analysis.md) | $F(s)$ 是複變函數：極點、留數、Bromwich 積分用的都是複分析 |
 | [`PDE.md`](PDE.md) | Laplace 變換可把時間變數消掉，把熱方程、波方程變成常微分方程；不要和拉普拉斯方程（ $\Delta u=0$）搞混，只是名稱同源 |
 | [`Euler-Identity.md`](Euler-Identity.md)、[`Taylor.md`](Taylor.md) | 複指數 $e^{st}$ 是兩個變換共同的核心 |
+| [`Moment-Generating-Function.md`](Moment-Generating-Function.md) | 機率分布的 Laplace 變換，差一個負號；相加變相乘、壓住罕見事件的機率 |
 
 ---
 

@@ -306,6 +306,7 @@ Erdős 的想法（記憶）：隨機染色後，如果「出現壞結構的期�
 - **已驗證**：小規模的窮舉與計算： $(1+x)^{10}$ 的展開、兩顆與三顆骰子的點數分布、找零錢 292 種（雙重驗證）、分拆數（遞迴窮舉到 $n=12$，生成函數到 $n=100$）、compositions 的 512、Fibonacci 的 $(1-x-x^2)A=x$ 與 Binet 公式、Catalan 的遞迴與封閉式、錯排的指數生成函數 $n\le8$、Catalan 與 Fibonacci 的比值趨勢、Hardy–Ramanujan 比值（四個點）；兩顆骰子的期望與變異數、 $n=8$ 的不動點分佈與 Poisson(1)、Dyck 路徑機率（ $n=3,5,7$ ）、zeta 分佈（ $s=2$ ，到 $10^6$ ）的幾個事件與無平方因子機率、 $R(4,4)\gt6$ 的算術。這些都是小範圍的數值，不是一般性證明。
 - **記憶（未驗證）**：組合操作與代數運算的對應、Euler 的分拆乘積、Catalan 的函數方程式與解、指數生成函數的形式、Hardy–Ramanujan 公式、奇點分析與增長速度的對應、自然邊界；機率生成函數的性質（期望等於 $G'(1)$）、Poisson 極限、期望的線性、Dyck 路徑與隨機漫步的對應、zeta 分佈的獨立性、Erdős 機率方法與 $R(4,4)=18$。
 - **寫在別篇**：中央極限定理與特徵函數見 [高斯分布 §7.4](Gaussian-distribution.md#74-用傅立葉變換看中心極限定理)，大數法則見 [實變函數 §10.1](Real-Analysis.md#101-與機率論的關係)。
-- **未涵蓋**：矩母函數；多變數生成函數、Lagrange 反演、轉移矩陣方法、符號方法（Flajolet–Sedgewick）、更精確的奇點分析（Darboux 方法）。
+- **寫在別篇**：把 $z$ 換成 $e^t$ 就是矩母函數，見 [矩母函數](Moment-Generating-Function.md)。
+- **未涵蓋**：多變數生成函數、Lagrange 反演、轉移矩陣方法、符號方法（Flajolet–Sedgewick）、更精確的奇點分析（Darboux 方法）。
 
 **相關筆記**：[`Combinatorics.md`](Combinatorics.md)（計數、Fibonacci、Catalan、錯排的窮舉）、[`Analytic-Continuation.md`](Analytic-Continuation.md)（收斂半徑與奇點）、[`Taylor.md`](Taylor.md)（冪級數）、[`Zeta-Function.md`](Zeta-Function.md)（Dirichlet 級數，另一種生成函數；Euler 乘積）、[`Markov-Chain.md`](Markov-Chain.md)、[`Gaussian-distribution.md`](Gaussian-distribution.md)（機率與統計）。

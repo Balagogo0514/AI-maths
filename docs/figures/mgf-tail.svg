@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 498" width="820" height="498" font-family="system-ui,sans-serif">
+<rect width="820" height="498" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="474.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">丟 100 次，至少 k 次正面的機率</text>
+<rect x="90" y="62" width="560" height="330" fill="white" stroke="#d0d0d0"/>
+<text x="140.9090909090909" y="414" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">55</text>
+<text x="225.75757575757575" y="414" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">60</text>
+<text x="310.6060606060606" y="414" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">65</text>
+<text x="395.45454545454544" y="414" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">70</text>
+<text x="480.3030303030303" y="414" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">75</text>
+<text x="565.1515151515152" y="414" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">80</text>
+<text x="650.0" y="414" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">85</text>
+<line x1="90.0" y1="62.0" x2="650.0" y2="62.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="82" y="67.0" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">1</text>
+<line x1="90.0" y1="109.1" x2="650.0" y2="109.1" stroke="#e8e8e4" stroke-width="1"/>
+<text x="82" y="114.14285714285717" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻²</text>
+<line x1="90.0" y1="156.3" x2="650.0" y2="156.3" stroke="#e8e8e4" stroke-width="1"/>
+<text x="82" y="161.28571428571428" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻⁴</text>
+<line x1="90.0" y1="203.4" x2="650.0" y2="203.4" stroke="#e8e8e4" stroke-width="1"/>
+<text x="82" y="208.42857142857144" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻⁶</text>
+<line x1="90.0" y1="250.6" x2="650.0" y2="250.6" stroke="#e8e8e4" stroke-width="1"/>
+<text x="82" y="255.57142857142858" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻⁸</text>
+<line x1="90.0" y1="297.7" x2="650.0" y2="297.7" stroke="#e8e8e4" stroke-width="1"/>
+<text x="82" y="302.7142857142857" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻¹⁰</text>
+<line x1="90.0" y1="344.9" x2="650.0" y2="344.9" stroke="#e8e8e4" stroke-width="1"/>
+<text x="82" y="349.8571428571429" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻¹²</text>
+<line x1="90.0" y1="392.0" x2="650.0" y2="392.0" stroke="#e8e8e4" stroke-width="1"/>
+<text x="82" y="397.0" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">10⁻¹⁴</text>
+<polyline fill="none" stroke="#0b0b0b" stroke-width="4" opacity="1" points="90.0,71.8 107.0,74.0 123.9,76.5 140.9,79.3 157.9,82.5 174.8,85.9 191.8,89.7 208.8,93.9 225.8,98.4 242.7,103.4 259.7,108.7 276.7,114.3 293.6,120.4 310.6,126.9 327.6,133.9 344.5,141.2 361.5,149.0 378.5,157.2 395.5,165.9 412.4,175.0 429.4,184.6 446.4,194.7 463.3,205.3 480.3,216.4 497.3,228.0 514.2,240.2 531.2,252.9 548.2,266.2 565.2,280.1 582.1,294.6 599.1,309.8 616.1,325.6 633.0,342.1 650.0,359.4"/>
+<text x="660" y="372.41237602373826" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">精確</text>
+<polyline fill="none" stroke="#6f6d68" stroke-width="4" opacity="1" points="90.0,62.4 107.0,62.6 123.9,62.8 140.9,63.0 157.9,63.2 174.8,63.3 191.8,63.5 208.8,63.7 225.8,63.9 242.7,64.0 259.7,64.2 276.7,64.4 293.6,64.5 310.6,64.7 327.6,64.8 344.5,65.0 361.5,65.1 378.5,65.3 395.5,65.4 412.4,65.6 429.4,65.7 446.4,65.9 463.3,66.0 480.3,66.2 497.3,66.3 514.2,66.4 531.2,66.6 548.2,66.7 565.2,66.8 582.1,66.9 599.1,67.1 616.1,67.2 633.0,67.3 650.0,67.4"/>
+<text x="660" y="68.43201028963074" text-anchor="start" font-size="16" font-weight="700" fill="#6f6d68">馬可夫</text>
+<polyline fill="none" stroke="#eb6834" stroke-width="4" opacity="1" points="90.0,62.0 107.0,62.0 123.9,62.0 140.9,62.0 157.9,65.7 174.8,68.9 191.8,71.6 208.8,74.0 225.8,76.2 242.7,78.1 259.7,79.9 276.7,81.6 293.6,83.1 310.6,84.5 327.6,85.8 344.5,87.1 361.5,88.2 378.5,89.3 395.5,90.4 412.4,91.4 429.4,92.3 446.4,93.2 463.3,94.1 480.3,95.0 497.3,95.8 514.2,96.5 531.2,97.3 548.2,98.0 565.2,98.7 582.1,99.4 599.1,100.0 616.1,100.6 633.0,101.2 650.0,101.8"/>
+<text x="660" y="106.8403361721007" text-anchor="start" font-size="16" font-weight="700" fill="#eb6834">柴比雪夫</text>
+<polyline fill="none" stroke="#d94040" stroke-width="4" opacity="1" points="90.0,62.8 107.0,63.8 123.9,65.3 140.9,67.1 157.9,69.4 174.8,72.1 191.8,75.2 208.8,78.7 225.8,82.6 242.7,87.0 259.7,91.8 276.7,97.0 293.6,102.7 310.6,108.8 327.6,115.3 344.5,122.4 361.5,129.8 378.5,137.8 395.5,146.2 412.4,155.2 429.4,164.6 446.4,174.5 463.3,184.9 480.3,195.9 497.3,207.4 514.2,219.5 531.2,232.2 548.2,245.4 565.2,259.3 582.1,273.8 599.1,289.0 616.1,304.9 633.0,321.5 650.0,338.8"/>
+<text x="660" y="332.8458896802081" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">Chernoff</text>
+<text x="370" y="434" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">k</text>
+<text x="410" y="462" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">只用平均或變異數，遠處差很多；Chernoff 抓對了下降的速度</text>
+</g>
+</svg>
