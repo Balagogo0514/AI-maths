@@ -93,7 +93,7 @@ Generator 可能只找「欺騙 D 的捷徑」而不生成多樣圖像 → 模�
 
 $$s(x) = \nabla_x \log \frac{e^{-E(x)}}{Z} = \underbrace{-\nabla_x E(x)}_ {\text{可計算}} - \underbrace{\nabla_x \log Z}_ {= 0,\ Z\text{ 不依賴 }x}$$
 
-**Hyvärinen（2005）Score Matching**：用 Fisher 散度訓練，完全不需要 $Z$：
+**Hyvärinen（2005）Score Matching**：用 Fisher 散度訓練，完全不需要 $Z$（關鍵是分部積分，證明見 [變分法](Calculus-of-Variations.md)）：
 
 $$\mathcal{L}_ {\text{SM}} = \mathbb{E}_ {p(x)}\negthinspace\left[\text{tr}(\nabla_x s_\theta(x)) + \tfrac{1}{2}\Vert s_\theta(x)\Vert^2\right]$$
 

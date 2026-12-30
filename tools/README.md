@@ -190,6 +190,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/causal.py` 重算 [因果推論](../docs/Causal-Inference.md) 的數字：腎結石的調整、選擇偏差、三種形狀、七種調整方法、工具變數、斷點、前門公式、捷徑學習。只需要 numpy，約 1 秒；不符時以非 0 結束。
 
+`python3 tools/basics/variations.py` 重算 [變分法](../docs/Calculus-of-Variations.md) 的數字：四種滑梯的時間、作用量、肥皂膜、去雜訊、控制、Ritz 法、分數匹配。只需要 numpy，約 1 秒；不符時以非 0 結束。
+
 `python3 tools/basics/sampling.py` 重算 [抽樣與變分推論](../docs/Sampling-Variational.md) 標「已驗證」的敘述：蒙地卡羅誤差、重要性抽樣、Metropolis 步伐、R-hat、Gibbs、Langevin 偏差、HMC、平均場、ELBO、EM、梯度雜訊、投機解碼。需要 numpy、scipy，約 4 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。
 
 `python3 tools/basics/learning.py` 重算 [學習理論](../docs/Learning-Theory.md) 標「已驗證」的敘述：Hoeffding、挑選的代價、直線的分法數、Rademacher、偏差與變異、交叉驗證、隨機標籤、雙重下降、良性過擬合、最短解與最大間隔、分布改變。需要 numpy、scipy，約 6 秒；數字不符以非 0 結束；加 `--json 檔名` 會輸出畫圖用的數據。

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 446" width="820" height="446" font-family="system-ui,sans-serif">
+<rect width="820" height="446" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="422.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">彈簧的作用量：不一定是最小</text>
+<rect x="75" y="86" width="300" height="250" fill="white" stroke="#d0d0d0"/>
+<line x1="225.0" y1="86.0" x2="225.0" y2="336.0" stroke="#999" stroke-width="1"/>
+<line x1="75.0" y1="286.0" x2="375.0" y2="286.0" stroke="#999" stroke-width="1"/>
+<text x="67" y="341.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">-0.2</text>
+<line x1="75.0" y1="336.0" x2="375.0" y2="336.0" stroke="#eee" stroke-width="1"/>
+<text x="67" y="291.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0</text>
+<line x1="75.0" y1="286.0" x2="375.0" y2="286.0" stroke="#eee" stroke-width="1"/>
+<text x="67" y="241.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0.2</text>
+<line x1="75.0" y1="236.0" x2="375.0" y2="236.0" stroke="#eee" stroke-width="1"/>
+<text x="67" y="190.99999999999997" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0.4</text>
+<line x1="75.0" y1="186.0" x2="375.0" y2="186.0" stroke="#eee" stroke-width="1"/>
+<text x="67" y="141.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0.6</text>
+<line x1="75.0" y1="136.0" x2="375.0" y2="136.0" stroke="#eee" stroke-width="1"/>
+<text x="67" y="91.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0.8</text>
+<line x1="75.0" y1="86.0" x2="375.0" y2="86.0" stroke="#eee" stroke-width="1"/>
+<text x="75.0" y="358" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">-1</text>
+<text x="150.0" y="358" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">-0.5</text>
+<text x="225.0" y="358" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="300.0" y="358" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0.5</text>
+<text x="375.0" y="358" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<polyline fill="none" stroke="#2a78d6" stroke-width="4" opacity="1" points="75.0,102.6 82.5,120.5 90.0,137.4 97.5,153.5 105.0,168.6 112.5,182.8 120.0,196.1 127.5,208.5 135.0,220.0 142.5,230.5 150.0,240.1 157.5,248.9 165.0,256.7 172.5,263.5 180.0,269.5 187.5,274.5 195.0,278.7 202.5,281.9 210.0,284.2 217.5,285.5 225.0,286.0 232.5,285.5 240.0,284.2 247.5,281.9 255.0,278.7 262.5,274.5 270.0,269.5 277.5,263.5 285.0,256.7 292.5,248.9 300.0,240.1 307.5,230.5 315.0,220.0 322.5,208.5 330.0,196.1 337.5,182.8 345.0,168.6 352.5,153.5 360.0,137.4 367.5,120.5 375.0,102.6"/>
+<circle cx="225.0" cy="286.0" r="8" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="225" y="72" text-anchor="middle" font-size="16" font-weight="700" fill="#2a78d6">時間 2：真實運動最小</text>
+<text x="225" y="382" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">捏的幅度；縱軸是作用量的變化</text>
+<rect x="480" y="86" width="300" height="250" fill="white" stroke="#d0d0d0"/>
+<line x1="630.0" y1="86.0" x2="630.0" y2="336.0" stroke="#999" stroke-width="1"/>
+<line x1="480.0" y1="211.0" x2="780.0" y2="211.0" stroke="#999" stroke-width="1"/>
+<text x="472" y="341.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">-0.5</text>
+<line x1="480.0" y1="336.0" x2="780.0" y2="336.0" stroke="#eee" stroke-width="1"/>
+<text x="472" y="291.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">-0.3</text>
+<line x1="480.0" y1="286.0" x2="780.0" y2="286.0" stroke="#eee" stroke-width="1"/>
+<text x="472" y="241.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">-0.1</text>
+<line x1="480.0" y1="236.0" x2="780.0" y2="236.0" stroke="#eee" stroke-width="1"/>
+<text x="472" y="191.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0.1</text>
+<line x1="480.0" y1="186.0" x2="780.0" y2="186.0" stroke="#eee" stroke-width="1"/>
+<text x="472" y="141.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0.3</text>
+<line x1="480.0" y1="136.0" x2="780.0" y2="136.0" stroke="#eee" stroke-width="1"/>
+<text x="472" y="91.0" text-anchor="end" font-size="13" font-weight="400" fill="#6f6d68">0.5</text>
+<line x1="480.0" y1="86.0" x2="780.0" y2="86.0" stroke="#eee" stroke-width="1"/>
+<text x="480.0" y="358" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">-1</text>
+<text x="555.0" y="358" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">-0.5</text>
+<text x="630.0" y="358" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0</text>
+<text x="705.0" y="358" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">0.5</text>
+<text x="780.0" y="358" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1</text>
+<polyline fill="none" stroke="#d94040" stroke-width="4" opacity="1" points="480.0,306.8 487.5,297.4 495.0,288.6 502.5,280.2 510.0,272.3 517.5,264.9 525.0,257.9 532.5,251.5 540.0,245.5 547.5,240.0 555.0,234.9 562.5,230.4 570.0,226.3 577.5,222.7 585.0,219.6 592.5,217.0 600.0,214.8 607.5,213.2 615.0,212.0 622.5,211.2 630.0,211.0 637.5,211.2 645.0,212.0 652.5,213.2 660.0,214.8 667.5,217.0 675.0,219.6 682.5,222.7 690.0,226.3 697.5,230.4 705.0,234.9 712.5,240.0 720.0,245.5 727.5,251.5 735.0,257.9 742.5,264.9 750.0,272.3 757.5,280.2 765.0,288.6 772.5,297.4 780.0,306.8"/>
+<circle cx="630.0" cy="211.0" r="8" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="630" y="72" text-anchor="middle" font-size="16" font-weight="700" fill="#d94040">時間 4：捏一下反而更小</text>
+<text x="630" y="382" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">捏的幅度；縱軸是作用量的變化</text>
+<text x="410" y="410" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">兩邊在黑點都是平的，但只有左邊是最小（這裡只捏一種形狀）</text>
+</g>
+</svg>
