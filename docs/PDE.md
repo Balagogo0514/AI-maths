@@ -88,7 +88,7 @@ $$u(x,t) = \frac{1}{\sqrt{4\pi\alpha t}} \int_{-\infty}^{\infty} f(\xi)\thinspac
 
 $$\frac{\partial^2 u}{\partial t^2} = c^2 \nabla^2 u$$
 
-$c$：波速。描述弦振動、聲波、電磁波的傳播。
+$c$：波速。描述弦振動、聲波、電磁波的傳播（怎麼由 Maxwell 方程推出光，見 [向量微積分 §7.4](Vector-Calculus.md#74-光就這樣跑出來)）。
 
 **d'Alembert 解**（一維）：
 

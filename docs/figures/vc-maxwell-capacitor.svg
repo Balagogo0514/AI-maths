@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 408" width="820" height="408" font-family="system-ui,sans-serif">
+<rect width="820" height="408" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="384.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">充電中的電容器：同一圈，兩個面，答案必須一樣</text>
+<rect x="30.0" y="58.0" width="365.0" height="250.0" fill="#ffffff" fill-opacity="1" rx="4" stroke="#ddd" stroke-width="1.5"/>
+<text x="212" y="84" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">平的面：切過導線</text>
+<ellipse cx="125" cy="190" rx="20" ry="74" fill="#2a78d6" fill-opacity=".22"/>
+<line x1="44.0" y1="190.0" x2="240.0" y2="190.0" stroke="#eb6834" stroke-width="7"/>
+<line x1="292.0" y1="190.0" x2="382.0" y2="190.0" stroke="#eb6834" stroke-width="7"/>
+<path d="M92.0 190.0L72.0 201.0L72.0 179.0Z" fill="#eb6834"/>
+<line x1="240.0" y1="130.0" x2="240.0" y2="250.0" stroke="#d94040" stroke-width="7"/>
+<line x1="292.0" y1="130.0" x2="292.0" y2="250.0" stroke="#6f6d68" stroke-width="7"/>
+<line x1="247.0" y1="148.0" x2="275.0" y2="148.0" stroke="#d94040" stroke-width="2.6"/>
+<path d="M285.0 148.0L275.0 153.5L275.0 142.5Z" fill="#d94040"/>
+<line x1="247.0" y1="176.0" x2="275.0" y2="176.0" stroke="#d94040" stroke-width="2.6"/>
+<path d="M285.0 176.0L275.0 181.5L275.0 170.5Z" fill="#d94040"/>
+<line x1="247.0" y1="204.0" x2="275.0" y2="204.0" stroke="#d94040" stroke-width="2.6"/>
+<path d="M285.0 204.0L275.0 209.5L275.0 198.5Z" fill="#d94040"/>
+<line x1="247.0" y1="232.0" x2="275.0" y2="232.0" stroke="#d94040" stroke-width="2.6"/>
+<path d="M285.0 232.0L275.0 237.5L275.0 226.5Z" fill="#d94040"/>
+<path d="M145.0 190.0L144.9 196.4L144.7 202.8L144.3 209.2L143.8 215.3L143.1 221.3L142.3 227.0L141.4 232.4L140.3 237.6L139.1 242.3L137.9 246.7L136.5 250.6L135.0 254.1L133.5 257.1L131.8 259.5L130.2 261.5L128.5 262.9L126.7 263.7L125.0 264.0L123.3 263.7L121.5 262.9L119.8 261.5L118.2 259.5L116.5 257.1L115.0 254.1L113.5 250.6L112.1 246.7L110.9 242.3L109.7 237.6L108.6 232.4L107.7 227.0L106.9 221.3L106.2 215.3L105.7 209.2L105.3 202.8L105.1 196.4L105.0 190.0L105.1 183.6L105.3 177.2L105.7 170.8L106.2 164.7L106.9 158.7L107.7 153.0L108.6 147.6L109.7 142.4L110.9 137.7L112.1 133.3L113.5 129.4L115.0 125.9L116.5 122.9L118.2 120.5L119.8 118.5L121.5 117.1L123.3 116.3L125.0 116.0L126.7 116.3L128.5 117.1L130.2 118.5L131.8 120.5L133.5 122.9L135.0 125.9L136.5 129.4L137.9 133.3L139.1 137.7L140.3 142.4L141.4 147.6L142.3 153.0L143.1 158.7L143.8 164.7L144.3 170.8L144.7 177.2L144.9 183.6L145.0 190.0" fill="none" stroke="#2a78d6" stroke-width="4" stroke-linejoin="round" />
+<text x="70" y="224" text-anchor="middle" font-size="15" font-weight="700" fill="#eb6834">電流</text>
+<text x="266" y="276" text-anchor="middle" font-size="15" font-weight="700" fill="#d94040">電場增強中</text>
+<text x="125" y="290" text-anchor="middle" font-size="15" font-weight="700" fill="#2a78d6">同一圈</text>
+<rect x="425.0" y="58.0" width="365.0" height="250.0" fill="#ffffff" fill-opacity="1" rx="4" stroke="#ddd" stroke-width="1.5"/>
+<text x="607" y="84" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">鼓起的面：穿過極板之間</text>
+<path d="M520 116L637 116Q661 116 661 140L661 240Q661 264 637 264L520 264Z" fill="#2a78d6" fill-opacity=".18" stroke="#2a78d6" stroke-width="1.5" stroke-dasharray="6 5"/>
+<line x1="439.0" y1="190.0" x2="635.0" y2="190.0" stroke="#eb6834" stroke-width="7"/>
+<line x1="687.0" y1="190.0" x2="777.0" y2="190.0" stroke="#eb6834" stroke-width="7"/>
+<path d="M487.0 190.0L467.0 201.0L467.0 179.0Z" fill="#eb6834"/>
+<line x1="635.0" y1="130.0" x2="635.0" y2="250.0" stroke="#d94040" stroke-width="7"/>
+<line x1="687.0" y1="130.0" x2="687.0" y2="250.0" stroke="#6f6d68" stroke-width="7"/>
+<line x1="642.0" y1="148.0" x2="670.0" y2="148.0" stroke="#d94040" stroke-width="2.6"/>
+<path d="M680.0 148.0L670.0 153.5L670.0 142.5Z" fill="#d94040"/>
+<line x1="642.0" y1="176.0" x2="670.0" y2="176.0" stroke="#d94040" stroke-width="2.6"/>
+<path d="M680.0 176.0L670.0 181.5L670.0 170.5Z" fill="#d94040"/>
+<line x1="642.0" y1="204.0" x2="670.0" y2="204.0" stroke="#d94040" stroke-width="2.6"/>
+<path d="M680.0 204.0L670.0 209.5L670.0 198.5Z" fill="#d94040"/>
+<line x1="642.0" y1="232.0" x2="670.0" y2="232.0" stroke="#d94040" stroke-width="2.6"/>
+<path d="M680.0 232.0L670.0 237.5L670.0 226.5Z" fill="#d94040"/>
+<path d="M540.0 190.0L539.9 196.4L539.7 202.8L539.3 209.2L538.8 215.3L538.1 221.3L537.3 227.0L536.4 232.4L535.3 237.6L534.1 242.3L532.9 246.7L531.5 250.6L530.0 254.1L528.5 257.1L526.8 259.5L525.2 261.5L523.5 262.9L521.7 263.7L520.0 264.0L518.3 263.7L516.5 262.9L514.8 261.5L513.2 259.5L511.5 257.1L510.0 254.1L508.5 250.6L507.1 246.7L505.9 242.3L504.7 237.6L503.6 232.4L502.7 227.0L501.9 221.3L501.2 215.3L500.7 209.2L500.3 202.8L500.1 196.4L500.0 190.0L500.1 183.6L500.3 177.2L500.7 170.8L501.2 164.7L501.9 158.7L502.7 153.0L503.6 147.6L504.7 142.4L505.9 137.7L507.1 133.3L508.5 129.4L510.0 125.9L511.5 122.9L513.2 120.5L514.8 118.5L516.5 117.1L518.3 116.3L520.0 116.0L521.7 116.3L523.5 117.1L525.2 118.5L526.8 120.5L528.5 122.9L530.0 125.9L531.5 129.4L532.9 133.3L534.1 137.7L535.3 142.4L536.4 147.6L537.3 153.0L538.1 158.7L538.8 164.7L539.3 170.8L539.7 177.2L539.9 183.6L540.0 190.0" fill="none" stroke="#2a78d6" stroke-width="4" stroke-linejoin="round" />
+<text x="465" y="224" text-anchor="middle" font-size="15" font-weight="700" fill="#eb6834">電流</text>
+<text x="661" y="276" text-anchor="middle" font-size="15" font-weight="700" fill="#d94040">電場增強中</text>
+<text x="520" y="290" text-anchor="middle" font-size="15" font-weight="700" fill="#2a78d6">同一圈</text>
+<text x="212" y="336" text-anchor="middle" font-size="17" font-weight="700" fill="#eb6834">穿過的是電流</text>
+<text x="607" y="336" text-anchor="middle" font-size="17" font-weight="700" fill="#d94040">沒有電流，只有變化的電場</text>
+<text x="410" y="372" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">沿這一圈的磁場只有一個值，所以變化的電場也必須算一份</text>
+</g>
+</svg>

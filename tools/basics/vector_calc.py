@@ -102,6 +102,62 @@ if __name__ == "__main__":
         est = ((v @ M.T) * v).sum(-1).mean(1)
         show(f"{d} 維、抽 {q} 次：平均、標準差（正確值）", est.mean(), est.std(), tr)
 
+    # §7 Maxwell 方程
+    inv = lambda P, n: P / (P**2).sum(0) ** ((n + 1) / 2)  # 大小是 1/r^n 的向外場
+
+    def flux(n, c, R_, m=400):
+        """穿出「球心 c、半徑 R_」球面的總量（場源在原點）。"""
+        u, wu = np.polynomial.legendre.leggauss(m)
+        ph = (np.arange(m) + 0.5) * 2 * np.pi / m
+        U, PH = np.meshgrid(u, ph, indexing="ij")
+        N = np.array([np.sqrt(1 - U**2) * np.cos(PH), np.sqrt(1 - U**2) * np.sin(PH), U])
+        P = np.array(c)[:, None, None] + R_ * N
+        return float(((inv(P, n) * N).sum(0) * wu[:, None]).sum() * R_**2 * 2 * np.pi / m)
+
+    show("點電荷 1/r²：球半徑 1、3、偏心但包住、沒包住", flux(2, (0, 0, 0), 1), flux(2, (0, 0, 0), 3), flux(2, (0.5, 0.2, 0), 1), flux(2, (3, 0, 0), 1))
+    show("改成 1/r³：球半徑 1、3", flux(3, (0, 0, 0), 1), flux(3, (0, 0, 0), 3))
+    show("由 μ0、ε0 算出的速度（公尺／秒）", 1 / np.sqrt(1.25663706127e-6 * 8.8541878188e-12))
+    # 平面波 E=(0,cos(x-t),0)、B=(0,0,cos(x-t))，c=1，任取一點
+    E_ = lambda q, t: np.array([0 * q[0], np.cos(q[0] - t), 0 * q[0]])
+    B_ = lambda q, t: np.array([0 * q[0], 0 * q[0], np.cos(q[0] - t)])
+    q0, t0, h = np.array([0.3, -0.7, 1.1]), 0.4, 1e-5
+    dt_ = lambda G: (G(q0, t0 + h) - G(q0, t0 - h)) / (2 * h)
+    show("平面波：div E、div B、curl E＋∂B/∂t、curl B－∂E/∂t 的大小", abs(div(lambda q: E_(q, t0), q0)), abs(div(lambda q: B_(q, t0), q0)), abs(curl3(lambda q: E_(q, t0), q0) + dt_(B_)).max(), abs(curl3(lambda q: B_(q, t0), q0) - dt_(E_)).max())
+
+    # 三維 Yee 格子：B 放面上、E 放邊上，週期邊界，c=1、格距 1
+    fd = lambda a, i: np.roll(a, -1, i) - a
+    bd = lambda a, i: a - np.roll(a, 1, i)
+    rot = lambda G, d: np.array([d(G[2], 1) - d(G[1], 2), d(G[0], 2) - d(G[2], 0), d(G[1], 0) - d(G[0], 1)])
+    dv = lambda G, d: d(G[0], 0) + d(G[1], 1) + d(G[2], 2)
+    n = 24
+    B3 = rot(r.standard_normal((3, n, n, n)), fd)  # 由旋度得到，散度是 0
+    E3 = rot(r.standard_normal((3, n, n, n)), bd)
+    bad3 = r.standard_normal((3, n, n, n))
+    ddt = 0.5
+    for _ in range(400):
+        B3 = B3 - ddt * rot(E3, fd)
+        E3 = E3 + ddt * rot(B3, bd)
+    show("Yee 格子走 400 步：div B、div E 的相對大小", abs(dv(B3, fd)).max() / abs(B3).max(), abs(dv(E3, bd)).max() / abs(E3).max())
+    show("對照：隨機場的散度相對大小", abs(dv(bad3, fd)).max() / abs(bad3).max())
+    # 一維脈衝：走 300 個時間單位後的位置
+    m = 1000
+    xs = np.arange(m)
+    Ey = np.exp(-(((xs - 200) / 15) ** 2))
+    Bz = np.exp(-(((xs + 0.5 + 0.25 - 200) / 15) ** 2))  # 半格、半步
+    for _ in range(600):
+        Bz = Bz - 0.5 * (np.roll(Ey, -1) - Ey)
+        Ey = Ey - 0.5 * (Bz - np.roll(Bz, 1))
+    show("脈衝走 300 個時間單位：移動的距離", xs[Ey.argmax()] - 200)
+
+    # 隨機「網路」：直接輸出場，或先輸出 A 再取旋度
+    K_, c_, b_ = r.standard_normal((40, 3)), r.standard_normal((40, 3)), r.uniform(0, 6, 40)
+    raw = lambda q: np.cos(K_ @ q + b_) @ c_
+    safe = lambda q: np.cos(K_ @ q + b_) @ np.cross(K_, c_)  # A = Σ c sin(k·x+b) 的旋度
+    pts = r.standard_normal((200, 3))
+    rms = lambda G: float(np.sqrt(np.mean([div(G, q) ** 2 for q in pts])))
+    show("隨機函數的散度（均方根）：直接輸出", rms(raw))
+    show("隨機函數的散度（均方根）：先輸出 A 再取旋度", rms(safe))
+
     # 筆記寫的數字：名稱 → (數字, 容許誤差)
     note = {
         "上升最快的角度、速率；梯度的角度、長度": ([80.54, 12.17, 80.54, 12.17], 0.01),
@@ -122,6 +178,15 @@ if __name__ == "__main__":
         "200 維、抽 1 次：平均、標準差（正確值）": ([201, 14, 201], 0.6),
         "200 維、抽 10 次：平均、標準差（正確值）": ([201, 4.5, 201], 0.6),
         "200 維、抽 100 次：平均、標準差（正確值）": ([201, 1.4, 201], 0.6),
+        "點電荷 1/r²：球半徑 1、3、偏心但包住、沒包住": ([12.566, 12.566, 12.566, 0], 0.001),
+        "改成 1/r³：球半徑 1、3": ([12.57, 4.19], 0.005),
+        "由 μ0、ε0 算出的速度（公尺／秒）": ([299792458], 1),
+        "平面波：div E、div B、curl E＋∂B/∂t、curl B－∂E/∂t 的大小": ([0, 0, 0, 0], 1e-9),
+        "Yee 格子走 400 步：div B、div E 的相對大小": ([0, 0], 1e-13),
+        "對照：隨機場的散度相對大小": ([2.4], 0.05),
+        "脈衝走 300 個時間單位：移動的距離": ([300], 0.5),
+        "隨機函數的散度（均方根）：直接輸出": ([4.8], 0.05),
+        "隨機函數的散度（均方根）：先輸出 A 再取旋度": ([0], 1e-9),
     }
     bad = [q for q, (v, tol) in note.items() if any(abs(a - b) > tol for a, b in zip(GOT[q], v))]
     print("與筆記不符：" + "、".join(bad) if bad else f"{len(note)} 項全部與筆記相符")

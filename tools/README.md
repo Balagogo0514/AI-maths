@@ -130,7 +130,7 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/crypto/ecc.py`、`groups.py`、`cycles.py`、`factoring.py`（同一資料夾，共用 `lib.py`）分別重算 [橢圓曲線密碼學](../docs/Elliptic-Curve-Cryptography.md)、[群論與密碼學](../docs/Group-Theory-Cryptography.md)、[判圈演算法](../docs/Cycle-Detection.md)、[整數分解演算法](../docs/Factoring-Algorithms.md) 的數字，全是小規模的例子。各約 2 到 20 秒；`groups.py` 需要 numpy，其餘只用標準庫。隨機實驗換一批樣本重做，組數比筆記少，只看是否相近；耗時沒有收。
 
-`python3 tools/basics/vector_calc.py` 重算 [向量微積分](../docs/Vector-Calculus.md) 的數字：最陡方向、散度與旋度、兩個積分定理、有洞的反例、Helmholtz 分解、對抗更新、跡的隨機估計。只需要 numpy，約 1 秒；不符時以非 0 結束。
+`python3 tools/basics/vector_calc.py` 重算 [向量微積分](../docs/Vector-Calculus.md) 的數字：最陡方向、散度與旋度、兩個積分定理、有洞的反例、Helmholtz 分解、Maxwell 方程（點電荷、電磁波、Yee 格子）、對抗更新、跡的隨機估計。只需要 numpy，約 1 秒；不符時以非 0 結束。
 
 `python3 tools/basics/pde_basic.py` 重算 [偏微分方程 §1.3、§4.5](../docs/PDE.md#13-laplacian-算子) 的數字：二階導數是鄰居平均減自己、熱方程實際倒推一次。只需要 numpy，約 1 秒；不符時以非 0 結束。
 
