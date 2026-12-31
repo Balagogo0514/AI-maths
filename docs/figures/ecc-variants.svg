@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 540" width="820" height="540" font-family="system-ui,sans-serif">
+<rect width="820" height="540" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="516.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">橢圓曲線密碼的三類變形</text>
+<rect x="250.0" y="54.0" width="320.0" height="46.0" fill="#0b0b0b" fill-opacity="0.08" rx="8"/>
+<text x="410" y="83" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">已知 P 和 dP，求不出 d</text>
+<line x1="410.0" y1="100.0" x2="160.9" y2="134.5" stroke="#2a78d6" stroke-width="2.6"/>
+<path d="M150.0 136.0L160.1 128.5L161.7 140.5Z" fill="#2a78d6"/>
+<rect x="30.0" y="138.0" width="240.0" height="44.0" fill="#2a78d6" fill-opacity="0.16" rx="8"/>
+<text x="150" y="166" text-anchor="middle" font-size="19" font-weight="700" fill="#2a78d6">換用途</text>
+<rect x="44.0" y="194.0" width="212.0" height="40.0" fill="#2a78d6" fill-opacity="0.08" rx="6" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="150" y="220" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">ECDH：換金鑰</text>
+<rect x="44.0" y="242.0" width="212.0" height="40.0" fill="#2a78d6" fill-opacity="0.08" rx="6" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="150" y="268" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">ECIES：加密</text>
+<rect x="44.0" y="290.0" width="212.0" height="40.0" fill="#2a78d6" fill-opacity="0.08" rx="6" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="150" y="316" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">ECDSA：簽章</text>
+<rect x="44.0" y="338.0" width="212.0" height="40.0" fill="#2a78d6" fill-opacity="0.08" rx="6" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="150" y="364" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">EdDSA：簽章</text>
+<rect x="44.0" y="386.0" width="212.0" height="40.0" fill="#2a78d6" fill-opacity="0.08" rx="6" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="150" y="412" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">Schnorr：簽章</text>
+<line x1="410.0" y1="100.0" x2="410.0" y2="125.0" stroke="#1baf7a" stroke-width="2.6"/>
+<path d="M410.0 136.0L403.9 125.0L416.1 125.0Z" fill="#1baf7a"/>
+<rect x="290.0" y="138.0" width="240.0" height="44.0" fill="#1baf7a" fill-opacity="0.16" rx="8"/>
+<text x="410" y="166" text-anchor="middle" font-size="19" font-weight="700" fill="#1baf7a">換寫法</text>
+<rect x="304.0" y="194.0" width="212.0" height="40.0" fill="#1baf7a" fill-opacity="0.08" rx="6" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="410" y="220" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">Weierstrass</text>
+<rect x="304.0" y="242.0" width="212.0" height="40.0" fill="#1baf7a" fill-opacity="0.08" rx="6" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="410" y="268" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">Koblitz 型</text>
+<rect x="304.0" y="290.0" width="212.0" height="40.0" fill="#1baf7a" fill-opacity="0.08" rx="6" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="410" y="316" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">Montgomery</text>
+<rect x="304.0" y="338.0" width="212.0" height="40.0" fill="#1baf7a" fill-opacity="0.08" rx="6" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="410" y="364" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">扭曲 Edwards</text>
+<line x1="410.0" y1="100.0" x2="659.1" y2="134.5" stroke="#7c56c8" stroke-width="2.6"/>
+<path d="M670.0 136.0L658.3 140.5L659.9 128.5Z" fill="#7c56c8"/>
+<rect x="550.0" y="138.0" width="240.0" height="44.0" fill="#7c56c8" fill-opacity="0.16" rx="8"/>
+<text x="670" y="166" text-anchor="middle" font-size="19" font-weight="700" fill="#7c56c8">換結構</text>
+<rect x="564.0" y="194.0" width="212.0" height="40.0" fill="#7c56c8" fill-opacity="0.08" rx="6" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="670" y="220" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">配對曲線</text>
+<rect x="564.0" y="242.0" width="212.0" height="40.0" fill="#7c56c8" fill-opacity="0.08" rx="6" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="670" y="268" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">超橢圓曲線</text>
+<rect x="564.0" y="290.0" width="212.0" height="40.0" fill="#eb6834" fill-opacity="0.08" rx="6" stroke="#eb6834" stroke-width="1.5"/>
+<text x="670" y="316" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">同源密碼</text>
+<text x="670" y="358" text-anchor="middle" font-size="14" font-weight="400" fill="#eb6834">同源的難題不同，</text>
+<text x="670" y="378" text-anchor="middle" font-size="14" font-weight="400" fill="#eb6834">目標是抗量子</text>
+<text x="410" y="476" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">除了同源密碼，其餘都會被 Shor 演算法破解</text>
+<text x="410" y="504" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">換寫法只影響速度與安全實作，不會變得抗量子</text>
+</g>
+</svg>

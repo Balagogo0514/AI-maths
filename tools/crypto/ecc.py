@@ -140,6 +140,155 @@ true("簽章通過、換訊息被拒", verify(b"one", (r, s1), A) and not verify
 kk = (H(b"one") - H(b"two")) * pow(s1 - s2, -1, N) % N
 check("同一個 nonce：還原的私鑰與真的相差", (s1 * kk - H(b"one")) * pow(r, -1, N) % N - a, 0)
 
+# §5.1 變形總覽：同一條曲線的三種寫法（模 101）
+p = 101
+ed_add = lambda P, Q: ((P[0] * Q[1] + P[1] * Q[0]) * pow(1 - 3 * P[0] * Q[0] * P[1] * Q[1], -1, p) % p,
+                       (P[1] * Q[1] - P[0] * Q[0]) * pow(1 + 3 * P[0] * Q[0] * P[1] * Q[1], -1, p) % p)
+Ed = [(x, y) for x in range(p) for y in range(p) if (x * x + y * y - 1 + 3 * x * x * y * y) % p == 0]
+third = pow(3, -1, p)
+W = Curve(p, 2 * third % p, 7 * pow(27, -1, p) % p)      # y² = x³ + 2x/3 + 7/27
+
+
+def to_mont(P):
+    x, y = P
+    if x == 0:
+        return None if y == 1 else (0, 0)
+    u = (1 + y) * pow(1 - y, -1, p) % p
+    return u, u * pow(x, -1, p) % p
+
+
+to_w = lambda P: (lambda m: m and ((m[0] - third) % p, m[1]))(to_mont(P))
+true("Edwards 點都落在 Montgomery 曲線 v² = u³ - u² + u", all((v * v - u**3 + u * u - u) % p == 0 for u, v in filter(None, map(to_mont, Ed))))
+check("模 101：Edwards、Weierstrass 的點數", [len(Ed), len(W.points())], [120, 120])
+true("對應是一對一，而且保持加法（全部點對）", set(map(to_w, Ed)) == set(W.points())
+     and all(to_w(ed_add(P, Q)) == W.mul(to_w(P), to_w(Q)) for P, Q in product(Ed, Ed)))
+
+
+def ladder(k, u, p, A):
+    """Montgomery 梯子：只用 u 座標算 kP 的 u 座標；無窮遠點回傳 None。"""
+    a, b, c, d = 1, 0, u, 1
+    for bit in bin(k)[2:]:
+        if bit == "1":
+            a, b, c, d = c, d, a, b
+        c, d = (a * c - b * d)**2 % p, u * (a * d - b * c)**2 % p
+        a, b = (a * a - b * b)**2 % p, 4 * a * b * (a * a + A * a * b + b * b) % p
+        if bit == "1":
+            a, b, c, d = c, d, a, b
+    return a * pow(b, -1, p) % p if b else None
+
+
+ok = True
+for P in Ed:
+    m, R = to_mont(P), (0, 1)
+    if m is None or m[0] == 0:
+        continue
+    for k in range(1, 40):
+        R = ed_add(R, P)
+        r = to_mont(R)
+        ok &= ladder(k, m[0], p, -1) == (r and r[0])
+true("只用 u 座標的梯子與完整加法一致", ok)
+q25519 = 2**255 - 19
+a, b = rng.randrange(2**254, 2**255) & -8, rng.randrange(2**254, 2**255) & -8
+X = lambda k, u: ladder(k, u, q25519, 486662)
+true("Curve25519：只傳 u 座標，兩邊算出同一個祕密", X(a, X(b, 9)) == X(b, X(a, 9)))
+y = 4 * pow(5, -1, q25519) % q25519
+check("Ed25519 基點 y = 4/5 換算成 u", (1 + y) * pow(1 - y, -1, q25519) % q25519, 9)
+
+# 點 (0,0) 的階是 2，所以 Montgomery 曲線的點數是偶數；實際上都是 4 的倍數
+p = 1009
+sq = [0] * p
+for v in range(p):
+    sq[v * v % p] += 1
+cnt = [1 + sum(sq[(x**3 + A * x * x + x) % p] for x in range(p)) for A in range(3, 60)]
+check("模 1009 的 57 條 Montgomery 曲線：點數不是 4 的倍數的有幾條", [len(cnt), sum(c % 4 != 0 for c in cnt)], [57, 0])
+n256 = 0xFFFFFFFF00000000FFFFFFFFFFFFFFFFBCE6FAADA7179E84F3B9CAC2FC632551
+nist = Curve(2**256 - 2**224 + 2**192 + 2**96 - 1, -3, 0, (0x6B17D1F2E12C4247F8BCE6E563A440F277037D812DEB33A0F4A13945D898C296,
+                                                           0x4FE342E2FE1A7F9B8EE7EB4A7C0F9E162BCE33576B315ECECBB6406837BF51F5))
+true("P-256 的階是質數（奇數），所以不能寫成 Montgomery 形式", is_prime(n256) and nist.pow(nist.g, n256) is None)
+
+# Koblitz 型的捷徑：λG = (βx, y)
+beta = next(v for v in (pow(c, (P256 - 1) // 3, P256) for c in range(2, 20)) if v != 1)
+lam = next(v for v in (pow(c, (N - 1) // 3, N) for c in range(2, 20)) if v != 1)
+true("secp256k1：λG 只要把 x 乘上 β", kG(lam) in [(b_ * K.g[0] % P256, K.g[1]) for b_ in (beta, beta * beta % P256)])
+
+
+# ECIES：ECDH 得到金鑰，再做對稱加密（雜湊當金鑰流，只示範流程）
+def ecies_key(P):
+    return hashlib.sha256(P[0].to_bytes(32, "big")).digest()
+
+
+def seal(m, Q):
+    r = rng.randrange(1, N)
+    key = ecies_key(K.pow(Q, r))
+    c = bytes(u ^ v for u, v in zip(m, hashlib.sha256(key + b"enc").digest()))
+    return kG(r), c, hashlib.sha256(key + b"mac" + c).digest()
+
+
+def unseal(box, d):
+    R, c, tag = box
+    key = ecies_key(K.pow(R, d))
+    if hashlib.sha256(key + b"mac" + c).digest() != tag:
+        return None
+    return bytes(u ^ v for u, v in zip(c, hashlib.sha256(key + b"enc").digest()))
+
+
+d = rng.randrange(1, N)
+box = seal(b"hello", kG(d))
+true("ECIES：私鑰解得開、改過的密文與別把私鑰都被拒", unseal(box, d) == b"hello" and unseal((box[0], b"x" + box[1][1:], box[2]), d) is None and unseal(box, d + 1) is None)
+
+# 配對：y² = x³ + x 模 p（p 除以 4 餘 3），點數 p+1；扭曲映射 (x, y) -> (-x, iy)
+r = 1009
+p = next(h * r - 1 for h in range(4, 4000, 4) if is_prime(h * r - 1))
+S1 = Curve(p, 1, 0)
+f2 = lambda a, b: ((a[0] * b[0] - a[1] * b[1]) % p, (a[0] * b[1] + a[1] * b[0]) % p)
+
+
+def f2pow(a, k):
+    out = (1, 0)
+    while k:
+        if k & 1:
+            out = f2(out, a)
+        a, k = f2(a, a), k >> 1
+    return out
+
+
+def pair(P, Q):
+    """Tate 配對；垂直線的值在 F_p 裡，最後的次方會消掉，所以略過。"""
+    if P is None or Q is None:
+        return 1, 0
+    f, T = (1, 0), P
+
+    def line(A, B):
+        if A is None or B is None or (A[0] == B[0] and (A[1] + B[1]) % p == 0):
+            return 1, 0
+        t = (3 * A[0]**2 + 1) * pow(2 * A[1], -1, p) if A == B else (B[1] - A[1]) * pow(B[0] - A[0], -1, p)
+        return (-A[1] - t * (-Q[0] - A[0])) % p, Q[1]
+    for bit in bin(r)[3:]:
+        f, T = f2(f2(f, f), line(T, T)), S1.mul(T, T)
+        if bit == "1":
+            f, T = f2(f, line(T, P)), S1.mul(T, P)
+    return f2pow(f, (p * p - 1) // r)
+
+
+def sub_point():
+    while True:
+        P = S1.pow(S1.random_point(rng), (p + 1) // r)
+        if P:
+            return P
+
+
+G1 = sub_point()
+e = pair(G1, G1)
+true("配對不是常數 1、階是 1009", e != (1, 0) and f2pow(e, r) == (1, 0))
+true("e(aP, bP) = e(P, P)^(ab)：200 組", all(pair(S1.pow(G1, a), S1.pow(G1, b)) == f2pow(e, a * b) for a, b in [(rng.randrange(1, r), rng.randrange(1, r)) for _ in range(200)]))
+sk, msg = [rng.randrange(1, r) for _ in range(100)], [sub_point() for _ in range(100)]
+agg, right = None, (1, 0)
+for s, h in zip(sk, msg):
+    agg = S1.mul(agg, S1.pow(h, s))
+    right = f2(right, pair(h, S1.pow(G1, s)))
+true("100 個簽章加成一個點，一次驗證通過；換掉一個就失敗", pair(agg, G1) == right and pair(S1.mul(agg, msg[0]), G1) != right)
+check("玩具配對的質數", p, 12107)
+
 # §6 安全強度的算術
 year = 365.25 * 86400
 near("2^128、每秒 10^9／10^12／10^18 次要幾年", [2**128] + [2**128 / v / year for v in (1e9, 1e12, 1e18)], [3.4e38, 1.1e22, 1.1e19, 1.1e13], 0.03)
