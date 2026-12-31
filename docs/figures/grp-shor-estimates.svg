@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 544" width="820" height="544" font-family="system-ui,sans-serif">
+<rect width="820" height="544" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="520.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">分解 RSA-2048 的估計：量子位元數與時間</text>
+<rect x="100.0" y="58.0" width="670.0" height="370.0" fill="#ffffff" fill-opacity="1" rx="4" stroke="#ddd" stroke-width="1.5"/>
+<line x1="142.4" y1="58.0" x2="142.4" y2="428.0" stroke="#e6e6e6" stroke-width="1.4"/>
+<text x="142.40506329113924" y="450" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">1 小時</text>
+<line x1="376.5" y1="58.0" x2="376.5" y2="428.0" stroke="#e6e6e6" stroke-width="1.4"/>
+<text x="376.51684353082936" y="450" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">1 天</text>
+<line x1="519.9" y1="58.0" x2="519.9" y2="428.0" stroke="#e6e6e6" stroke-width="1.4"/>
+<text x="519.8625870269185" y="450" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">1 週</text>
+<line x1="627.1" y1="58.0" x2="627.1" y2="428.0" stroke="#e6e6e6" stroke-width="1.4"/>
+<text x="627.0665247111265" y="450" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">1 個月</text>
+<line x1="759.1" y1="58.0" x2="759.1" y2="428.0" stroke="#e6e6e6" stroke-width="1.4"/>
+<text x="759.0567368015166" y="450" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">半年</text>
+<line x1="100.0" y1="428.0" x2="770.0" y2="428.0" stroke="#e6e6e6" stroke-width="1.4"/>
+<text x="92" y="433.0" text-anchor="end" font-size="14" font-weight="400" fill="#0b0b0b">1 萬</text>
+<line x1="100.0" y1="325.2" x2="770.0" y2="325.2" stroke="#e6e6e6" stroke-width="1.4"/>
+<text x="92" y="330.22222222222223" text-anchor="end" font-size="14" font-weight="400" fill="#0b0b0b">10 萬</text>
+<line x1="100.0" y1="222.4" x2="770.0" y2="222.4" stroke="#e6e6e6" stroke-width="1.4"/>
+<text x="92" y="227.44444444444443" text-anchor="end" font-size="14" font-weight="400" fill="#0b0b0b">100 萬</text>
+<line x1="100.0" y1="119.7" x2="770.0" y2="119.7" stroke="#e6e6e6" stroke-width="1.4"/>
+<text x="92" y="124.66666666666669" text-anchor="end" font-size="14" font-weight="400" fill="#0b0b0b">1000 萬</text>
+<path d="M248.1 59.7L765.3 373.1" fill="none" stroke="#6f6d68" stroke-width="2.5" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<text x="616.051248598438" y="230.68308018937603" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">虛線：位元 × 時間不變</text>
+<circle cx="295.6" cy="88.7" r="9" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="317.58741551508916" y="74.7274726678686" text-anchor="start" font-size="15" font-weight="700" fill="#eb6834">2019</text>
+<text x="317.58741551508916" y="93.7274726678686" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">2000 萬，8 小時</text>
+<circle cx="519.9" cy="222.4" r="9" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="535.8625870269185" y="198.44444444444443" text-anchor="start" font-size="15" font-weight="700" fill="#eb6834">2025</text>
+<text x="535.8625870269185" y="217.44444444444443" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">100 萬，1 週</text>
+<circle cx="627.1" cy="325.2" r="9" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="613.0665247111265" y="329.22222222222223" text-anchor="end" font-size="15" font-weight="700" fill="#2a78d6">2026-02</text>
+<text x="613.0665247111265" y="348.22222222222223" text-anchor="end" font-size="14" font-weight="400" fill="#0b0b0b">10 萬，1 個月</text>
+<circle cx="713.5" cy="324.3" r="9" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<text x="717.5135680772556" y="288.3383156800251" text-anchor="middle" font-size="15" font-weight="700" fill="#1baf7a">2026-03 原子</text>
+<text x="717.5135680772556" y="307.3383156800251" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">10 萬，97 天</text>
+<circle cx="460.8" cy="391.6" r="9" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="474.8061762419822" y="391.6193489281188" text-anchor="start" font-size="15" font-weight="700" fill="#d94040">2026-10 貓態</text>
+<text x="474.8061762419822" y="410.6193489281188" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">2.3 萬，3 天</text>
+<circle cx="158.8" cy="244.4" r="9" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="168.84296423174627" y="276.43465339173747" text-anchor="start" font-size="15" font-weight="700" fill="#d94040">2026-10 貓態（快）</text>
+<text x="168.84296423174627" y="295.43465339173747" text-anchor="start" font-size="14" font-weight="400" fill="#0b0b0b">61 萬，1.25 小時</text>
+<text x="410" y="482" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">往左下才是真的變省；沿著虛線移動，只是用時間換位元</text>
+<text x="410" y="508" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">紅點假設硬體完全沒有位元翻轉錯誤，不能和其他點直接比</text>
+</g>
+</svg>
