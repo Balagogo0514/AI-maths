@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 546" width="820" height="546" font-family="system-ui,sans-serif">
+<rect width="820" height="546" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="522.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">RSA 的興起與交棒</text>
+<line x1="200.0" y1="68.0" x2="200.0" y2="473.0" stroke="#cbd5e1" stroke-width="4"/>
+<circle cx="200.0" cy="68.0" r="9" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<text x="178" y="74" text-anchor="end" font-size="18" font-weight="700" fill="#6f6d68">1973</text>
+<text x="226" y="74" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">Cocks 先想出來，但被列為機密</text>
+<circle cx="200.0" cy="113.0" r="9" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5" opacity="1"/>
+<text x="178" y="119" text-anchor="end" font-size="18" font-weight="700" fill="#2a78d6">1976</text>
+<text x="226" y="119" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">Diffie–Hellman 提出公鑰的想法</text>
+<circle cx="200.0" cy="158.0" r="9" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="178" y="164" text-anchor="end" font-size="18" font-weight="700" fill="#d94040">1977</text>
+<text x="226" y="164" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">RSA 公開：能加密，也能簽章</text>
+<circle cx="200.0" cy="203.0" r="9" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<text x="178" y="209" text-anchor="end" font-size="18" font-weight="700" fill="#1baf7a">1985</text>
+<text x="226" y="209" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">橢圓曲線密碼提出</text>
+<circle cx="200.0" cy="248.0" r="9" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="178" y="254" text-anchor="end" font-size="18" font-weight="700" fill="#d94040">1995</text>
+<text x="226" y="254" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">瀏覽器的 SSL 2.0 只用 RSA 換金鑰</text>
+<circle cx="200.0" cy="293.0" r="9" fill="#6f6d68" stroke="#6f6d68" stroke-width="1.5" opacity="1"/>
+<text x="178" y="299" text-anchor="end" font-size="18" font-weight="700" fill="#6f6d68">1997</text>
+<text x="226" y="299" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">英國公開 1973 年的祕密</text>
+<circle cx="200.0" cy="338.0" r="9" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="178" y="344" text-anchor="end" font-size="18" font-weight="700" fill="#d94040">2000</text>
+<text x="226" y="344" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">RSA 的美國專利到期</text>
+<circle cx="200.0" cy="383.0" r="9" fill="#1baf7a" stroke="#1baf7a" stroke-width="1.5" opacity="1"/>
+<text x="178" y="389" text-anchor="end" font-size="18" font-weight="700" fill="#1baf7a">2004</text>
+<text x="226" y="389" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">橢圓曲線開始廣泛使用</text>
+<circle cx="200.0" cy="428.0" r="9" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<text x="178" y="434" text-anchor="end" font-size="18" font-weight="700" fill="#eb6834">2018</text>
+<text x="226" y="434" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">TLS 1.3 不再用 RSA 傳金鑰</text>
+<circle cx="200.0" cy="473.0" r="9" fill="#d94040" stroke="#d94040" stroke-width="1.5" opacity="1"/>
+<text x="178" y="479" text-anchor="end" font-size="18" font-weight="700" fill="#d94040">2026</text>
+<text x="226" y="479" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">新憑證仍約一半用 RSA</text>
+<text x="410" y="510" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">紅：RSA　綠：橢圓曲線　藍：公鑰的起點</text>
+</g>
+</svg>
