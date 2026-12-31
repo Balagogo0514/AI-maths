@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 348" width="820" height="348" font-family="system-ui,sans-serif">
+<rect width="820" height="348" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="324.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">同一個運算 d，每次往右走一格</text>
+<rect x="24.0" y="56.0" width="178.0" height="150.0" fill="#ffffff" fill-opacity="1" rx="4" stroke="#ddd" stroke-width="1.5"/>
+<text x="113.0" y="232" text-anchor="middle" font-size="17" font-weight="700" fill="#eb6834">點（0-形式）</text>
+<text x="113.0" y="256" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">高度、溫度</text>
+<rect x="222.0" y="56.0" width="178.0" height="150.0" fill="#ffffff" fill-opacity="1" rx="4" stroke="#ddd" stroke-width="1.5"/>
+<text x="311.0" y="232" text-anchor="middle" font-size="17" font-weight="700" fill="#2a78d6">線（1-形式）</text>
+<text x="311.0" y="256" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">沿線累加</text>
+<rect x="420.0" y="56.0" width="178.0" height="150.0" fill="#ffffff" fill-opacity="1" rx="4" stroke="#ddd" stroke-width="1.5"/>
+<text x="509.0" y="232" text-anchor="middle" font-size="17" font-weight="700" fill="#1baf7a">面（2-形式）</text>
+<text x="509.0" y="256" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">穿過面的流量</text>
+<rect x="618.0" y="56.0" width="178.0" height="150.0" fill="#ffffff" fill-opacity="1" rx="4" stroke="#ddd" stroke-width="1.5"/>
+<text x="707.0" y="232" text-anchor="middle" font-size="17" font-weight="700" fill="#d94040">體（3-形式）</text>
+<text x="707.0" y="256" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">密度</text>
+<circle cx="113.0" cy="131.0" r="10" fill="#eb6834" stroke="#eb6834" stroke-width="1.5" opacity="1"/>
+<path d="M252.0 131.0L255.0 125.5L258.1 120.2L261.1 115.2L264.1 110.6L267.1 106.5L270.2 103.0L273.2 100.3L276.2 98.3L279.2 97.2L282.3 97.0L285.3 97.7L288.3 99.2L291.3 101.6L294.4 104.7L297.4 108.5L300.4 112.8L303.4 117.7L306.5 122.9L309.5 128.3L312.5 133.7L315.5 139.1L318.6 144.3L321.6 149.2L324.6 153.5L327.6 157.3L330.7 160.4L333.7 162.8L336.7 164.3L339.7 165.0L342.8 164.8L345.8 163.7L348.8 161.7L351.8 159.0L354.9 155.5L357.9 151.4L360.9 146.8L363.9 141.8L367.0 136.5L370.0 131.0" fill="none" stroke="#2a78d6" stroke-width="5" stroke-linejoin="round" />
+<line x1="362.0" y1="146.0" x2="366.0" y2="138.8" stroke="#2a78d6" stroke-width="5"/>
+<path d="M372.0 128.0L371.9 142.1L360.1 135.5Z" fill="#2a78d6"/>
+<path d="M444.0 160.0L530.0 160.0L574.0 104.0L488.0 104.0Z" fill="#1baf7a" fill-opacity="0.25" stroke="#1baf7a" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="477.0" y1="146.0" x2="477.0" y2="95.0" stroke="#1baf7a" stroke-width="3"/>
+<path d="M477.0 84.0L483.1 95.0L470.9 95.0Z" fill="#1baf7a"/>
+<line x1="509.0" y1="146.0" x2="509.0" y2="95.0" stroke="#1baf7a" stroke-width="3"/>
+<path d="M509.0 84.0L515.0 95.0L502.9 95.0Z" fill="#1baf7a"/>
+<line x1="541.0" y1="146.0" x2="541.0" y2="95.0" stroke="#1baf7a" stroke-width="3"/>
+<path d="M541.0 84.0L547.0 95.0L535.0 95.0Z" fill="#1baf7a"/>
+<path d="M654.0 108.0L724.0 108.0L724.0 178.0L654.0 178.0Z" fill="#d94040" fill-opacity="0.25" stroke="#d94040" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M654.0 108.0L684.0 80.0L754.0 80.0L724.0 108.0Z" fill="#d94040" fill-opacity="0.15" stroke="#d94040" stroke-width="2.5" stroke-linejoin="round"/>
+<path d="M724.0 108.0L754.0 80.0L754.0 150.0L724.0 178.0Z" fill="#d94040" fill-opacity="0.35" stroke="#d94040" stroke-width="2.5" stroke-linejoin="round"/>
+<line x1="123.0" y1="284.0" x2="288.0" y2="284.0" stroke="#0b0b0b" stroke-width="3"/>
+<path d="M301.0 284.0L288.0 291.1L288.0 276.9Z" fill="#0b0b0b"/>
+<text x="212.0" y="312" text-anchor="middle" font-size="18" font-weight="700" fill="#0b0b0b">梯度 ＝ d</text>
+<line x1="321.0" y1="284.0" x2="486.0" y2="284.0" stroke="#0b0b0b" stroke-width="3"/>
+<path d="M499.0 284.0L486.0 291.1L486.0 276.9Z" fill="#0b0b0b"/>
+<text x="410.0" y="312" text-anchor="middle" font-size="18" font-weight="700" fill="#0b0b0b">旋度 ＝ d</text>
+<line x1="519.0" y1="284.0" x2="684.0" y2="284.0" stroke="#0b0b0b" stroke-width="3"/>
+<path d="M697.0 284.0L684.0 291.1L684.0 276.9Z" fill="#0b0b0b"/>
+<text x="608.0" y="312" text-anchor="middle" font-size="18" font-weight="700" fill="#0b0b0b">散度 ＝ d</text>
+</g>
+</svg>

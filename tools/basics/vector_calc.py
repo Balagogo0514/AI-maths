@@ -208,6 +208,56 @@ if __name__ == "__main__":
     rs = np.linspace(0.01, 20, 200000)
     show("100 維高斯：半徑最可能的值、√99", rs[(99 * np.log(rs) - rs**2 / 2).argmax()], np.sqrt(99))
 
+    # §8.3 微分形式：格子版的 d（邊減、面繞一圈），數洞
+    def mesh(n, holes):
+        """n×n 方格，挖掉 holes 列出的格子；回傳 d0（邊×點）、d1（面×邊）。"""
+        V = lambda i, j: i * (n + 1) + j
+        E = [(V(i, j), V(i + 1, j)) for i in range(n) for j in range(n + 1)] + [(V(i, j), V(i, j + 1)) for i in range(n + 1) for j in range(n)]
+        idx = {e: k for k, e in enumerate(E)}
+        d0 = np.zeros((len(E), (n + 1) ** 2))
+        for k, (a, b) in enumerate(E):
+            d0[k, a], d0[k, b] = -1, 1
+        cells = [(i, j) for i in range(n) for j in range(n) if (i, j) not in holes]
+        d1 = np.zeros((len(cells), len(E)))
+        for k, (i, j) in enumerate(cells):
+            a, b, c, d_ = V(i, j), V(i + 1, j), V(i + 1, j + 1), V(i, j + 1)
+            for e, s_ in (((a, b), 1), ((b, c), 1), ((d_, c), -1), ((a, d_), -1)):
+                d1[k, idx[e]] = s_
+        return d0, d1
+
+    cnt, dd = [], 0.0
+    for holes in ((), ((2, 2),), ((1, 1), (5, 4), (3, 6))):
+        d0, d1 = mesh(8, holes)
+        dd = max(dd, abs(d1 @ d0).max())
+        cnt.append(d0.shape[0] - np.linalg.matrix_rank(d1) - np.linalg.matrix_rank(d0))
+    show("格子上 d 做兩次的最大值", dd)
+    show("旋度為 0 卻不是梯度的個數：0、1、3 個洞", cnt)
+    # 電磁場的 2-形式：座標 (t,x,y,z)，F = E∧dt + B，檢查 dF=0
+    def FF(p):
+        t_, q = p[0], p[1:]
+        # 由任意位能 (φ, A) 產生 E=-∇φ-∂A/∂t、B=∇×A
+        A = lambda u: np.array([np.sin(u[2] * u[0]), u[1] ** 2 * u[3], np.cos(u[1] + u[0]) * u[2]])
+        ph_ = lambda u: np.sin(u[1]) * u[2] + u[3] * u[0]
+        k_ = 1e-3
+        d_ = lambda g, i: (g(p + k_ * np.eye(4)[i]) - g(p - k_ * np.eye(4)[i])) / (2 * k_)
+        dA = np.array([d_(A, i) for i in range(4)])
+        E = -np.array([d_(ph_, i) for i in (1, 2, 3)]) - dA[0]
+        B = np.array([dA[2][2] - dA[3][1], dA[3][0] - dA[1][2], dA[1][1] - dA[2][0]])
+        M_ = np.zeros((4, 4))
+        M_[1:, 0], M_[0, 1:] = E, -E
+        M_[1, 2], M_[2, 3], M_[3, 1] = B[2], B[0], B[1]
+        M_[2, 1], M_[3, 2], M_[1, 3] = -B[2], -B[0], -B[1]
+        return M_
+    p4 = np.array([0.3, 0.5, -0.4, 0.8])
+    G = np.array([(FF(p4 + 1e-3 * e) - FF(p4 - 1e-3 * e)) / 2e-3 for e in np.eye(4)])
+    show("四維電磁場 dF 的四個分量", [G[a, b, c] + G[b, c, a] + G[c, a, b] for a, b, c in ((1, 2, 3), (0, 1, 2), (0, 2, 3), (0, 3, 1))])
+    # 排名：A−B=3、B−C=2、A−C=2
+    d0 = np.array([[1.0, -1, 0], [0, 1, -1], [1, 0, -1]])
+    y = np.array([3.0, 2, 2])
+    sc = np.linalg.lstsq(d0, y, rcond=None)[0]
+    show("三個模型的分數、能解釋的差距", sc, d0 @ sc)
+    show("分數無法解釋的部分、占平方和的比例", y - d0 @ sc, ((y - d0 @ sc) ** 2).sum() / (y**2).sum())
+
     # 筆記寫的數字：名稱 → (數字, 容許誤差)
     note = {
         "上升最快的角度、速率；梯度的角度、長度": ([80.54, 12.17, 80.54, 12.17], 0.01),
@@ -243,6 +293,11 @@ if __name__ == "__main__":
         "離兩極 30 度以內的比例：正確取點、θ 均勻、理論值": ([0.134, 0.333, 0.134, 0.333], 0.003),
         "5 維 Laplacian：1/r³、r²（公式 2n）": ([0, 10], 1e-4),
         "100 維高斯：半徑最可能的值、√99": ([9.95, 9.95], 0.001),
+        "格子上 d 做兩次的最大值": ([0], 1e-12),
+        "旋度為 0 卻不是梯度的個數：0、1、3 個洞": ([0, 1, 3], 0),
+        "四維電磁場 dF 的四個分量": ([0, 0, 0, 0], 1e-8),
+        "三個模型的分數、能解釋的差距": ([5 / 3, -1 / 3, -4 / 3, 2, 1, 3], 1e-9),
+        "分數無法解釋的部分、占平方和的比例": ([1, 1, -1, 0.176], 0.001),
     }
     bad = [q for q, (v, tol) in note.items() if any(abs(a - b) > tol for a, b in zip(GOT[q], v))]
     print("與筆記不符：" + "、".join(bad) if bad else f"{len(note)} 項全部與筆記相符")

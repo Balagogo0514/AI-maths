@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" width="820" height="460" font-family="system-ui,sans-serif">
+<rect width="820" height="460" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="436.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">四面體攤開：每條邊被走兩次，方向相反</text>
+<path d="M410.0 82.0L327.5 224.9L492.5 224.9Z" fill="#eb6834" fill-opacity="0.1" stroke="#eb6834" stroke-width="1" stroke-linejoin="round"/>
+<line x1="403.9" y1="117.3" x2="361.6" y2="190.7" stroke="#eb6834" stroke-width="3.6"/>
+<path d="M355.1 201.9L355.4 187.1L367.7 194.3Z" fill="#eb6834"/>
+<line x1="361.2" y1="212.5" x2="445.8" y2="212.5" stroke="#eb6834" stroke-width="3.6"/>
+<path d="M458.8 212.5L445.8 219.7L445.8 205.4Z" fill="#eb6834"/>
+<line x1="464.9" y1="201.9" x2="422.6" y2="128.6" stroke="#eb6834" stroke-width="3.6"/>
+<path d="M416.1 117.3L428.8 125.0L416.4 132.2Z" fill="#eb6834"/>
+<path d="M327.5 224.9L245.0 367.8L410.0 367.8Z" fill="#1baf7a" fill-opacity="0.1" stroke="#1baf7a" stroke-width="1" stroke-linejoin="round"/>
+<line x1="321.4" y1="260.2" x2="279.1" y2="333.6" stroke="#1baf7a" stroke-width="3.6"/>
+<path d="M272.6 344.8L272.9 330.0L285.2 337.1Z" fill="#1baf7a"/>
+<line x1="278.7" y1="355.4" x2="363.3" y2="355.4" stroke="#1baf7a" stroke-width="3.6"/>
+<path d="M376.3 355.4L363.3 362.6L363.3 348.3Z" fill="#1baf7a"/>
+<line x1="382.4" y1="344.8" x2="340.1" y2="271.5" stroke="#1baf7a" stroke-width="3.6"/>
+<path d="M333.6 260.2L346.3 267.9L333.9 275.1Z" fill="#1baf7a"/>
+<path d="M492.5 224.9L410.0 367.8L575.0 367.8Z" fill="#d94040" fill-opacity="0.1" stroke="#d94040" stroke-width="1" stroke-linejoin="round"/>
+<line x1="486.4" y1="260.2" x2="444.1" y2="333.6" stroke="#d94040" stroke-width="3.6"/>
+<path d="M437.6 344.8L437.9 330.0L450.2 337.1Z" fill="#d94040"/>
+<line x1="443.7" y1="355.4" x2="528.3" y2="355.4" stroke="#d94040" stroke-width="3.6"/>
+<path d="M541.3 355.4L528.3 362.6L528.3 348.3Z" fill="#d94040"/>
+<line x1="547.4" y1="344.8" x2="505.1" y2="271.5" stroke="#d94040" stroke-width="3.6"/>
+<path d="M498.6 260.2L511.3 267.9L498.9 275.1Z" fill="#d94040"/>
+<path d="M327.5 224.9L410.0 367.8L492.5 224.9Z" fill="#2a78d6" fill-opacity="0.1" stroke="#2a78d6" stroke-width="1" stroke-linejoin="round"/>
+<line x1="355.1" y1="247.9" x2="397.4" y2="321.2" stroke="#2a78d6" stroke-width="3.6"/>
+<path d="M403.9 332.4L391.2 324.8L403.6 317.6Z" fill="#2a78d6"/>
+<line x1="416.1" y1="332.4" x2="458.4" y2="259.1" stroke="#2a78d6" stroke-width="3.6"/>
+<path d="M464.9 247.9L464.6 262.7L452.3 255.5Z" fill="#2a78d6"/>
+<line x1="458.8" y1="237.3" x2="374.2" y2="237.3" stroke="#2a78d6" stroke-width="3.6"/>
+<path d="M361.2 237.3L374.2 230.1L374.2 244.4Z" fill="#2a78d6"/>
+<circle cx="410.0" cy="82.0" r="5" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="410" y="74" text-anchor="middle" font-size="18" font-weight="700" fill="#0b0b0b">D</text>
+<circle cx="245.0" cy="367.8" r="5" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="235" y="373.78838324886476" text-anchor="end" font-size="18" font-weight="700" fill="#0b0b0b">D</text>
+<circle cx="575.0" cy="367.8" r="5" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="585" y="373.78838324886476" text-anchor="start" font-size="18" font-weight="700" fill="#0b0b0b">D</text>
+<circle cx="327.5" cy="224.9" r="5" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="315.5" y="224.89419162443238" text-anchor="end" font-size="18" font-weight="700" fill="#0b0b0b">A</text>
+<circle cx="492.5" cy="224.9" r="5" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="504.5" y="224.89419162443238" text-anchor="start" font-size="18" font-weight="700" fill="#0b0b0b">B</text>
+<circle cx="410.0" cy="367.8" r="5" fill="#0b0b0b" stroke="#0b0b0b" stroke-width="1.5" opacity="1"/>
+<text x="410.0" y="389.78838324886476" text-anchor="middle" font-size="18" font-weight="700" fill="#0b0b0b">C</text>
+<text x="60" y="150" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">內側三條邊</text>
+<text x="60" y="174" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">兩邊箭頭相反，抵消</text>
+<text x="600" y="150" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">外側的邊</text>
+<text x="600" y="174" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">三個 D 是同一點，</text>
+<text x="600" y="196" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">折起來也兩兩相反</text>
+<text x="410" y="424" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">所以「邊界的邊界」什麼都不剩，d 做兩次才會是 0</text>
+</g>
+</svg>
