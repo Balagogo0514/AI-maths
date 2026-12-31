@@ -199,6 +199,22 @@ med = [sorted(rho_split((v := semiprime(h, h))[0] * v[1])[1] for _ in range(151)
 near("rho 步數：20、28、36、44、48 位元", med, [18, 72, 288, 1160, 2115], 0.35)
 near("rho 每位元的倍數", 2 ** (log2(med[-1] / med[0]) / 28), 1.19, 0.03)
 
+# 安全強度：2^k 步要多久（每秒 10^18 步），以及三種長度不同、力氣相近的玩具金鑰
+year = 365.25 * 86400
+near("2^56、2^64 秒；2^80 天；2^112、2^128 年", [2**56 / 1e18, 2**64 / 1e18, 2**80 / 1e18 / 86400, 2**112 / 1e18 / year, 2**128 / 1e18 / year], [0.072, 18, 14, 1.65e8, 1.08e13], 0.03)
+check("NFS：RSA-512", round(nfs(512)), 64)
+runs, brute, group, split = 300, [], [], []
+for _ in range(runs):
+    brute.append(rng.randrange(2**10) + 1)
+    q = rand_prime(20, rng)
+    G = subgroup(q, rng)
+    x = rng.randrange(1, q)
+    got, k = bsgs(G, G.g, pow(G.g, x, G.p), q)
+    assert got == x
+    group.append(k)
+    split.append(rho_split((v := semiprime(20, 20))[0] * v[1])[1])
+near("平均步數：10 位元逐一試、20 位元的群、40 位元的 n", [mean(brute), mean(group), mean(split)], [540, 1310, 610], 0.25)
+
 xs = [2]
 for _ in range(7):
     xs.append((xs[-1]**2 + 1) % 8051)

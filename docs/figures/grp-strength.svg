@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 402" width="820" height="402" font-family="system-ui,sans-serif">
+<rect width="820" height="402" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="378.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">安全強度：每多 1 位元，工作量加倍</text>
+<text x="100" y="72" text-anchor="end" font-size="15" font-weight="400" fill="#6f6d68">強度</text>
+<text x="120" y="72" text-anchor="start" font-size="15" font-weight="400" fill="#6f6d68">每秒 10¹⁸ 步，要多久</text>
+<text x="100" y="115" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">56 位元</text>
+<rect x="120.0" y="90.0" width="168.0" height="36.0" fill="#d94040" fill-opacity="0.8" rx="4"/>
+<text x="132" y="114" text-anchor="start" font-size="16" font-weight="700" fill="#fff">0.07 秒</text>
+<text x="302.0" y="114" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">舊的 DES</text>
+<text x="100" y="165" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">64 位元</text>
+<rect x="120.0" y="140.0" width="192.0" height="36.0" fill="#d94040" fill-opacity="0.8" rx="4"/>
+<text x="132" y="164" text-anchor="start" font-size="16" font-weight="700" fill="#fff">18 秒</text>
+<text x="326.0" y="164" text-anchor="start" font-size="16" font-weight="700" fill="#d94040">RSA-512</text>
+<text x="100" y="215" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">80 位元</text>
+<rect x="120.0" y="190.0" width="240.0" height="36.0" fill="#eb6834" fill-opacity="0.8" rx="4"/>
+<text x="132" y="214" text-anchor="start" font-size="16" font-weight="700" fill="#fff">14 天</text>
+<text x="374.0" y="214" text-anchor="start" font-size="16" font-weight="700" fill="#eb6834">RSA-1024</text>
+<text x="100" y="265" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">112 位元</text>
+<rect x="120.0" y="240.0" width="336.0" height="36.0" fill="#2a78d6" fill-opacity="0.8" rx="4"/>
+<text x="132" y="264" text-anchor="start" font-size="16" font-weight="700" fill="#fff">1.6 億年</text>
+<text x="470.0" y="264" text-anchor="start" font-size="16" font-weight="700" fill="#2a78d6">RSA-2048</text>
+<text x="100" y="315" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">128 位元</text>
+<rect x="120.0" y="290.0" width="384.0" height="36.0" fill="#1baf7a" fill-opacity="0.8" rx="4"/>
+<text x="132" y="314" text-anchor="start" font-size="16" font-weight="700" fill="#fff">11 兆年</text>
+<text x="518.0" y="314" text-anchor="start" font-size="16" font-weight="700" fill="#1baf7a">AES-128、P-256、RSA-3072</text>
+<text x="410" y="366" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">長條只畫位元數；時間每多 10 位元就變成約一千倍</text>
+</g>
+</svg>
