@@ -171,7 +171,7 @@ $$
 \nabla\cdot\frac{\hat r}{r^n}=\frac1{r^2}\frac{d}{dr}\big(r^2\cdot r^{-n}\big)=\frac{2-n}{r^{n+1}}.
 $$
 
-中間那一步是把 §2 的小方框換成一層薄球殼：半徑 $r$ 的球面流出 $4\pi r^2\cdot r^{-n}$，相鄰兩層相減，再除以薄殼的體積。**只有 $n=2$ 時，電荷以外的地方完全不冒**。∎ **已驗證**：穿出球面的總量在 $n=2$ 時，半徑 1、半徑 3、球心偏一點都是 $4\pi\approx12.57$，沒包住電荷就是 0；改成 $n=3$，半徑 1 是 12.57，半徑 3 只剩 4.19。
+中間那一步是把 §2 的小方框換成一層薄球殼：半徑 $r$ 的球面流出 $4\pi r^2\cdot r^{-n}$，相鄰兩層相減，再除以薄殼的體積（其他方向也有分量時的完整公式見 [§8.1](#81-換座標極座標圓柱座標球座標)）。**只有 $n=2$ 時，電荷以外的地方完全不冒**。∎ **已驗證**：穿出球面的總量在 $n=2$ 時，半徑 1、半徑 3、球心偏一點都是 $4\pi\approx12.57$，沒包住電荷就是 0；改成 $n=3$，半徑 1 是 12.57，半徑 3 只剩 4.19。
 
 **一條長直導線。** 磁場繞著導線打轉，大小是 $\frac{\mu_0I}{2\pi s}$， $s$ 是到導線的距離， $I$ 是總電流。它正是 §6 的**有洞漩渦**：導線以外每一點的旋度都是 0，但繞導線一圈的總量是 $\mu_0I$。那個「洞」就是電流所在的地方。
 
@@ -255,6 +255,116 @@ $n$ 維的反對稱矩陣有 $n(n-1)/2$ 個獨立的數。**只有 $n=3$ 時剛�
 
 如果 $F=\nabla f$，那 $J$ 就是 Hessian，必定對稱，旋度自然是 0。
 
+### 8.1 換座標：極座標、圓柱座標、球座標
+
+東西是圓的時候，用半徑和角度描述最省事。但公式會變，原因只有一個：**角度走一小步，實際走多遠要看你在哪裡**。
+
+這裡的球座標採物理的寫法： $r$ 是到原點的距離， $\theta$ 是從北極往下量的角度， $\varphi$ 是經度：
+
+$$
+x=r\sin\theta\cos\varphi,\qquad y=r\sin\theta\sin\varphi,\qquad z=r\cos\theta .
+$$
+
+很多數學課本把 $\theta$、 $\varphi$ **對調**（搜尋：[ISO 與數學慣例的比較](https://personal.math.ubc.ca/~CLP/CLP4/clp_4_vc/ap_ISO.html)），抄公式前一定要先看定義。
+
+**放大倍率。** 座標走 1 小步，實際距離是座標變化乘上倍率 $h$：
+
+| 座標 | 三個方向 | 倍率 $h_1,h_2,h_3$ | 小格子的體積 |
+|---|---|---|---|
+| 平面極座標 | $r,\theta$ | $1,\ r$ | $r\thinspace dr\thinspace d\theta$（面積） |
+| 圓柱座標 | $s,\varphi,z$ | $1,\ s,\ 1$ | $s\thinspace ds\thinspace d\varphi\thinspace dz$ |
+| 球座標 | $r,\theta,\varphi$ | $1,\ r,\ r\sin\theta$ | $r^2\sin\theta\thinspace dr\thinspace d\theta\thinspace d\varphi$ |
+
+球座標最後一個倍率是 $r\sin\theta$，因為緯線圈的半徑只有 $r\sin\theta$，越靠近極點越小。體積就是三個倍率相乘，也就是 [雅可比行列式](Matrix-Jacobian.md#3-例子極座標)。
+
+![極座標與球座標的小格子：每一邊的實際長度是座標變化乘上放大倍率](figures/vc-coords.svg)
+
+**只要記一組公式。** 三個方向互相垂直時（ $F_1,F_2,F_3$ 是沿三個單位向量的分量， $\partial_i$ 是對第 $i$ 個座標微分）：
+
+$$
+\nabla f=\Big(\frac{\partial_1f}{h_1},\ \frac{\partial_2f}{h_2},\ \frac{\partial_3f}{h_3}\Big),
+$$
+
+$$
+\nabla\cdot F=\frac{1}{h_1h_2h_3}\Big[\partial_1(h_2h_3F_1)+\partial_2(h_3h_1F_2)+\partial_3(h_1h_2F_3)\Big],
+$$
+
+$$
+(\nabla\times F)_1=\frac{1}{h_2h_3}\Big[\partial_2(h_3F_3)-\partial_3(h_2F_2)\Big],\quad\text{另外兩個分量照 }1\to2\to3\to1\text{ 輪換。}
+$$
+
+**推導。** 和 §2、§3 的小方框完全一樣，只是邊長不再固定。
+
+- **梯度**是「每走 1 單位實際距離，升高多少」，所以除以 $h$。
+- **散度**：穿出第一對面的流量，是流速乘面積 $F_1\cdot h_2h_3$。外側的面可能比內側大，所以**面積要一起微分**；最後除以體積 $h_1h_2h_3$。
+- **旋度**：沿邊走的總量，是流速乘邊長 $F_3\cdot h_3$，邊長一起微分，再除以小面積 $h_2h_3$。∎
+
+代入倍率，球座標就是
+
+$$
+\nabla f=\Big(\partial_rf,\ \frac1r\partial_\theta f,\ \frac1{r\sin\theta}\partial_\varphi f\Big),
+$$
+
+$$
+\nabla\cdot F=\frac1{r^2}\partial_r(r^2F_r)+\frac1{r\sin\theta}\partial_\theta(\sin\theta\thinspace F_\theta)+\frac1{r\sin\theta}\partial_\varphi F_\varphi,
+$$
+
+$$
+\nabla\times F=\begin{pmatrix}\frac1{r\sin\theta}\big[\partial_\theta(\sin\theta\thinspace F_\varphi)-\partial_\varphi F_\theta\big]\cr\frac1r\big[\frac1{\sin\theta}\partial_\varphi F_r-\partial_r(rF_\varphi)\big]\cr\frac1r\big[\partial_r(rF_\theta)-\partial_\theta F_r\big]\end{pmatrix},
+$$
+
+$$
+\Delta f=\frac1{r^2}\partial_r(r^2\partial_rf)+\frac1{r^2\sin\theta}\partial_\theta(\sin\theta\thinspace\partial_\theta f)+\frac1{r^2\sin^2\theta}\partial_\varphi^2f .
+$$
+
+平面極座標比較短：
+
+$$
+\nabla\cdot F=\frac1r\partial_r(rF_r)+\frac1r\partial_\theta F_\theta,\qquad
+\text{旋度}=\frac1r\partial_r(rF_\theta)-\frac1r\partial_\theta F_r,\qquad
+\Delta f=\frac1r\partial_r(r\thinspace\partial_rf)+\frac1{r^2}\partial_\theta^2f .
+$$
+
+圓柱座標就是把極座標的 $(r,\theta)$ 改寫成 $(s,\varphi)$，散度再加 $\partial_zF_z$，Laplacian 再加 $\partial_z^2f$；旋度則要用上面的一般公式。
+
+**檢查**（已驗證）：隨便取一個函數和一個向量場，在 50 個隨機點上，用球座標與圓柱座標的公式算梯度、散度、旋度、Laplacian，和直角座標的結果相差都小於 $10^{-5}$，只剩數值微分的誤差。
+
+**用它重看前面的例子**：
+
+| 場 | 在圓的座標裡 | 一眼看出 |
+|---|---|---|
+| 往外噴 $(x,y,z)$ | $F_r=r$ | 散度 $\frac1{r^2}\partial_r(r^3)=3$ |
+| 點電荷（§7.2） | $F_r=1/r^2$ | $r^2F_r$ 是常數，所以散度是 0 |
+| 整體旋轉（§3 的繞圈） | $F_\theta=r$ | 旋度 $\frac1r\partial_r(r^2)=2$ |
+| 有洞的漩渦（§6） | $F_\theta=1/r$ | $rF_\theta$ 是常數，所以旋度是 0 |
+
+點電荷與有洞的漩渦原來是同一個道理：強度變弱的速度，剛好抵消面積或周長變大的速度。中心 $r=0$ 除外，那裡公式不適用。
+
+**最常犯的錯**是把倍率放在微分外面，寫成 $\partial_rF_r+\frac1r\partial_\theta F_\theta+\cdots$。對 $(x,y,z)$ 會算出 1，正確答案是 3（已驗證）。
+
+### 8.2 放大倍率在 AI 裡
+
+**一、在球面上均勻取點。** 需要隨機方向或隨機旋轉時，常見的錯是讓 $\theta$ 在 0 到 180 度之間均勻抽。面積的倍率是 $\sin\theta$，所以這樣兩極會擠在一起。正確做法是讓 $\cos\theta$ 在 $-1$ 到 $1$ 之間均勻，因為 $\sin\theta\thinspace d\theta=-d(\cos\theta)$。離兩極 30 度以內的點（已驗證）：
+
+| 做法 | 比例 |
+|---|:---:|
+| $\cos\theta$ 均勻（正確， $1-\cos30^\circ$） | 13.4% |
+| $\theta$ 均勻（錯誤） | 33.3% |
+
+![兩種取點方式：θ 均勻時兩極擁擠，cosθ 均勻時到處一樣密](figures/vc-sphere-sampling.svg)
+
+更省事、任何維度都能用的辦法：抽一個標準高斯向量，再除以它的長度。高斯的密度只和長度有關，所以每個方向機會相同。
+
+**二、全球天氣模型。** 資料放在經緯格上，緯度 60 度以上（到兩極）占了 $1/3$ 的格子，實際面積只有 13.4%，和上面是同一個數字。所以誤差要乘上格子的面積：GraphCast 的損失就用格子面積加權（搜尋：[論文](https://arxiv.org/abs/2212.12794)），否則模型會過度在意兩極。
+
+**三、高維空間。** $n$ 維球面的面積正比於 $r^{n-1}$。照上面散度的推導，只和半徑有關的函數滿足
+
+$$
+\Delta f=\frac{1}{r^{n-1}}\frac{d}{dr}\Big(r^{n-1}\frac{df}{dr}\Big)=f''+\frac{n-1}{r}f' .
+$$
+
+例如 $r^2$ 的 Laplacian 是 $2n$（5 維時是 10，已驗證）。同一個倍率也解釋了高斯的薄殼：樣本半徑的密度正比於 $r^{n-1}e^{-r^2/2}$，取對數微分得 $\frac{n-1}{r}-r=0$，最可能的半徑是 $\sqrt{n-1}$。100 維時是 9.95（已驗證），和 [高斯過程 §1.2](Gaussian-Process.md#12-維度高時直覺會失靈) 的抽樣結果吻合。∎
+
 ## 9. 在 AI 裡
 
 ### 9.1 訓練：損失的梯度場不打轉
@@ -320,20 +430,21 @@ $$
 | KL 散度就是這種散度 | 無關。那是兩個機率分布的差異，見 [資訊論](Information-Theory.md) |
 | 旋度為 0 就一定有位能 | 區域有洞時不一定 |
 | 磁場從北極流出，所以那裡散度是正的 | 磁力線在磁鐵內部接回來，散度處處是 0 |
+| 球座標的散度就是三個偏導數相加 | 面積與邊長也會變，要乘上倍率再微分，見 §8.1 |
 | 沒有電流就沒有磁場 | 變化的電場也會產生磁場，見 §7.3 |
 
 ## 11. 小結、標註與相關筆記
 
 一句話：**梯度把高度變成箭頭，散度量箭頭往外冒多少，旋度量箭頭打轉多少；三者都藏在同一個雅可比矩陣裡。**
 
-**這裡有證明或推導：** 梯度是最陡方向、散度與旋度的小方框推導、兩個恆為 0 的組合、有洞的反例、對抗更新的發散與收斂、密度沿路徑的變化、跡的隨機估計、平方反比的散度、Maxwell 補上的那一項、由四條方程推出波方程、磁場散度保持為 0。
+**這裡有證明或推導：** 梯度是最陡方向、散度與旋度的小方框推導、兩個恆為 0 的組合、有洞的反例、對抗更新的發散與收斂、密度沿路徑的變化、跡的隨機估計、平方反比的散度、換座標的公式、球面均勻取點、高維的徑向公式、Maxwell 補上的那一項、由四條方程推出波方程、磁場散度保持為 0。
 
 **已驗證（直接計算，不是證明）：** 各節標明的數字。
 
-**搜尋（只讀摘要）：** 賽局的拆解、FFJORD、Maxwell 的歷史、物理常數、Yee 格子、Neural Conservation Laws。
+**搜尋（只讀摘要）：** 球座標的符號慣例、GraphCast 的面積加權、賽局的拆解、FFJORD、Maxwell 的歷史、物理常數、Yee 格子、Neural Conservation Laws。
 
 **記憶：** Helmholtz 分解的一般定理（包括散度與旋度決定整個場）、沒有洞時旋度為 0 就是梯度場、四條方程本身與長直導線的磁場、相對論的寫法。四條方程是由實驗歸納的物理定律，不是數學上可以證明的定理。
 
-**沒有涵蓋：** 散度定理與 Stokes 定理的嚴格證明、極座標與球座標的公式、曲面積分的計算技巧、微分形式與外微分（三者的統一寫法）、電磁學的其餘部分（物質中的方程、能量與輻射、作用在電荷上的力）、擴散模型學到的 score 是否真的沒有旋度。
+**沒有涵蓋：** 散度定理與 Stokes 定理的嚴格證明、三個方向不垂直的座標、球面諧函數、曲面積分的計算技巧、微分形式與外微分（三者的統一寫法）、電磁學的其餘部分（物質中的方程、能量與輻射、作用在電荷上的力）、擴散模型學到的 score 是否真的沒有旋度。
 
 **相關筆記**：[雅可比矩陣](Matrix-Jacobian.md)、[偏微分方程](PDE.md)、[梯度下降](Gradient-Descent.md)、[流匹配](Flow-Matching.md)、[擴散模型](Diffusion-Model.md)、[賽局理論](Game-Theory.md)（GAN 的繞圈）、[複變函數](Complex-Analysis.md)（Cauchy–Riemann）、[調和分析](Harmonic-Analysis.md)（傅立葉）、[波茲曼方程](Boltzmann-Equation.md)（流體）。

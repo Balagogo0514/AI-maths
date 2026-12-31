@@ -158,6 +158,56 @@ if __name__ == "__main__":
     show("隨機函數的散度（均方根）：直接輸出", rms(raw))
     show("隨機函數的散度（均方根）：先輸出 A 再取旋度", rms(safe))
 
+    # §8.1 換座標：用公式算，再和直角座標的結果比
+    def frame(kind, q):
+        """回傳 (直角座標位置, 三個單位向量排成的列, 三個放大倍率)。"""
+        a, b, c = q
+        if kind == "球":
+            st, ct, sp, cp = np.sin(b), np.cos(b), np.sin(c), np.cos(c)
+            return a * np.array([st * cp, st * sp, ct]), np.array([[st * cp, st * sp, ct], [ct * cp, ct * sp, -st], [-sp, cp, 0]]), np.array([1, a, a * st])
+        return np.array([a * np.cos(b), a * np.sin(b), c]), np.array([[np.cos(b), np.sin(b), 0], [-np.sin(b), np.cos(b), 0], [0, 0, 1]]), np.array([1, a, 1])
+
+    f3 = lambda p: np.sin(p[0]) * p[1] + p[2] ** 2 * p[0]
+    F3 = lambda p: np.array([p[0] * p[1] + p[2], np.sin(p[1] * p[2]), p[0] ** 2 - p[2] ** 3 * p[1]])
+    h3 = 1e-4
+    D3 = lambda g, q, i: (g(q + h3 * np.eye(3)[i]) - g(q - h3 * np.eye(3)[i])) / (2 * h3)
+
+    def by_formula(kind, F, q):
+        H = lambda u: frame(kind, u)[2]
+        comp = lambda u: frame(kind, u)[1] @ F(frame(kind, u)[0])
+        h_ = H(q)
+        dv_ = sum(D3(lambda u: H(u).prod() / H(u)[i] * comp(u)[i], q, i) for i in range(3)) / h_.prod()
+        cu = [(D3(lambda u: H(u)[k] * comp(u)[k], q, j) - D3(lambda u: H(u)[j] * comp(u)[j], q, k)) / (h_[j] * h_[k]) for j, k in ((1, 2), (2, 0), (0, 1))]
+        return dv_, np.array(cu)
+
+    for kind in ("球", "圓柱"):
+        err = [0.0, 0.0, 0.0, 0.0]
+        for _ in range(50):
+            q = np.array([r.uniform(0.5, 2), r.uniform(0.3, 2.8), r.uniform(-1, 1)])
+            P, R3, h_ = frame(kind, q)
+            g_ = np.array([D3(lambda u: f3(frame(kind, u)[0]), q, i) for i in range(3)]) / h_
+            gc = np.array([D3(f3, P, i) for i in range(3)])
+            lap = by_formula(kind, lambda p: np.array([np.cos(p[0]) * p[1] + p[2] ** 2, np.sin(p[0]), 2 * p[2] * p[0]]), q)[0]
+            dv_, cu = by_formula(kind, F3, q)
+            new = [abs(g_ - R3 @ gc).max(), abs(dv_ - div(F3, P)), abs(cu - R3 @ curl3(F3, P)).max(), abs(lap - (-np.sin(P[0]) * P[1] + 2 * P[0]))]
+            err = [max(x, y) for x, y in zip(err, new)]
+        show(f"{kind}座標：梯度、散度、旋度、Laplacian 與直角座標的最大差", err)
+    q = np.array([1.3, 0.8, 0.5])
+    naive = sum(D3(lambda u: (frame("球", u)[1] @ frame("球", u)[0])[i], q, i) / frame("球", q)[2][i] for i in range(3))
+    show("(x,y,z) 的散度：正確公式、忘記放大倍率", by_formula("球", lambda p: p, q)[0], naive)
+    # 球面均勻取點：正確做法與「緯度直接均勻」
+    N_ = 400000
+    good, wrong = np.arccos(r.uniform(-1, 1, N_)), r.uniform(0, np.pi, N_)
+    polar = lambda a: float(np.mean(np.abs(np.cos(a)) > np.cos(np.pi / 6)))
+    show("離兩極 30 度以內的比例：正確取點、θ 均勻、理論值", polar(good), polar(wrong), 1 - np.cos(np.pi / 6), 1 / 3)
+    # n 維只和半徑有關的函數
+    p5 = np.array([0.6, -0.4, 0.9, 0.3, 0.5])
+    lapn = lambda g: sum((g(p5 + 1e-3 * e) - 2 * g(p5) + g(p5 - 1e-3 * e)) / 1e-6 for e in np.eye(5))
+    nr = lambda p: float(np.sqrt(p @ p))
+    show("5 維 Laplacian：1/r³、r²（公式 2n）", lapn(lambda p: nr(p) ** -3), lapn(lambda p: nr(p) ** 2))
+    rs = np.linspace(0.01, 20, 200000)
+    show("100 維高斯：半徑最可能的值、√99", rs[(99 * np.log(rs) - rs**2 / 2).argmax()], np.sqrt(99))
+
     # 筆記寫的數字：名稱 → (數字, 容許誤差)
     note = {
         "上升最快的角度、速率；梯度的角度、長度": ([80.54, 12.17, 80.54, 12.17], 0.01),
@@ -187,6 +237,12 @@ if __name__ == "__main__":
         "脈衝走 300 個時間單位：移動的距離": ([300], 0.5),
         "隨機函數的散度（均方根）：直接輸出": ([4.8], 0.05),
         "隨機函數的散度（均方根）：先輸出 A 再取旋度": ([0], 1e-9),
+        "球座標：梯度、散度、旋度、Laplacian 與直角座標的最大差": ([0, 0, 0, 0], 1e-5),
+        "圓柱座標：梯度、散度、旋度、Laplacian 與直角座標的最大差": ([0, 0, 0, 0], 1e-5),
+        "(x,y,z) 的散度：正確公式、忘記放大倍率": ([3, 1], 1e-5),
+        "離兩極 30 度以內的比例：正確取點、θ 均勻、理論值": ([0.134, 0.333, 0.134, 0.333], 0.003),
+        "5 維 Laplacian：1/r³、r²（公式 2n）": ([0, 10], 1e-4),
+        "100 維高斯：半徑最可能的值、√99": ([9.95, 9.95], 0.001),
     }
     bad = [q for q, (v, tol) in note.items() if any(abs(a - b) > tol for a, b in zip(GOT[q], v))]
     print("與筆記不符：" + "、".join(bad) if bad else f"{len(note)} 項全部與筆記相符")
