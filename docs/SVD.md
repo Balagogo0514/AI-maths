@@ -95,7 +95,7 @@ $$A_k = \arg\min_{\text{rank}(B)\leq k} \Vert A - B\Vert_F, \quad \Vert A - A_k\
 
 | 指標 | 公式 | 意義 |
 |------|------|------|
-| **秩** | $r = \text{#}\lbrace\sigma_i \gt 0\rbrace$ | 線性獨立的欄數 |
+| **秩** | $r = \lvert\lbrace\sigma_i \gt 0\rbrace\rvert$ | 線性獨立的欄數 |
 | **Frobenius 範數** | $\Vert A\Vert_F = \sqrt{\sum_i \sigma_i^2}$ | 所有元素平方和的根 |
 | **譜範數** | $\Vert A\Vert_2 = \sigma_1$ | 最大拉伸量 |
 | **條件數** | $\kappa(A) = \sigma_1 / \sigma_r$ | 數值穩定性；越大越病態 |

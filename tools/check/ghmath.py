@@ -5,7 +5,9 @@
       python3 tools/check/ghmath.py --summary         # 只列統計（run.sh 用）
 需要：pip install cmarkgfm
 會走樣的寫法 → 改成：
-  \\, \\; \\! \\{ \\} \\| \\% \\# \\_ 與 \\\\（反斜線被吃掉）→ \\thinspace \\mkern5mu \\negthinspace \\lbrace \\rbrace \\Vert \\text{%} \\text{#} \\text{_} \\cr
+  \\, \\; \\! \\{ \\} \\| 與 \\\\（反斜線被吃掉）→ \\thinspace \\mkern5mu \\negthinspace \\lbrace \\rbrace \\Vert \\cr
+  \\% \\# \\_（反斜線被吃掉）→ 行內用反引號寫法 $`64\\%`$；獨立公式要自己換說法（例如 \\lvert\\lbrace…\\rbrace\\rvert），只報告不改寫
+  \\text{%} \\text{#} \\text{a_b}（GitHub 的 MathJax 4 會報錯或把 % 吃掉）→ 同上
   * < >（變成斜體或被重複轉義）            → \\ast \\lt \\gt
   標點後的 _（變成斜體，如 \\mathbb{F}_{p}）→ 底線後加一個空格（只在真的會被吃掉時才改）
   ](（變成連結）                          → ]{}(
@@ -16,8 +18,10 @@
 """
 import re,sys,os,glob,html,subprocess,difflib
 ROOT=os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','..'))
-MAP={r'\,':r'\thinspace',r'\;':r'\mkern5mu',r'\!':r'\negthinspace',r'\{':r'\lbrace',r'\}':r'\rbrace',r'\|':r'\Vert','\\\\':r'\cr',r'\%':r'\text{%}',r'\#':r'\text{#}',r'\_':r'\text{_}','*':r'\ast','<':r'\lt','>':r'\gt'}
+MAP={r'\,':r'\thinspace',r'\;':r'\mkern5mu',r'\!':r'\negthinspace',r'\{':r'\lbrace',r'\}':r'\rbrace',r'\|':r'\Vert','\\\\':r'\cr','*':r'\ast','<':r'\lt','>':r'\gt'}
 INL=re.compile(r'(?<![\\$`])\$(?![$`])([^$\n]+?)\$')
+SPEC=re.compile(r'\\[%#_]|\\text\{[^{}]*(?<!\\)[%#&_^][^{}]*\}')   # \text{} 裡的特殊字元，GitHub（MathJax 4）不接受
+def spec(s):return re.sub(r'\\text\{([%#_])\}',r'\\\1',s)
 CODE=re.compile(r'\$`.*?`\$|(?<!`)`[^`\n]+`(?!`)')
 def math(s):
     s=re.sub(r'(\\text\{[^{}]*\})',lambda m:m[1].replace(r'\_','_'),s).replace('](',']{}(')
@@ -44,7 +48,7 @@ def outer(l):
         while '\x00' in x:x=re.sub('\x00(\\d+)\x00',lambda m:hold[int(m[1])],x)
         return x
     def f(m):
-        if '&' in m[1]:return k('$`'+m[1]+'`$')
+        if '&' in m[1] or SPEC.search(m[1]):return k('$`'+spec(m[1])+'`$')
         a=k('$'+math(m[1]).strip()+'$');nd.append(a);return a
     tick=lambda a:k('$`'+un(a)[1:-1]+'`$')
     l=CODE.sub(lambda m:k(m[0]),l)
@@ -73,6 +77,7 @@ def conv(t):
         while '$$' not in L[j]:j+=1
         src=L[i:j+1];q=[re.match(r'(\s*>\s?)?',x)[0] for x in src]
         b=[a+math(x[len(a):]) for a,x in zip(q,src)]
+        if SPEC.search('\n'.join(src)):rep.append((i+1,'\n'.join(src),'（獨立公式裡不能用 \\% \\# \\_ 或 \\text{} 特殊字元，請換寫法）'))
         s='\n'.join(b);s=under(s,[s[s.index('$$'):]])
         if len(src)==3 and re.match(r'\s{2,}\$\$\s*$',l):s=re.match(r'\s*',l)[0]+'$$'+s.split('\n')[1].strip()+'$$'
         gap='>' if q[0] else ''

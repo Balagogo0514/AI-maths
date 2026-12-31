@@ -33,6 +33,7 @@ bash tools/check/run.sh        # 第一次會自動 npm install（mathjax-full�
 | 檔案 | 作用 |
 |---|---|
 | `check/math.js` | 用 MathJax 逐條渲染所有 `$…$`、`$$…$$`，印出失敗的公式；`node tools/check/math.js docs/X.md` 只查單一檔案 |
+| `check/math4.mjs` | 用 GitHub 採用的 MathJax 4 再渲染一次。第 4 版把 `\text{}` 裡的 `#`、`&`、`_`、`^` 當錯誤，`%` 當註解（百分號會悄悄消失），第 3 版不會，所以兩版都要查 |
 | `check/links.mjs` | 檢查所有站內連結 `](X.md#錨點)`：目標檔存在、錨點用 `github-slugger` 重算後也存在 |
 | `check/linkify.py` | 把文字參考 `` `X.md` §N.M `` 轉成可點連結；不加參數是乾跑（理想結果為「改動檔案 {}」），加 `apply` 才寫回；內建「移除連結後文字必須完全相同」的安全檢查 |
 | `check/ghmath.py` | 檢查公式在 GitHub 上會不會走樣，`--fix` 直接改寫，`--live` 在推送後抓 GitHub 的實際輸出逐條比對。GitHub 會先把公式當 Markdown 處理：反斜線加標點（`\,`、`\{`、`\\` 等）會被吃掉、`*` 會變斜體、`*圖：…*` 裡的公式不會被認出來。規則列在檔案開頭 |

@@ -381,7 +381,7 @@ collatz_steps(837799)  # 524
 | Selberg 跡公式 | 位移的離散跡公式 $\mathrm{tr}(A^k)=2^k$（譜只有 $\lbrace2\rbrace$）對應動力 zeta； $L_kk/2^k\to1$ 類比質測地線定理；無雙曲曲面與 Laplacian，無已知直接關係（§3.19），參見 [`Riemannian-Geometry.md`](Riemannian-Geometry.md)、[`Group-Theory.md`](Group-Theory.md) |
 | Euler 乘積 | $\mathbb{Z}_2$ 上的動力 zeta 是取遍 Lyndon 字的 Euler 乘積，與 $\mathbb{F}_2[x]$ 的 zeta 同式；Syracuse 像的局部密度吻合 $\prod(1-1/p)$；步數不乘性，無 Euler 乘積（§3.18），參見 [`Prime-Theory.md`](Prime-Theory.md) |
 | Gamma 函數 | 循環乘積 $\prod(1+\frac1{3(m+2j)})$ 的 Gamma 閉式精確，但只有 $s\gtrsim n_{\min}$ 才比粗上界更緊，實務上不改變 §3.8 的結論；二項係數延拓見 §3.9；無已知直接關係（§3.17） |
-| Lambert W 函數 | 可用 $W$ 反解 $N\ln N$ 型的逐一驗證預算（誤差約 $0.3\text{%}$），但通用且實務上用不到（早停使成本線性）；Cayley 樹的 $W$ 與反向樹無關；無已知直接關係（§3.16） |
+| Lambert W 函數 | 可用 $W$ 反解 $N\ln N$ 型的逐一驗證預算（誤差約 $`0.3\%`$），但通用且實務上用不到（早停使成本線性）；Cayley 樹的 $W$ 與反向樹無關；無已知直接關係（§3.16） |
 | Dirichlet 級數 | 反向樹各層的 Dirichlet 級數分割 $\zeta(s)$（猜想 $\iff E(s)\equiv0$）；殘餘類是 Hurwitz zeta；步數不乘性，無 Euler 乘積／ $L$ 函數（§3.14） |
 | Riemann zeta | 動力 zeta 把循環寫成 Euler 乘積（ $\mathbb{Z}_2$ 上 $1/(1-2z)$；無非平凡正循環 $\Leftrightarrow1/(1-z^2)$）；對數密度對應 $\zeta$ 在 $s=1$ 的極點；與零點、RH 無已知關係（§3.13；動力 zeta 無零點， $b_N$ 在零點週期上無振盪），參見 [`Riemann-Hypothesis.md`](Riemann-Hypothesis.md) |
 | Fermat 數 | $2^{2^n}-1=\prod_{k \lt n}F_k$、崩落極端數 $=\prod F_k$；貼近 1 的吸引（乘數 $3/4$）對貼近 $-1$ 的排斥（乘數 $3/2$）（§3.12） |

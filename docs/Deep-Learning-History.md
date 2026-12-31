@@ -430,7 +430,7 @@ $$PE_{(pos,2i)} = \sin\negthinspace\left(\frac{pos}{10000^{2i/d}}\right), \quad 
 PE_table ∈ ℝ^{max_len × d}   ← 可訓練 Embedding 矩陣
 ```
 
-把位置當 token id 查表，加到 token embedding。優點：更靈活；缺點：超過 `max_len` 無法外推，多 $\text{max_len} \times d$ 個參數。
+把位置當 token id 查表，加到 token embedding。優點：更靈活；缺點：超過 `max_len` 無法外推，多 $L_{\max} \times d$ 個參數（ $L_{\max}$ 就是 `max_len`）。
 
 ---
 
@@ -473,7 +473,7 @@ $m_h$ 是每個 head 的斜率（超參數，各頭不同）。距離越遠懲�
 
 | | Sinusoidal | Learned | RoPE | ALiBi |
 |---|:---:|:---:|:---:|:---:|
-| 額外參數 | 0 | $\text{max_len} \times d$ | 0 | 0 |
+| 額外參數 | 0 | $L_{\max} \times d$ | 0 | 0 |
 | 外推能力 | 有限 | 無 | 有限（+YaRN 後較強） | 較強 |
 | 相對位置 | 可推導 | 否 | 原生 | 原生 |
 | 注入方式 | 加法 | 加法 | 旋轉 Q/K | Attention bias |

@@ -4,6 +4,8 @@ set -u
 cd "$(dirname "$0")"
 [ -d node_modules ] || npm install --silent --no-audit --no-fund
 rc=0
+[ -d node_modules/@mathjax/src ] || npm install --silent --no-audit --no-fund
+echo "== MathJax 4 公式（GitHub 用的版本）=="; node math4.mjs || rc=1
 echo "== MathJax 公式 ==";           node math.js    || rc=1
 echo "== 站內連結（錨點）==";         node links.mjs  || rc=1
 echo "== 文字參考是否都已轉成連結（乾跑）=="; python3 linkify.py | head -3

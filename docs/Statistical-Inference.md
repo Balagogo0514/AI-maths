@@ -219,7 +219,7 @@ $$
 
 ### 7.1 多重比較
 
-20 個其實沒效果的檢定，至少一個「顯著」的機率是 $1-0.95^{20}=64\text{%}$。兩種校正：
+20 個其實沒效果的檢定，至少一個「顯著」的機率是 $`1-0.95^{20}=64\%`$。兩種校正：
 
 - **Bonferroni**：做 $m$ 次，門檻改成 $\alpha/m$。保證「一個都沒冤枉」的機率至少 $1-\alpha$。證明就是機率相加： $m\cdot\frac{\alpha}{m}=\alpha$，不需要獨立。
 - **Benjamini–Hochberg（BH）**：控制的是「宣稱有效的裡面，假的占多少」。把 p 值由小到大排，找最大的 $k$ 使 $p_{(k)}\le\frac km\alpha$，前 $k$ 個都算發現。1995 年的證明需要各檢定獨立，後來推廣到某些正相關的情形（搜尋：[2001 年論文](https://projecteuclid.org/journals/annals-of-statistics/volume-29/issue-4/The-control-of-the-false-discovery-rate-in-multiple-testing/10.1214/aos/1013699998.pdf)）。
