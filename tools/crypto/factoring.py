@@ -356,4 +356,17 @@ for _ in range(31):
     seen.add(g)
     g = g << 1 ^ (37 if g & 16 else 0)
 check("F_32：x 的階", [len(seen), g], [31, 1])
+
+# §6.37 從公鑰到解出明文（n=1649 的玩具例子）
+n, e, c = 1649, 5, pow(809, 5, 1649)
+check("密文", c, 1519)
+x, y = 41 * 43 % n, isqrt((41 * 41 % n) * (43 * 43 % n))
+p, q = gcd(x - y, n), gcd(x + y, n)
+check("平方差分解：x、y、兩個因數", [x, y, p, q], [114, 80, 17, 97])
+phi = (p - 1) * (q - 1)
+d = pow(e, -1, phi)
+check("φ(n)、私鑰、解出的明文", [phi, d, pow(c, d, n)], [1536, 1229, 809])
+check("較小的私鑰：模 lcm(p-1,q-1)", [pow(e, -1, 96), pow(c, 77, n)], [77, 809])
+true("1649 個明文全部能還原", all(pow(pow(m, e, n), d, n) == m for m in range(n)))
+check("不分解，逐一加密 1649 個候選", [m for m in range(n) if pow(m, e, n) == c], [809])
 done()

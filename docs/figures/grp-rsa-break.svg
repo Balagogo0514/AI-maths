@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 488" width="820" height="488" font-family="system-ui,sans-serif">
+<rect width="820" height="488" fill="#fcfcfb" rx="10"/>
+<g transform="translate(0 0.0)">
+<rect x="10" y="10" width="800" height="464.0" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">從公鑰到明文：只有一步是難的</text>
+<rect x="40.0" y="54.0" width="740.0" height="48.0" fill="#6f6d68" fill-opacity="0.07" rx="6" stroke="#6f6d68" stroke-width="1.5"/>
+<text x="60" y="84" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">看到的</text>
+<text x="190" y="84" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">公鑰 n = 1649，e = 5　　密文 c = 1519</text>
+<line x1="410.0" y1="103.0" x2="410.0" y2="109.0" stroke="#0b0b0b" stroke-width="2"/>
+<path d="M410.0 117.0L405.6 109.0L414.4 109.0Z" fill="#0b0b0b"/>
+<rect x="40.0" y="118.0" width="740.0" height="48.0" fill="#d94040" fill-opacity="0.16" rx="6" stroke="#d94040" stroke-width="1.5"/>
+<text x="60" y="148" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">1 分解</text>
+<text x="190" y="148" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">1649 = 17 × 97</text>
+<text x="760" y="148" text-anchor="end" font-size="17" font-weight="700" fill="#d94040">難</text>
+<line x1="410.0" y1="167.0" x2="410.0" y2="173.0" stroke="#0b0b0b" stroke-width="2"/>
+<path d="M410.0 181.0L405.6 173.0L414.4 173.0Z" fill="#0b0b0b"/>
+<rect x="40.0" y="182.0" width="740.0" height="48.0" fill="#1baf7a" fill-opacity="0.07" rx="6" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="60" y="212" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">2 算 φ</text>
+<text x="190" y="212" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">16 × 96 = 1536</text>
+<text x="760" y="212" text-anchor="end" font-size="17" font-weight="700" fill="#1baf7a">容易</text>
+<line x1="410.0" y1="231.0" x2="410.0" y2="237.0" stroke="#0b0b0b" stroke-width="2"/>
+<path d="M410.0 245.0L405.6 237.0L414.4 237.0Z" fill="#0b0b0b"/>
+<rect x="40.0" y="246.0" width="740.0" height="48.0" fill="#1baf7a" fill-opacity="0.07" rx="6" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="60" y="276" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">3 算私鑰</text>
+<text x="190" y="276" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">5 × 1229 = 4 × 1536 + 1，所以 d = 1229</text>
+<text x="760" y="276" text-anchor="end" font-size="17" font-weight="700" fill="#1baf7a">容易</text>
+<line x1="410.0" y1="295.0" x2="410.0" y2="301.0" stroke="#0b0b0b" stroke-width="2"/>
+<path d="M410.0 309.0L405.6 301.0L414.4 301.0Z" fill="#0b0b0b"/>
+<rect x="40.0" y="310.0" width="740.0" height="48.0" fill="#1baf7a" fill-opacity="0.07" rx="6" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="60" y="340" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">4 解密</text>
+<text x="190" y="340" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">1519 的 1229 次方，除以 1649 餘 809</text>
+<text x="760" y="340" text-anchor="end" font-size="17" font-weight="700" fill="#1baf7a">容易</text>
+<line x1="410.0" y1="359.0" x2="410.0" y2="365.0" stroke="#0b0b0b" stroke-width="2"/>
+<path d="M410.0 373.0L405.6 365.0L414.4 365.0Z" fill="#0b0b0b"/>
+<rect x="40.0" y="374.0" width="740.0" height="48.0" fill="#1baf7a" fill-opacity="0.07" rx="6" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="60" y="404" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">5 換回文字</text>
+<text x="190" y="404" text-anchor="start" font-size="17" font-weight="400" fill="#0b0b0b">08 09 → H I</text>
+<text x="760" y="404" text-anchor="end" font-size="17" font-weight="700" fill="#1baf7a">容易</text>
+<text x="410" y="452" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">金鑰放大到 2048 位元，2 到 5 步仍是一瞬間，第 1 步則做不到</text>
+</g>
+</svg>
