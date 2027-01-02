@@ -1,6 +1,6 @@
-"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務、機密管理服務、零信任架構、通行金鑰的 13 張圖（前 6 張在 AI-Cryptography.md §6.1 到 §6.5，後 7 張在 Key-Management.md §1 到 §7）。
+"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務、機密管理服務、零信任架構、通行金鑰、數位憑證的 14 張圖（前 6 張在 AI-Cryptography.md §6.1 到 §6.5，後 8 張在 Key-Management.md §1 到 §8）。
 
-§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 與 Key-Management.md 各節由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py、envelope.py、kms.py、secret_store.py、zero_trust.py、passkey.js 算過。
+§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 與 Key-Management.md 各節由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py、envelope.py、kms.py、secret_store.py、zero_trust.py、passkey.js、pki.py 算過。
 
 用法：python3 tools/figs/pqc.py                   # 寫進 docs/figures/
       FIG_OUT=/tmp/x python3 tools/figs/pqc.py   # 先寫到別處比對
@@ -392,4 +392,26 @@ for i, (who, t, c) in enumerate((("密碼加驗證碼", "20 次全被騙走", RE
 f.label(34, 518, "通行金鑰", 16, INK, "start", True)
 f.line(118, 436, 118, 590, AQUA, 3)
 f.note(630, "檢查網域的是瀏覽器，所以人看不出假網址也沒關係")
+f.save()
+
+# 數位憑證與 PKI：上半是信任鏈，下半是逐項弄壞條件的結果（Key-Management.md §8）
+f = F("key-pki.svg", 720)
+f.panel(10, 296, "信任鏈：每一張都由上一層簽名")
+for x, w, t, c, where in ((40, 190, "根憑證", PURPLE, "預先裝在你的裝置裡"), (310, 190, "中繼憑證", BLUE, "網站連線時附上"), (580, 200, "網站憑證", AQUA, "網站連線時附上")):
+    cell(x, 74, w, t, c, 0.18, 62, True)
+    f.label(x + w / 2, 162, where, 15)
+f.arrow(234, 105, 306, 105, INK)
+f.label(270, 95, "簽名", 15, INK, bold=True)
+f.arrow(504, 105, 576, 105, INK)
+f.label(540, 95, "簽名", 15, INK, bold=True)
+f.label(410, 206, "網站憑證的內容：網域 ＋ 網站的公鑰 ＋ 有效期間", 16, INK, bold=True)
+f.note(240, "瀏覽器一路往上驗簽名，接到信任的根才算數")
+f.note(272, "網站還要用自己的私鑰簽名，證明憑證不是抄來的", False)
+f.panel(318, 392, "故意弄壞一個條件，連得上嗎？（真的 TLS 連線）")
+for x, head, c, items in ((40, "擋下來", AQUA, ("網域不符", "憑證過期", "駭客自己簽的", "只有憑證、沒有私鑰")),
+                          (430, "照樣連上", RED, ("程式關掉檢查", "另一家受信任的機構亂發", "已撤銷，但沒有人去查"))):
+    f.label(x + 175, 374, head, 17, INK, bold=True)
+    for i, t in enumerate(items):
+        cell(x, 390 + i * 60, 350, t, c, 0.18, 46, False, 16)
+f.note(662, "亂發的憑證要靠公開日誌才會被發現；撤銷不可靠，所以有效期越縮越短")
 f.save()

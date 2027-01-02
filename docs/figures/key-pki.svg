@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 720" width="820" height="720" font-family="system-ui,sans-serif">
+<rect width="820" height="720" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="296" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">信任鏈：每一張都由上一層簽名</text>
+<rect x="40.0" y="74.0" width="190.0" height="62.0" fill="#7c56c8" fill-opacity="0.18" rx="4" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="135.0" y="111.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">根憑證</text>
+<text x="135.0" y="162" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">預先裝在你的裝置裡</text>
+<rect x="310.0" y="74.0" width="190.0" height="62.0" fill="#2a78d6" fill-opacity="0.18" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="405.0" y="111.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">中繼憑證</text>
+<text x="405.0" y="162" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">網站連線時附上</text>
+<rect x="580.0" y="74.0" width="200.0" height="62.0" fill="#1baf7a" fill-opacity="0.18" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="680.0" y="111.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">網站憑證</text>
+<text x="680.0" y="162" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">網站連線時附上</text>
+<line x1="234.0" y1="105.0" x2="298.0" y2="105.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M306.0 105.0L298.0 109.4L298.0 100.6Z" fill="#0b0b0b"/>
+<text x="270" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">簽名</text>
+<line x1="504.0" y1="105.0" x2="568.0" y2="105.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M576.0 105.0L568.0 109.4L568.0 100.6Z" fill="#0b0b0b"/>
+<text x="540" y="95" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">簽名</text>
+<text x="410" y="206" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">網站憑證的內容：網域 ＋ 網站的公鑰 ＋ 有效期間</text>
+<text x="410" y="240" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">瀏覽器一路往上驗簽名，接到信任的根才算數</text>
+<text x="410" y="272" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">網站還要用自己的私鑰簽名，證明憑證不是抄來的</text>
+<rect x="10" y="318" width="800" height="392" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="342" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">故意弄壞一個條件，連得上嗎？（真的 TLS 連線）</text>
+<text x="215" y="374" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">擋下來</text>
+<rect x="40.0" y="390.0" width="350.0" height="46.0" fill="#1baf7a" fill-opacity="0.18" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="215.0" y="419.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">網域不符</text>
+<rect x="40.0" y="450.0" width="350.0" height="46.0" fill="#1baf7a" fill-opacity="0.18" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="215.0" y="479.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">憑證過期</text>
+<rect x="40.0" y="510.0" width="350.0" height="46.0" fill="#1baf7a" fill-opacity="0.18" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="215.0" y="539.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">駭客自己簽的</text>
+<rect x="40.0" y="570.0" width="350.0" height="46.0" fill="#1baf7a" fill-opacity="0.18" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="215.0" y="599.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">只有憑證、沒有私鑰</text>
+<text x="605" y="374" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">照樣連上</text>
+<rect x="430.0" y="390.0" width="350.0" height="46.0" fill="#d94040" fill-opacity="0.18" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="605.0" y="419.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">程式關掉檢查</text>
+<rect x="430.0" y="450.0" width="350.0" height="46.0" fill="#d94040" fill-opacity="0.18" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="605.0" y="479.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">另一家受信任的機構亂發</text>
+<rect x="430.0" y="510.0" width="350.0" height="46.0" fill="#d94040" fill-opacity="0.18" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="605.0" y="539.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">已撤銷，但沒有人去查</text>
+<text x="410" y="662" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">亂發的憑證要靠公開日誌才會被發現；撤銷不可靠，所以有效期越縮越短</text>
+</svg>

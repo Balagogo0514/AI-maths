@@ -764,7 +764,7 @@ $$
 - **英國**：2028 年完成盤點與初步計畫，2031 年完成最優先的遷移，2035 年全部完成（搜尋：[NCSC](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines)）。
 - **歐盟**：會員國在 2026 年底前開始，關鍵基礎設施最晚 2030 年底，其餘在 2035 年前盡量完成；各來源對 2026 與 2035 的寫法不完全相同（搜尋：[歐盟執委會](https://digital-strategy.ec.europa.eu/en/news/eu-reinforces-its-cybersecurity-post-quantum-cryptography)）。
 
-**另一個壓力與量子無關**：公開網站憑證的效期上限，2026 年 3 月 15 日起是 200 天，2027 年 3 月 15 日起 100 天，2029 年 3 月 15 日起 47 天（搜尋：[DigiCert](https://www.digicert.com/faq/tls-ssl-certificate-validity)）。手動更新會跟不上，企業得先把換憑證自動化，日後換演算法也用得上。
+**另一個壓力與量子無關**：公開網站憑證的效期上限，2026 年 3 月 15 日起是 200 天，2027 年 3 月 15 日起 100 天，2029 年 3 月 15 日起 47 天（搜尋：[DigiCert](https://www.digicert.com/faq/tls-ssl-certificate-validity)）。手動更新會跟不上（[`Key-Management.md` §8](Key-Management.md#8-數位憑證與-pki-如何運作)），企業得先把換憑證自動化，日後換演算法也用得上。
 
 **沒有涵蓋**：成本與各家產品的比較、台灣金融業以外的產業、美國國安系統的 CNSA 2.0 時程（各來源日期不一致）、登入密碼與多因素驗證（見 [§3](#3-ai-讓攻擊更便宜更逼真)）。
 
@@ -1009,7 +1009,7 @@ $n$ 張憑證的證明只要約 $\log_2 n$ 個雜湊。草案估計一小時約 
 | [`Group-Theory-Cryptography.md`](Group-Theory-Cryptography.md) | RSA、DH、ECC 的群結構與通用攻擊；Shor 對它們都有效（記憶），所以要遷移後量子 |
 | [`Elliptic-Curve-Cryptography.md`](Elliptic-Curve-Cryptography.md)、[`Prime-Theory.md` §13](Prime-Theory.md#13-密碼學與計算複雜度) | 需要盤點與遷移的公開金鑰演算法 |
 | [`Information-Theory.md`](Information-Theory.md)、[`Entropy.md`](Entropy.md) | 隨機性與熵的概念 |
-| [`Key-Management.md`](Key-Management.md) | 由本篇 §6.6 到 §6.11 拆出：密碼敏捷性、HSM、信封加密、KMS、機密管理、零信任；另有通行金鑰（§7） |
+| [`Key-Management.md`](Key-Management.md) | 由本篇 §6.6 到 §6.11 拆出：密碼敏捷性、HSM、信封加密、KMS、機密管理、零信任；另有通行金鑰（§7）、數位憑證與 PKI（§8） |
 | [`Blockchain.md`](Blockchain.md) | 簽章與雜湊；後量子遷移對區塊鏈的影響（本筆記沒有討論） |
 
 ---
