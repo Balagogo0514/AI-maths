@@ -1,6 +1,6 @@
-"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章的 5 張圖（AI-Cryptography.md §6.1 到 §6.4）。
+"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證的 6 張圖（AI-Cryptography.md §6.1 到 §6.5）。
 
-§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4 由 tools/basics/hybrid_kex.py、hybrid_sig.py 算過。
+§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py 算過。
 
 用法：python3 tools/figs/pqc.py                   # 寫進 docs/figures/
       FIG_OUT=/tmp/x python3 tools/figs/pqc.py   # 先寫到別處比對
@@ -24,25 +24,25 @@ for i, (name, v, c) in enumerate([("規劃、測試或導入中", 87, BLUE), ("�
 f.note(294, "DigiCert 2026 年的調查：美、英、澳 1,001 位 IT 與資安決策者", False)
 f.save()
 
-# 各地時程：都指向 2035，差別在中間的關卡
-f = F("ai-crypto-pqc-timeline.svg", 436)
-f.panel(10, 412, "各地時程：終點多在 2035 年，差別在中間的關卡")
+# 各地時程：美國在 2026-12-30 大幅提前
+f = F("ai-crypto-pqc-timeline.svg", 506)
+f.panel(10, 482, "各地時程：多半訂在 2035 年，美國大幅提前")
 X = lambda year: 170 + (year - 2026) * 64
 for year in range(2026, 2036):
-    f.line(X(year), 78, X(year), 366, GRID)
-    f.label(X(year), 68, str(year), 14, INK if year in (2030, 2035) else MUTED, bold=year in (2030, 2035))
+    f.line(X(year), 78, X(year), 436, GRID)
+    f.label(X(year), 68, str(year), 14, MUTED)
 rows = [("台灣金融業", [(2026, 2027, "盤點", BLUE), (2027, 2029, "試辦", ORANGE), (2029, 2035, "高風險系統優先，逐步擴大", AQUA)]),
         ("英國", [(2026, 2028, "盤點與計畫", BLUE), (2028, 2031, "最優先的系統", ORANGE), (2031, 2035, "全部完成", AQUA)]),
         ("歐盟", [(2026, 2030, "高風險、關鍵設施", ORANGE), (2030, 2035, "其餘盡量完成", AQUA)]),
-        ("美國 NIST", [(2026, 2030, "RSA、ECC 仍可用", "#9aa0a6"), (2030, 2035, "不建議使用", ORANGE)])]
+        ("美國 P-256 等", [(2026, 2027, "不建議", ORANGE), (2027, 2035, "禁用", RED)]),
+        ("美國 RSA、P-384", [(2026, 2028, "仍可用", "#9aa0a6"), (2028, 2032, "不建議", ORANGE), (2032, 2035, "禁用（規劃）", RED)])]
 for i, (who, parts) in enumerate(rows):
     y = 92 + i * 70
     f.label(150, y + 28, who, 16, INK, "end", True)
     for a, b, t, c in parts:
         f.rect(X(a) + 1.5, y, X(b) - X(a) - 3, 44, c, 0.2, c)
         f.label((X(a) + X(b)) / 2, y + 28, t, 15 if b - a > 1 else 14)
-f.label(X(2035), 384, "之後禁用", 14, RED, bold=True)
-f.note(408, "刻度代表該年年底；起點畫在 2026 只是為了對齊。台灣的指引不是強制", False)
+f.note(470, "刻度代表該年年底；起點畫在 2026 只是為了對齊。台灣的指引不是強制", False)
 f.save()
 
 # 混合式金鑰交換：上半是流程，下半是為什麼要兩個都破解（§6.2）
@@ -109,7 +109,7 @@ step(640, 174, 140, "後量子", AQUA)
 f.label(410, 242, "紅色：量子電腦能破解　　綠色：目前沒有已知的有效攻擊", 14, MUTED)
 f.panel(268, 332, "不同用途，做法不同")
 for i, (use, todo, c) in enumerate([("RSA-1024、舊填充方式", "現在就淘汰", RED), ("長期機密的加密", "優先改用後量子或混合式", ORANGE),
-                                    ("連線的金鑰交換", "改成 X25519 + ML-KEM", ORANGE), ("網站憑證", "更新時可順便換 ECDSA", BLUE),
+                                    ("連線的金鑰交換", "改成 X25519 + ML-KEM", ORANGE), ("網站憑證", "不必急著換，別選 P-256", BLUE),
                                     ("正常運作的 RSA-2048 以上", "盤點、排進計畫，不急著換 ECC", "#9aa0a6")]):
     y = 306 + i * 56
     f.label(330, y + 28, use, 16, INK, "end")
@@ -147,4 +147,35 @@ for i, who in enumerate(("破解 Ed25519（量子電腦）", "破解 ML-DSA（�
     cell(590, y, 180, "20 次全成功", RED, 0.2, 48, True)
 f.note(540, "寫成「一個對就好」，攻擊者只要挑比較弱的那個破解")
 f.note(566, "反而比只用一種簽章更不安全")
+f.save()
+
+# 後量子憑證：上半是大小，下半是雜湊樹（§6.5）
+f = F("ai-crypto-pq-cert.svg", 690)
+f.panel(10, 226, "連一次網站，要送多少憑證資料（位元組）")
+for i, (name, v, c) in enumerate([("現在（P-256）", 448, "#9aa0a6"), ("直接換成 ML-DSA-44", 14724, RED), ("整批只簽一次（雜湊樹）", 4468, AQUA)]):
+    y = 56 + i * 56
+    f.label(250, y + 24, name, 16, INK, "end")
+    f.rect(264, y, v / 14724 * 440, 34, c, 0.85)
+    f.label(274 + v / 14724 * 440, y + 23, f"{v:,}", 16, INK, "start", True)
+f.panel(248, 430, "網站只要附上橘色的雜湊，瀏覽器就能自己算到樹根")
+ys = [610, 524, 438, 340]
+pos = [[(75 + i * 95.7, ys[0]) for i in range(8)]]
+for k in range(3):
+    p = pos[-1]
+    pos.append([((p[i][0] + p[i + 1][0]) / 2, ys[k + 1]) for i in range(0, len(p), 2)])
+path, sib = {(0, 2), (1, 1), (2, 0), (3, 0)}, {(0, 3), (1, 0), (2, 1)}
+for k in range(3):
+    for i, (x, y) in enumerate(pos[k]):
+        a, b = pos[k + 1][i // 2]
+        on = (k, i) in path
+        f.line(x, y - 20, a, b + 20, BLUE if on else "#bbbbbb", 3 if on else 1.5)
+for k, row in enumerate(pos):
+    for i, (x, y) in enumerate(row):
+        w = 190 if k == 3 else 78
+        c = BLUE if (k, i) in path else ORANGE if (k, i) in sib else "#9aa0a6"
+        t = "樹根：機構只簽這個" if k == 3 else "我的網站" if (k, i) == (0, 2) else "附上" if (k, i) in sib else "憑證" if k == 0 else "雜湊"
+        f.rect(x - w / 2, y - 20, w, 40, "#ffffff")
+        f.rect(x - w / 2, y - 20, w, 40, c, 0.25, c)
+        f.label(x, y + 6, t, 16 if k == 3 else 15, INK, "middle", c != "#9aa0a6")
+f.note(658, "8 張憑證附 3 個雜湊；540 萬張也只要 23 個（736 位元組）")
 f.save()

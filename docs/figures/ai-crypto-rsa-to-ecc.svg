@@ -45,7 +45,7 @@
 <line x1="344.0" y1="496.0" x2="376.0" y2="496.0" stroke="#6f6d68" stroke-width="2.4"/>
 <path d="M384.0 496.0L376.0 500.4L376.0 491.6Z" fill="#6f6d68"/>
 <rect x="396.0" y="474.0" width="380.0" height="44.0" fill="#2a78d6" fill-opacity="0.16" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
-<text x="586" y="502" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">更新時可順便換 ECDSA</text>
+<text x="586" y="502" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">不必急著換，別選 P-256</text>
 <text x="330" y="558" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">正常運作的 RSA-2048 以上</text>
 <line x1="344.0" y1="552.0" x2="376.0" y2="552.0" stroke="#6f6d68" stroke-width="2.4"/>
 <path d="M384.0 552.0L376.0 556.4L376.0 547.6Z" fill="#6f6d68"/>

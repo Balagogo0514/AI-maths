@@ -134,11 +134,11 @@
 <text x="560" y="1004" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">驗證快、相容性最好</text>
 <line x1="18" y1="1024" x2="802" y2="1024" stroke="#eeeeee"/>
 <text x="26" y="1044" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">行動裝置、IoT、區塊鏈、大量簽章</text>
-<text x="330" y="1044" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">ECC（Ed25519、P-256）</text>
+<text x="330" y="1044" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">ECC（新系統選 P-384）</text>
 <text x="560" y="1044" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">金鑰與簽章短、簽章快</text>
 <line x1="18" y1="1064" x2="802" y2="1064" stroke="#eeeeee"/>
 <text x="26" y="1084" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">金鑰交換（TLS 等）</text>
-<text x="330" y="1084" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">ECDH（X25519）</text>
+<text x="330" y="1084" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">X25519 加 ML-KEM</text>
 <text x="560" y="1084" text-anchor="start" font-size="11.5" font-weight="400" fill="#0b0b0b">速度快、公開值 32 B</text>
 <line x1="18" y1="1104" x2="802" y2="1104" stroke="#eeeeee"/>
 <text x="26" y="1124" text-anchor="start" font-size="11.5" font-weight="700" fill="#0b0b0b">長期（十年以上）機密</text>

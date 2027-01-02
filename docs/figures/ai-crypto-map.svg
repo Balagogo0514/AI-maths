@@ -5,8 +5,8 @@
 <rect x="24" y="60" width="772" height="104" rx="5" fill="#1baf7a" opacity="0.1" stroke="#1baf7a" stroke-width="1"/>
 <text x="38" y="86" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">1 直接破密碼演算法</text>
 <text x="700" y="86" text-anchor="end" font-size="12" font-weight="700" fill="#6f6d68">搜尋＋已驗證</text>
-<text x="38" y="114" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">現況：目前沒有證據威脅標準演算法（縮減輪數的 Speck、極弱的產生器除外）</text>
-<text x="38" y="142" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">建議：用標準、完整輪數的演算法；保持密碼敏捷性；不自創密碼</text>
+<text x="38" y="114" text-anchor="start" font-size="12" font-weight="400" fill="#0b0b0b">現況：公開的攻擊只及於縮減輪數與極弱的產生器；P-256 等較小的曲線有警訊（§2.6）</text>
+<text x="38" y="142" text-anchor="start" font-size="12" font-weight="700" fill="#0b0b0b">建議：用標準、完整輪數的演算法；不再新用 P-256；保持密碼敏捷性</text>
 <rect x="24" y="176" width="772" height="104" rx="5" fill="#eb6834" opacity="0.1" stroke="#eb6834" stroke-width="1"/>
 <text x="38" y="202" text-anchor="start" font-size="14" font-weight="700" fill="#0b0b0b">2 攻擊更便宜、更逼真</text>
 <text x="700" y="202" text-anchor="end" font-size="12" font-weight="700" fill="#6f6d68">記憶</text>
