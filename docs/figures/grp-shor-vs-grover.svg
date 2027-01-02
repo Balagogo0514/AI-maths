@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 660" width="820" height="660" font-family="system-ui,sans-serif">
+<rect x="0.0" y="0.0" width="820.0" height="660.0" fill="#fcfcfb" fill-opacity="1" stroke="none" rx="10"/>
+<rect x="10.0" y="10.0" width="800.0" height="300.0" fill="white" fill-opacity="1" stroke="#e0e0e0" rx="8"/>
+<rect x="10.0" y="322.0" width="800.0" height="328.0" fill="white" fill-opacity="1" stroke="#e0e0e0" rx="8"/>
+<text x="410.0" y="34.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">差別在於：有沒有週期可抓</text>
+<rect x="40.0" y="72.0" width="350.0" height="170.0" fill="#ffffff" fill-opacity="1" stroke="#ddd" rx="4"/>
+<path d="M56.0 161.9L69.8 191.1L83.7 103.5L97.5 220.3L111.3 161.9L125.1 191.1L139.0 103.5L152.8 220.3L166.6 161.9L180.4 191.1L194.3 103.5L208.1 220.3L221.9 161.9L235.7 191.1L249.6 103.5L263.4 220.3L277.2 161.9L291.0 191.1L304.9 103.5L318.7 220.3L332.5 161.9L346.3 191.1L360.2 103.5L374.0 220.3" fill="none" stroke="#d94040" stroke-opacity="0.35" stroke-width="2"/>
+<circle cx="56.0" cy="161.9" r="4.5" fill="#d94040"/>
+<circle cx="69.8" cy="191.1" r="4.5" fill="#d94040"/>
+<circle cx="83.7" cy="103.5" r="4.5" fill="#d94040"/>
+<circle cx="97.5" cy="220.3" r="4.5" fill="#d94040"/>
+<circle cx="111.3" cy="161.9" r="4.5" fill="#d94040"/>
+<circle cx="125.1" cy="191.1" r="4.5" fill="#d94040"/>
+<circle cx="139.0" cy="103.5" r="4.5" fill="#d94040"/>
+<circle cx="152.8" cy="220.3" r="4.5" fill="#d94040"/>
+<circle cx="166.6" cy="161.9" r="4.5" fill="#d94040"/>
+<circle cx="180.4" cy="191.1" r="4.5" fill="#d94040"/>
+<circle cx="194.3" cy="103.5" r="4.5" fill="#d94040"/>
+<circle cx="208.1" cy="220.3" r="4.5" fill="#d94040"/>
+<circle cx="221.9" cy="161.9" r="4.5" fill="#d94040"/>
+<circle cx="235.7" cy="191.1" r="4.5" fill="#d94040"/>
+<circle cx="249.6" cy="103.5" r="4.5" fill="#d94040"/>
+<circle cx="263.4" cy="220.3" r="4.5" fill="#d94040"/>
+<circle cx="277.2" cy="161.9" r="4.5" fill="#d94040"/>
+<circle cx="291.0" cy="191.1" r="4.5" fill="#d94040"/>
+<circle cx="304.9" cy="103.5" r="4.5" fill="#d94040"/>
+<circle cx="318.7" cy="220.3" r="4.5" fill="#d94040"/>
+<circle cx="332.5" cy="161.9" r="4.5" fill="#d94040"/>
+<circle cx="346.3" cy="191.1" r="4.5" fill="#d94040"/>
+<circle cx="360.2" cy="103.5" r="4.5" fill="#d94040"/>
+<circle cx="374.0" cy="220.3" r="4.5" fill="#d94040"/>
+<text x="215.0" y="62.0" text-anchor="middle" font-size="15" font-weight="700" fill="#d94040">7 的 x 次方，除以 15 的餘數</text>
+<text x="215.0" y="266.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">每 4 步重複一次</text>
+<text x="215.0" y="290.0" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">RSA、ECC 屬於這一種</text>
+<rect x="430.0" y="72.0" width="350.0" height="170.0" fill="#ffffff" fill-opacity="1" stroke="#ddd" rx="4"/>
+<path d="M446.0 191.1L459.8 103.5L473.7 230.0L487.5 93.7L501.3 93.7L515.1 171.6L529.0 113.2L542.8 122.9L556.6 210.5L570.4 230.0L584.3 93.7L598.1 93.7L611.9 142.4L625.7 191.1L639.6 103.5L653.4 113.2L667.2 191.1L681.0 84.0L694.9 132.7L708.7 152.1L722.5 210.5L736.3 161.9L750.2 152.1L764.0 191.1" fill="none" stroke="#2a78d6" stroke-opacity="0.35" stroke-width="2"/>
+<circle cx="446.0" cy="191.1" r="4.5" fill="#2a78d6"/>
+<circle cx="459.8" cy="103.5" r="4.5" fill="#2a78d6"/>
+<circle cx="473.7" cy="230.0" r="4.5" fill="#2a78d6"/>
+<circle cx="487.5" cy="93.7" r="4.5" fill="#2a78d6"/>
+<circle cx="501.3" cy="93.7" r="4.5" fill="#2a78d6"/>
+<circle cx="515.1" cy="171.6" r="4.5" fill="#2a78d6"/>
+<circle cx="529.0" cy="113.2" r="4.5" fill="#2a78d6"/>
+<circle cx="542.8" cy="122.9" r="4.5" fill="#2a78d6"/>
+<circle cx="556.6" cy="210.5" r="4.5" fill="#2a78d6"/>
+<circle cx="570.4" cy="230.0" r="4.5" fill="#2a78d6"/>
+<circle cx="584.3" cy="93.7" r="4.5" fill="#2a78d6"/>
+<circle cx="598.1" cy="93.7" r="4.5" fill="#2a78d6"/>
+<circle cx="611.9" cy="142.4" r="4.5" fill="#2a78d6"/>
+<circle cx="625.7" cy="191.1" r="4.5" fill="#2a78d6"/>
+<circle cx="639.6" cy="103.5" r="4.5" fill="#2a78d6"/>
+<circle cx="653.4" cy="113.2" r="4.5" fill="#2a78d6"/>
+<circle cx="667.2" cy="191.1" r="4.5" fill="#2a78d6"/>
+<circle cx="681.0" cy="84.0" r="4.5" fill="#2a78d6"/>
+<circle cx="694.9" cy="132.7" r="4.5" fill="#2a78d6"/>
+<circle cx="708.7" cy="152.1" r="4.5" fill="#2a78d6"/>
+<circle cx="722.5" cy="210.5" r="4.5" fill="#2a78d6"/>
+<circle cx="736.3" cy="161.9" r="4.5" fill="#2a78d6"/>
+<circle cx="750.2" cy="152.1" r="4.5" fill="#2a78d6"/>
+<circle cx="764.0" cy="191.1" r="4.5" fill="#2a78d6"/>
+<text x="605.0" y="62.0" text-anchor="middle" font-size="15" font-weight="700" fill="#2a78d6">把 x 打散後的值（SHA-256）</text>
+<text x="605.0" y="266.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">看不出重複</text>
+<text x="605.0" y="290.0" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">AES 屬於這一種</text>
+<text x="410.0" y="346.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">量子電腦出現前後的安全強度（位元）</text>
+<text x="140.0" y="397.0" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">RSA-2048</text>
+<rect x="154.0" y="370.0" width="190.4" height="18.0" fill="#9aa0a6" fill-opacity="1" stroke="none" rx="4"/>
+<text x="350.4" y="384.0" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">現在 112</text>
+<rect x="154.0" y="392.0" width="3.0" height="18.0" fill="#d94040" fill-opacity="1" stroke="none" rx="0"/>
+<text x="163.0" y="406.0" text-anchor="start" font-size="14" font-weight="700" fill="#d94040">Shor：幾乎歸零</text>
+<text x="140.0" y="455.0" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">ECC P-256</text>
+<rect x="154.0" y="428.0" width="217.6" height="18.0" fill="#9aa0a6" fill-opacity="1" stroke="none" rx="4"/>
+<text x="377.6" y="442.0" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">現在 128</text>
+<rect x="154.0" y="450.0" width="3.0" height="18.0" fill="#d94040" fill-opacity="1" stroke="none" rx="0"/>
+<text x="163.0" y="464.0" text-anchor="start" font-size="14" font-weight="700" fill="#d94040">Shor：幾乎歸零</text>
+<text x="140.0" y="513.0" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">AES-128</text>
+<rect x="154.0" y="486.0" width="217.6" height="18.0" fill="#9aa0a6" fill-opacity="1" stroke="none" rx="4"/>
+<text x="377.6" y="500.0" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">現在 128</text>
+<rect x="154.0" y="508.0" width="108.8" height="18.0" fill="#1baf7a" fill-opacity="1" stroke="none" rx="2"/>
+<text x="268.8" y="522.0" text-anchor="start" font-size="14" font-weight="700" fill="#1baf7a">Grover：約 64</text>
+<text x="140.0" y="571.0" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">AES-256</text>
+<rect x="154.0" y="544.0" width="435.2" height="18.0" fill="#9aa0a6" fill-opacity="1" stroke="none" rx="4"/>
+<text x="595.2" y="558.0" text-anchor="start" font-size="14" font-weight="400" fill="#6f6d68">現在 256</text>
+<rect x="154.0" y="566.0" width="217.6" height="18.0" fill="#1baf7a" fill-opacity="1" stroke="none" rx="2"/>
+<text x="377.6" y="580.0" text-anchor="start" font-size="14" font-weight="700" fill="#1baf7a">Grover：約 128</text>
+<text x="410.0" y="622.0" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">AES-128 的 64 位元必須一步接一步做，實際攻擊困難得多</text>
+</svg>
