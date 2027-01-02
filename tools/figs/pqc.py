@@ -1,6 +1,6 @@
-"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性的 7 張圖（AI-Cryptography.md §6.1 到 §6.6）。
+"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組的 8 張圖（AI-Cryptography.md §6.1 到 §6.7）。
 
-§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5、§6.6 由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py 算過。
+§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 到 §6.7 由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py 算過。
 
 用法：python3 tools/figs/pqc.py                   # 寫進 docs/figures/
       FIG_OUT=/tmp/x python3 tools/figs/pqc.py   # 先寫到別處比對
@@ -204,4 +204,34 @@ for i, who in enumerate(("標籤改成「不簽章」", "標籤改成 HMAC，公
     cell(390, y, 180, "20 次全被騙", RED, 0.2, 48, True)
     cell(590, y, 180, "0 次被騙", AQUA, 0.2, 48, True)
 f.note(614, "攻擊者沒有私鑰，只有大家都拿得到的公鑰")
+f.save()
+
+# 硬體安全模組：上半是簽一次章的過程，下半是擋得住與擋不住什麼（§6.7）
+f = F("ai-crypto-hsm.svg", 690)
+f.panel(10, 316, "簽一次章：金鑰從頭到尾留在裡面")
+cell(40, 110, 150, "應用程式", "#9aa0a6", 0.16, 150, True, 17)
+f.rect(430, 62, 346, 214, BLUE, 0.06, BLUE)
+f.label(603, 88, "硬體安全模組", 17, INK, bold=True)
+cell(450, 106, 180, "1 檢查權限", ORANGE, 0.16, 50)
+cell(450, 196, 180, "2 在內部簽章", AQUA, 0.2, 50)
+cell(660, 151, 98, "金鑰", PURPLE, 0.25, 50, True)
+f.arrow(540, 158, 540, 194, INK)
+f.arrow(708, 203, 634, 221, INK)
+f.arrow(194, 131, 446, 131, INK)
+f.label(310, 120, "文件雜湊＋金鑰代號", 15)
+f.arrow(446, 221, 194, 221, INK)
+f.label(310, 210, "只送回簽章", 15)
+f.note(306, "要金鑰本身：拒絕　　拿簽章專用的金鑰去解密：拒絕")
+f.panel(338, 338, "伺服器被入侵時，差在哪裡？")
+f.label(470, 394, "金鑰存成檔案", 16, INK, bold=True)
+f.label(680, 394, "金鑰放在 HSM", 16, INK, bold=True)
+for i, (who, a, b, c) in enumerate((("把金鑰複製帶走", "帶得走", "拿不走", AQUA),
+                                    ("入侵期間簽惡意檔案", "簽得成", "20 次全簽成", RED),
+                                    ("換掉密碼後，繼續偽造", "20 次全成功", "登入不了", AQUA))):
+    y = 412 + i * 64
+    f.label(350, y + 30, who, 16, INK, "end")
+    cell(372, y, 196, a, RED, 0.2, 48, True)
+    cell(582, y, 196, b, c, 0.2, 48, True)
+f.note(634, "HSM 擋得住「偷走」，擋不住「借用」")
+f.note(658, "所以還要限制用量、監控異常，重要的簽章加上人工核准", False)
 f.save()
