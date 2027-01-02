@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 680" width="820" height="680" font-family="system-ui,sans-serif">
+<rect width="820" height="680" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="300" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">登入一次：私鑰留在裝置，只送出簽名</text>
+<rect x="40.0" y="106.0" width="130.0" height="56.0" fill="#9aa0a6" fill-opacity="0.16" rx="4" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="105.0" y="140.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">你</text>
+<rect x="310.0" y="82.0" width="190.0" height="106.0" fill="#2a78d6" fill-opacity="0.16" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="405.0" y="141.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b"></text>
+<text x="405" y="116" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">手機或電腦</text>
+<rect x="355.0" y="140.0" width="100.0" height="38.0" fill="#7c56c8" fill-opacity="0.3" rx="4" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="405.0" y="165.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">私鑰</text>
+<rect x="640.0" y="82.0" width="140.0" height="106.0" fill="#1baf7a" fill-opacity="0.2" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="710.0" y="141.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b"></text>
+<text x="710" y="116" text-anchor="middle" font-size="17" font-weight="400" fill="#0b0b0b">網站</text>
+<rect x="665.0" y="140.0" width="90.0" height="38.0" fill="#7c56c8" fill-opacity="0.16" rx="4" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="710.0" y="165.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">公鑰</text>
+<line x1="174.0" y1="134.0" x2="298.0" y2="134.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M306.0 134.0L298.0 138.4L298.0 129.6Z" fill="#0b0b0b"/>
+<text x="240" y="124" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">指紋解鎖</text>
+<line x1="636.0" y1="104.0" x2="512.0" y2="104.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M504.0 104.0L512.0 99.6L512.0 108.4Z" fill="#0b0b0b"/>
+<text x="570" y="94" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">隨機數</text>
+<line x1="504.0" y1="160.0" x2="628.0" y2="160.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M636.0 160.0L628.0 164.4L628.0 155.6Z" fill="#0b0b0b"/>
+<text x="570" y="150" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">簽名</text>
+<text x="410" y="226" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">簽的內容：隨機數 ＋ 目前的網域（由瀏覽器填入，不是人填的）</text>
+<text x="410" y="258" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">指紋資料不會傳給網站；網站被駭，也只外洩公鑰</text>
+<text x="410" y="286" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">隨機數每次都換，舊的簽名重送沒有用</text>
+<rect x="10" y="322" width="800" height="344" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="346" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">釣魚網站即時轉送，騙得走嗎？</text>
+<text x="360" y="395" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">密碼加驗證碼</text>
+<line x1="374.0" y1="389.0" x2="406.0" y2="389.0" stroke="#6f6d68" stroke-width="2.4"/>
+<path d="M414.0 389.0L406.0 393.4L406.0 384.6Z" fill="#6f6d68"/>
+<rect x="426.0" y="366.0" width="300.0" height="46.0" fill="#d94040" fill-opacity="0.2" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="576.0" y="395.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">20 次全被騙走</text>
+<text x="360" y="455" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">假網站冒用真網域</text>
+<line x1="374.0" y1="449.0" x2="406.0" y2="449.0" stroke="#6f6d68" stroke-width="2.4"/>
+<path d="M414.0 449.0L406.0 453.4L406.0 444.6Z" fill="#6f6d68"/>
+<rect x="426.0" y="426.0" width="300.0" height="46.0" fill="#1baf7a" fill-opacity="0.2" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="576.0" y="455.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">瀏覽器拒絕，20/20</text>
+<text x="360" y="515" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">假網站用自己的網域</text>
+<line x1="374.0" y1="509.0" x2="406.0" y2="509.0" stroke="#6f6d68" stroke-width="2.4"/>
+<path d="M414.0 509.0L406.0 513.4L406.0 504.6Z" fill="#6f6d68"/>
+<rect x="426.0" y="486.0" width="300.0" height="46.0" fill="#1baf7a" fill-opacity="0.2" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="576.0" y="515.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">找不到金鑰，簽不了</text>
+<text x="360" y="575" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">騙你在假網站另外註冊一把</text>
+<line x1="374.0" y1="569.0" x2="406.0" y2="569.0" stroke="#6f6d68" stroke-width="2.4"/>
+<path d="M414.0 569.0L406.0 573.4L406.0 564.6Z" fill="#6f6d68"/>
+<rect x="426.0" y="546.0" width="300.0" height="46.0" fill="#1baf7a" fill-opacity="0.2" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="576.0" y="575.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">真網站發現網域不符</text>
+<text x="34" y="518" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">通行金鑰</text>
+<line x1="118.0" y1="436.0" x2="118.0" y2="590.0" stroke="#1baf7a" stroke-width="3"/>
+<text x="410" y="630" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">檢查網域的是瀏覽器，所以人看不出假網址也沒關係</text>
+</svg>

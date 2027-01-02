@@ -1009,7 +1009,7 @@ $n$ 張憑證的證明只要約 $\log_2 n$ 個雜湊。草案估計一小時約 
 | [`Group-Theory-Cryptography.md`](Group-Theory-Cryptography.md) | RSA、DH、ECC 的群結構與通用攻擊；Shor 對它們都有效（記憶），所以要遷移後量子 |
 | [`Elliptic-Curve-Cryptography.md`](Elliptic-Curve-Cryptography.md)、[`Prime-Theory.md` §13](Prime-Theory.md#13-密碼學與計算複雜度) | 需要盤點與遷移的公開金鑰演算法 |
 | [`Information-Theory.md`](Information-Theory.md)、[`Entropy.md`](Entropy.md) | 隨機性與熵的概念 |
-| [`Key-Management.md`](Key-Management.md) | 由本篇 §6.6 到 §6.11 拆出：密碼敏捷性、HSM、信封加密、KMS、機密管理、零信任 |
+| [`Key-Management.md`](Key-Management.md) | 由本篇 §6.6 到 §6.11 拆出：密碼敏捷性、HSM、信封加密、KMS、機密管理、零信任；另有通行金鑰（§7） |
 | [`Blockchain.md`](Blockchain.md) | 簽章與雜湊；後量子遷移對區塊鏈的影響（本筆記沒有討論） |
 
 ---

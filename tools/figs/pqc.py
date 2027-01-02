@@ -1,6 +1,6 @@
-"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務、機密管理服務、零信任架構的 12 張圖（前 6 張在 AI-Cryptography.md §6.1 到 §6.5，後 6 張在 Key-Management.md §1 到 §6）。
+"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務、機密管理服務、零信任架構、通行金鑰的 13 張圖（前 6 張在 AI-Cryptography.md §6.1 到 §6.5，後 7 張在 Key-Management.md §1 到 §7）。
 
-§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 與 Key-Management.md 各節由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py、envelope.py、kms.py、secret_store.py、zero_trust.py 算過。
+§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 與 Key-Management.md 各節由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py、envelope.py、kms.py、secret_store.py、zero_trust.py、passkey.js 算過。
 
 用法：python3 tools/figs/pqc.py                   # 寫進 docs/figures/
       FIG_OUT=/tmp/x python3 tools/figs/pqc.py   # 先寫到別處比對
@@ -361,4 +361,35 @@ f.label(200, 434, "權限 3 個", 16, INK, "end", True)
 f.label(200, 556, "權限 20 個", 16, INK, "end", True)
 f.note(636, "權限給太寬，零信任就沒剩多少好處")
 f.note(660, "假設每個應用有 20% 機率存在「連得到就能入侵」的漏洞", False)
+f.save()
+
+# 通行金鑰：上半是登入一次的過程，下半是釣魚網站騙不騙得走（Key-Management.md §7）
+f = F("key-passkey.svg", 680)
+f.panel(10, 300, "登入一次：私鑰留在裝置，只送出簽名")
+cell(40, 106, 130, "你", "#9aa0a6", 0.16, 56, True)
+cell(310, 82, 190, "", BLUE, 0.16, 106)
+f.label(405, 116, "手機或電腦", 17)
+cell(355, 140, 100, "私鑰", PURPLE, 0.3, 38, True)
+cell(640, 82, 140, "", AQUA, 0.2, 106)
+f.label(710, 116, "網站", 17)
+cell(665, 140, 90, "公鑰", PURPLE, 0.16, 38)
+f.arrow(174, 134, 306, 134, INK)
+f.label(240, 124, "指紋解鎖", 15)
+f.arrow(636, 104, 504, 104, INK)
+f.label(570, 94, "隨機數", 15)
+f.arrow(504, 160, 636, 160, INK)
+f.label(570, 150, "簽名", 15, INK, bold=True)
+f.label(410, 226, "簽的內容：隨機數 ＋ 目前的網域（由瀏覽器填入，不是人填的）", 16, INK, bold=True)
+f.note(258, "指紋資料不會傳給網站；網站被駭，也只外洩公鑰")
+f.note(286, "隨機數每次都換，舊的簽名重送沒有用", False)
+f.panel(322, 344, "釣魚網站即時轉送，騙得走嗎？")
+for i, (who, t, c) in enumerate((("密碼加驗證碼", "20 次全被騙走", RED), ("假網站冒用真網域", "瀏覽器拒絕，20/20", AQUA),
+                                 ("假網站用自己的網域", "找不到金鑰，簽不了", AQUA), ("騙你在假網站另外註冊一把", "真網站發現網域不符", AQUA))):
+    y = 366 + i * 60
+    f.label(360, y + 29, who, 16, INK, "end")
+    f.arrow(374, y + 23, 414, y + 23, MUTED)
+    cell(426, y, 300, t, c, 0.2, 46, True)
+f.label(34, 518, "通行金鑰", 16, INK, "start", True)
+f.line(118, 436, 118, 590, AQUA, 3)
+f.note(630, "檢查網域的是瀏覽器，所以人看不出假網址也沒關係")
 f.save()
