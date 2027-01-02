@@ -1,6 +1,6 @@
-"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密的 9 張圖（AI-Cryptography.md §6.1 到 §6.8）。
+"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務的 10 張圖（AI-Cryptography.md §6.1 到 §6.9）。
 
-§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 到 §6.8 由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py、envelope.py 算過。
+§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 到 §6.9 由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py、envelope.py、kms.py 算過。
 
 用法：python3 tools/figs/pqc.py                   # 寫進 docs/figures/
       FIG_OUT=/tmp/x python3 tools/figs/pqc.py   # 先寫到別處比對
@@ -266,4 +266,36 @@ for i, (who, n, t, c) in enumerate((("全部檔案共用一把資料金鑰", 200
         f.rect(342, y, w, 36, c, 0.85)
     f.label(352 + w, y + 24, t, 16, INK, "start", True)
 f.note(638, "換主金鑰很便宜，但救不了已經外洩的資料金鑰")
+f.save()
+
+# 金鑰管理服務：上半是一次解密的過程，下半是借用時看不看得出來（§6.9）
+f = F("ai-crypto-kms.svg", 640)
+f.panel(10, 322, "請 KMS 解開一把資料金鑰")
+cell(36, 112, 130, "程式", "#9aa0a6", 0.16, 120, True, 17)
+f.rect(326, 56, 456, 232, BLUE, 0.06, BLUE)
+f.label(554, 82, "金鑰管理服務 KMS", 17, INK, bold=True)
+cell(344, 102, 120, "你是誰？", ORANGE, 0.16, 50)
+cell(494, 102, 120, "准不准？", ORANGE, 0.16, 50)
+cell(644, 102, 120, "HSM 解開", PURPLE, 0.25, 50, True)
+f.arrow(468, 127, 490, 127, INK)
+f.arrow(618, 127, 640, 127, INK)
+f.arrow(170, 127, 340, 127, INK)
+f.label(248, 96, "加密的資料金鑰", 15)
+f.label(248, 116, "＋情境資訊", 15)
+f.line(704, 156, 704, 196, INK, 2)
+f.line(705, 196, 340, 196, INK, 2)
+f.arrow(340, 196, 170, 196, INK)
+f.label(248, 186, "資料金鑰", 15)
+cell(344, 222, 420, "稽核紀錄：誰、何時、哪把金鑰、成功或拒絕", "#9aa0a6", 0.16, 48)
+f.note(314, "沒有權限、情境資訊不符：拒絕，而且一樣留下紀錄", False)
+f.panel(344, 282, "程式被入侵後，每小時解密次數看得出來嗎？")
+f.line(300 + 39 * 0.5, 384, 300 + 39 * 0.5, 548, RED, 2, "5 4")
+f.label(328, 396, "警報線 39 次", 14, RED, "start")
+for i, (who, n, t, c) in enumerate((("平常", 13, "最多 13 次", "#9aa0a6"), ("駭客大量搬", 513, "最多 513 次，發出警報", RED), ("駭客慢慢偷", 22, "最多 22 次，沒有警報", ORANGE))):
+    y = 410 + i * 48
+    f.label(286, y + 23, who, 16, INK, "end")
+    f.rect(300, y, n * 0.5, 34, c, 0.85)
+    f.label((342 if n < 400 else 300 + n * 0.5 + 10), y + 23, t, 16, INK, "start", True)
+f.note(578, "兩種情況駭客的請求都全部成功：權限檢查擋不住借用")
+f.note(604, "警報只抓得到大量搬，所以權限還是要給得少", False)
 f.save()
