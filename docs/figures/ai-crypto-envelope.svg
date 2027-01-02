@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 690" width="820" height="690" font-family="system-ui,sans-serif">
+<rect width="820" height="690" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="322" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">兩層金鑰：資料金鑰鎖檔案，主金鑰只鎖資料金鑰</text>
+<rect x="40.0" y="62.0" width="200.0" height="106.0" fill="#2a78d6" fill-opacity="0.06" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="140" y="86" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">HSM 或 KMS</text>
+<rect x="60.0" y="102.0" width="160.0" height="48.0" fill="#7c56c8" fill-opacity="0.25" rx="4" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="140.0" y="132.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">主金鑰</text>
+<rect x="330.0" y="102.0" width="160.0" height="48.0" fill="#eb6834" fill-opacity="0.25" rx="4" stroke="#eb6834" stroke-width="1.5"/>
+<text x="410.0" y="132.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">資料金鑰</text>
+<rect x="60.0" y="222.0" width="160.0" height="48.0" fill="#9aa0a6" fill-opacity="0.16" rx="4" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="140.0" y="252.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">檔案</text>
+<line x1="224.0" y1="126.0" x2="318.0" y2="126.0" stroke="#7c56c8" stroke-width="2.4"/>
+<path d="M326.0 126.0L318.0 130.4L318.0 121.6Z" fill="#7c56c8"/>
+<text x="284" y="114" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">加密</text>
+<text x="410" y="90" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">每個檔案一把</text>
+<rect x="576.0" y="62.0" width="206.0" height="224.0" fill="#9aa0a6" fill-opacity="0.06" rx="4" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="679" y="86" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">存在一起</text>
+<rect x="594.0" y="102.0" width="170.0" height="48.0" fill="#7c56c8" fill-opacity="0.16" rx="4" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="679.0" y="132.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">加密的資料金鑰</text>
+<rect x="594.0" y="222.0" width="170.0" height="48.0" fill="#eb6834" fill-opacity="0.16" rx="4" stroke="#eb6834" stroke-width="1.5"/>
+<text x="679.0" y="252.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">加密的檔案</text>
+<line x1="494.0" y1="126.0" x2="582.0" y2="126.0" stroke="#7c56c8" stroke-width="2.4"/>
+<path d="M590.0 126.0L582.0 130.4L582.0 121.6Z" fill="#7c56c8"/>
+<line x1="224.0" y1="246.0" x2="582.0" y2="246.0" stroke="#eb6834" stroke-width="2.4"/>
+<path d="M590.0 246.0L582.0 250.4L582.0 241.6Z" fill="#eb6834"/>
+<line x1="410.0" y1="152.0" x2="410.0" y2="240.0" stroke="#eb6834" stroke-width="2"/>
+<text x="424" y="200" text-anchor="start" font-size="15" font-weight="400" fill="#0b0b0b">加密檔案</text>
+<text x="410" y="312" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">20 MB 的檔案，送進主金鑰的只有 6,400 位元組（200 把）</text>
+<rect x="10" y="344" width="800" height="332" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="368" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">一把資料金鑰外洩了，駭客能打開幾個檔案？（共 200 個）</text>
+<text x="326" y="416" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">全部檔案共用一把資料金鑰</text>
+<rect x="342.0" y="392.0" width="340.0" height="36.0" fill="#d94040" fill-opacity="0.85" rx="4"/>
+<text x="692.0" y="416" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">200 個</text>
+<text x="326" y="472" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">一個檔案一把資料金鑰</text>
+<rect x="342.0" y="448.0" width="4.0" height="36.0" fill="#eb6834" fill-opacity="0.85" rx="4"/>
+<text x="356" y="472" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">1 個</text>
+<text x="326" y="528" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">……然後只換主金鑰</text>
+<rect x="342.0" y="504.0" width="4.0" height="36.0" fill="#eb6834" fill-opacity="0.85" rx="4"/>
+<text x="356" y="528" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">還是 1 個</text>
+<text x="326" y="584" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">……換資料金鑰，檔案重新加密</text>
+<text x="352.0" y="584" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">0 個</text>
+<text x="410" y="638" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">換主金鑰很便宜，但救不了已經外洩的資料金鑰</text>
+</svg>

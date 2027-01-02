@@ -1,6 +1,6 @@
-"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組的 8 張圖（AI-Cryptography.md §6.1 到 §6.7）。
+"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密的 9 張圖（AI-Cryptography.md §6.1 到 §6.8）。
 
-§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 到 §6.7 由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py 算過。
+§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 到 §6.8 由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py、envelope.py 算過。
 
 用法：python3 tools/figs/pqc.py                   # 寫進 docs/figures/
       FIG_OUT=/tmp/x python3 tools/figs/pqc.py   # 先寫到別處比對
@@ -234,4 +234,36 @@ for i, (who, a, b, c) in enumerate((("把金鑰複製帶走", "帶得走", "拿�
     cell(582, y, 196, b, c, 0.2, 48, True)
 f.note(634, "HSM 擋得住「偷走」，擋不住「借用」")
 f.note(658, "所以還要限制用量、監控異常，重要的簽章加上人工核准", False)
+f.save()
+
+# 信封加密：上半是兩層金鑰，下半是換哪一把才有用（§6.8）
+f = F("ai-crypto-envelope.svg", 690)
+f.panel(10, 322, "兩層金鑰：資料金鑰鎖檔案，主金鑰只鎖資料金鑰")
+f.rect(40, 62, 200, 106, BLUE, 0.06, BLUE)
+f.label(140, 86, "HSM 或 KMS", 15, MUTED)
+cell(60, 102, 160, "主金鑰", PURPLE, 0.25, 48, True)
+cell(330, 102, 160, "資料金鑰", ORANGE, 0.25, 48, True)
+cell(60, 222, 160, "檔案", "#9aa0a6", 0.16, 48)
+f.arrow(224, 126, 326, 126, PURPLE)
+f.label(284, 114, "加密", 15)
+f.label(410, 90, "每個檔案一把", 14, MUTED)
+f.rect(576, 62, 206, 224, "#9aa0a6", 0.06, "#9aa0a6")
+f.label(679, 86, "存在一起", 15, MUTED)
+cell(594, 102, 170, "加密的資料金鑰", PURPLE, 0.16, 48)
+cell(594, 222, 170, "加密的檔案", ORANGE, 0.16, 48)
+f.arrow(494, 126, 590, 126, PURPLE)
+f.arrow(224, 246, 590, 246, ORANGE)
+f.line(410, 152, 410, 240, ORANGE, 2)
+f.label(424, 200, "加密檔案", 15, INK, "start")
+f.note(312, "20 MB 的檔案，送進主金鑰的只有 6,400 位元組（200 把）", False)
+f.panel(344, 332, "一把資料金鑰外洩了，駭客能打開幾個檔案？（共 200 個）")
+for i, (who, n, t, c) in enumerate((("全部檔案共用一把資料金鑰", 200, "200 個", RED), ("一個檔案一把資料金鑰", 1, "1 個", ORANGE),
+                                    ("……然後只換主金鑰", 1, "還是 1 個", ORANGE), ("……換資料金鑰，檔案重新加密", 0, "0 個", AQUA))):
+    y = 392 + i * 56
+    f.label(326, y + 24, who, 16, INK, "end")
+    w = max(n * 1.7, 4 if n else 0)
+    if w:
+        f.rect(342, y, w, 36, c, 0.85)
+    f.label(352 + w, y + 24, t, 16, INK, "start", True)
+f.note(638, "換主金鑰很便宜，但救不了已經外洩的資料金鑰")
 f.save()
