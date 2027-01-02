@@ -21,7 +21,7 @@ python3 -m venv .venv
 | `requirements.txt` | 依賴（`markdown-it-py`，CommonMark 規則，與 GitHub 的巢狀清單判定一致） |
 | `site/style.css` | 共用樣式，色彩全用 token，淺色／深色各一組 |
 | `page/` | 把一篇筆記轉成自成一體的單頁網頁並檢查，用於更新 Artifact（見下方「單頁網頁」） |
-| `figs/` | 畫圖的腳本：`crypto.py` 畫密碼學的 6 張，`pqc.py` 畫後量子遷移、混合式金鑰交換、RSA 改 ECC、混合式簽章、後量子憑證的 6 張（見下方「畫新圖」） |
+| `figs/` | 畫圖的腳本：`crypto.py` 畫密碼學的 6 張，`pqc.py` 畫後量子遷移、混合式金鑰交換、RSA 改 ECC、混合式簽章、後量子憑證、密碼敏捷性的 7 張（見下方「畫新圖」） |
 | `build.js` | 已由 `page/build.py` 取代；另一個舊腳本（Node），把單一篇筆記轉成自成一體的單頁 HTML，用於發佈成 Artifact；與 `build_site.py` 互不相干 |
 
 ## 單頁網頁（tools/page/）
@@ -226,6 +226,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 `python3 tools/basics/hybrid_sig.py [testvectors.json]` 重算 [AI 與密碼學 §6.4](../docs/AI-Cryptography.md#64-混合式簽章如何運作) 的數字：照 RFC 10073 的格式，比較「兩個都要對」與「一個對就好」、有無標記、大小；給了官方測試資料就多驗證一次。需要 dilithium-py、cryptography，約 3 秒；不符時以非 0 結束。
 
 `python3 tools/basics/mtc.py` 重算 [AI 與密碼學 §6.5](../docs/AI-Cryptography.md#65-後量子憑證如何運作) 的數字：憑證鏈的大小、雜湊樹的證明。只用標準庫，不到 1 秒；不符時以非 0 結束。
+
+`python3 tools/basics/agility.py` 重算 [AI 與密碼學 §6.6](../docs/AI-Cryptography.md#66-密碼敏捷性如何運作) 的數字：更換演算法的順序、竄改標籤、協商降級。需要 `cryptography`、`dilithium-py`，不到 1 秒；不符時以非 0 結束。
 
 `python3 tools/basics/branching.py` 重算 [分支過程](../docs/Branching-Process.md) 的數字：滅絕機率、臨界存活、總人數、超級傳播、隨機圖的最大群、深網路的倍率。只需要 numpy，約 1 秒；不符時以非 0 結束。
 

@@ -1,6 +1,6 @@
-"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證的 6 張圖（AI-Cryptography.md §6.1 到 §6.5）。
+"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性的 7 張圖（AI-Cryptography.md §6.1 到 §6.6）。
 
-§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py 算過。
+§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5、§6.6 由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py 算過。
 
 用法：python3 tools/figs/pqc.py                   # 寫進 docs/figures/
       FIG_OUT=/tmp/x python3 tools/figs/pqc.py   # 先寫到別處比對
@@ -178,4 +178,30 @@ for k, row in enumerate(pos):
         f.rect(x - w / 2, y - 20, w, 40, c, 0.25, c)
         f.label(x, y + 6, t, 16 if k == 3 else 15, INK, "middle", c != "#9aa0a6")
 f.note(658, "8 張憑證附 3 個雜湊；540 萬張也只要 23 個（736 位元組）")
+f.save()
+
+# 密碼敏捷性：上半是更換順序，下半是標籤能不能信（§6.6）
+f = F("ai-crypto-agility.svg", 664)
+f.panel(10, 356, "換演算法的順序：先看得懂，再開始用")
+for i, t in enumerate(("第 1 階段", "第 2 階段", "第 3 階段")):
+    f.label(270 + i * 212, 68, t, 15, MUTED)
+for y, who, c, parts in ((84, "正確", AQUA, (("驗證端學會新的", "失敗 0%"), ("簽章端改用新的", "失敗 0%"), ("停止接受舊的", "失敗 0%"))),
+                         (212, "順序反了", RED, (("簽章端改用新的", "失敗 54%"), ("驗證端學會新的", "失敗 46%"), ("停止接受舊的", "失敗 0%")))):
+    f.label(150, y + 48, who, 17, INK, "end", True)
+    for i, (t, r) in enumerate(parts):
+        x, k = 170 + i * 212, RED if r not in ("失敗 0%",) else AQUA
+        cell(x, y, 192, t, BLUE, 0.14, 44)
+        cell(x, y + 48, 192, r, k, 0.22, 44, True)
+        if i < 2:
+            f.arrow(x + 194, y + 22, x + 210, y + 22, INK)
+f.note(338, "12 個服務逐一升級，每升級一個就互傳一次訊息；每階段 1,584 次")
+f.panel(378, 272, "資料上的標籤可以查表，不能當命令（各偽造 20 次）")
+f.label(480, 432, "標籤說什麼就照做", 16, INK, bold=True)
+f.label(680, 432, "由自己的政策決定", 16, INK, bold=True)
+for i, who in enumerate(("標籤改成「不簽章」", "標籤改成 HMAC，公鑰當密鑰")):
+    y = 450 + i * 64
+    f.label(370, y + 30, who, 16, INK, "end")
+    cell(390, y, 180, "20 次全被騙", RED, 0.2, 48, True)
+    cell(590, y, 180, "0 次被騙", AQUA, 0.2, 48, True)
+f.note(614, "攻擊者沒有私鑰，只有大家都拿得到的公鑰")
 f.save()

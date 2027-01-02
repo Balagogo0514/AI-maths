@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 664" width="820" height="664" font-family="system-ui,sans-serif">
+<rect width="820" height="664" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="356" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">換演算法的順序：先看得懂，再開始用</text>
+<text x="270" y="68" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">第 1 階段</text>
+<text x="482" y="68" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">第 2 階段</text>
+<text x="694" y="68" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">第 3 階段</text>
+<text x="150" y="132" text-anchor="end" font-size="17" font-weight="700" fill="#0b0b0b">正確</text>
+<rect x="170.0" y="84.0" width="192.0" height="44.0" fill="#2a78d6" fill-opacity="0.14" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="266.0" y="112.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">驗證端學會新的</text>
+<rect x="170.0" y="132.0" width="192.0" height="44.0" fill="#1baf7a" fill-opacity="0.22" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="266.0" y="160.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">失敗 0%</text>
+<line x1="364.0" y1="106.0" x2="372.0" y2="106.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M380.0 106.0L372.0 110.4L372.0 101.6Z" fill="#0b0b0b"/>
+<rect x="382.0" y="84.0" width="192.0" height="44.0" fill="#2a78d6" fill-opacity="0.14" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="478.0" y="112.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">簽章端改用新的</text>
+<rect x="382.0" y="132.0" width="192.0" height="44.0" fill="#1baf7a" fill-opacity="0.22" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="478.0" y="160.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">失敗 0%</text>
+<line x1="576.0" y1="106.0" x2="584.0" y2="106.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M592.0 106.0L584.0 110.4L584.0 101.6Z" fill="#0b0b0b"/>
+<rect x="594.0" y="84.0" width="192.0" height="44.0" fill="#2a78d6" fill-opacity="0.14" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="690.0" y="112.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">停止接受舊的</text>
+<rect x="594.0" y="132.0" width="192.0" height="44.0" fill="#1baf7a" fill-opacity="0.22" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="690.0" y="160.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">失敗 0%</text>
+<text x="150" y="260" text-anchor="end" font-size="17" font-weight="700" fill="#0b0b0b">順序反了</text>
+<rect x="170.0" y="212.0" width="192.0" height="44.0" fill="#2a78d6" fill-opacity="0.14" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="266.0" y="240.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">簽章端改用新的</text>
+<rect x="170.0" y="260.0" width="192.0" height="44.0" fill="#d94040" fill-opacity="0.22" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="266.0" y="288.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">失敗 54%</text>
+<line x1="364.0" y1="234.0" x2="372.0" y2="234.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M380.0 234.0L372.0 238.4L372.0 229.6Z" fill="#0b0b0b"/>
+<rect x="382.0" y="212.0" width="192.0" height="44.0" fill="#2a78d6" fill-opacity="0.14" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="478.0" y="240.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">驗證端學會新的</text>
+<rect x="382.0" y="260.0" width="192.0" height="44.0" fill="#d94040" fill-opacity="0.22" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="478.0" y="288.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">失敗 46%</text>
+<line x1="576.0" y1="234.0" x2="584.0" y2="234.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M592.0 234.0L584.0 238.4L584.0 229.6Z" fill="#0b0b0b"/>
+<rect x="594.0" y="212.0" width="192.0" height="44.0" fill="#2a78d6" fill-opacity="0.14" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="690.0" y="240.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">停止接受舊的</text>
+<rect x="594.0" y="260.0" width="192.0" height="44.0" fill="#1baf7a" fill-opacity="0.22" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="690.0" y="288.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">失敗 0%</text>
+<text x="410" y="338" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">12 個服務逐一升級，每升級一個就互傳一次訊息；每階段 1,584 次</text>
+<rect x="10" y="378" width="800" height="272" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="402" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">資料上的標籤可以查表，不能當命令（各偽造 20 次）</text>
+<text x="480" y="432" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">標籤說什麼就照做</text>
+<text x="680" y="432" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">由自己的政策決定</text>
+<text x="370" y="480" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">標籤改成「不簽章」</text>
+<rect x="390.0" y="450.0" width="180.0" height="48.0" fill="#d94040" fill-opacity="0.2" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="480.0" y="480.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">20 次全被騙</text>
+<rect x="590.0" y="450.0" width="180.0" height="48.0" fill="#1baf7a" fill-opacity="0.2" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="680.0" y="480.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">0 次被騙</text>
+<text x="370" y="544" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">標籤改成 HMAC，公鑰當密鑰</text>
+<rect x="390.0" y="514.0" width="180.0" height="48.0" fill="#d94040" fill-opacity="0.2" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="480.0" y="544.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">20 次全被騙</text>
+<rect x="590.0" y="514.0" width="180.0" height="48.0" fill="#1baf7a" fill-opacity="0.2" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="680.0" y="544.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">0 次被騙</text>
+<text x="410" y="614" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">攻擊者沒有私鑰，只有大家都拿得到的公鑰</text>
+</svg>
