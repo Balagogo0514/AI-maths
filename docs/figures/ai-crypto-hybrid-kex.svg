@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 690" width="820" height="690" font-family="system-ui,sans-serif">
+<rect width="820" height="690" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="394" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">同時做兩次交換，再混成一把金鑰</text>
+<rect x="80.0" y="48.0" width="140.0" height="36.0" fill="#eeeeee" fill-opacity="1" rx="4"/>
+<text x="150" y="72" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">瀏覽器</text>
+<line x1="150.0" y1="84.0" x2="150.0" y2="300.0" stroke="#bbbbbb" stroke-width="1.5" stroke-dasharray="5 5"/>
+<rect x="600.0" y="48.0" width="140.0" height="36.0" fill="#eeeeee" fill-opacity="1" rx="4"/>
+<text x="670" y="72" text-anchor="middle" font-size="17" font-weight="700" fill="#0b0b0b">伺服器</text>
+<line x1="670.0" y1="84.0" x2="670.0" y2="300.0" stroke="#bbbbbb" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="410" y="112" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1184 + 32 = 1216 位元組</text>
+<rect x="232.0" y="120.0" width="226.0" height="28.0" fill="#7c56c8" fill-opacity="0.15" rx="4" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="345" y="139" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">ML-KEM 公鑰</text>
+<rect x="464.0" y="120.0" width="124.0" height="28.0" fill="#2a78d6" fill-opacity="0.15" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="526" y="139" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">X25519 公鑰</text>
+<line x1="156.0" y1="158.0" x2="656.0" y2="158.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M664.0 158.0L656.0 162.4L656.0 153.6Z" fill="#0b0b0b"/>
+<text x="410" y="216" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">1088 + 32 = 1120 位元組</text>
+<rect x="232.0" y="224.0" width="226.0" height="28.0" fill="#7c56c8" fill-opacity="0.15" rx="4" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="345" y="243" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">ML-KEM 密文（包著祕密）</text>
+<rect x="464.0" y="224.0" width="124.0" height="28.0" fill="#2a78d6" fill-opacity="0.15" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="526" y="243" text-anchor="middle" font-size="14" font-weight="400" fill="#0b0b0b">X25519 公鑰</text>
+<line x1="664.0" y1="262.0" x2="164.0" y2="262.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M156.0 262.0L164.0 257.6L164.0 266.4Z" fill="#0b0b0b"/>
+<rect x="32.0" y="300.0" width="112.0" height="34.0" fill="#7c56c8" fill-opacity="0.15" rx="4" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="88" y="323" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">ML-KEM 祕密</text>
+<rect x="156.0" y="300.0" width="112.0" height="34.0" fill="#2a78d6" fill-opacity="0.15" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="212" y="323" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">X25519 祕密</text>
+<line x1="150.0" y1="340.0" x2="150.0" y2="352.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M150.0 360.0L145.6 352.0L154.4 352.0Z" fill="#0b0b0b"/>
+<rect x="90.0" y="362.0" width="120.0" height="32.0" fill="#1baf7a" fill-opacity="0.25" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="150" y="384" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">同一把金鑰</text>
+<rect x="552.0" y="300.0" width="112.0" height="34.0" fill="#7c56c8" fill-opacity="0.15" rx="4" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="608" y="323" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">ML-KEM 祕密</text>
+<rect x="676.0" y="300.0" width="112.0" height="34.0" fill="#2a78d6" fill-opacity="0.15" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="732" y="323" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">X25519 祕密</text>
+<line x1="670.0" y1="340.0" x2="670.0" y2="352.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M670.0 360.0L665.6 352.0L674.4 352.0Z" fill="#0b0b0b"/>
+<rect x="610.0" y="362.0" width="120.0" height="32.0" fill="#1baf7a" fill-opacity="0.25" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="670" y="384" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">同一把金鑰</text>
+<text x="410" y="323" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">雙方各自得到兩個祕密</text>
+<text x="410" y="384" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">接起來，打散成金鑰</text>
+<rect x="10" y="416" width="800" height="262" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="440" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">攻擊者要兩個都破解</text>
+<text x="210" y="484" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">有量子電腦</text>
+<rect x="230.0" y="458.0" width="156.0" height="40.0" fill="#1baf7a" fill-opacity="0.15" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="308" y="484" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">ML-KEM：守住</text>
+<rect x="400.0" y="458.0" width="156.0" height="40.0" fill="#d94040" fill-opacity="0.15" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="478" y="484" text-anchor="middle" font-size="15" font-weight="400" fill="#d94040">X25519：破解</text>
+<line x1="566.0" y1="478.0" x2="594.0" y2="478.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M602.0 478.0L594.0 482.4L594.0 473.6Z" fill="#0b0b0b"/>
+<rect x="612.0" y="458.0" width="156.0" height="40.0" fill="#1baf7a" fill-opacity="0.3" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="690" y="484" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">金鑰安全</text>
+<text x="210" y="542" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">ML-KEM 被找到弱點</text>
+<rect x="230.0" y="516.0" width="156.0" height="40.0" fill="#d94040" fill-opacity="0.15" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="308" y="542" text-anchor="middle" font-size="15" font-weight="400" fill="#d94040">ML-KEM：破解</text>
+<rect x="400.0" y="516.0" width="156.0" height="40.0" fill="#1baf7a" fill-opacity="0.15" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="478" y="542" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">X25519：守住</text>
+<line x1="566.0" y1="536.0" x2="594.0" y2="536.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M602.0 536.0L594.0 540.4L594.0 531.6Z" fill="#0b0b0b"/>
+<rect x="612.0" y="516.0" width="156.0" height="40.0" fill="#1baf7a" fill-opacity="0.3" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="690" y="542" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">金鑰安全</text>
+<text x="210" y="600" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">兩件事都發生</text>
+<rect x="230.0" y="574.0" width="156.0" height="40.0" fill="#d94040" fill-opacity="0.15" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="308" y="600" text-anchor="middle" font-size="15" font-weight="400" fill="#d94040">ML-KEM：破解</text>
+<rect x="400.0" y="574.0" width="156.0" height="40.0" fill="#d94040" fill-opacity="0.15" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="478" y="600" text-anchor="middle" font-size="15" font-weight="400" fill="#d94040">X25519：破解</text>
+<line x1="566.0" y1="594.0" x2="594.0" y2="594.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M602.0 594.0L594.0 598.4L594.0 589.6Z" fill="#0b0b0b"/>
+<rect x="612.0" y="574.0" width="156.0" height="40.0" fill="#d94040" fill-opacity="0.9" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="690" y="600" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">金鑰外洩</text>
+<text x="410" y="656" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">只守住一個就夠：缺了一半，打散後的金鑰猜不出來</text>
+</svg>

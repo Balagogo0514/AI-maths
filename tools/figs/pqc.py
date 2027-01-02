@@ -1,4 +1,6 @@
-"""畫「企業如何遷移到後量子密碼」的 2 張圖（AI-Cryptography.md §6.1）。數字來自搜尋摘要，出處見筆記。
+"""畫「企業如何遷移到後量子密碼」與混合式金鑰交換的 3 張圖（AI-Cryptography.md §6.1、§6.2）。
+
+§6.1 的數字來自搜尋摘要，出處見筆記；§6.2 的大小由 tools/basics/hybrid_kex.py 算過。
 
 用法：python3 tools/figs/pqc.py                   # 寫進 docs/figures/
       FIG_OUT=/tmp/x python3 tools/figs/pqc.py   # 先寫到別處比對
@@ -41,4 +43,46 @@ for i, (who, parts) in enumerate(rows):
         f.label((X(a) + X(b)) / 2, y + 28, t, 15 if b - a > 1 else 14)
 f.label(X(2035), 384, "之後禁用", 14, RED, bold=True)
 f.note(408, "刻度代表該年年底；起點畫在 2026 只是為了對齊。台灣的指引不是強制", False)
+f.save()
+
+# 混合式金鑰交換：上半是流程，下半是為什麼要兩個都破解（§6.2）
+f = F("ai-crypto-hybrid-kex.svg", 690)
+f.panel(10, 394, "同時做兩次交換，再混成一把金鑰")
+L, R = 150, 670
+for x, who in ((L, "瀏覽器"), (R, "伺服器")):
+    f.rect(x - 70, 48, 140, 36, "#eeeeee")
+    f.label(x, 72, who, 17, bold=True)
+    f.line(x, 84, x, 300, "#bbbbbb", 1.5, "5 5")
+def send(y, a, b, kem, size):
+    f.label(410, y - 46, size, 14, MUTED)
+    f.rect(232, y - 38, 226, 28, PURPLE, 0.15, PURPLE)
+    f.label(345, y - 19, kem, 14)
+    f.rect(464, y - 38, 124, 28, BLUE, 0.15, BLUE)
+    f.label(526, y - 19, "X25519 公鑰", 14)
+    f.arrow(a, y, b, y, INK)
+send(158, L + 6, R - 6, "ML-KEM 公鑰", "1184 + 32 = 1216 位元組")
+send(262, R - 6, L + 6, "ML-KEM 密文（包著祕密）", "1088 + 32 = 1120 位元組")
+for x in (L, R):
+    f.rect(x - 118, 300, 112, 34, PURPLE, 0.15, PURPLE)
+    f.label(x - 62, 323, "ML-KEM 祕密", 15)
+    f.rect(x + 6, 300, 112, 34, BLUE, 0.15, BLUE)
+    f.label(x + 62, 323, "X25519 祕密", 15)
+    f.arrow(x, 340, x, 360, INK)
+    f.rect(x - 60, 362, 120, 32, AQUA, 0.25, AQUA)
+    f.label(x, 384, "同一把金鑰", 16, bold=True)
+f.label(410, 323, "雙方各自得到兩個祕密", 15, MUTED)
+f.label(410, 384, "接起來，打散成金鑰", 15, MUTED)
+f.panel(416, 262, "攻擊者要兩個都破解")
+for i, (who, k, x, res) in enumerate([("有量子電腦", 1, 0, 1), ("ML-KEM 被找到弱點", 0, 1, 1), ("兩件事都發生", 0, 0, 0)]):
+    y = 458 + i * 58
+    f.label(210, y + 26, who, 16, INK, "end", True)
+    for left, name, ok in ((230, "ML-KEM", k), (400, "X25519", x)):
+        c = AQUA if ok else RED
+        f.rect(left, y, 156, 40, c, 0.15, c)
+        f.label(left + 78, y + 26, name + ("：守住" if ok else "：破解"), 15, INK if ok else RED)
+    f.arrow(566, y + 20, 602, y + 20, INK)
+    c = AQUA if res else RED
+    f.rect(612, y, 156, 40, c, 0.3 if res else 0.9, c)
+    f.label(690, y + 26, "金鑰安全" if res else "金鑰外洩", 16, INK if res else "#ffffff", bold=True)
+f.note(656, "只守住一個就夠：缺了一半，打散後的金鑰猜不出來", False)
 f.save()
