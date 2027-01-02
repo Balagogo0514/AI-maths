@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 612" width="820" height="612" font-family="system-ui,sans-serif">
+<rect width="820" height="612" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="246" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">全面改成 ECC，之後還得再換一次</text>
+<text x="40" y="72" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">先換成 ECC</text>
+<rect x="40.0" y="84.0" width="130.0" height="44.0" fill="#d94040" fill-opacity="0.18" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="105.0" y="112" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">RSA</text>
+<line x1="178.0" y1="106.0" x2="324.0" y2="106.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M332.0 106.0L324.0 110.4L324.0 101.6Z" fill="#0b0b0b"/>
+<text x="255.0" y="96" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">第一次遷移</text>
+<rect x="340.0" y="84.0" width="130.0" height="44.0" fill="#d94040" fill-opacity="0.18" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="405.0" y="112" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">ECC</text>
+<line x1="478.0" y1="106.0" x2="624.0" y2="106.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M632.0 106.0L624.0 110.4L624.0 101.6Z" fill="#0b0b0b"/>
+<text x="555.0" y="96" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">第二次遷移</text>
+<rect x="640.0" y="84.0" width="140.0" height="44.0" fill="#1baf7a" fill-opacity="0.18" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="710.0" y="112" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">後量子</text>
+<text x="40" y="162" text-anchor="start" font-size="16" font-weight="700" fill="#0b0b0b">直接換</text>
+<rect x="40.0" y="174.0" width="130.0" height="44.0" fill="#d94040" fill-opacity="0.18" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="105.0" y="202" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">RSA</text>
+<line x1="178.0" y1="196.0" x2="624.0" y2="196.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M632.0 196.0L624.0 200.4L624.0 191.6Z" fill="#0b0b0b"/>
+<text x="405.0" y="186" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">只遷移一次（過渡期可用混合式）</text>
+<rect x="640.0" y="174.0" width="140.0" height="44.0" fill="#1baf7a" fill-opacity="0.18" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="710.0" y="202" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">後量子</text>
+<text x="410" y="242" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">紅色：量子電腦能破解　　綠色：目前沒有已知的有效攻擊</text>
+<rect x="10" y="268" width="800" height="332" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="292" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">不同用途，做法不同</text>
+<text x="330" y="334" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">RSA-1024、舊填充方式</text>
+<line x1="344.0" y1="328.0" x2="376.0" y2="328.0" stroke="#6f6d68" stroke-width="2.4"/>
+<path d="M384.0 328.0L376.0 332.4L376.0 323.6Z" fill="#6f6d68"/>
+<rect x="396.0" y="306.0" width="380.0" height="44.0" fill="#d94040" fill-opacity="0.16" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="586" y="334" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">現在就淘汰</text>
+<text x="330" y="390" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">長期機密的加密</text>
+<line x1="344.0" y1="384.0" x2="376.0" y2="384.0" stroke="#6f6d68" stroke-width="2.4"/>
+<path d="M384.0 384.0L376.0 388.4L376.0 379.6Z" fill="#6f6d68"/>
+<rect x="396.0" y="362.0" width="380.0" height="44.0" fill="#eb6834" fill-opacity="0.16" rx="4" stroke="#eb6834" stroke-width="1.5"/>
+<text x="586" y="390" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">優先改用後量子或混合式</text>
+<text x="330" y="446" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">連線的金鑰交換</text>
+<line x1="344.0" y1="440.0" x2="376.0" y2="440.0" stroke="#6f6d68" stroke-width="2.4"/>
+<path d="M384.0 440.0L376.0 444.4L376.0 435.6Z" fill="#6f6d68"/>
+<rect x="396.0" y="418.0" width="380.0" height="44.0" fill="#eb6834" fill-opacity="0.16" rx="4" stroke="#eb6834" stroke-width="1.5"/>
+<text x="586" y="446" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">改成 X25519 + ML-KEM</text>
+<text x="330" y="502" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">網站憑證</text>
+<line x1="344.0" y1="496.0" x2="376.0" y2="496.0" stroke="#6f6d68" stroke-width="2.4"/>
+<path d="M384.0 496.0L376.0 500.4L376.0 491.6Z" fill="#6f6d68"/>
+<rect x="396.0" y="474.0" width="380.0" height="44.0" fill="#2a78d6" fill-opacity="0.16" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="586" y="502" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">更新時可順便換 ECDSA</text>
+<text x="330" y="558" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">正常運作的 RSA-2048 以上</text>
+<line x1="344.0" y1="552.0" x2="376.0" y2="552.0" stroke="#6f6d68" stroke-width="2.4"/>
+<path d="M384.0 552.0L376.0 556.4L376.0 547.6Z" fill="#6f6d68"/>
+<rect x="396.0" y="530.0" width="380.0" height="44.0" fill="#9aa0a6" fill-opacity="0.16" rx="4" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="586" y="558" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">盤點、排進計畫，不急著換 ECC</text>
+</svg>

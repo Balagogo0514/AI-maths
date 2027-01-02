@@ -1,4 +1,4 @@
-"""畫「企業如何遷移到後量子密碼」與混合式金鑰交換的 3 張圖（AI-Cryptography.md §6.1、§6.2）。
+"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC 的 4 張圖（AI-Cryptography.md §6.1 到 §6.3）。
 
 §6.1 的數字來自搜尋摘要，出處見筆記；§6.2 的大小由 tools/basics/hybrid_kex.py 算過。
 
@@ -85,4 +85,35 @@ for i, (who, k, x, res) in enumerate([("有量子電腦", 1, 0, 1), ("ML-KEM 被
     f.rect(612, y, 156, 40, c, 0.3 if res else 0.9, c)
     f.label(690, y + 26, "金鑰安全" if res else "金鑰外洩", 16, INK if res else "#ffffff", bold=True)
 f.note(656, "只守住一個就夠：缺了一半，打散後的金鑰猜不出來", False)
+f.save()
+
+# RSA 該不該全面改成 ECC：上半是要換幾次，下半是依用途決定（§6.3）
+f = F("ai-crypto-rsa-to-ecc.svg", 612)
+f.panel(10, 246, "全面改成 ECC，之後還得再換一次")
+def step(x, y, w, t, c, op=0.18):
+    f.rect(x, y, w, 44, c, op, c)
+    f.label(x + w / 2, y + 28, t, 16, bold=True)
+def hop(x1, x2, y, t):
+    f.arrow(x1, y, x2, y, INK)
+    f.label((x1 + x2) / 2, y - 10, t, 14, MUTED)
+f.label(40, 72, "先換成 ECC", 16, INK, "start", True)
+step(40, 84, 130, "RSA", RED)
+hop(178, 332, 106, "第一次遷移")
+step(340, 84, 130, "ECC", RED)
+hop(478, 632, 106, "第二次遷移")
+step(640, 84, 140, "後量子", AQUA)
+f.label(40, 162, "直接換", 16, INK, "start", True)
+step(40, 174, 130, "RSA", RED)
+hop(178, 632, 196, "只遷移一次（過渡期可用混合式）")
+step(640, 174, 140, "後量子", AQUA)
+f.label(410, 242, "紅色：量子電腦能破解　　綠色：目前沒有已知的有效攻擊", 14, MUTED)
+f.panel(268, 332, "不同用途，做法不同")
+for i, (use, todo, c) in enumerate([("RSA-1024、舊填充方式", "現在就淘汰", RED), ("長期機密的加密", "優先改用後量子或混合式", ORANGE),
+                                    ("連線的金鑰交換", "改成 X25519 + ML-KEM", ORANGE), ("網站憑證", "更新時可順便換 ECDSA", BLUE),
+                                    ("正常運作的 RSA-2048 以上", "盤點、排進計畫，不急著換 ECC", "#9aa0a6")]):
+    y = 306 + i * 56
+    f.label(330, y + 28, use, 16, INK, "end")
+    f.arrow(344, y + 22, 384, y + 22, MUTED)
+    f.rect(396, y, 380, 44, c, 0.16, c)
+    f.label(586, y + 28, todo, 16, bold=True)
 f.save()
