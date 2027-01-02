@@ -1,6 +1,6 @@
-"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務、機密管理服務、零信任架構的 12 張圖（AI-Cryptography.md §6.1 到 §6.11）。
+"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務、機密管理服務、零信任架構的 12 張圖（前 6 張在 AI-Cryptography.md §6.1 到 §6.5，後 6 張在 Key-Management.md §1 到 §6）。
 
-§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 到 §6.11 由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py、envelope.py、kms.py、secret_store.py、zero_trust.py 算過。
+§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 與 Key-Management.md 各節由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py、envelope.py、kms.py、secret_store.py、zero_trust.py 算過。
 
 用法：python3 tools/figs/pqc.py                   # 寫進 docs/figures/
       FIG_OUT=/tmp/x python3 tools/figs/pqc.py   # 先寫到別處比對
@@ -180,7 +180,7 @@ for k, row in enumerate(pos):
 f.note(658, "8 張憑證附 3 個雜湊；540 萬張也只要 23 個（736 位元組）")
 f.save()
 
-# 密碼敏捷性：上半是更換順序，下半是標籤能不能信（§6.6）
+# 密碼敏捷性：上半是更換順序，下半是標籤能不能信（Key-Management.md §1）
 f = F("ai-crypto-agility.svg", 664)
 f.panel(10, 356, "換演算法的順序：先看得懂，再開始用")
 for i, t in enumerate(("第 1 階段", "第 2 階段", "第 3 階段")):
@@ -206,7 +206,7 @@ for i, who in enumerate(("標籤改成「不簽章」", "標籤改成 HMAC，公
 f.note(614, "攻擊者沒有私鑰，只有大家都拿得到的公鑰")
 f.save()
 
-# 硬體安全模組：上半是簽一次章的過程，下半是擋得住與擋不住什麼（§6.7）
+# 硬體安全模組：上半是簽一次章的過程，下半是擋得住與擋不住什麼（Key-Management.md §2）
 f = F("ai-crypto-hsm.svg", 690)
 f.panel(10, 316, "簽一次章：金鑰從頭到尾留在裡面")
 cell(40, 110, 150, "應用程式", "#9aa0a6", 0.16, 150, True, 17)
@@ -236,7 +236,7 @@ f.note(634, "HSM 擋得住「偷走」，擋不住「借用」")
 f.note(658, "所以還要限制用量、監控異常，重要的簽章加上人工核准", False)
 f.save()
 
-# 信封加密：上半是兩層金鑰，下半是換哪一把才有用（§6.8）
+# 信封加密：上半是兩層金鑰，下半是換哪一把才有用（Key-Management.md §3）
 f = F("ai-crypto-envelope.svg", 690)
 f.panel(10, 322, "兩層金鑰：資料金鑰鎖檔案，主金鑰只鎖資料金鑰")
 f.rect(40, 62, 200, 106, BLUE, 0.06, BLUE)
@@ -268,7 +268,7 @@ for i, (who, n, t, c) in enumerate((("全部檔案共用一把資料金鑰", 200
 f.note(638, "換主金鑰很便宜，但救不了已經外洩的資料金鑰")
 f.save()
 
-# 金鑰管理服務：上半是一次解密的過程，下半是借用時看不看得出來（§6.9）
+# 金鑰管理服務：上半是一次解密的過程，下半是借用時看不看得出來（Key-Management.md §4）
 f = F("ai-crypto-kms.svg", 640)
 f.panel(10, 322, "請 KMS 解開一把資料金鑰")
 cell(36, 112, 130, "程式", "#9aa0a6", 0.16, 120, True, 17)
@@ -300,7 +300,7 @@ f.note(578, "兩種情況駭客的請求都全部成功：權限檢查擋不住�
 f.note(604, "警報只抓得到大量搬，所以權限還是要給得少", False)
 f.save()
 
-# 機密管理服務：上半是領一次密碼的過程，下半是外洩後還能用多久（§6.10）
+# 機密管理服務：上半是領一次密碼的過程，下半是外洩後還能用多久（Key-Management.md §5）
 f = F("ai-crypto-secret-store.svg", 650)
 f.panel(10, 288, "程式執行時才來領密碼")
 cell(30, 62, 180, "執行環境", "#9aa0a6", 0.16, 48)
@@ -332,7 +332,7 @@ for i, (who, d, t, c) in enumerate((("固定密碼", 365, "一年後還能用", 
 f.note(598, "輪流換不會斷線，但舊密碼會多活一輪；動態機密最短")
 f.save()
 
-# 零信任架構：上半是一次存取的過程，下半是權限給多少的差別（§6.11）
+# 零信任架構：上半是一次存取的過程，下半是權限給多少的差別（Key-Management.md §6）
 f = F("ai-crypto-zero-trust.svg", 690)
 f.panel(10, 318, "每次存取都先問過：准不准？")
 cell(30, 206, 130, "員工與電腦", "#9aa0a6", 0.16, 60, True)

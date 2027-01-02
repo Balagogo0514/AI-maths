@@ -1,4 +1,4 @@
-"""硬體安全模組的小實驗（AI-Cryptography.md §6.7），用 SoftHSM 走真的 PKCS#11 介面。
+"""硬體安全模組的小實驗（Key-Management.md §2），用 SoftHSM 走真的 PKCS#11 介面。
 
 SoftHSM 是用軟體模擬的 HSM：介面與權限規則相同，但沒有防拆，金鑰檔就在硬碟上，不能拿來保護真的金鑰。
 權杖建在暫存目錄，跑完就刪。需要 softhsm2（apt）與 python-pkcs11、cryptography（pip）。

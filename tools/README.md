@@ -29,7 +29,7 @@ python3 -m venv .venv
 ```bash
 python3 tools/page/build.py --index 索引頁.html docs/*.md                      # 輸出到 _pages/，全部約 0.3 秒
 python3 tools/page/build.py --index 索引頁.html --live 線上舊版.html NP         # 只轉一篇，並列出線上有、新版沒有的行
-NODE_PATH=$(npm root -g) node tools/page/preview.js _pages/*.html              # 檢查，78 篇約 35 秒
+NODE_PATH=$(npm root -g) node tools/page/preview.js _pages/*.html              # 檢查，79 篇約 35 秒
 NODE_PATH=$(npm root -g) node tools/page/preview.js _pages/NP.html --shot np.png --at 基本定義  # 截圖，捲到標題含「基本定義」的小節
 ```
 
@@ -227,17 +227,17 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 
 `python3 tools/basics/mtc.py` 重算 [AI 與密碼學 §6.5](../docs/AI-Cryptography.md#65-後量子憑證如何運作) 的數字：憑證鏈的大小、雜湊樹的證明。只用標準庫，不到 1 秒；不符時以非 0 結束。
 
-`python3 tools/basics/agility.py` 重算 [AI 與密碼學 §6.6](../docs/AI-Cryptography.md#66-密碼敏捷性如何運作) 的數字：更換演算法的順序、竄改標籤、協商降級。需要 `cryptography`、`dilithium-py`，不到 1 秒；不符時以非 0 結束。
+`python3 tools/basics/agility.py` 重算 [企業金鑰管理 §1](../docs/Key-Management.md#1-密碼敏捷性如何運作) 的數字：更換演算法的順序、竄改標籤、協商降級。需要 `cryptography`、`dilithium-py`，不到 1 秒；不符時以非 0 結束。
 
-`python3 tools/basics/hsm.py` 重算 [AI 與密碼學 §6.7](../docs/AI-Cryptography.md#67-硬體安全模組如何運作) 的結果：金鑰屬性、借用與換密碼、信封加密、多人分權。需要 `softhsm2`（`apt-get install softhsm2`）與 `python-pkcs11`、`cryptography`，不到 1 秒；權杖建在暫存目錄，跑完就刪；不符時以非 0 結束。
+`python3 tools/basics/hsm.py` 重算 [企業金鑰管理 §2](../docs/Key-Management.md#2-硬體安全模組如何運作) 的結果：金鑰屬性、借用與換密碼、信封加密、多人分權。需要 `softhsm2`（`apt-get install softhsm2`）與 `python-pkcs11`、`cryptography`，不到 1 秒；權杖建在暫存目錄，跑完就刪；不符時以非 0 結束。
 
-`python3 tools/basics/envelope.py` 重算 [AI 與密碼學 §6.8](../docs/AI-Cryptography.md#68-信封加密如何運作) 的數字：換主金鑰、資料金鑰外洩、情境資訊、nonce 重複、小信封改用 ML-KEM。需要 `cryptography`、`kyber-py`，不到 1 秒；不符時以非 0 結束。
+`python3 tools/basics/envelope.py` 重算 [企業金鑰管理 §3](../docs/Key-Management.md#3-信封加密如何運作) 的數字：換主金鑰、資料金鑰外洩、情境資訊、nonce 重複、小信封改用 ML-KEM。需要 `cryptography`、`kyber-py`，不到 1 秒；不符時以非 0 結束。
 
-`python3 tools/basics/kms.py` 重算 [AI 與密碼學 §6.9](../docs/AI-Cryptography.md#69-金鑰管理服務kms如何運作) 的數字：權限、輪替、延後刪除、入侵警報、快取。需要 `cryptography`，不到 1 秒；不符時以非 0 結束。
+`python3 tools/basics/kms.py` 重算 [企業金鑰管理 §4](../docs/Key-Management.md#4-金鑰管理服務kms如何運作) 的數字：權限、輪替、延後刪除、入侵警報、快取。需要 `cryptography`，不到 1 秒；不符時以非 0 結束。
 
-`python3 tools/basics/secret_store.py` 重算 [AI 與密碼學 §6.10](../docs/AI-Cryptography.md#610-機密管理服務如何運作) 的數字：Git 歷史裡的密碼、輪替方式、外洩後的有效時間。只用標準庫與 `git`，不到 1 秒；不符時以非 0 結束。
+`python3 tools/basics/secret_store.py` 重算 [企業金鑰管理 §5](../docs/Key-Management.md#5-機密管理服務如何運作) 的數字：Git 歷史裡的密碼、輪替方式、外洩後的有效時間。只用標準庫與 `git`，不到 1 秒；不符時以非 0 結束。
 
-`python3 tools/basics/zero_trust.py` 重算 [AI 與密碼學 §6.11](../docs/AI-Cryptography.md#611-零信任架構如何運作) 的數字：雙向 TLS、決策點、入侵範圍、重新檢查的間隔。需要 `cryptography`，只在本機連線，不到 1 秒；不符時以非 0 結束。
+`python3 tools/basics/zero_trust.py` 重算 [企業金鑰管理 §6](../docs/Key-Management.md#6-零信任架構如何運作) 的數字：雙向 TLS、決策點、入侵範圍、重新檢查的間隔。需要 `cryptography`，只在本機連線，不到 1 秒；不符時以非 0 結束。
 
 `python3 tools/basics/branching.py` 重算 [分支過程](../docs/Branching-Process.md) 的數字：滅絕機率、臨界存活、總人數、超級傳播、隨機圖的最大群、深網路的倍率。只需要 numpy，約 1 秒；不符時以非 0 結束。
 
