@@ -1,6 +1,6 @@
-"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務的 10 張圖（AI-Cryptography.md §6.1 到 §6.9）。
+"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務、機密管理服務的 11 張圖（AI-Cryptography.md §6.1 到 §6.10）。
 
-§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 到 §6.9 由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py、envelope.py、kms.py 算過。
+§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 到 §6.10 由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py、envelope.py、kms.py、secret_store.py 算過。
 
 用法：python3 tools/figs/pqc.py                   # 寫進 docs/figures/
       FIG_OUT=/tmp/x python3 tools/figs/pqc.py   # 先寫到別處比對
@@ -298,4 +298,36 @@ for i, (who, n, t, c) in enumerate((("平常", 13, "最多 13 次", "#9aa0a6"), 
     f.label((342 if n < 400 else 300 + n * 0.5 + 10), y + 23, t, 16, INK, "start", True)
 f.note(578, "兩種情況駭客的請求都全部成功：權限檢查擋不住借用")
 f.note(604, "警報只抓得到大量搬，所以權限還是要給得少", False)
+f.save()
+
+# 機密管理服務：上半是領一次密碼的過程，下半是外洩後還能用多久（§6.10）
+f = F("ai-crypto-secret-store.svg", 650)
+f.panel(10, 288, "程式執行時才來領密碼")
+cell(30, 62, 180, "執行環境", "#9aa0a6", 0.16, 48)
+cell(30, 172, 180, "程式", BLUE, 0.16, 60, True, 17)
+cell(330, 172, 200, "機密管理服務", PURPLE, 0.25, 60, True, 17)
+cell(642, 172, 140, "資料庫", AQUA, 0.2, 60, True, 17)
+cell(330, 62, 200, "KMS 保管主金鑰", "#9aa0a6", 0.16, 48)
+f.arrow(120, 114, 120, 168, INK)
+f.label(132, 146, "替程式擔保身分", 15, INK, "start")
+f.arrow(214, 188, 326, 188, INK)
+f.label(270, 178, "我是誰", 15)
+f.arrow(326, 216, 214, 216, INK)
+f.label(270, 238, "密碼原文", 15, RED, bold=True)
+f.arrow(430, 168, 430, 114, INK)
+f.label(442, 146, "解開", 15, INK, "start")
+f.line(120, 236, 120, 262, INK, 2)
+f.line(119, 262, 713, 262, INK, 2)
+f.arrow(712, 262, 712, 236, INK)
+f.label(590, 254, "用密碼登入", 15)
+f.note(284, "和 KMS 不同：程式拿得到原文，所以被入侵時也帶得走", False)
+f.panel(310, 326, "密碼外洩後還能用多久？（平均，假設都沒人發現）")
+for i, (who, d, t, c) in enumerate((("固定密碼", 365, "一年後還能用", RED), ("兩組帳號輪流，每 30 天換", 45, "45 天", ORANGE),
+                                    ("同一組，每 30 天換", 15, "15 天", ORANGE), ("動態機密，1 小時失效", 0.5 / 24, "30 分鐘", AQUA))):
+    y = 356 + i * 54
+    f.label(300, y + 24, who, 16, INK, "end")
+    w = max(d * 0.9, 3)
+    f.rect(316, y, w, 36, c, 0.85)
+    f.label(326 + w, y + 24, t, 16, INK, "start", True)
+f.note(598, "輪流換不會斷線，但舊密碼會多活一輪；動態機密最短")
 f.save()

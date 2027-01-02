@@ -21,7 +21,7 @@ python3 -m venv .venv
 | `requirements.txt` | 依賴（`markdown-it-py`，CommonMark 規則，與 GitHub 的巢狀清單判定一致） |
 | `site/style.css` | 共用樣式，色彩全用 token，淺色／深色各一組 |
 | `page/` | 把一篇筆記轉成自成一體的單頁網頁並檢查，用於更新 Artifact（見下方「單頁網頁」） |
-| `figs/` | 畫圖的腳本：`crypto.py` 畫密碼學的 6 張，`pqc.py` 畫後量子遷移、混合式金鑰交換、RSA 改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務的 10 張（見下方「畫新圖」） |
+| `figs/` | 畫圖的腳本：`crypto.py` 畫密碼學的 6 張，`pqc.py` 畫後量子遷移、混合式金鑰交換、RSA 改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務、機密管理服務的 11 張（見下方「畫新圖」） |
 | `build.js` | 已由 `page/build.py` 取代；另一個舊腳本（Node），把單一篇筆記轉成自成一體的單頁 HTML，用於發佈成 Artifact；與 `build_site.py` 互不相干 |
 
 ## 單頁網頁（tools/page/）
@@ -234,6 +234,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 `python3 tools/basics/envelope.py` 重算 [AI 與密碼學 §6.8](../docs/AI-Cryptography.md#68-信封加密如何運作) 的數字：換主金鑰、資料金鑰外洩、情境資訊、nonce 重複、小信封改用 ML-KEM。需要 `cryptography`、`kyber-py`，不到 1 秒；不符時以非 0 結束。
 
 `python3 tools/basics/kms.py` 重算 [AI 與密碼學 §6.9](../docs/AI-Cryptography.md#69-金鑰管理服務kms如何運作) 的數字：權限、輪替、延後刪除、入侵警報、快取。需要 `cryptography`，不到 1 秒；不符時以非 0 結束。
+
+`python3 tools/basics/secret_store.py` 重算 [AI 與密碼學 §6.10](../docs/AI-Cryptography.md#610-機密管理服務如何運作) 的數字：Git 歷史裡的密碼、輪替方式、外洩後的有效時間。只用標準庫與 `git`，不到 1 秒；不符時以非 0 結束。
 
 `python3 tools/basics/branching.py` 重算 [分支過程](../docs/Branching-Process.md) 的數字：滅絕機率、臨界存活、總人數、超級傳播、隨機圖的最大群、深網路的倍率。只需要 numpy，約 1 秒；不符時以非 0 結束。
 
