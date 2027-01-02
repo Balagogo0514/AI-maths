@@ -1,6 +1,6 @@
-"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC 的 4 張圖（AI-Cryptography.md §6.1 到 §6.3）。
+"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章的 5 張圖（AI-Cryptography.md §6.1 到 §6.4）。
 
-§6.1 的數字來自搜尋摘要，出處見筆記；§6.2 的大小由 tools/basics/hybrid_kex.py 算過。
+§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4 由 tools/basics/hybrid_kex.py、hybrid_sig.py 算過。
 
 用法：python3 tools/figs/pqc.py                   # 寫進 docs/figures/
       FIG_OUT=/tmp/x python3 tools/figs/pqc.py   # 先寫到別處比對
@@ -116,4 +116,35 @@ for i, (use, todo, c) in enumerate([("RSA-1024、舊填充方式", "現在就淘
     f.arrow(344, y + 22, 384, y + 22, MUTED)
     f.rect(396, y, 380, 44, c, 0.16, c)
     f.label(586, y + 28, todo, 16, bold=True)
+f.save()
+
+# 混合式簽章：上半是流程，下半是「且」與「或」的差別（§6.4）
+f = F("ai-crypto-hybrid-sig.svg", 604)
+f.panel(10, 286, "同一份文件簽兩次，兩個都驗過才接受")
+def cell(x, y, w, t, c, op=0.16, h=44, bold=False, size=16):
+    f.rect(x, y, w, h, c, op, c)
+    f.label(x + w / 2, y + h / 2 + 6, t, size, bold=bold)
+cell(30, 132, 90, "文件", "#9aa0a6")
+f.arrow(124, 154, 152, 154, INK)
+cell(156, 132, 116, "加上標記", ORANGE)
+for y, c, a, b in ((74, PURPLE, "ML-DSA 簽章", "ML-DSA 驗證"), (190, BLUE, "Ed25519 簽章", "Ed25519 驗證")):
+    f.arrow(276, 154, 316, y + 22, INK)
+    cell(320, y, 138, a, c)
+    f.arrow(462, y + 22, 492, y + 22, INK)
+    cell(496, y, 138, b, c)
+    f.arrow(638, y + 22, 676, 154 + (-8 if y < 154 else 8), INK)
+cell(680, 124, 110, "兩個都對", AQUA, 0.3, 60, True)
+f.label(214, 200, "「這是混合式簽章」", 14, MUTED)
+f.label(389, 262, "3309 + 64 = 3373 位元組", 14, MUTED)
+f.label(735, 208, "才接受", 15, MUTED)
+f.panel(308, 284, "只破解其中一種，騙得過嗎？（各試 20 次）")
+f.label(480, 362, "兩個都要對", 16, INK, bold=True)
+f.label(680, 362, "一個對就好（錯誤寫法）", 16, INK, bold=True)
+for i, who in enumerate(("破解 Ed25519（量子電腦）", "破解 ML-DSA（找到弱點）")):
+    y = 380 + i * 64
+    f.label(350, y + 30, who, 16, INK, "end")
+    cell(390, y, 180, "0 次成功", AQUA, 0.2, 48, True)
+    cell(590, y, 180, "20 次全成功", RED, 0.2, 48, True)
+f.note(540, "寫成「一個對就好」，攻擊者只要挑比較弱的那個破解")
+f.note(566, "反而比只用一種簽章更不安全")
 f.save()

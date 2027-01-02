@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 604" width="820" height="604" font-family="system-ui,sans-serif">
+<rect width="820" height="604" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="286" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">同一份文件簽兩次，兩個都驗過才接受</text>
+<rect x="30.0" y="132.0" width="90.0" height="44.0" fill="#9aa0a6" fill-opacity="0.16" rx="4" stroke="#9aa0a6" stroke-width="1.5"/>
+<text x="75.0" y="160.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">文件</text>
+<line x1="124.0" y1="154.0" x2="144.0" y2="154.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M152.0 154.0L144.0 158.4L144.0 149.6Z" fill="#0b0b0b"/>
+<rect x="156.0" y="132.0" width="116.0" height="44.0" fill="#eb6834" fill-opacity="0.16" rx="4" stroke="#eb6834" stroke-width="1.5"/>
+<text x="214.0" y="160.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">加上標記</text>
+<line x1="276.0" y1="154.0" x2="311.5" y2="102.6" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M316.0 96.0L315.1 105.1L307.8 100.1Z" fill="#0b0b0b"/>
+<rect x="320.0" y="74.0" width="138.0" height="44.0" fill="#7c56c8" fill-opacity="0.16" rx="4" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="389.0" y="102.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">ML-DSA 簽章</text>
+<line x1="462.0" y1="96.0" x2="484.0" y2="96.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M492.0 96.0L484.0 100.4L484.0 91.6Z" fill="#0b0b0b"/>
+<rect x="496.0" y="74.0" width="138.0" height="44.0" fill="#7c56c8" fill-opacity="0.16" rx="4" stroke="#7c56c8" stroke-width="1.5"/>
+<text x="565.0" y="102.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">ML-DSA 驗證</text>
+<line x1="638.0" y1="96.0" x2="671.2" y2="139.6" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M676.0 146.0L667.7 142.3L674.7 137.0Z" fill="#0b0b0b"/>
+<line x1="276.0" y1="154.0" x2="311.5" y2="205.4" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M316.0 212.0L307.8 207.9L315.1 202.9Z" fill="#0b0b0b"/>
+<rect x="320.0" y="190.0" width="138.0" height="44.0" fill="#2a78d6" fill-opacity="0.16" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="389.0" y="218.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">Ed25519 簽章</text>
+<line x1="462.0" y1="212.0" x2="484.0" y2="212.0" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M492.0 212.0L484.0 216.4L484.0 207.6Z" fill="#0b0b0b"/>
+<rect x="496.0" y="190.0" width="138.0" height="44.0" fill="#2a78d6" fill-opacity="0.16" rx="4" stroke="#2a78d6" stroke-width="1.5"/>
+<text x="565.0" y="218.0" text-anchor="middle" font-size="16" font-weight="400" fill="#0b0b0b">Ed25519 驗證</text>
+<line x1="638.0" y1="212.0" x2="671.2" y2="168.4" stroke="#0b0b0b" stroke-width="2.4"/>
+<path d="M676.0 162.0L674.7 171.0L667.7 165.7Z" fill="#0b0b0b"/>
+<rect x="680.0" y="124.0" width="110.0" height="60.0" fill="#1baf7a" fill-opacity="0.3" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="735.0" y="160.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">兩個都對</text>
+<text x="214" y="200" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">「這是混合式簽章」</text>
+<text x="389" y="262" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">3309 + 64 = 3373 位元組</text>
+<text x="735" y="208" text-anchor="middle" font-size="15" font-weight="400" fill="#6f6d68">才接受</text>
+<rect x="10" y="308" width="800" height="284" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="332" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">只破解其中一種，騙得過嗎？（各試 20 次）</text>
+<text x="480" y="362" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">兩個都要對</text>
+<text x="680" y="362" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">一個對就好（錯誤寫法）</text>
+<text x="350" y="410" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">破解 Ed25519（量子電腦）</text>
+<rect x="390.0" y="380.0" width="180.0" height="48.0" fill="#1baf7a" fill-opacity="0.2" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="480.0" y="410.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">0 次成功</text>
+<rect x="590.0" y="380.0" width="180.0" height="48.0" fill="#d94040" fill-opacity="0.2" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="680.0" y="410.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">20 次全成功</text>
+<text x="350" y="474" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">破解 ML-DSA（找到弱點）</text>
+<rect x="390.0" y="444.0" width="180.0" height="48.0" fill="#1baf7a" fill-opacity="0.2" rx="4" stroke="#1baf7a" stroke-width="1.5"/>
+<text x="480.0" y="474.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">0 次成功</text>
+<rect x="590.0" y="444.0" width="180.0" height="48.0" fill="#d94040" fill-opacity="0.2" rx="4" stroke="#d94040" stroke-width="1.5"/>
+<text x="680.0" y="474.0" text-anchor="middle" font-size="16" font-weight="700" fill="#0b0b0b">20 次全成功</text>
+<text x="410" y="540" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">寫成「一個對就好」，攻擊者只要挑比較弱的那個破解</text>
+<text x="410" y="566" text-anchor="middle" font-size="15" font-weight="400" fill="#0b0b0b">反而比只用一種簽章更不安全</text>
+</svg>

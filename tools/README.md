@@ -21,7 +21,7 @@ python3 -m venv .venv
 | `requirements.txt` | 依賴（`markdown-it-py`，CommonMark 規則，與 GitHub 的巢狀清單判定一致） |
 | `site/style.css` | 共用樣式，色彩全用 token，淺色／深色各一組 |
 | `page/` | 把一篇筆記轉成自成一體的單頁網頁並檢查，用於更新 Artifact（見下方「單頁網頁」） |
-| `figs/` | 畫圖的腳本：`crypto.py` 畫密碼學的 6 張，`pqc.py` 畫後量子遷移、混合式金鑰交換、RSA 改 ECC 的 4 張（見下方「畫新圖」） |
+| `figs/` | 畫圖的腳本：`crypto.py` 畫密碼學的 6 張，`pqc.py` 畫後量子遷移、混合式金鑰交換、RSA 改 ECC、混合式簽章的 5 張（見下方「畫新圖」） |
 | `build.js` | 已由 `page/build.py` 取代；另一個舊腳本（Node），把單一篇筆記轉成自成一體的單頁 HTML，用於發佈成 Artifact；與 `build_site.py` 互不相干 |
 
 ## 單頁網頁（tools/page/）
@@ -222,6 +222,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 `python3 tools/basics/mgf.py` 重算 [矩母函數](../docs/Moment-Generating-Function.md) 的數字：骰子、累積量、尾端機率的四種估計、傾斜抽樣、最大值、對數常態的反例、softmax、隱私記帳。只需要 numpy，約 1 秒；不符時以非 0 結束。
 
 `python3 tools/basics/hybrid_kex.py` 重算 [AI 與密碼學 §6.2](../docs/AI-Cryptography.md#62-混合式金鑰交換如何運作) 的數字：混合式金鑰交換的大小、雙方金鑰相同、只知道一個祕密、竄改密文。需要 kyber-py、cryptography，約 1 秒；不符時以非 0 結束。
+
+`python3 tools/basics/hybrid_sig.py [testvectors.json]` 重算 [AI 與密碼學 §6.4](../docs/AI-Cryptography.md#64-混合式簽章如何運作) 的數字：照 RFC 10073 的格式，比較「兩個都要對」與「一個對就好」、有無標記、大小；給了官方測試資料就多驗證一次。需要 dilithium-py、cryptography，約 3 秒；不符時以非 0 結束。
 
 `python3 tools/basics/branching.py` 重算 [分支過程](../docs/Branching-Process.md) 的數字：滅絕機率、臨界存活、總人數、超級傳播、隨機圖的最大群、深網路的倍率。只需要 numpy，約 1 秒；不符時以非 0 結束。
 
