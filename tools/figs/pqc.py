@@ -1,6 +1,6 @@
-"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務、機密管理服務的 11 張圖（AI-Cryptography.md §6.1 到 §6.10）。
+"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務、機密管理服務、零信任架構的 12 張圖（AI-Cryptography.md §6.1 到 §6.11）。
 
-§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 到 §6.10 由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py、envelope.py、kms.py、secret_store.py 算過。
+§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 到 §6.11 由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py、envelope.py、kms.py、secret_store.py、zero_trust.py 算過。
 
 用法：python3 tools/figs/pqc.py                   # 寫進 docs/figures/
       FIG_OUT=/tmp/x python3 tools/figs/pqc.py   # 先寫到別處比對
@@ -330,4 +330,35 @@ for i, (who, d, t, c) in enumerate((("固定密碼", 365, "一年後還能用", 
     f.rect(316, y, w, 36, c, 0.85)
     f.label(326 + w, y + 24, t, 16, INK, "start", True)
 f.note(598, "輪流換不會斷線，但舊密碼會多活一輪；動態機密最短")
+f.save()
+
+# 零信任架構：上半是一次存取的過程，下半是權限給多少的差別（§6.11）
+f = F("ai-crypto-zero-trust.svg", 690)
+f.panel(10, 318, "每次存取都先問過：准不准？")
+cell(30, 206, 130, "員工與電腦", "#9aa0a6", 0.16, 60, True)
+cell(300, 206, 170, "執行點：閘道", BLUE, 0.16, 60, True)
+cell(632, 206, 150, "財務系統", AQUA, 0.2, 60, True)
+f.rect(240, 58, 542, 72, ORANGE, 0.08, ORANGE)
+f.label(300, 100, "決策點", 17, INK, bold=True)
+for i, t in enumerate(("身分", "裝置", "情境", "資源")):
+    cell(362 + i * 103, 72, 94, t, ORANGE, 0.2, 44)
+f.arrow(164, 236, 296, 236, INK)
+f.label(230, 226, "想開財務系統", 15)
+f.arrow(360, 202, 360, 134, INK)
+f.label(348, 174, "准不准？", 15, INK, "end")
+f.arrow(410, 134, 410, 202, INK)
+f.label(422, 174, "准，只限這個應用、短時間", 15, INK, "start")
+f.arrow(474, 236, 628, 236, INK)
+f.label(551, 226, "放行", 15)
+f.note(300, "在公司內網也一樣要問；每次都留下紀錄，情況改變可以中途切斷", False)
+f.panel(340, 336, "一台電腦被入侵，平均賠上幾個應用？（共 40 個）")
+for i, (who, n, t, c) in enumerate((("傳統內網", 10.4, "10.4 個", RED), ("零信任", 3, "3 個", AQUA), ("傳統內網", 24, "24 個", RED), ("零信任", 20, "20 個", ORANGE))):
+    y = 384 + i * 52 + (i // 2) * 18
+    f.label(292, y + 24, who, 16, INK, "end")
+    f.rect(308, y, n * 14, 36, c, 0.85)
+    f.label(318 + n * 14, y + 24, t, 16, INK, "start", True)
+f.label(200, 434, "權限 3 個", 16, INK, "end", True)
+f.label(200, 556, "權限 20 個", 16, INK, "end", True)
+f.note(636, "權限給太寬，零信任就沒剩多少好處")
+f.note(660, "假設每個應用有 20% 機率存在「連得到就能入侵」的漏洞", False)
 f.save()
