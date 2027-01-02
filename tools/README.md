@@ -20,14 +20,40 @@ python3 -m venv .venv
 | `build_site.py` | 轉換腳本（Python） |
 | `requirements.txt` | 依賴（`markdown-it-py`，CommonMark 規則，與 GitHub 的巢狀清單判定一致） |
 | `site/style.css` | 共用樣式，色彩全用 token，淺色／深色各一組 |
-| `build.js` | 另一個舊腳本（Node），把單一篇筆記轉成自成一體的單頁 HTML，用於發佈成 Artifact；與 `build_site.py` 互不相干 |
+| `page/` | 把一篇筆記轉成自成一體的單頁網頁並檢查，用於更新 Artifact（見下方「單頁網頁」） |
+| `figs/` | 畫圖的腳本，目前有密碼學的 6 張（見下方「畫新圖」） |
+| `build.js` | 已由 `page/build.py` 取代；另一個舊腳本（Node），把單一篇筆記轉成自成一體的單頁 HTML，用於發佈成 Artifact；與 `build_site.py` 互不相干 |
+
+## 單頁網頁（tools/page/）
+
+```bash
+python3 tools/page/build.py --index 索引頁.html docs/*.md                      # 輸出到 _pages/，全部約 0.3 秒
+python3 tools/page/build.py --index 索引頁.html --live 線上舊版.html NP         # 只轉一篇，並列出線上有、新版沒有的行
+NODE_PATH=$(npm root -g) node tools/page/preview.js _pages/*.html              # 檢查，78 篇約 35 秒
+NODE_PATH=$(npm root -g) node tools/page/preview.js _pages/NP.html --shot np.png --at 基本定義  # 截圖，捲到標題含「基本定義」的小節
+```
+
+| 檔案 | 作用 |
+|---|---|
+| `page/build.py` | 圖直接放進頁面、站內的 `X.md#錨點` 換成網頁連結、`` $`…`$ `` 換回一般公式。只用標準庫 |
+| `page/template.html` | 頁面外框：樣式、深淺色、在瀏覽器排版公式的程式 |
+| `page/preview.js` | 開瀏覽器檢查公式失敗數、圖數、漏出的 `**` 或佔位字、頁內錨點、手機寬度會不會左右捲動。需要全域 playwright 與 `tools/check` 的 npm 依賴 |
+
+- **網頁的網址不存在這個公開的 repo**。`--index` 要給筆記庫索引頁存下來的 HTML，腳本從裡面讀出每篇的標題與網址；不給的話，站內連結維持 `.md`。
+- 更新線上網頁前一定要加 `--live`：沿用原本的搜尋描述，並確認列出來的行都是這次故意改掉的。上傳本身不在腳本裡。
+
+## 畫新圖（tools/figlib.py、tools/figs/）
+
+`tools/figs/crypto.py` 畫密碼學筆記的 6 張圖，也是新圖的範例。新圖的原則：一張圖一個重點、字級 14 以上、少字。先用 `FIG_OUT=/tmp/x` 輸出到別處看過，再寫進 `docs/figures/`。
+
+這支腳本是事後重寫的：3 張與已提交的圖逐像素相同，另外 3 張（`ecc-forms`、`grp-shor-estimates`、`grp-shor-vs-grover`）只差座標捨入、曲線取樣點數、標題字級，內容一致，所以沒有覆蓋已提交的圖。更早的圖沒有畫圖腳本，只有 `tools/basics/` 等處重算數字的腳本。
 
 ## 發佈前檢查（tools/check/）
 
 新增或修改筆記後，先跑一次：
 
 ```bash
-bash tools/check/run.sh        # 第一次會自動 npm install（mathjax-full、github-slugger）
+bash tools/check/run.sh        # 第一次會自動 npm install
 ```
 
 | 檔案 | 作用 |

@@ -1,5 +1,6 @@
 # 圖示產生函式庫：垂直堆疊、寬 820 的 SVG（panel/box/bar/line/circ/poly、Plot 座標軸）。
-# 用法：在產生腳本裡 from figlib import *；需要 numpy。輸出到 docs/figures/。
+# 用法：在產生腳本裡 from figlib import *；需要 numpy。輸出到 docs/figures/（環境變數 FIG_OUT 可改到別處，方便先比對）。
+# 面板從 y=10 開始時，圖高＝面板高＋24。
 import numpy as np, math, json
 BLUE="#2a78d6";ORANGE="#eb6834";AQUA="#1baf7a";PURPLE="#7c56c8";RED="#d94040";INK="#0b0b0b";MUTED="#6f6d68";GRN="#12805a";GRID="#e6e6e6"
 import os
@@ -18,8 +19,22 @@ class F:
     def circ(s,x,y,r,col,fill="none",sw=1.5,op=1):s.L.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r}" fill="{fill}" stroke="{col}" stroke-width="{sw}" opacity="{op}"/>')
     def poly(s,pts,col,sw=1.6,op=1):
         if len(pts)>1:s.L.append('<polyline fill="none" stroke="%s" stroke-width="%s" opacity="%s" points="%s"/>'%(col,sw,op," ".join("%.1f,%.1f"%p for p in pts)))
+    # 以下是較新的圖用的：大字、少字、一張圖一個重點
+    def rect(s,x,y,w,h,col,op=1,stroke=None,r=4):
+        e=f' stroke="{stroke}" stroke-width="1.5"' if stroke else ''
+        s.L.append(f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{col}" fill-opacity="{op}" rx="{r}"{e}/>')
+    def path(s,pts,col,sw=3,dash=None):
+        d=f' stroke-dasharray="{dash}"' if dash else ''
+        s.L.append('<path d="M'+'L'.join(f'{x:.1f} {y:.1f}' for x,y in pts)+f'" fill="none" stroke="{col}" stroke-width="{sw}" stroke-linejoin="round"{d}/>')
+    def arrow(s,x1,y1,x2,y2,col,sw=2.4,head=8):
+        L=math.hypot(x2-x1,y2-y1)
+        if L<3:return
+        h=min(head,L*.6);a=(x2-x1)/L;b=(y2-y1)/L;mx,my=x2-a*h,y2-b*h;k=h*.55
+        s.line(x1,y1,mx,my,col,sw);s.L.append(f'<path d="M{x2:.1f} {y2:.1f}L{mx-b*k:.1f} {my+a*k:.1f}L{mx+b*k:.1f} {my-a*k:.1f}Z" fill="{col}"/>')
+    def label(s,x,y,t,size=16,col=INK,anchor="middle",bold=False):s.T(round(x,1),round(y,1),t,size,col,anchor,"700" if bold else "400")
+    def note(s,y,t,main=True):s.label(410,y,t,15 if main else 14,INK if main else MUTED)  # 面板底部的一句話
     def save(s):
-        s.L.append('</svg>');open(OUT+s.name,'w').write('\n'.join(s.L));print('wrote',s.name)
+        s.L.append('</svg>');open(os.path.join(os.environ.get('FIG_OUT',OUT),s.name),'w').write('\n'.join(s.L));print('wrote',s.name)
 class Plot:
     def __init__(s,f,x,y,w,h,xr,yr):
         s.f=f;s.x=x;s.y=y;s.w=w;s.h=h;s.xr=xr;s.yr=yr

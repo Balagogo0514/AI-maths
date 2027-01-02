@@ -8,3 +8,6 @@ _site/
 
 # 檢查工具的 npm 依賴（見 tools/README.md）
 tools/check/node_modules/
+
+# tools/page/build.py 的輸出
+_pages/
