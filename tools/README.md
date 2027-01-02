@@ -21,7 +21,7 @@ python3 -m venv .venv
 | `requirements.txt` | 依賴（`markdown-it-py`，CommonMark 規則，與 GitHub 的巢狀清單判定一致） |
 | `site/style.css` | 共用樣式，色彩全用 token，淺色／深色各一組 |
 | `page/` | 把一篇筆記轉成自成一體的單頁網頁並檢查，用於更新 Artifact（見下方「單頁網頁」） |
-| `figs/` | 畫圖的腳本：`crypto.py` 畫密碼學的 6 張，`pqc.py` 畫後量子遷移、混合式金鑰交換、RSA 改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務、機密管理服務、零信任架構、通行金鑰、數位憑證的 14 張（見下方「畫新圖」） |
+| `figs/` | 畫圖的腳本：`crypto.py` 畫密碼學的 6 張，`pqc.py` 畫後量子遷移、混合式金鑰交換、RSA 改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務、機密管理服務、零信任架構、通行金鑰、數位憑證、TLS 1.3 交握的 15 張（見下方「畫新圖」） |
 | `build.js` | 已由 `page/build.py` 取代；另一個舊腳本（Node），把單一篇筆記轉成自成一體的單頁 HTML，用於發佈成 Artifact；與 `build_site.py` 互不相干 |
 
 ## 單頁網頁（tools/page/）
@@ -242,6 +242,8 @@ bash tools/fourcolor/run.sh                                     # 4 核心約 4�
 `NODE_PATH=$(npm root -g) node tools/basics/passkey.js` 重跑 [企業金鑰管理 §7](../docs/Key-Management.md#7-通行金鑰passkey如何運作) 的實驗：用真的 Chromium 與虛擬驗證器走 WebAuthn，測試重送、竄改與釣魚網站。需要 `playwright`，只在本機連線，約 1 秒；不符時以非 0 結束。
 
 `python3 tools/basics/pki.py` 重跑 [企業金鑰管理 §8](../docs/Key-Management.md#8-數位憑證與-pki-如何運作) 的實驗：發真的憑證、做真的 TLS 連線，逐項弄壞條件，再加公開日誌與有效期的計算。需要 `cryptography`，約 1 秒；不符時以非 0 結束。
+
+`python3 tools/basics/tls13.py` 重跑 [企業金鑰管理 §9](../docs/Key-Management.md#9-tls-13-交握如何運作) 的實驗：自己寫的最小 TLS 1.3 用戶端跟 OpenSSL 交握，再測竄改、前向保密、來回次數與 0-RTT 重送。需要 `cryptography` 與 `openssl` 指令，只在本機連線，約 1 秒；不符時以非 0 結束。
 
 `python3 tools/basics/branching.py` 重算 [分支過程](../docs/Branching-Process.md) 的數字：滅絕機率、臨界存活、總人數、超級傳播、隨機圖的最大群、深網路的倍率。只需要 numpy，約 1 秒；不符時以非 0 結束。
 

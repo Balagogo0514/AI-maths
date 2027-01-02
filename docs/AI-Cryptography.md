@@ -820,7 +820,7 @@ KDF 是金鑰導出函數，把輸入徹底打散。 $s_1$ 與 $s_2$ 各 32 位�
 - **兩端的電腦**：電腦被入侵，或亂數產生器有問題，一樣會洩漏。
 - **不支援的對象**：只要一方不支援，就會退回單用 X25519，這條連線仍怕「先蒐集、日後解密」。
 
-**沒有涵蓋**：TLS 1.3 完整的金鑰排程（上面的 KDF 是簡化版）、混合式簽章（見 [§6.4](#64-混合式簽章如何運作)）、安全性的正式證明、正式環境的速度（我用的是教學用的純 Python 實作，不適合量速度），以及各瀏覽器與設備的支援情況。
+**沒有涵蓋**：TLS 1.3 完整的金鑰排程（上面的 KDF 是簡化版；完整交握見 [`Key-Management.md` §9](Key-Management.md#9-tls-13-交握如何運作)）、混合式簽章（見 [§6.4](#64-混合式簽章如何運作)）、安全性的正式證明、正式環境的速度（我用的是教學用的純 Python 實作，不適合量速度），以及各瀏覽器與設備的支援情況。
 
 ### 6.3 公司該不該把 RSA 全面改成 ECC
 
@@ -1009,7 +1009,7 @@ $n$ 張憑證的證明只要約 $\log_2 n$ 個雜湊。草案估計一小時約 
 | [`Group-Theory-Cryptography.md`](Group-Theory-Cryptography.md) | RSA、DH、ECC 的群結構與通用攻擊；Shor 對它們都有效（記憶），所以要遷移後量子 |
 | [`Elliptic-Curve-Cryptography.md`](Elliptic-Curve-Cryptography.md)、[`Prime-Theory.md` §13](Prime-Theory.md#13-密碼學與計算複雜度) | 需要盤點與遷移的公開金鑰演算法 |
 | [`Information-Theory.md`](Information-Theory.md)、[`Entropy.md`](Entropy.md) | 隨機性與熵的概念 |
-| [`Key-Management.md`](Key-Management.md) | 由本篇 §6.6 到 §6.11 拆出：密碼敏捷性、HSM、信封加密、KMS、機密管理、零信任；另有通行金鑰（§7）、數位憑證與 PKI（§8） |
+| [`Key-Management.md`](Key-Management.md) | 由本篇 §6.6 到 §6.11 拆出：密碼敏捷性、HSM、信封加密、KMS、機密管理、零信任；另有通行金鑰（§7）、數位憑證與 PKI（§8）、TLS 1.3 交握（§9） |
 | [`Blockchain.md`](Blockchain.md) | 簽章與雜湊；後量子遷移對區塊鏈的影響（本筆記沒有討論） |
 
 ---

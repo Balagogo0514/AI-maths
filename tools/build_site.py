@@ -99,7 +99,7 @@ CATS = [
         ('Group-Theory-Cryptography', 'RSA、Diffie–Hellman、橢圓曲線的群結構，離散對數與 Pohlig–Hellman'),
         ('Elliptic-Curve-Cryptography', '曲線上的點加法、離散對數與簽章'),
         ('AI-Cryptography', 'AI 對密碼學的五種影響與對應建議'),
-        ('Key-Management', '密碼敏捷性、HSM、信封加密、KMS、機密管理、零信任、通行金鑰與數位憑證'),
+        ('Key-Management', '密碼敏捷性、HSM、信封加密、KMS、機密管理、零信任、通行金鑰、數位憑證與 TLS 1.3'),
         ('Factoring-Algorithms', '數域篩、二次篩法、Fermat、Lehman、Pollard rho 與 p−1、ECM、函數域篩'),
         ('Cycle-Detection', 'Floyd、Brent、Gosper、Nivasch、特徵點'),
         ('Quantum-Algorithms', 'Shor、量子傅立葉變換、相位估計、Grover、量子計數與格密碼'),

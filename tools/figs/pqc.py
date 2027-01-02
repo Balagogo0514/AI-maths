@@ -1,6 +1,6 @@
-"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務、機密管理服務、零信任架構、通行金鑰、數位憑證的 14 張圖（前 6 張在 AI-Cryptography.md §6.1 到 §6.5，後 8 張在 Key-Management.md §1 到 §8）。
+"""畫「企業如何遷移到後量子密碼」、混合式金鑰交換、RSA 該不該改 ECC、混合式簽章、後量子憑證、密碼敏捷性、硬體安全模組、信封加密、金鑰管理服務、機密管理服務、零信任架構、通行金鑰、數位憑證、TLS 1.3 交握的 15 張圖（前 6 張在 AI-Cryptography.md §6.1 到 §6.5，後 9 張在 Key-Management.md §1 到 §9）。
 
-§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 與 Key-Management.md 各節由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py、envelope.py、kms.py、secret_store.py、zero_trust.py、passkey.js、pki.py 算過。
+§6.1 的數字來自搜尋摘要，出處見筆記；§6.2、§6.4、§6.5 與 Key-Management.md 各節由 tools/basics/ 的 hybrid_kex.py、hybrid_sig.py、mtc.py、agility.py、hsm.py、envelope.py、kms.py、secret_store.py、zero_trust.py、passkey.js、pki.py、tls13.py 算過。
 
 用法：python3 tools/figs/pqc.py                   # 寫進 docs/figures/
       FIG_OUT=/tmp/x python3 tools/figs/pqc.py   # 先寫到別處比對
@@ -414,4 +414,28 @@ for x, head, c, items in ((40, "擋下來", AQUA, ("網域不符", "憑證過期
     for i, t in enumerate(items):
         cell(x, 390 + i * 60, 350, t, c, 0.18, 46, False, 16)
 f.note(662, "亂發的憑證要靠公開日誌才會被發現；撤銷不可靠，所以有效期越縮越短")
+f.save()
+
+# TLS 1.3 交握：上半是一次來回的訊息，下半是錄下流量後能不能解開（Key-Management.md §9）
+f = F("key-tls13.svg", 760)
+f.panel(10, 448, "一次來回：交換臨時公鑰之後，全部加密")
+cell(40, 52, 130, "瀏覽器", BLUE, 0.18, 42, True)
+cell(650, 52, 130, "網站", AQUA, 0.2, 42, True)
+f.line(105, 98, 105, 400, MUTED, 1.5)
+f.line(715, 98, 715, 400, MUTED, 1.5)
+f.rect(112, 196, 596, 204, PURPLE, 0.1)
+for y, t, right, b in ((130, "網域、支援的演算法、臨時公鑰", True, False), (176, "選定的演算法、臨時公鑰", False, False),
+                       (252, "憑證", False, False), (298, "簽名：用憑證的私鑰，簽前面所有訊息", False, True), (344, "Finished：前面所有訊息的驗證碼", False, False),
+                       (388, "Finished，接著就能送資料", True, False)):
+    f.label(410, y - 9, t, 15, INK, bold=b)
+    f.arrow(*((109, y, 711, y) if right else (711, y, 109, y)), INK)
+f.label(410, 218, "從這裡開始加密（旁人看不到憑證）", 15, PURPLE, bold=True)
+f.note(430, "中間人換掉臨時公鑰，簽名就驗不過")
+f.panel(470, 280, "錄下流量，幾年後才偷到憑證的私鑰")
+for y, who, how, t, c in ((510, "TLS 1.2 的 RSA 做法", "私鑰直接用來傳送金鑰", "舊內容全部解開", RED), (596, "TLS 1.3", "私鑰只簽名，臨時金鑰用完就丟", "解不開", AQUA)):
+    f.label(230, y + 24, who, 17, INK, bold=True)
+    f.label(230, y + 50, how, 15, MUTED)
+    f.arrow(400, y + 32, 450, y + 32, MUTED)
+    cell(464, y, 280, t, c, 0.2, 64, True)
+f.note(716, "這叫前向保密：今天的私鑰外洩，不會連累以前的連線")
 f.save()
