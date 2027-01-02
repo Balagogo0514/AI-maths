@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 334" width="820" height="334" font-family="system-ui,sans-serif">
+<rect width="820" height="334" fill="#fcfcfb" rx="10"/>
+<rect x="10" y="10" width="800" height="310" fill="white" rx="8" stroke="#e0e0e0"/>
+<text x="410" y="34" text-anchor="middle" font-size="15" font-weight="700" fill="#0b0b0b">計畫很多，換好的很少（受訪企業的比例）</text>
+<text x="218" y="82" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">規劃、測試或導入中</text>
+<rect x="232.0" y="58.0" width="500.0" height="34.0" fill="#eeeeee" fill-opacity="1" rx="4"/>
+<rect x="232.0" y="58.0" width="435.0" height="34.0" fill="#2a78d6" fill-opacity="1" rx="4"/>
+<text x="677" y="81" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">87%</text>
+<text x="218" y="136" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">做過量子風險評估</text>
+<rect x="232.0" y="112.0" width="500.0" height="34.0" fill="#eeeeee" fill-opacity="1" rx="4"/>
+<rect x="232.0" y="112.0" width="250.0" height="34.0" fill="#2a78d6" fill-opacity="1" rx="4"/>
+<text x="492" y="135" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">50%</text>
+<text x="218" y="190" text-anchor="end" font-size="16" font-weight="400" fill="#0b0b0b">有計畫與密碼清冊</text>
+<rect x="232.0" y="166.0" width="500.0" height="34.0" fill="#eeeeee" fill-opacity="1" rx="4"/>
+<rect x="232.0" y="166.0" width="220.0" height="34.0" fill="#2a78d6" fill-opacity="1" rx="4"/>
+<text x="462" y="189" text-anchor="start" font-size="17" font-weight="700" fill="#0b0b0b">44%</text>
+<text x="218" y="244" text-anchor="end" font-size="16" font-weight="700" fill="#0b0b0b">大部分憑證已換好</text>
+<rect x="232.0" y="220.0" width="500.0" height="34.0" fill="#eeeeee" fill-opacity="1" rx="4"/>
+<rect x="232.0" y="220.0" width="35.0" height="34.0" fill="#d94040" fill-opacity="1" rx="4"/>
+<text x="277" y="243" text-anchor="start" font-size="17" font-weight="700" fill="#d94040">7%</text>
+<text x="410" y="294" text-anchor="middle" font-size="14" font-weight="400" fill="#6f6d68">DigiCert 2026 年的調查：美、英、澳 1,001 位 IT 與資安決策者</text>
+</svg>
